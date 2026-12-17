@@ -1,0 +1,452 @@
+{"note": "POST-HOC, not pre-declared; exact_accuracy on the full set stays primary",
+  "splits": {
+    "val_v1": {
+      "items": 200,
+      "gold_flags": 608,
+      "gold_check_scope_flags": 205,
+      "gold_flags_with_open_exception": 8,
+      "items_with_open_exception": 8,
+      "gold_flags_other_annex_ii_conditions": 0,
+      "gold_flags_by_rule": {
+        "EU-II-358": 5,
+        "EU-II-904": 3
+      },
+      "arms": {
+        "E3": {
+          "fp32_check_not_run": false,
+          "said_not_allowed": 0,
+          "items": 0,
+          "by_rule": {},
+          "exact": 23,
+          "exact_misses": 177,
+          "misses_that_become_exact": 0,
+          "exact_accuracy": 0.115,
+          "exact_accuracy_if_accepted": 0.115,
+          "said_not_allowed_any_rule": 0,
+          "misses_that_become_exact_any_rule": 0,
+          "flipped_ids": [],
+          "flipped_ids_any_rule": [],
+          "flags": []
+        },
+        "E4": {
+          "fp32_check_not_run": false,
+          "said_not_allowed": 0,
+          "items": 0,
+          "by_rule": {},
+          "exact": 30,
+          "exact_misses": 170,
+          "misses_that_become_exact": 0,
+          "exact_accuracy": 0.15,
+          "exact_accuracy_if_accepted": 0.15,
+          "said_not_allowed_any_rule": 0,
+          "misses_that_become_exact_any_rule": 0,
+          "flipped_ids": [],
+          "flipped_ids_any_rule": [],
+          "flags": []
+        },
+        "E5": {
+          "fp32_check_not_run": false,
+          "said_not_allowed": 2,
+          "items": 2,
+          "by_rule": {
+            "EU-II-358": 2
+          },
+          "exact": 61,
+          "exact_misses": 139,
+          "misses_that_become_exact": 0,
+          "exact_accuracy": 0.305,
+          "exact_accuracy_if_accepted": 0.305,
+          "said_not_allowed_any_rule": 2,
+          "misses_that_become_exact_any_rule": 0,
+          "flipped_ids": [],
+          "flipped_ids_any_rule": [],
+          "flags": [
+            [
+              "val-T1-0015",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "val-T3-0147",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ]
+          ]
+        }
+      }
+    },
+    "test_v1": {
+      "items": 2000,
+      "gold_flags": 6505,
+      "gold_check_scope_flags": 2100,
+      "gold_flags_with_open_exception": 99,
+      "items_with_open_exception": 92,
+      "gold_flags_other_annex_ii_conditions": 4,
+      "gold_flags_by_rule": {
+        "EU-II-358": 76,
+        "EU-II-904": 23
+      },
+      "arms": {
+        "E3": {
+          "fp32_check_not_run": false,
+          "said_not_allowed": 0,
+          "items": 0,
+          "by_rule": {},
+          "exact": 208,
+          "exact_misses": 1792,
+          "misses_that_become_exact": 0,
+          "exact_accuracy": 0.104,
+          "exact_accuracy_if_accepted": 0.104,
+          "said_not_allowed_any_rule": 0,
+          "misses_that_become_exact_any_rule": 0,
+          "flipped_ids": [],
+          "flipped_ids_any_rule": [],
+          "flags": []
+        },
+        "E4": {
+          "fp32_check_not_run": true,
+          "said_not_allowed": 0,
+          "items": 0,
+          "by_rule": {},
+          "exact": 310,
+          "exact_misses": 1690,
+          "misses_that_become_exact": 0,
+          "exact_accuracy": 0.155,
+          "exact_accuracy_if_accepted": 0.155,
+          "said_not_allowed_any_rule": 0,
+          "misses_that_become_exact_any_rule": 0,
+          "flipped_ids": [],
+          "flipped_ids_any_rule": [],
+          "flags": []
+        },
+        "E5": {
+          "fp32_check_not_run": false,
+          "said_not_allowed": 59,
+          "items": 54,
+          "by_rule": {
+            "EU-II-358": 54,
+            "EU-II-904": 5
+          },
+          "exact": 496,
+          "exact_misses": 1504,
+          "misses_that_become_exact": 3,
+          "exact_accuracy": 0.248,
+          "exact_accuracy_if_accepted": 0.2495,
+          "said_not_allowed_any_rule": 59,
+          "misses_that_become_exact_any_rule": 3,
+          "flipped_ids": [
+            "test-T1-0068",
+            "test-T1-0647",
+            "test-T5-1751"
+          ],
+          "flipped_ids_any_rule": [
+            "test-T1-0068",
+            "test-T1-0647",
+            "test-T5-1751"
+          ],
+          "flags": [
+            [
+              "test-T1-0004",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0060",
+              "CITRUS AURANTIFOLIA FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0068",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0072",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0076",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0083",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0108",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0149",
+              "CITRUS GRANDIS (GRAPEFRUIT) PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0149",
+              "CITRUS LIMON (LEMON) PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0166",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0168",
+              "CITRUS LIMON (LEMON) PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0171",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0180",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0194",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0226",
+              "CITRUS LIMON FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0238",
+              "CITRUS AURANTIFOLIA FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0238",
+              "CITRUS AURANTIFOLIA OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0239",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0264",
+              "CITRUS GRANDIS FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0285",
+              "CITRUS LIMON (LEMON) PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0375",
+              "CITRUS LIMON FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0385",
+              "CITRUS LIMON (LEMON) PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0468",
+              "CITRUS LIMON (LEMON) PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0485",
+              "PETROLATUM",
+              "EU-II-904"
+            ],
+            [
+              "test-T1-0485",
+              "CITRUS GRANDIS FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0603",
+              "CITRUS LIMON FRUIT EXTRACT / LEMON FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0617",
+              "CITRUS GRANDIS (GRAPEFRUIT) PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0617",
+              "CITRUS LIMON (LEMON) PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0647",
+              "CITRUS LIMON FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0668",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0670",
+              "CITRUS GRANDIS FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T1-0758",
+              "CITRUS AURANTIFOLIA FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T3-1301",
+              "PETROLATUM",
+              "EU-II-904"
+            ],
+            [
+              "test-T3-1313",
+              "CITRUS LIMON (LEMON) PEEL EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T3-1324",
+              "CITRUS GRANDIS FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T3-1348",
+              "CITRUS LIMON FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T3-1363",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T3-1371",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T3-1389",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T3-1400",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T3-1406",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T3-1426",
+              "CITRUS LIMON PEEL EXTRACT / LEMON PEEL EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T3-1443",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T3-1444",
+              "CITRUS AURANTIFOLIA OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T3-1468",
+              "CITRUS GRANDIS (GRAPEFRUIT) FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T3-1474",
+              "PETROLATUM",
+              "EU-II-904"
+            ],
+            [
+              "test-T3-1565",
+              "PETROLATUM",
+              "EU-II-904"
+            ],
+            [
+              "test-T5-1636",
+              "CITRUS PARADISI (GRAPEFRUIT) PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T5-1636",
+              "CITRUS RETICULATA (TANGERINE) PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T5-1671",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T5-1694",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T5-1710",
+              "CITRUS LIMON (LEMON) PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T5-1724",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T5-1737",
+              "CITRUS LIMON (LEMON) PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T5-1739",
+              "CITRUS LIMON (LEMON) PEEL OIL",
+              "EU-II-358"
+            ],
+            [
+              "test-T5-1751",
+              "PETROLATUM",
+              "EU-II-904"
+            ],
+            [
+              "test-T5-1771",
+              "CITRUS LIMON FRUIT EXTRACT / LEMON FRUIT EXTRACT",
+              "EU-II-358"
+            ],
+            [
+              "test-T5-1878",
+              "CITRUS AURANTIFOLIA PEEL OIL EXPRESSED",
+              "EU-II-358"
+            ],
+            [
+              "test-T5-1908",
+              "CITRUS LIMON PEEL OIL",
+              "EU-II-358"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "exception_texts": {
+    "EU-II-358": "Furocoumarines (e.g. trioxysalen (INN), 8-methoxypsoralen, 5-methoxypsoralen) except for normal content in natural essences used. In sun protection and in bronzing products, furocoumarines shall be below 1 mg/kg",
+    "EU-II-904": "Petrolatum, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen"
+  }
+}

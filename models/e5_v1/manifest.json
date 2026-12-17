@@ -1,0 +1,167 @@
+{
+  "arm": "E5",
+  "payload": {
+    "dataset_id": "ccbf1725-a211-4117-b6d5-dc55221908f1",
+    "model": "Qwen/Qwen3.5-4B",
+    "training_method": "instruction",
+    "data_format": "chat",
+    "column_mapping": {
+      "prompt": "original_prompt",
+      "completion": "original_completion"
+    },
+    "hyperparams": {
+      "training_type": "lora",
+      "n_epochs": 2.0,
+      "learning_rate": 0.0001,
+      "batch_size": "max",
+      "lora_r": 16.0,
+      "lora_alpha": 32.0,
+      "lora_dropout": 0.0,
+      "lora_trainable_modules": "all-linear",
+      "lr_scheduler_type": "cosine",
+      "min_lr_ratio": 0.1,
+      "scheduler_num_cycles": 0.5,
+      "warmup_ratio": 0.03,
+      "max_grad_norm": 1.0,
+      "weight_decay": 0.0,
+      "train_on_inputs": false
+    },
+    "augmentation_domain_rows": 0,
+    "augmentation_general_rows": 0,
+    "max_iterations": 1,
+    "idempotency_key": "pramaan-train-e5-v1"
+  },
+  "credits_before": 1021.0,
+  "launched_utc": "2026-12-16T15:03:42+00:00",
+  "experiment_id": "b2307207-1754-49b5-97b9-05a810291497",
+  "run_at_launch": {
+    "id": "b2307207-1754-49b5-97b9-05a810291497",
+    "dataset_id": "ccbf1725-a211-4117-b6d5-dc55221908f1",
+    "model": "Qwen/Qwen3.5-4B",
+    "status": "running",
+    "created_at": "2026-12-16T15:03:45.779000Z",
+    "completed_at": null,
+    "iterations_completed": 0.0,
+    "max_iterations": 1.0,
+    "target_win_rate": 0.7,
+    "best_win_rate": null,
+    "training_method": "instruction",
+    "best_hyperparams": null,
+    "column_mapping": {
+      "prompt": "original_prompt",
+      "completion": "original_completion",
+      "reasoning_trace": null,
+      "chosen": null,
+      "rejected": null
+    },
+    "warm_start": null,
+    "download_available": false,
+    "error": null,
+    "score_metric": "win_rate",
+    "best_accuracy": null,
+    "alignment_dpo_fraction": null
+  },
+  "run": {
+    "id": "b2307207-1754-49b5-97b9-05a810291497",
+    "dataset_id": "ccbf1725-a211-4117-b6d5-dc55221908f1",
+    "model": "Qwen/Qwen3.5-4B",
+    "status": "succeeded",
+    "created_at": "2026-12-16T15:03:45.779000Z",
+    "completed_at": "2026-12-16T15:30:11.898000Z",
+    "iterations_completed": 1.0,
+    "max_iterations": 1.0,
+    "target_win_rate": 0.7,
+    "best_win_rate": 0.0284,
+    "training_method": "instruction",
+    "best_hyperparams": {
+      "training_type": "lora",
+      "n_epochs": 2.0,
+      "learning_rate": 0.0001,
+      "batch_size": "max",
+      "lora_r": 16.0,
+      "lora_alpha": 32.0,
+      "lora_dropout": 0.0,
+      "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+      "lr_scheduler_type": "cosine",
+      "min_lr_ratio": 0.1,
+      "scheduler_num_cycles": 0.5,
+      "warmup_ratio": 0.03,
+      "max_grad_norm": 1.0,
+      "weight_decay": 0.0,
+      "train_on_inputs": false,
+      "dpo_beta": null,
+      "dpo_normalize_logratios_by_length": null,
+      "rpo_alpha": null,
+      "simpo_gamma": null
+    },
+    "column_mapping": {
+      "prompt": "original_prompt",
+      "completion": "original_completion",
+      "reasoning_trace": null,
+      "chosen": null,
+      "rejected": null
+    },
+    "warm_start": null,
+    "download_available": true,
+    "error": null,
+    "score_metric": "win_rate",
+    "best_accuracy": null,
+    "alignment_dpo_fraction": null
+  },
+  "credits_after": 1021.0,
+  "balance_change": 0.0,
+  "concurrent_spend": 0.0,
+  "concurrent_note": null,
+  "credits_spent": 0.0,
+  "artifact": "adaption_qwen3_5_4b_dataset_b2307207.tgz",
+  "artifact_bytes": 82168677,
+  "artifact_sha256": "316bd420872c0390d3faed74bf9a2cad89e5b1c88d85c346500ff5d3c6207e3a",
+  "downloaded_utc": "2026-12-16T15:31:07+00:00",
+  "adapter_dir": "models/e5_v1/adapter",
+  "adapter_files": {
+    "README.md": {
+      "bytes": 5101,
+      "sha256": "e8f1f4eda00a8bf8fccb8ac6c6c63edbe75b49c606ccafc42e94603fa6fe847c"
+    },
+    "adapter_config.json": {
+      "bytes": 10253,
+      "sha256": "d054f41167b3fca133d5a153d3e226b5c63abb450ae5e3cbddca7554dba58687"
+    },
+    "adapter_model.safetensors": {
+      "bytes": 84972248,
+      "sha256": "171b6c62edcce8bec93ebde1cb5030ec0dabbd4861a2cc1d3e16954cfabf07c7"
+    },
+    "chat_template.jinja": {
+      "bytes": 7651,
+      "sha256": "2424952d53b6b63c3aee1d9a7aad3c32b7def9fee6c27b5def9dea86f607dc7a"
+    },
+    "config.json": {
+      "bytes": 2939,
+      "sha256": "f1ef30f22f2eb596ec8b3ff0d8c5e6dfd71c49274389780d8e2036b5276debb5"
+    },
+    "preprocessor_config.json": {
+      "bytes": 443,
+      "sha256": "3a159dfec9978a186a72ba085e0ad6a050f3968d8b364218d7bd13f5c89381f2"
+    },
+    "processor_config.json": {
+      "bytes": 1191,
+      "sha256": "d89ef49ce9cd37fbf510158e13c1ef063d9286411c1ec9049932dbe0487143b1"
+    },
+    "special_tokens_map.json": {
+      "bytes": 325,
+      "sha256": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    },
+    "tokenizer.json": {
+      "bytes": 19989325,
+      "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+    },
+    "tokenizer_config.json": {
+      "bytes": 1192,
+      "sha256": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2"
+    },
+    "trainer_state.json": {
+      "bytes": 10765,
+      "sha256": "5d374eef1d51abe1e8aecc4641a3e075ecd69690b5a18901b9b9109ac6e05873"
+    }
+  }
+}

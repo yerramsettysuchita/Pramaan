@@ -1,0 +1,21 @@
+%%{init: {"theme": "base", "themeVariables": {"actorBkg": "#E6F2F1", "actorBorder": "#193D56", "actorTextColor": "#111B31", "actorLineColor": "#5B8A95", "signalColor": "#193D56", "signalTextColor": "#111B31"} } }%%
+sequenceDiagram
+  participant U as You
+  participant R as Name resolver
+  participant A as Adapter
+  participant V as Verifier
+  rect rgb(246, 250, 252)
+  U->>R: ingredient list and product type
+  R->>A: question, plus rule rows for E5
+  A->>V: flags, rule IDs and label duties
+  V->>V: look up every claim
+  end
+  rect rgb(230, 242, 241)
+  V-->>U: confirmed, the rule supports it
+  end
+  rect rgb(252, 243, 224)
+  V-->>U: needs a check, a person decides
+  end
+  rect rgb(250, 232, 230)
+  V-->>U: rejected, it does not match the rule
+  end

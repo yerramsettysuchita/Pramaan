@@ -1,0 +1,15 @@
+%%{init: {"flowchart": {"wrappingWidth": 420} } }%%
+flowchart LR
+  raw["Rows from Adaptive Data<br/>6,000"] --> ver["Verifier"]
+  ver --> keep["Kept as written<br/>174"]
+  ver --> fix["Answer repaired<br/>5,452"]
+  ver --> drop["Dropped<br/>374"]
+  keep --> train["Certified pool<br/>for E3, E4 and E5"]
+  fix --> train
+  classDef source fill:#F6FAFC,stroke:#193D56,color:#111B31
+  classDef step fill:#E6F2F1,stroke:#193D56,color:#111B31
+  classDef ours fill:#177D79,stroke:#111B31,color:#FFFFFF
+  class raw,drop source
+  class keep,fix,train step
+  class ver ours
+  linkStyle default stroke:#5B8A95,stroke-width:2px

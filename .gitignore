@@ -1,0 +1,52 @@
+# Large or third-party source files stay out of git. Their SHA-256 is tracked in data/SOURCES_MANIFEST.json.
+data/raw/
+data/processed/*
+!data/processed/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets (the release scripts refuse the same names: pramaan.release.SECRET_NAME_PATTERNS)
+.env
+.env.*
+*.env
+kaggle.json
+.kaggle/
+.huggingface/
+.netrc
+.git-credentials
+.pypirc
+*.pem
+*.key
+id_rsa*
+credentials*
+*_token
+*_token.txt
+*.token
+token.txt
+
+# Local-only work, built release folders and superseded results
+_local/
+release/
+results/_superseded_*/
+
+# Model weights and archives (adapters are published separately; configs stay in git)
+models/*/*.safetensors
+models/*/*.tgz
+# the two lines above reach one level only; adapters live in models/<arm>_v1/adapter/
+models/**/*.safetensors
+models/**/*.tgz
+# a 20 MB copy of the base model's tokenizer (Qwen/Qwen3.5-4B), shipped inside each adapter
+models/**/tokenizer.json
+
+# Generated packages, audit output and tool caches
+kaggle_inputs/
+_audit/
+.pytest_cache/
+_archive/
+
+# Kaggle upload archives (rebuilt by scripts/build_kaggle_upload.py; weights are on Hugging Face)
+kaggle/datasets/*.zip

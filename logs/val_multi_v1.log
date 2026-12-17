@@ -1,0 +1,109 @@
+Reusing uploaded dataset pramaan-val-multi-v1-source (975481c7-29bb-4aca-8c73-cc9822ac4f73)
+Dataset ready: row_count=200, status=awaiting_input
+source dataset 975481c7-29bb-4aca-8c73-cc9822ac4f73 (200 rows)
+quote with translate + expand {'similar_rows': 0} refused: Error code: 400 - {'statusCode': 400, 'error': 'Bad Request', 'message': 'expand must add rows: set at least one of similar_rows, domain_rows or general_rows above 0'}
+QUOTE translate hi/te/fr, 200 rows: 8 credits, 13 min (estimate=True); balance 1029.0
+launched run dataset-1a7fe9b9-e503-4ea3-81e4-4ee5d03e6257-1797253385604 on 1a7fe9b9-e503-4ea3-81e4-4ee5d03e6257
+  [   0s]  status=running progress=None
+  [  62s]  status=running progress=Progress(percent=0, processed_rows=0, total_rows=200)
+  [ 982s]  status=running progress=Progress(percent=100, processed_rows=640, total_rows=200)
+  [1171s]  status=succeeded progress=Progress(percent=100, processed_rows=800, total_rows=200)
+final status: succeeded
+Uploaded val_multi_v1_source.csv as pramaan-val-multi-v1-source (f0c89fbf-8837-4370-ad37-19399f208a80)
+Dataset ready: row_count=200, status=awaiting_input
+source dataset f0c89fbf-8837-4370-ad37-19399f208a80 (200 rows)
+  [   1s]  status=awaiting_input progress=None
+Traceback (most recent call last):
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 156, in _connect
+    stream = stream.start_tls(**kwargs)
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 154, in start_tls
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectTimeout: _ssl.c:1063: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\adaption\_base_client.py", line 1025, in request
+    response = self._client.send(
+        request,
+        stream=stream or self._should_stream_response_body(request=request),
+        **kwargs,
+    )
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectTimeout: _ssl.c:1063: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Pramaan\scripts\adaption_val_multi.py", line 193, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Projects\Pramaan\scripts\adaption_val_multi.py", line 182, in main
+    st = wait_status(client, ds, done={"succeeded"}, timeout_s=4 * 3600, every_s=60)
+  File "C:\Projects\Pramaan\scripts\adaption_pilot.py", line 60, in wait_status
+    st = logged("datasets.get_status", client.datasets.get_status, dataset_id=dataset_id)
+  File "C:\Projects\Pramaan\src\pramaan\adaption_guard.py", line 138, in logged
+    result = fn(**arguments)
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\adaption\resources\datasets\datasets.py", line 903, in get_status
+    return self._get(
+           ~~~~~~~~~^
+        path_template("/api/v1/datasets/{dataset_id}/status", dataset_id=dataset_id),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        cast_to=DatasetGetStatusResponse,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\adaption\_base_client.py", line 1233, in get
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\adaption\_base_client.py", line 1043, in request
+    raise APITimeoutError(request=request) from err
+adaption.APITimeoutError: Request timed out.
+source dataset 975481c7-29bb-4aca-8c73-cc9822ac4f73 (translate job run on it)
+  [  14s]  status=succeeded progress=Progress(percent=100, processed_rows=800, total_rows=200)
+final status: succeeded
+balance after: 1021.0

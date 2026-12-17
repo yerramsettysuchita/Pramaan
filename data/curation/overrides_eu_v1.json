@@ -1,0 +1,420 @@
+[
+  {
+    "rule_id": "EU-III-12",
+    "branches": [
+      {
+        "label": "a",
+        "scope": "Hair products",
+        "max_pct": 12,
+        "basis": "H2O2 present or released"
+      },
+      {
+        "label": "b",
+        "scope": "Skin products",
+        "max_pct": 4,
+        "basis": "H2O2 present or released"
+      },
+      {
+        "label": "c",
+        "scope": "Nail hardening products",
+        "max_pct": 2,
+        "basis": "H2O2 present or released"
+      },
+      {
+        "label": "d",
+        "scope": "Oral products, including mouth rinse, tooth paste and tooth whitening or bleaching products",
+        "max_pct": 0.1,
+        "basis": "H2O2 present or released"
+      },
+      {
+        "label": "e",
+        "scope": "Tooth whitening or bleaching products",
+        "min_pct": 0.1,
+        "max_pct": 6,
+        "basis": "H2O2 present or released",
+        "note": "lower bound exclusive (> 0,1 %)"
+      },
+      {
+        "label": "f",
+        "scope": "Products intended for eyelashes",
+        "max_pct": 2,
+        "basis": "H2O2 present or released"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "hydrogen peroxide; branch e has a lower and an upper bound"
+  },
+  {
+    "rule_id": "EU-III-15a",
+    "branches": [
+      {
+        "label": "a",
+        "scope": "Nail cuticle solvent",
+        "max_pct": 5
+      },
+      {
+        "label": "b",
+        "scope": "Hair straightener",
+        "max_pct": 2,
+        "user": "general"
+      },
+      {
+        "label": "b",
+        "scope": "Hair straightener",
+        "max_pct": 4.5,
+        "user": "professional"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "Entry 15d 1,5% belongs to entry 15d (callosity softener), not to this row"
+  },
+  {
+    "rule_id": "EU-III-15b",
+    "branches": [
+      {
+        "label": "a",
+        "scope": "Hair straightener",
+        "max_pct": 2,
+        "user": "general"
+      },
+      {
+        "label": "a",
+        "scope": "Hair straightener",
+        "max_pct": 4.5,
+        "user": "professional"
+      },
+      {
+        "label": "b",
+        "scope": "pH ajuster for depilatories",
+        "max_pct": null,
+        "note": "pH < 12.7"
+      },
+      {
+        "label": "c",
+        "scope": "Other uses as pH ajuster (for rinse-off products only)",
+        "max_pct": null,
+        "note": "pH < 11"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "lithium hydroxide; '(6)' after the percentages in the CSV is a footnote marker"
+  },
+  {
+    "rule_id": "EU-III-50",
+    "branches": [
+      {
+        "label": null,
+        "scope": "Anti-perspirants",
+        "max_pct": 20,
+        "basis": "as anhydrous aluminium zirconium chloride hydroxide"
+      },
+      {
+        "label": null,
+        "scope": "Anti-perspirants",
+        "max_pct": 5.4,
+        "basis": "as zirconium"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "both limits apply at the same time"
+  },
+  {
+    "rule_id": "EU-III-89",
+    "branches": [
+      {
+        "label": "b",
+        "scope": "Other products",
+        "max_pct": 0.01,
+        "condition": "alone"
+      },
+      {
+        "label": "b",
+        "scope": "Other products",
+        "max_pct": 0.01,
+        "condition": "combined",
+        "note": "with methyl octine carbonate; of which methyl octine carbonate max 0.002"
+      },
+      {
+        "label": "a",
+        "scope": "Oral products",
+        "max_pct": null,
+        "note": "oral products: no limit stated in this column"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "methyl 2-octynoate"
+  },
+  {
+    "rule_id": "EU-III-173",
+    "branches": [
+      {
+        "label": "b",
+        "scope": "Others products",
+        "max_pct": 0.002,
+        "condition": "alone"
+      },
+      {
+        "label": "b",
+        "scope": "Others products",
+        "max_pct": 0.01,
+        "condition": "combined",
+        "note": "with methyl heptine carbonate; of which methyl octine carbonate max 0.002"
+      },
+      {
+        "label": "a",
+        "scope": "Oral products",
+        "max_pct": null,
+        "note": "oral products: no limit stated in this column"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "methyl octine carbonate"
+  },
+  {
+    "rule_id": "EU-III-182",
+    "branches": [
+      {
+        "label": "a",
+        "scope": "leave-on products",
+        "max_pct": 0.1
+      },
+      {
+        "label": "a",
+        "scope": "leave-on products",
+        "max_pct": 1,
+        "condition": "exception:hydroalcoholic"
+      },
+      {
+        "label": "a",
+        "scope": "leave-on products",
+        "max_pct": 2.5,
+        "condition": "exception:fine fragrance"
+      },
+      {
+        "label": "a",
+        "scope": "leave-on products",
+        "max_pct": 0.5,
+        "condition": "exception:fragrance cream"
+      },
+      {
+        "label": "b",
+        "scope": "rinse-off products",
+        "max_pct": 0.2
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "product type column: all cosmetic products with the exception of oral products"
+  },
+  {
+    "rule_id": "EU-III-203",
+    "branches": [
+      {
+        "label": "b",
+        "scope": "Hair dye substance in non-oxidative hair dye products",
+        "max_pct": 0.68,
+        "basis": "free base",
+        "alt_pct": 1.0,
+        "alt_basis": "dihydrochloride"
+      },
+      {
+        "label": "a",
+        "scope": "Hair dye substance in oxidative hair dye products",
+        "max_pct": 0.68,
+        "basis": "free base",
+        "alt_pct": 1.0,
+        "alt_basis": "dihydrochloride",
+        "condition": "after_mixing"
+      },
+      {
+        "label": "c",
+        "scope": "Products intended for colouring eyelashes",
+        "max_pct": 0.68,
+        "basis": "free base",
+        "alt_pct": 1.0,
+        "alt_basis": "dihydrochloride",
+        "condition": "after_mixing",
+        "note": "professional use only"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "a and c: limit from the Other column (after mixing under oxidative conditions)"
+  },
+  {
+    "rule_id": "EU-III-226",
+    "branches": [
+      {
+        "label": "b",
+        "scope": "Hair dye substance in non-oxidative hair dye products",
+        "max_pct": 1.2,
+        "basis": "free base",
+        "alt_pct": 1.8,
+        "alt_basis": "tetrahydrochloride salt"
+      },
+      {
+        "label": "a",
+        "scope": "Hair dye substance in oxidative hair dye products",
+        "max_pct": 1.2,
+        "basis": "free base",
+        "alt_pct": 1.8,
+        "alt_basis": "tetrahydrochloride salt",
+        "condition": "after_mixing"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "a: limit from the Other column (after mixing under oxidative conditions)"
+  },
+  {
+    "rule_id": "EU-III-235",
+    "branches": [
+      {
+        "label": null,
+        "scope": "Hair due substance in non-oxidative hair dye products",
+        "max_pct": 0.15,
+        "note": "source CSV reads '0 15%'; Regulation 1223/2009 consolidated 18.05.2026 Annex III entry 235 reads '0,15 %'"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "typo in the CosIng export"
+  },
+  {
+    "rule_id": "EU-III-321",
+    "branches": [
+      {
+        "label": "a",
+        "scope": "face products in loose powder form",
+        "max_pct": 25
+      },
+      {
+        "label": "b",
+        "scope": "hair aerosol spray products",
+        "max_pct": 1.4,
+        "user": "general"
+      },
+      {
+        "label": "b",
+        "scope": "hair aerosol spray products",
+        "max_pct": 1.1,
+        "user": "professional"
+      },
+      {
+        "label": "c",
+        "scope": "other products",
+        "max_pct": null
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "titanium dioxide in powder form"
+  },
+  {
+    "rule_id": "EU-V-12a",
+    "branches": [
+      {
+        "label": null,
+        "scope": null,
+        "max_pct": 0.14,
+        "basis": "acid",
+        "condition": "single",
+        "note": "sum of butyl and propyl paraben and their salts"
+      },
+      {
+        "label": null,
+        "scope": null,
+        "max_pct": 0.8,
+        "basis": "acid",
+        "condition": "mixture",
+        "note": "mixtures with entry 12; butyl + propyl sum still max 0.14"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "butyl- and propylparaben"
+  },
+  {
+    "rule_id": "EU-V-12",
+    "branches": [
+      {
+        "label": null,
+        "scope": null,
+        "max_pct": 0.4,
+        "basis": "acid",
+        "condition": "single"
+      },
+      {
+        "label": null,
+        "scope": null,
+        "max_pct": 0.8,
+        "basis": "acid",
+        "condition": "mixture"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "single ester vs mixtures of esters"
+  },
+  {
+    "rule_id": "EU-V-59",
+    "branches": [
+      {
+        "label": null,
+        "scope": null,
+        "max_pct": 0.2,
+        "alt_pct": 0.0024,
+        "alt_basis": "silver"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "citric acid (and) silver citrate"
+  },
+  {
+    "rule_id": "EU-III-60",
+    "branches": [
+      {
+        "label": null,
+        "scope": null,
+        "max_pct": 0.5,
+        "limit_type": "impurity",
+        "note": "maximum secondary amine content in the product"
+      },
+      {
+        "label": null,
+        "scope": null,
+        "max_pct": 5,
+        "limit_type": "impurity",
+        "note": "applies to raw materials"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "secondary amine impurity limits; Annex III entry 60 column h gives 5 % for raw materials"
+  },
+  {
+    "rule_id": "EU-III-61",
+    "branches": [
+      {
+        "label": null,
+        "scope": null,
+        "max_pct": 0.5,
+        "limit_type": "impurity",
+        "note": "maximum secondary amine content in the product"
+      },
+      {
+        "label": null,
+        "scope": null,
+        "max_pct": 0.5,
+        "limit_type": "impurity",
+        "note": "applies to raw materials"
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "secondary amine impurity limits; Annex III entry 61 column h gives 0,5 % for raw materials"
+  },
+  {
+    "rule_id": "EU-V-57",
+    "branches": [
+      {
+        "label": null,
+        "scope": "Rinse-off products",
+        "max_pct": 0.0015
+      }
+    ],
+    "verified_against": "annex CSV text; Regulation 1223/2009 consolidated 18.05.2026",
+    "note": "methylisothiazolinone; the CSV puts 'Rinse-off products' inside the concentration cell; Annex V entry 57 allows it only in rinse-off products at 0,0015 %"
+  }
+]

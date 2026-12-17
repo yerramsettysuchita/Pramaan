@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "verdict": "passed",
+  "reasons": [],
+  "model_behaviour": [],
+  "pending_fp32_check": [],
+  "findings": [],
+  "item_ids": [
+    "val-T1-0000-en",
+    "val-T2-0080-en",
+    "val-T3-0130-en",
+    "val-T5-0160-en",
+    "val-T1-0011-en"
+  ],
+  "outputs": [
+    {
+      "id": "val-T1-0000-en",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"POTASSIUM SORBATE SODIUM BENZOATE\",\"rule_id\":\"EU-V-1\",\"verdict\":\"check_limit\"},{\"inci\":\"ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL\",\"rule_id\":\"EU-III-72\",\"verdict\":\"check_scope\"}],\"label_warnings\":[\"ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL\"],\"cannot_verify\":[\"SODIUM OLIVAM - PHOACETATE\",\"TETRASODIUM GLUTAMATE DIACETATE\"]}</verdict>\nPOTASSIUM SORBATE SODIUM BENZOATE is a permitted preservative (Annex V/1) up to 0.5 %; the concentration is not given, so it must be checked. 1 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL; SODIUM OLIVAM - PHOACETATE, TETRASODIUM GLUTAMATE DIACETATE cannot be verified against the EU glossary.",
+      "n_output_tokens": 252
+    },
+    {
+      "id": "val-T2-0080-en",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"HC YELLOW NO 7\",\"rule_id\":\"EU-III-155\",\"verdict\":\"within_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\nHC YELLOW NO 7 is a restricted substance (Annex III/155) up to 0.5 % in hair dye substance in oxidative hair dye products; this product's level is within it.",
+      "n_output_tokens": 89
+    },
+    {
+      "id": "val-T3-0130-en",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"},{\"inci\":\"METHYLISOTHIAZOLINONE\",\"rule_id\":\"EU-V-37\",\"verdict\":\"check_limit\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-III-45\",\"verdict\":\"check_scope\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-V-34\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LIMONENE\",\"LINALOOL\",\"GERANIOL\",\"BENZYL ALCOHOL\",\"CITRONELLOL\",\"ALPHA-ISOMETHYL IONONE\",\"HEXYL CINNAMAL\",\"BUTYLPHENYL METHYLPROPIONAL\",\"BENZYL BENZOATE\",\"BENZYL SALICYLATE\",\"CITRAL\"],\"cannot_verify\":[\"BUTYLPHENYL METHYLPROPIONAL\"]}</verdict>\nPHENOXYETHANOL is a permitted preservative (Annex V/29) up to 1 %; the concentration is not given, so it must be checked. 3 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LIMONENE, LINALOOL, GERANIOL, BENZYL ALCOHOL and 8 more; BUTYLPHENYL METHYLPROPIONAL cannot be verified against the EU glossary.",
+      "n_output_tokens": 310
+    },
+    {
+      "id": "val-T5-0160-en",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"}],\"label_warnings\":[],\"cannot_verify\":[\"BUTYLOCTYL SALICYLATE\",\"TRIMETHYLPENTANEDIOL/ADIPIC ACID/GLYCERIN CROSSPOLYMER\",\"CETEARYL OLIVATE\",\"SORBITAN OLIVATE\",\"TOCOPHERYL ACETATE\",\"ISOSTEARYL GLUCOSIDE\",\"POLYHYDROXYSTEARIC ACID\",\"CERAMIDE QX-4\",\"CAPRYLHYDROXAMIC ACID\",\"POLYGLYCERYL-3 POLYRICINOLEATE\"]}</verdict>\nPHENOXYETHANOL is a permitted preservative (Annex V/29) up to 1 %; the concentration is not given, so it must be checked. 9 more restricted-ingredient flag(s) are listed in the verdict; BUTYLOCTYL SALICYLATE, TRIMETHYLPENTANEDIOL/ADIPIC ACID/GLYCERIN CROSSPOLYMER, CETEARYL OLIVATE, SORBITAN OLIVATE, TOCOPHERYL ACETATE and 5 more cannot be verified against the EU glossary.",
+      "n_output_tokens": 281
+    },
+    {
+      "id": "val-T1-0011-en",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"ETHYLHEXYL SALICYLATE\",\"rule_id\":\"EU-III-155\",\"verdict\":\"check_limit\"},{\"inci\":\"ETHYLHEXYL TRIAZONE\",\"rule_id\":\"EU-III-154\",\"verdict\":\"check_limit\"},{\"inci\":\"BUTYL METHOXYDIBENZOYLMETHANE\",\"rule_id\":\"EU-III-153\",\"verdict\":\"check_limit\"},{\"inci\":\"BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE\",\"rule_id\":\"EU-III-156\",\"verdict\":\"check_limit\"},{\"inci\":\"TRIETHANOLAMINE\",\"rule_id\":\"EU-V-26\",\"verdict\":\"check_limit\"},{\"inci\":\"TRISODIUM ETHYLENEDIAMINE DISUCCINATE\",\"rule_id\":\"EU-V-25\",\"verdict\":\"check_limit\"},{\"inci\":\"DROMETRIZOLE TRISILOXANE\",\"rule_id\":\"EU-III-157\",\"verdict\":\"check_limit\"},{\"inci\":\"ACRYLATES COPOLYMER\",\"rule_id\":\"EU-III-158\",\"verdict\":\"check_scope\"},{\"inci\":\"ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER\",\"rule_id\":\"EU-III-158\",\"verdict\":\"check_scope\"}],\"label_warnings\":[\"HYDROXY - ACETOPHENONE\",\"TRIETHANOLAMINE\"],\"cannot_verify\":[\"ALL YOU NEED TO KNOW ISOPROPYL PALMITATE\",\"BUTYROSPERMUM PARKII BUTTER / SHEA BUTTER (F.I.L Z70048658/1). 28Z102 624961\" *EXCEPT DYES, ADDITIVES, LABELS AND PUMPS. **VITAMIN CG = VITAMIN C DERIVATIVE. RINSE BOTTLE PUMP RECYCLE DO NOT 12 M.\"]}</verdict>\nETHYLHEXYL SALICYLATE is a restricted substance (Annex III/155) up to 1.5 % in sunscreens; the concentration is not given, so it must be checked. 7 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to HYDROXY - ACETOPHENONE, TRIETHANOLAMINE; ALL YOU NEED TO KNOW ISOPROPYL PALMITATE, BUTYROSPERMUM PARKII BUTTER / SHEA BUTTER (F.I.L Z70048658/1). 28Z102 624961\" *EXCEPT DYES, ADDITIVES, LABELS AND PUMPS. **VITAMIN CG = VITAMIN C DERIVATIVE. RINSE BOTTLE PUMP RECYCLE DO NOT 12 M. cannot be verified against the EU glossary.",
+      "n_output_tokens": 639
+    }
+  ]
+}

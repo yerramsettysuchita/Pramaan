@@ -1,0 +1,236 @@
+{
+  "README.md": {
+    "placeholders": 208,
+    "rendered_sha256": "e5a4175ff35e52fa9d1e43ee0cfb6caa8561eb9458442aea9dddb51947ca36c9",
+    "sources": {
+      "an_test": {
+        "file": "analysis_test.json",
+        "sha256": "354de36bcd3af309ee975d9d2f976bf13cb9da3381e80f15a407b2ade4ee5d91"
+      },
+      "an_val": {
+        "file": "analysis_val.json",
+        "sha256": "17aa928748bd63554902577e97e0cee00a74d37afc2b432bd508f071777a9b89"
+      },
+      "an_val_multi": {
+        "file": "analysis_val_multi.json",
+        "sha256": "d4a333e5d3b98a4f79f57140083ae6462811b44f7d43aa69a2c6f057d7f640e5"
+      },
+      "facts": {
+        "file": "readme_facts.py",
+        "sha256": "9cbfac88644f47a416e6fd794c1631452c271945043ac6431e1210ac28ccb521"
+      },
+      "fig": {
+        "file": "figure_data.json",
+        "sha256": "47cad2e5c5d131bf21dcd3cbc6fc7498c55ebb68f6319d15260a2bc46d1e2959"
+      },
+      "test": {
+        "file": "results_test.json",
+        "sha256": "5f71a433b4196231b30b1cff5731a9a272c0957c89f672cd212a84439eee2ef4"
+      },
+      "val": {
+        "file": "results_val.json",
+        "sha256": "e1bc791e26b8ab198e841e73414a042dda8c79d440fc0e7ca79c75980f3bf5a5"
+      },
+      "val_multi": {
+        "file": "results_val_multi.json",
+        "sha256": "692f34bd952a43d3e3a24a5c7b223a989eb7c0f37f303bbb91bad14911fb468a"
+      }
+    },
+    "template_sha256": "721d3e0712e9498fae7e0b6f41b18ebaf137350745c258490bbb59c96bdb97f0"
+  },
+  "docs/ADAPTION_FINDINGS.md": {
+    "placeholders": 44,
+    "rendered_sha256": "10c2434d8497cfbb5ce826905db000158b1430d94220a4e15ee9460982a0f477",
+    "sources": {
+      "an_test": {
+        "file": "analysis_test.json",
+        "sha256": "354de36bcd3af309ee975d9d2f976bf13cb9da3381e80f15a407b2ade4ee5d91"
+      },
+      "an_val": {
+        "file": "analysis_val.json",
+        "sha256": "17aa928748bd63554902577e97e0cee00a74d37afc2b432bd508f071777a9b89"
+      },
+      "an_val_multi": {
+        "file": "analysis_val_multi.json",
+        "sha256": "d4a333e5d3b98a4f79f57140083ae6462811b44f7d43aa69a2c6f057d7f640e5"
+      },
+      "facts": {
+        "file": "readme_facts.py",
+        "sha256": "9cbfac88644f47a416e6fd794c1631452c271945043ac6431e1210ac28ccb521"
+      },
+      "fig": {
+        "file": "figure_data.json",
+        "sha256": "47cad2e5c5d131bf21dcd3cbc6fc7498c55ebb68f6319d15260a2bc46d1e2959"
+      },
+      "test": {
+        "file": "results_test.json",
+        "sha256": "5f71a433b4196231b30b1cff5731a9a272c0957c89f672cd212a84439eee2ef4"
+      },
+      "val": {
+        "file": "results_val.json",
+        "sha256": "e1bc791e26b8ab198e841e73414a042dda8c79d440fc0e7ca79c75980f3bf5a5"
+      },
+      "val_multi": {
+        "file": "results_val_multi.json",
+        "sha256": "692f34bd952a43d3e3a24a5c7b223a989eb7c0f37f303bbb91bad14911fb468a"
+      }
+    },
+    "template_sha256": "e99e0b6e2c650709b28fdb5b3362fea243a3fc1faa645923bf6b15fdf549e08a"
+  },
+  "docs/DATASET_CARD.md": {
+    "placeholders": 45,
+    "rendered_sha256": "72ebdea4193ef6684e0f1221e70e65c54747281d480633a85e08966c9c4ed704",
+    "sources": {
+      "an_test": {
+        "file": "analysis_test.json",
+        "sha256": "354de36bcd3af309ee975d9d2f976bf13cb9da3381e80f15a407b2ade4ee5d91"
+      },
+      "an_val": {
+        "file": "analysis_val.json",
+        "sha256": "17aa928748bd63554902577e97e0cee00a74d37afc2b432bd508f071777a9b89"
+      },
+      "an_val_multi": {
+        "file": "analysis_val_multi.json",
+        "sha256": "d4a333e5d3b98a4f79f57140083ae6462811b44f7d43aa69a2c6f057d7f640e5"
+      },
+      "facts": {
+        "file": "readme_facts.py",
+        "sha256": "9cbfac88644f47a416e6fd794c1631452c271945043ac6431e1210ac28ccb521"
+      },
+      "fig": {
+        "file": "figure_data.json",
+        "sha256": "47cad2e5c5d131bf21dcd3cbc6fc7498c55ebb68f6319d15260a2bc46d1e2959"
+      },
+      "test": {
+        "file": "results_test.json",
+        "sha256": "5f71a433b4196231b30b1cff5731a9a272c0957c89f672cd212a84439eee2ef4"
+      },
+      "val": {
+        "file": "results_val.json",
+        "sha256": "e1bc791e26b8ab198e841e73414a042dda8c79d440fc0e7ca79c75980f3bf5a5"
+      },
+      "val_multi": {
+        "file": "results_val_multi.json",
+        "sha256": "692f34bd952a43d3e3a24a5c7b223a989eb7c0f37f303bbb91bad14911fb468a"
+      }
+    },
+    "template_sha256": "3fc4fdcb3d071d62d50f6059c4dc9ee1d1288d1da4defb82a6948bf00559c448"
+  },
+  "docs/HACKCULTURE_SUBMISSION.md": {
+    "placeholders": 68,
+    "rendered_sha256": "ec8e9887e6777cdbfe5793103d63222c68abb26b1f4d2b86d2d02c4f7d79fac3",
+    "sources": {
+      "an_test": {
+        "file": "analysis_test.json",
+        "sha256": "354de36bcd3af309ee975d9d2f976bf13cb9da3381e80f15a407b2ade4ee5d91"
+      },
+      "an_val": {
+        "file": "analysis_val.json",
+        "sha256": "17aa928748bd63554902577e97e0cee00a74d37afc2b432bd508f071777a9b89"
+      },
+      "an_val_multi": {
+        "file": "analysis_val_multi.json",
+        "sha256": "d4a333e5d3b98a4f79f57140083ae6462811b44f7d43aa69a2c6f057d7f640e5"
+      },
+      "facts": {
+        "file": "readme_facts.py",
+        "sha256": "9cbfac88644f47a416e6fd794c1631452c271945043ac6431e1210ac28ccb521"
+      },
+      "fig": {
+        "file": "figure_data.json",
+        "sha256": "47cad2e5c5d131bf21dcd3cbc6fc7498c55ebb68f6319d15260a2bc46d1e2959"
+      },
+      "test": {
+        "file": "results_test.json",
+        "sha256": "5f71a433b4196231b30b1cff5731a9a272c0957c89f672cd212a84439eee2ef4"
+      },
+      "val": {
+        "file": "results_val.json",
+        "sha256": "e1bc791e26b8ab198e841e73414a042dda8c79d440fc0e7ca79c75980f3bf5a5"
+      },
+      "val_multi": {
+        "file": "results_val_multi.json",
+        "sha256": "692f34bd952a43d3e3a24a5c7b223a989eb7c0f37f303bbb91bad14911fb468a"
+      }
+    },
+    "template_sha256": "da17bd99fcfcb53ba4c230f8a47e7819e547aaa0644d602ef8d1d6deefe73884"
+  },
+  "docs/MODEL_CARD.md": {
+    "placeholders": 358,
+    "rendered_sha256": "1a98be3f6288b069eea04276455dc069be8c8de3cb2e3c4035b3154749be80ea",
+    "sources": {
+      "an_test": {
+        "file": "analysis_test.json",
+        "sha256": "354de36bcd3af309ee975d9d2f976bf13cb9da3381e80f15a407b2ade4ee5d91"
+      },
+      "an_val": {
+        "file": "analysis_val.json",
+        "sha256": "17aa928748bd63554902577e97e0cee00a74d37afc2b432bd508f071777a9b89"
+      },
+      "an_val_multi": {
+        "file": "analysis_val_multi.json",
+        "sha256": "d4a333e5d3b98a4f79f57140083ae6462811b44f7d43aa69a2c6f057d7f640e5"
+      },
+      "facts": {
+        "file": "readme_facts.py",
+        "sha256": "9cbfac88644f47a416e6fd794c1631452c271945043ac6431e1210ac28ccb521"
+      },
+      "fig": {
+        "file": "figure_data.json",
+        "sha256": "47cad2e5c5d131bf21dcd3cbc6fc7498c55ebb68f6319d15260a2bc46d1e2959"
+      },
+      "test": {
+        "file": "results_test.json",
+        "sha256": "5f71a433b4196231b30b1cff5731a9a272c0957c89f672cd212a84439eee2ef4"
+      },
+      "val": {
+        "file": "results_val.json",
+        "sha256": "e1bc791e26b8ab198e841e73414a042dda8c79d440fc0e7ca79c75980f3bf5a5"
+      },
+      "val_multi": {
+        "file": "results_val_multi.json",
+        "sha256": "692f34bd952a43d3e3a24a5c7b223a989eb7c0f37f303bbb91bad14911fb468a"
+      }
+    },
+    "template_sha256": "5e1c9e6b8fedcc64577288cf74398578e7adf8e6a52a026af660d593ff18b4ff"
+  },
+  "docs/MODEL_INDEX.yaml": {
+    "placeholders": 18,
+    "rendered_sha256": "ad70c0ead65026a721ba650bacf5b57bc22f42698bf0b16c4468e3b3eed63e8f",
+    "sources": {
+      "an_test": {
+        "file": "analysis_test.json",
+        "sha256": "354de36bcd3af309ee975d9d2f976bf13cb9da3381e80f15a407b2ade4ee5d91"
+      },
+      "an_val": {
+        "file": "analysis_val.json",
+        "sha256": "17aa928748bd63554902577e97e0cee00a74d37afc2b432bd508f071777a9b89"
+      },
+      "an_val_multi": {
+        "file": "analysis_val_multi.json",
+        "sha256": "d4a333e5d3b98a4f79f57140083ae6462811b44f7d43aa69a2c6f057d7f640e5"
+      },
+      "facts": {
+        "file": "readme_facts.py",
+        "sha256": "9cbfac88644f47a416e6fd794c1631452c271945043ac6431e1210ac28ccb521"
+      },
+      "fig": {
+        "file": "figure_data.json",
+        "sha256": "47cad2e5c5d131bf21dcd3cbc6fc7498c55ebb68f6319d15260a2bc46d1e2959"
+      },
+      "test": {
+        "file": "results_test.json",
+        "sha256": "5f71a433b4196231b30b1cff5731a9a272c0957c89f672cd212a84439eee2ef4"
+      },
+      "val": {
+        "file": "results_val.json",
+        "sha256": "e1bc791e26b8ab198e841e73414a042dda8c79d440fc0e7ca79c75980f3bf5a5"
+      },
+      "val_multi": {
+        "file": "results_val_multi.json",
+        "sha256": "692f34bd952a43d3e3a24a5c7b223a989eb7c0f37f303bbb91bad14911fb468a"
+      }
+    },
+    "template_sha256": "8f19b20aba9d8e8c36220b0e8af0d2b739d9090aab8cc2c72b533892b765631f"
+  }
+}

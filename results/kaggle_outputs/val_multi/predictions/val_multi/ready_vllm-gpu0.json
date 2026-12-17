@@ -1,0 +1,1 @@
+{"worker": "vllm-gpu0", "engine": "vllm", "dtype": "float16", "load_seconds": 579.1, "time": 1797459922.5260763}

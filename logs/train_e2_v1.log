@@ -1,0 +1,133 @@
+available credits: 1029.0
+dataset 8c033eb0-3142-4a78-83bc-faa2151ce6da (pramaan-e2-train): rows 2000, status succeeded
+model Qwen/Qwen3.5-4B: methods ['sft', 'dpo'], training types ['lora', 'full'], context 262144.0
+dataset columns ['original_prompt', 'original_completion', 'enhanced_prompt', 'enhanced_completion']; mapped {'prompt': 'original_prompt', 'completion': 'original_completion'} present, completion non-empty in all 2000 rows
+
+payload for autoscientist create (E2):
+{
+  "dataset_id": "8c033eb0-3142-4a78-83bc-faa2151ce6da",
+  "model": "Qwen/Qwen3.5-4B",
+  "training_method": "instruction",
+  "data_format": "chat",
+  "column_mapping": {
+    "prompt": "original_prompt",
+    "completion": "original_completion"
+  },
+  "hyperparams": {
+    "training_type": "lora",
+    "n_epochs": 2.0,
+    "learning_rate": 0.0001,
+    "batch_size": "max",
+    "lora_r": 16.0,
+    "lora_alpha": 32.0,
+    "lora_dropout": 0.0,
+    "lora_trainable_modules": "all-linear",
+    "lr_scheduler_type": "cosine",
+    "min_lr_ratio": 0.1,
+    "scheduler_num_cycles": 0.5,
+    "warmup_ratio": 0.03,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.0,
+    "train_on_inputs": false
+  },
+  "augmentation_domain_rows": 0,
+  "augmentation_general_rows": 0,
+  "max_iterations": 1,
+  "idempotency_key": "pramaan-train-e2-v1"
+}
+launched experiment 61ec63a0-b448-42bc-a101-36f419bd0bcf: status running, model Qwen/Qwen3.5-4B, max_iterations 1, target win rate 0.7
+13:02:41 status running, iterations 0/1, best win rate None
+Traceback (most recent call last):
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 156, in _connect
+    stream = stream.start_tls(**kwargs)
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 154, in start_tls
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectTimeout: _ssl.c:1063: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\adaption\_base_client.py", line 1025, in request
+    response = self._client.send(
+        request,
+        stream=stream or self._should_stream_response_body(request=request),
+        **kwargs,
+    )
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectTimeout: _ssl.c:1063: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projects\Pramaan\scripts\adaption_train.py", line 280, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "c:\Projects\Pramaan\scripts\adaption_train.py", line 276, in main
+    return finish(client, args.arm, cfg, run.id)
+  File "c:\Projects\Pramaan\scripts\adaption_train.py", line 152, in finish
+    run = logged("autoscientist.get", client.autoscientist.get, experiment_id=experiment_id)
+  File "C:\Projects\Pramaan\src\pramaan\adaption_guard.py", line 138, in logged
+    result = fn(**arguments)
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\adaption\resources\autoscientist.py", line 345, in get
+    return self._get(
+           ~~~~~~~~~^
+        path_template("/api/v1/autoscientist/{experiment_id}", experiment_id=experiment_id),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        cast_to=AutoscientistRun,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\adaption\_base_client.py", line 1233, in get
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\adaption\_base_client.py", line 1043, in request
+    raise APITimeoutError(request=request) from err
+adaption.APITimeoutError: Request timed out.
+13:28:30 status succeeded, iterations 1/1, best win rate 0.6711
+credits before 1029.0, after 1021.0, balance change 8.0, other jobs 8.0, attributed to this run 0.0
+downloaded models\e2_v1\adaption_qwen3_5_4b_dataset_61ec63a0.tgz (82,324,559 bytes), sha256 da9482ee4a4d9419efafc6200882152360205a298ef65999f527b64c8b119562
+extracted 11 files to models\e2_v1\adapter; each equals the archive member

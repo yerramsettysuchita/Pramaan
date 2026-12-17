@@ -1,0 +1,83 @@
+{
+  "policy": "per-arm-v1",
+  "mode": "test",
+  "split": "test_v1",
+  "intended": {
+    "E0": "AutoTokenizer(base)",
+    "E0-3shot": "AutoTokenizer(base)",
+    "E1": "AutoTokenizer(base)",
+    "E3": "training tokenizer.json",
+    "S0": "training tokenizer.json",
+    "E2": "training tokenizer.json",
+    "E4": "training tokenizer.json",
+    "E5": "training tokenizer.json"
+  },
+  "training_tokenizer_sha256": {
+    "e3_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+    "s0_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+    "e2_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+    "e4_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+    "e5_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+  },
+  "texts": {
+    "test_v1 \u00b7 E0": 2000,
+    "test_v1 \u00b7 E0-3shot": 2000,
+    "test_v1 \u00b7 E1": 2000,
+    "test_v1 \u00b7 E3": 2000,
+    "test_v1 \u00b7 S0": 2000,
+    "test_v1 \u00b7 E2": 2000,
+    "test_v1 \u00b7 E4": 2000,
+    "test_v1 \u00b7 E5": 2000,
+    "e3_train \u00b7 prompt": 2000,
+    "e3_train \u00b7 full example": 2000
+  },
+  "inference_tokenizer": "AutoTokenizer(Qwen/Qwen3.5-4B@851bf6e8): Qwen3_5Tokenizer",
+  "transformers": "5.20.2",
+  "tokenizers": "0.23.3",
+  "worker_vs_intended": {
+    "test_v1 \u00b7 E0": 0,
+    "test_v1 \u00b7 E0-3shot": 0,
+    "test_v1 \u00b7 E1": 0,
+    "test_v1 \u00b7 E3": 0,
+    "test_v1 \u00b7 S0": 0,
+    "test_v1 \u00b7 E2": 0,
+    "test_v1 \u00b7 E4": 0,
+    "test_v1 \u00b7 E5": 0,
+    "e3_train \u00b7 prompt": 0,
+    "e3_train \u00b7 full example": 0
+  },
+  "worker_vs_vllm_text_tokenization": {
+    "test_v1 \u00b7 E0": 0,
+    "test_v1 \u00b7 E0-3shot": 0,
+    "test_v1 \u00b7 E1": 0,
+    "test_v1 \u00b7 E3": 0,
+    "test_v1 \u00b7 S0": 0,
+    "test_v1 \u00b7 E2": 0,
+    "test_v1 \u00b7 E4": 0,
+    "test_v1 \u00b7 E5": 0,
+    "e3_train \u00b7 prompt": 0,
+    "e3_train \u00b7 full example": 0
+  },
+  "training_tokenizer_vs_vllm_text_tokenization": {
+    "test_v1 \u00b7 E0": 0,
+    "test_v1 \u00b7 E0-3shot": 0,
+    "test_v1 \u00b7 E1": 0,
+    "test_v1 \u00b7 E3": 0,
+    "test_v1 \u00b7 S0": 0,
+    "test_v1 \u00b7 E2": 0,
+    "test_v1 \u00b7 E4": 0,
+    "test_v1 \u00b7 E5": 0,
+    "e3_train \u00b7 prompt": 0,
+    "e3_train \u00b7 full example": 0
+  },
+  "longest_prompt": {
+    "test_v1 \u00b7 E0": 711,
+    "test_v1 \u00b7 E0-3shot": 1856,
+    "test_v1 \u00b7 E1": 3380,
+    "test_v1 \u00b7 E3": 537,
+    "test_v1 \u00b7 S0": 537,
+    "test_v1 \u00b7 E2": 537,
+    "test_v1 \u00b7 E4": 537,
+    "test_v1 \u00b7 E5": 3206
+  }
+}

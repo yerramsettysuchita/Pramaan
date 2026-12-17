@@ -1,0 +1,2631 @@
+{"note": "POST-HOC, not pre-declared; exact_accuracy on the full set stays primary",
+  "split": "test_v1",
+  "mean_ingredients_per_item": {
+    "clean": 13.394562821454812,
+    "removed": 22.868544600938968
+  },
+  "items_all": 2000,
+  "items_clean": 1361,
+  "items_removed": 639,
+  "items_by_task": {
+    "all": {
+      "T1": 800,
+      "T2": 500,
+      "T3": 300,
+      "T5": 400
+    },
+    "clean": {
+      "T1": 485,
+      "T2": 500,
+      "T3": 174,
+      "T5": 202
+    }
+  },
+  "distinct_gold_cannot_verify_names": 1371,
+  "distinct_artifact_names": 852,
+  "invented_names_the_rule_also_calls_artifacts": [
+    "MANGANESE GLYCEROPHOSPHONATE",
+    "NONAPEPTIDE-77 AMIDE",
+    "POLYQUATERNIUM-231",
+    "SODIUM MYRISTOYL KETOGLUTARATE"
+  ],
+  "n_boot": 1000,
+  "seed": 2026,
+  "arms": {
+    "E0": {
+      "fp32_check_not_run": false,
+      "exact_accuracy": [
+        0.04775900073475386,
+        0.036737692872887584,
+        0.05951506245407789
+      ],
+      "flag_f1": [
+        0.05014229570402494,
+        0.0423897204927805,
+        0.058420684835779176
+      ],
+      "full_set": {
+        "exact_accuracy": 0.0325,
+        "flag_f1": 0.043254713131478
+      }
+    },
+    "E0-3shot": {
+      "fp32_check_not_run": false,
+      "exact_accuracy": [
+        0.16531961792799413,
+        0.1462160176340926,
+        0.18515797207935342
+      ],
+      "flag_f1": [
+        0.4102205110255513,
+        0.3926962295470714,
+        0.42817153734184304
+      ],
+      "full_set": {
+        "exact_accuracy": 0.1125,
+        "flag_f1": 0.4034145669833402
+      }
+    },
+    "E1": {
+      "fp32_check_not_run": false,
+      "exact_accuracy": [
+        0.16678912564290962,
+        0.14695077149155034,
+        0.1866274797942689
+      ],
+      "flag_f1": [
+        0.24697736901932418,
+        0.23303214961126287,
+        0.2608424336973479
+      ],
+      "full_set": {
+        "exact_accuracy": 0.1135,
+        "flag_f1": 0.22347406215178903
+      }
+    },
+    "E3": {
+      "fp32_check_not_run": false,
+      "exact_accuracy": [
+        0.1520940484937546,
+        0.13299044819985306,
+        0.17266715650257164
+      ],
+      "flag_f1": [
+        0.5549177190968235,
+        0.5373995983935743,
+        0.5719476744186046
+      ],
+      "full_set": {
+        "exact_accuracy": 0.104,
+        "flag_f1": 0.5523465703971119
+      }
+    },
+    "E2": {
+      "fp32_check_not_run": false,
+      "exact_accuracy": [
+        0.008082292432035268,
+        0.0036737692872887582,
+        0.01322556943423953
+      ],
+      "flag_f1": [
+        0.11476557032890133,
+        0.09169467114738358,
+        0.13722361522680648
+      ],
+      "full_set": {
+        "exact_accuracy": 0.0055,
+        "flag_f1": 0.11322854360829045
+      }
+    },
+    "E5": {
+      "fp32_check_not_run": false,
+      "exact_accuracy": [
+        0.35341660543717857,
+        0.32770022042615726,
+        0.38060249816311537
+      ],
+      "flag_f1": [
+        0.7713512183115924,
+        0.7544137343236332,
+        0.7865060240963856
+      ],
+      "full_set": {
+        "exact_accuracy": 0.248,
+        "flag_f1": 0.7681340486514294
+      }
+    },
+    "S0": {
+      "fp32_check_not_run": true,
+      "exact_accuracy": [
+        0.21087435709037472,
+        0.18956649522409993,
+        0.23291697281410728
+      ],
+      "flag_f1": [
+        0.582548136009832,
+        0.5630416550181716,
+        0.6003490401396161
+      ],
+      "full_set": {
+        "exact_accuracy": 0.145,
+        "flag_f1": 0.5732712874520369
+      }
+    },
+    "E4": {
+      "fp32_check_not_run": true,
+      "exact_accuracy": [
+        0.22630418809698752,
+        0.2035268185157972,
+        0.2490815576781778
+      ],
+      "flag_f1": [
+        0.646969696969697,
+        0.6299395031535591,
+        0.6628181579637891
+      ],
+      "full_set": {
+        "exact_accuracy": 0.155,
+        "flag_f1": 0.632802025919857
+      }
+    },
+    "E3_certified": {
+      "fp32_check_not_run": false,
+      "exact_accuracy": [
+        0.07274063188831742,
+        0.060249816311535635,
+        0.08743570903747244
+      ],
+      "flag_f1": [
+        0.4709967320261438,
+        0.4514634659928406,
+        0.49068958461223655
+      ],
+      "full_set": {
+        "exact_accuracy": 0.0535,
+        "flag_f1": 0.4943574808882417
+      }
+    },
+    "E4_certified": {
+      "fp32_check_not_run": true,
+      "exact_accuracy": [
+        0.10874357090374724,
+        0.09184423218221896,
+        0.12711241734019105
+      ],
+      "flag_f1": [
+        0.5915333960489182,
+        0.5726906087958518,
+        0.6107672106546614
+      ],
+      "full_set": {
+        "exact_accuracy": 0.083,
+        "flag_f1": 0.6119252712831413
+      }
+    },
+    "E5_certified": {
+      "fp32_check_not_run": false,
+      "exact_accuracy": [
+        0.5679647318148421,
+        0.5415135929463629,
+        0.5944158706833211
+      ],
+      "flag_f1": [
+        0.9085872576177285,
+        0.8996019460415745,
+        0.9168884945282461
+      ],
+      "full_set": {
+        "exact_accuracy": 0.4225,
+        "flag_f1": 0.9119607155384076
+      }
+    }
+  },
+  "removed_items": {
+    "test-T1-0003": [
+      "SODIUM HYDROXIDE POLYSORBATE 80"
+    ],
+    "test-T1-0005": [
+      "TETRAMETHYL ACETYLOCTAHY - DRONAPHTHALENES"
+    ],
+    "test-T1-0009": [
+      "SUGENOL. CONTIENE FLUORURO DE SODIO (1450 PPM DE FLUOR) (1450 UG/G DE FLUOR)"
+    ],
+    "test-T1-0010": [
+      "PEG/PPG - 116/66 COPOLYMER"
+    ],
+    "test-T1-0011": [
+      "ISOPROPYLPALMITATE"
+    ],
+    "test-T1-0012": [
+      "SODIUM LAURYL SULPHATE"
+    ],
+    "test-T1-0016": [
+      "HEXYL CINAMAL"
+    ],
+    "test-T1-0019": [
+      "BUTYROSPERMUM PARKII SHEA BUTTER"
+    ],
+    "test-T1-0021": [
+      "TRIS (TETRAMETHYLHYDROXYPIPERIDINOL) CITRATE"
+    ],
+    "test-T1-0022": [
+      "POLYGLYCERYL-4 DIISOTEARATE/POLYHYDROXYSTEARATE/SEBACATE",
+      "HYDROLIZED MILK PROTEIN",
+      "CAPRYLHYDROXAMIX ACID"
+    ],
+    "test-T1-0024": [
+      "HYDROLIZED CORN PROTEIN"
+    ],
+    "test-T1-0026": [
+      "CALCIUM CARBO - NATE",
+      "SODIUM LAU - RYL SULFATE",
+      "DIAMMO - NIUM PHOSPHATE",
+      "PELARGONIUM GRAVE - OLENS FLOWER OIL",
+      "CITRO - NELLOL"
+    ],
+    "test-T1-0029": [
+      "PROPYLENE CLYCOL",
+      "METHYL PHENYIBUTANOL"
+    ],
+    "test-T1-0031": [
+      "BETA-CARYOPHYLLENE. CONTIENE FLUORURO DI SODIO P/P (1450PPM FLUORURO)"
+    ],
+    "test-T1-0032": [
+      "DIBUTYL ADIPAIE",
+      "ACRYLATES/C10-30 ALKYL ACRYLATE CROSS - POLYMER",
+      "SODIUM HY - DROXIDE"
+    ],
+    "test-T1-0037": [
+      "HYDRXYISOHEXYL 3-CYCLOHEXENE CARBOXALDEHYDE"
+    ],
+    "test-T1-0038": [
+      "DISTEARYL ETHER PARFUM",
+      "POLYQUATERNIUM-10P",
+      "PANTHENOL GLYCERIN",
+      "ISOAMYL P-METHOXYCINNAMATE PROPYLENE GLYCOL",
+      "HYDROLIZED SOY PROTEIN"
+    ],
+    "test-T1-0039": [
+      "ALCOHOL DENAT.. HOMOSALATE",
+      "ALPHA-ISOMETHYL LONONE"
+    ],
+    "test-T1-0047": [
+      "COCOGLUCOSIDE",
+      "TRIS (TETRAMETHYLHYDROXYPIPERIDINOL) CITRATE"
+    ],
+    "test-T1-0048": [
+      "PHENOXY-ETHANOL"
+    ],
+    "test-T1-0049": [
+      "BENZYLSALICYLATE",
+      "HEXYLCINNAMAL"
+    ],
+    "test-T1-0051": [
+      "2-METHYL-RESORCINOL",
+      "TOLUENE-2 5-DIAMINE SULFATE",
+      "N N-BIS-(2-HYDROXYETHYL)-P-PHENYLENEDIAMINE SULFATE",
+      "2 4-DIAMINOPHENOXYETHANOL HCI",
+      "1-HYDROXYETHYL-4 5-DLAMINO PYRAZOLE SULTATE"
+    ],
+    "test-T1-0052": [
+      "FRUCTOSE. NON PARFUMÉE"
+    ],
+    "test-T1-0053": [
+      "ALUMINIUM STARCH OCTENYLSUCCINATE",
+      "CALCIUM ALUMINIUM BOROSILICATE"
+    ],
+    "test-T1-0054": [
+      "CITRAL. PRÉCAUTIONS D'EMPLOI: CONTIENT 400 PPM DE FLUOR SOUS FORME DE SODIUM MONOFLUOROPHOSPHATE"
+    ],
+    "test-T1-0057": [
+      "BUTYROSPERMUM PARKII SHEA BUTTER"
+    ],
+    "test-T1-0062": [
+      "EUGENOL*. *NATURAL MINT"
+    ],
+    "test-T1-0064": [
+      "TETRAMETHYL ACETYLOCTAHYDRONAPHTALENES",
+      "HYDROGENATED PALM GLYCÉRIDES CITRATE"
+    ],
+    "test-T1-0065": [
+      "COMARIN"
+    ],
+    "test-T1-0066": [
+      "CATEARYL ALCOHOL",
+      "SODIUM ERYTHROBATE"
+    ],
+    "test-T1-0069": [
+      "BUTYL METHOXYDIBENZOYLMETHAN"
+    ],
+    "test-T1-0070": [
+      "PINENE. *INGREDIENTI DA AGRICOLTURA"
+    ],
+    "test-T1-0071": [
+      "N-BIS (2-HYDROXYETHYL)-P-PHENYLENEDIAMINE SULFATE",
+      "LINALOOL. (RD-005146)"
+    ],
+    "test-T1-0072": [
+      "ALPHA-ISOMETHYL LONONE",
+      "ISOEUGENOL JUNIPERUS VIRGINIANA OIL",
+      "LAVANDULA OIL/EXTRACT LIMONENE",
+      "PELARGONIUM 05 GRAVEOLENS FLOWER OIL",
+      "ROSE KETONE"
+    ],
+    "test-T1-0078": [
+      "GLYCERIN PROPANEDIOL"
+    ],
+    "test-T1-0080": [
+      "OLEAMINOPROPYLAMINETH-3 HCI"
+    ],
+    "test-T1-0083": [
+      "CI 77491. ENTHÄLT: NATRIUMFLUORID/ CONTIENT : FLUORURE DE SODIUM (1400 PPM F)"
+    ],
+    "test-T1-0084": [
+      "DIBUYLADIPATE",
+      "VP/ HEXADECENE COPOLYMER",
+      "XANTHAN GUM TOCOPHERYL ACETATE"
+    ],
+    "test-T1-0086": [
+      "CEDRUS ATLANTICA OIL/ EXTRACT",
+      "PINENE TRIS (TETRAMETHYLHYDROXYPIPERIDINOL) CITRATE"
+    ],
+    "test-T1-0087": [
+      "CELLULOSE HELIANTHUS ANNUUS SEED CERA"
+    ],
+    "test-T1-0090": [
+      "GLYCERYL STEARATE (AND) CETEARETH-20 (AND) CETEARETH-12 (AND) CETEARYL ALCOHOL",
+      "ETHYL HEXYL METHOXYCINNAMATE",
+      "TITANIUM DIOXYDE",
+      "SESAMUM INDICUM OIL"
+    ],
+    "test-T1-0092": [
+      "SODIUM ALLOWATE"
+    ],
+    "test-T1-0095": [
+      "LIMONENE. AROMA ENTHÄLT EUCALYPTOL"
+    ],
+    "test-T1-0098": [
+      "MENTHA PIPERITA LEA EXTRACT"
+    ],
+    "test-T1-0102": [
+      "ANTHYLLIS VULNENARIA EXTRACT",
+      "XANTHAN GUM. *FROM NATURAL ESSENTIAL OILS"
+    ],
+    "test-T1-0105": [
+      "VP/HEXA - DECENE COPOLYMER"
+    ],
+    "test-T1-0106": [
+      "BUTYLPHENYL METHYLPROPIONAL CINNAMYL ALCOHOL"
+    ],
+    "test-T1-0107": [
+      "PINENE. DENTIFRICE AU FLUOR 75MLE AN"
+    ],
+    "test-T1-0108": [
+      "TRIS (TETRAMETHYLHYDROXYPIPERIDINOL) CITRATE",
+      "LAVANDULA OIL/ EXTRACT"
+    ],
+    "test-T1-0112": [
+      "CI 74260. ENTHÄLT: NATRIUMFLUORID/CONTIENT: SODIUM FLUORIDE (1450 PPM F\")"
+    ],
+    "test-T1-0114": [
+      "ZINC OXYDE",
+      "TITANIUM DIOXYDE",
+      "POLYGLYCERYL-3 DILOSTEARATE",
+      "ALUMINIA"
+    ],
+    "test-T1-0116": [
+      "CI77891"
+    ],
+    "test-T1-0118": [
+      "CINNAMYLALCOHOL"
+    ],
+    "test-T1-0129": [
+      "CAPRYLIC/ CAPRIC TRIGLYCERIDE",
+      "POLYGLYCEROL-3 POLYRICINOLEATE",
+      "PARFUM. *DA AGRICOL"
+    ],
+    "test-T1-0130": [
+      "PEG/PPG 116-66 COPOLYMER"
+    ],
+    "test-T1-0134": [
+      "AQUA WATER (EAU)",
+      "NEOPENTYL GLYCOL DIPHEPTANOATE",
+      "TRIETHOXYCAPARYLYLSILANE",
+      "CERA ALBA BEESWAX"
+    ],
+    "test-T1-0140": [
+      "TETRA-POTASSIUM PYROPHOSPHATE"
+    ],
+    "test-T1-0141": [
+      "OCTENIDINE HCI",
+      "BENZYL ALKOHOL"
+    ],
+    "test-T1-0145": [
+      "POLYGLYCERYL-5 CAPRYLATE"
+    ],
+    "test-T1-0147": [
+      "BUTYL ΜΕTHOXYDIBENZOYLMETHANE",
+      "HYDROLYZED JOJOBA ESTERS HYDROXYCITRONELLAL",
+      "METHYL 2-0CTYNOATE"
+    ],
+    "test-T1-0151": [
+      "COCO BETAINE"
+    ],
+    "test-T1-0159": [
+      "GUAR HYDROXYPTOPYLTRIMONIUM CHLORIDE"
+    ],
+    "test-T1-0160": [
+      "MELALEUCA QUINQUENERVIA OIL"
+    ],
+    "test-T1-0162": [
+      "ETHYLHEXYL SALICYLATE DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+      "BIS-ETHYL - HEXYLOXYPHENOL METHOXYPHENYL TRIAZINE",
+      "BIS-ETHYLHEXYL HYDROXYDIMETHOXY BEN - ZYLMALONATE"
+    ],
+    "test-T1-0167": [
+      "BENZYL ALCOHOL. (F.I.L. C162135/4)"
+    ],
+    "test-T1-0170": [
+      "METHYL-2-OCTYNOATE"
+    ],
+    "test-T1-0173": [
+      "GLYCERINE",
+      "COCO GLUCOSIDE",
+      "CARICA PAPAYA EXTRACT"
+    ],
+    "test-T1-0174": [
+      "MENTHA PIPERITA"
+    ],
+    "test-T1-0175": [
+      "BUTYROSPERUM PARKIL",
+      "CITRONELOOL",
+      "LIMONEN"
+    ],
+    "test-T1-0177": [
+      "N-BIS(2-HYDROXYETHYL)-P-PHENYLENEDIAMINE SULFATE",
+      "CINNAMIDOPROPYLTRIMONIUM CHLORIDE. (RD-004609)"
+    ],
+    "test-T1-0178": [
+      "HELIANTHUS ANNUS SEED OIL"
+    ],
+    "test-T1-0179": [
+      "POLYVINYL BUTYRAL PROPYLENE GLYCOL",
+      "TILIA PLATYPHYLLOS EXTRACT TOCOPHEROL"
+    ],
+    "test-T1-0183": [
+      "SODIUM ACRYLIC ACID/VP CROSSPOLYMER"
+    ],
+    "test-T1-0185": [
+      "ETHYLHEXYL METHOXYCINNAMATE ISODODECANE",
+      "POLYSORBATE 60. SORBITAN ISOSTEARATE",
+      "GLYCERIN HYALURONIC ACID"
+    ],
+    "test-T1-0187": [
+      "ROSE KETONE"
+    ],
+    "test-T1-0188": [
+      "CI 73360. PL-58 - A"
+    ],
+    "test-T1-0190": [
+      "COCAMIDOPROP BETAINE",
+      "CITR ACID"
+    ],
+    "test-T1-0197": [
+      "BISETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE"
+    ],
+    "test-T1-0198": [
+      "ATRACTYLOIDES LANCEA ROOT EXTRACT"
+    ],
+    "test-T1-0199": [
+      "SODIUM CARBOXYMETHYL BETAGLUCAN",
+      "HELIANTHUS ANNUS SEED OIL"
+    ],
+    "test-T1-0200": [
+      "ISONOMYL ISONONANOATE"
+    ],
+    "test-T1-0203": [
+      "ETHYLEXYLGLYCERIN"
+    ],
+    "test-T1-0204": [
+      "TITANIUM DIOXIDE [NANO]"
+    ],
+    "test-T1-0205": [
+      "BUTYL METHOXYDIBENZOYL METHANE"
+    ],
+    "test-T1-0209": [
+      "GLYCERIN. PENTASODIUM TRIPHOSPHATE. PEG-6",
+      "AROMA. XANTHAN GUM. COCAMIDOPROPYL BETAINE",
+      "074160. CONTIENT : DU FLUORURE DE SODIUM (1450 PPM DE FLUOR)"
+    ],
+    "test-T1-0211": [
+      "ALPHA-ISOMETHYL LONONE"
+    ],
+    "test-T1-0212": [
+      "SODIUM COCO SULFATE",
+      "GARCINIAINDICA SEED BUTTER",
+      "SILKAMINO ACIDS"
+    ],
+    "test-T1-0213": [
+      "ACRYLATES/ OCTYLACRYLAMIDE COPOLYMER",
+      "GLY-CYRRHETINIC ACID",
+      "ALPHA-ISOMETHYL LONONE"
+    ],
+    "test-T1-0221": [
+      "COCO GLUCOSIDE",
+      "SODIUM COCO SULFATE",
+      "ROSMARINUS OFFICINALIS FLOWER OIL"
+    ],
+    "test-T1-0222": [
+      "EUGENIA CARYOPHYLLLUS BUD OIL",
+      "BENZYL SALCYLATE"
+    ],
+    "test-T1-0225": [
+      "ETHYLHEXYD SALICYLATE",
+      "ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER CAPRYLYL GLYCOL"
+    ],
+    "test-T1-0227": [
+      "SH-POLYPEPTIDE-121^",
+      "LINALOOL. ^COLÁGENO"
+    ],
+    "test-T1-0229": [
+      "TRICONTANYL PVP",
+      "TOCOPHEROL ACETATE",
+      "PHENOXYETHANOL XANTHAN GUM"
+    ],
+    "test-T1-0230": [
+      "ALCOHOO DENAT"
+    ],
+    "test-T1-0234": [
+      "CITRUS PARADISI FRUIT/SEED EXTRACT"
+    ],
+    "test-T1-0236": [
+      "LIMONENE*. *NATURAL CONSTITUENT OF ESSENTIAL OILS LISTED"
+    ],
+    "test-T1-0238": [
+      "CORIANDRUM SATIVUM FRUIT EXTRACT",
+      "CYMBOPOGON FLEXUOSUS HERB OIL"
+    ],
+    "test-T1-0239": [
+      "GITRONELLOL",
+      "AVENA SATIVA KEMEL EXTRACT",
+      "SCHUPPENBEDINGTES JUCKEN UND 01. SICHTBARE SCHUPPEN",
+      "BEI REGELMÄSSIGER ANWENDUNG. \"BEI REGELMÄSSIGER ANWENDUNG"
+    ],
+    "test-T1-0244": [
+      "HELAINTHUS ANNUUS SEED OIL"
+    ],
+    "test-T1-0245": [
+      "PROPYLÈNE GLYCOL"
+    ],
+    "test-T1-0249": [
+      "MELISSA OFFICINALIC FLOWER/LEAF/STEM WATER",
+      "CITRUS LEMON PEEL OIL"
+    ],
+    "test-T1-0255": [
+      "SODIUM LAURYL SULPHATE",
+      "SODIUM DAY WITH FULL BRUSH LENGTH TOOTHPASTE. MONOFLUOROPHOSPHATE",
+      "CI77891"
+    ],
+    "test-T1-0259": [
+      "BUTYROSPERMUM PARKII",
+      "HAMA MELIS VIRGINIANA LEAF EXTRACT"
+    ],
+    "test-T1-0261": [
+      "2-METHYL 5-CYCLOHEXYL - DAY PENTANOL",
+      "BENZYL SALI - CYLATE"
+    ],
+    "test-T1-0262": [
+      "MIPA LAURETH SULFATE"
+    ],
+    "test-T1-0266": [
+      "DIACETONE ALCOHOL. MAY CONTAIN: CI 77891"
+    ],
+    "test-T1-0268": [
+      "PENTAERYTHAITYL TETRAISOSTEARATE"
+    ],
+    "test-T1-0270": [
+      "TRIETHIL CITRATE"
+    ],
+    "test-T1-0274": [
+      "CELLU - LOSE GUM",
+      "LACTOFER - RIN",
+      "CALENDULA OFFICINALIS FLOWER EXT - RACT"
+    ],
+    "test-T1-0275": [
+      "ALCOCHOL DENAT",
+      "C.I. 42090 (FD&C BLUE NO.1)",
+      "C.I. 19140 (FD&C YELLOW NO.5)"
+    ],
+    "test-T1-0277": [
+      "GARDENIA TAHITENSIS FLOWER EXTRACT"
+    ],
+    "test-T1-0279": [
+      "CI 73360. CONTIENT DU MONOFLUOROPHOSPHATE DE SODIUM (1450 PPM DE FLUOR)"
+    ],
+    "test-T1-0280": [
+      "- GLYCERIN"
+    ],
+    "test-T1-0282": [
+      "LIMONENE. FLUORIDE FREE"
+    ],
+    "test-T1-0283": [
+      "PENTAERYTHRITYL TETRA-DL-T-BUTYL HYDROXYHYDROCINNAMATE"
+    ],
+    "test-T1-0284": [
+      "PEG-40 HYDROGENATED CASTOR OIL PEG-90M"
+    ],
+    "test-T1-0285": [
+      "EUCALYPTUS GLOBULUS EXTRACT"
+    ],
+    "test-T1-0286": [
+      "HYDROXYCITRONEL - LAL",
+      "BENZYL ALCO - HOL",
+      "BENZYL SALICY - LATE",
+      "CI 60730 (EXT. VIOLET 2) 14336 للاستعمال الخارجي فقط"
+    ],
+    "test-T1-0288": [
+      "N-BIS(2-HYDROXYETHYL)-P-PHENYLENEDIAMINE SULFATE"
+    ],
+    "test-T1-0295": [
+      "SODIUM PALM KERRELATE",
+      "TETRASODIUM EDTA TETRASODIUM ETIDRONATE"
+    ],
+    "test-T1-0296": [
+      "APHANIZOMENON FLOSAQUAE EXTRACT"
+    ],
+    "test-T1-0308": [
+      "TETRAMETHYLACETYLOCTAHYDRONAPHTHALENES",
+      "TERPINEOL GERANYL ACETATE"
+    ],
+    "test-T1-0310": [
+      "CI 42090. CONTAINS: SODIUM FLUORIDE TOTAL FLUORIDE CONTENT: 1450 PPM"
+    ],
+    "test-T1-0312": [
+      "CI 77007. *INNRÉDIENTS ISSUS DE LAGRICULTURE"
+    ],
+    "test-T1-0313": [
+      "STEARYL ALCOHOL TAPIOCA STARCH",
+      "CITRUS AURANTIUM PEEL OIL CITRUS LIMON PEEL OIL",
+      "EUCALYPTUS GLOBULUS DIL",
+      "LAVANDULA OIL/ EXTRACT",
+      "LEMONGRASS DIL",
+      "TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES. B06034"
+    ],
+    "test-T1-0315": [
+      "LIMONEN"
+    ],
+    "test-T1-0316": [
+      "ETHYL-HEXYL METHOXYCINNAMATE",
+      "BUTYL METHOXYDIBENZOYL-METHANE",
+      "BUTYLENE GLYCOL DICAPRYIATE/DICAPRATE",
+      "METHYL 2-OCTY-NOATE"
+    ],
+    "test-T1-0318": [
+      "EUGENOL. CONTÉM MONOFLUORFOSFATO DE SÓDIO/CONTIENE MONOFLUOROFOSFATO DE SODIO (1450 PPM DE FLÚOR)"
+    ],
+    "test-T1-0320": [
+      "STEARAMIDOPROPYL DIMETHILAMINE"
+    ],
+    "test-T1-0322": [
+      "IRON OXIDES (CI 77491, CI 77492, CI 77499)"
+    ],
+    "test-T1-0323": [
+      "SCLERO - TIUM GUM"
+    ],
+    "test-T1-0324": [
+      "PIRCOTONE OLAMINE",
+      "CII 47005"
+    ],
+    "test-T1-0325": [
+      "HEXYI CINNAMAL"
+    ],
+    "test-T1-0327": [
+      "SODIUM CHLORIDE MENTHOL",
+      "PEG-40 HYDROGENATED CASTOR OIL ALCOHOL DENAT",
+      "SODIUM SULFATE DISODIUM EDTA"
+    ],
+    "test-T1-0329": [
+      "CHAMOMILA RECUTITA FLOWER EXTRACT",
+      "COPEMICIA CERIFERA CERA"
+    ],
+    "test-T1-0339": [
+      "BENZOTRIAZOLYL DODECYL P-CRESOL BUTYL METHOXYDIBENZOYLMETHANE",
+      "ETHYLHEXYL SALICYLA E",
+      ": SODIUM BENZOATE"
+    ],
+    "test-T1-0344": [
+      "PRUNUS AMYGLALUS DULCIS OIL",
+      "PEG-40 HYDROGENATED CASOR OIL"
+    ],
+    "test-T1-0346": [
+      "TETRASODIUM PYROTHOSPHATE"
+    ],
+    "test-T1-0348": [
+      "BEHETRIMONIUM CHLORIDE",
+      "POLY (LINSEED OIL)",
+      "PYRIDOXINE HCI",
+      "(F.I.L. C163713/2)"
+    ],
+    "test-T1-0349": [
+      "ETHYLHEXYL-GLYCERIN"
+    ],
+    "test-T1-0352": [
+      "CI 74160. CONTAINS NATRIUMFLUORIDE"
+    ],
+    "test-T1-0354": [
+      "METHYLCHLOROISOTHIAZOLINONE (AND) METHYLISOTHIAZOLINONE"
+    ],
+    "test-T1-0355": [
+      "DIETHYLAMINO HYDROXY - BENZOYL HEXYL BENZOATE",
+      "TETRASODIUM IMINODISUCCI - NATE"
+    ],
+    "test-T1-0362": [
+      "COCAMIDOPROPYL BÉTAÏNE"
+    ],
+    "test-T1-0365": [
+      "COCAMIDOPRO PYL BETAINE"
+    ],
+    "test-T1-0367": [
+      "SAUDOIUM LAURYL SULFATE"
+    ],
+    "test-T1-0371": [
+      "BENZYL SALICYLATE**. *INGREDIENTI DA AGRICOLTURA BIOLOGICA. **DA INGREDIENTI NATURALI"
+    ],
+    "test-T1-0372": [
+      "- BENZYL ALCOHOL"
+    ],
+    "test-T1-0375": [
+      "COCAMIDO - PROPYL BETAINE",
+      "CAMEL - LIA SINENSIS LEAF EXTRACT",
+      "PRO - PYLENE GLYCOL",
+      "HYDROXYPROPYL GUAR HYDROXYPROPYLTRIMO NIUM CHLORIDE",
+      "METHYL - CHLOROISOTHIAZOLINONE"
+    ],
+    "test-T1-0376": [
+      "COCAMIDOPROPYL BETOINE",
+      "GLYCRERIN",
+      "GLYCOL DISTECRATE",
+      "COFFEE ARABICA SEED OIL"
+    ],
+    "test-T1-0377": [
+      "TOCOPHEROL ACETATE",
+      "CETEARETH 20"
+    ],
+    "test-T1-0379": [
+      "COCO GLUCOSIDE"
+    ],
+    "test-T1-0380": [
+      "BIS - ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE",
+      "HYDROGENATED DIMER DILINOLEYL/ DIMETHYLCARBONATE COPOLYMER",
+      "BENZOIC ACID\"",
+      "DEHYDROACETIC ACID. (*KONSERVERINGSMEDEL/ KONSERVERINGSMIDDEL). PH: 5,5"
+    ],
+    "test-T1-0383": [
+      "D-LIMONENE"
+    ],
+    "test-T1-0386": [
+      "HELIANTHUS ANNUS SEED OIL",
+      "SODIUM CARBOXYMETHYL BETAGLUCAN"
+    ],
+    "test-T1-0387": [
+      "COCAMIDO-PROPYL BETAINE",
+      "PARFUM HEXYL CINNAMAL"
+    ],
+    "test-T1-0388": [
+      "POLYSORBATE-60",
+      "POLYSORBATE-80"
+    ],
+    "test-T1-0390": [
+      "CITRIC ACID. DK: ADVARSEL: INDEHOLDER AEG - OG MELKEPROTEIN NO ADVARSEL INNEHOLDER ESS Λ"
+    ],
+    "test-T1-0393": [
+      "CALCIUM ALUMINIUM BOROSILICATE",
+      "CI77491",
+      "CI77891"
+    ],
+    "test-T1-0398": [
+      "PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE. MAY CONTAIN: CI 77891"
+    ],
+    "test-T1-0402": [
+      "MÉL EXTRACT",
+      "PANTHÉNOL"
+    ],
+    "test-T1-0405": [
+      "HELIANTHUS ANNUS SEED OIL"
+    ],
+    "test-T1-0406": [
+      "2-HEXANEDIOL"
+    ],
+    "test-T1-0409": [
+      "(CODE F.I.L. : C29418/1)"
+    ],
+    "test-T1-0410": [
+      "COCO GLUCOSIDE"
+    ],
+    "test-T1-0413": [
+      "HYDROLIZED RICE PROTEIN"
+    ],
+    "test-T1-0414": [
+      "ALTHAEA OFFICÍNALIS ROOT EXTRACT"
+    ],
+    "test-T1-0422": [
+      "COTRONELLOL",
+      "ALPHA-ISOMETHYLIONONE"
+    ],
+    "test-T1-0424": [
+      "LINALOL",
+      "CITRONELLOL (COMPOSANTS NATURELLEMENT PRÉSENTS DANS LE PARFUM). *INGRÉDIENT ISSU DE L'AGRICULTURE BIOLOGIQUE"
+    ],
+    "test-T1-0429": [
+      "TRIS (TETRAMETHYLHYDROXYPIPERI DINOL) CITRATE"
+    ],
+    "test-T1-0430": [
+      "LIMONENE. [PR-0003665]"
+    ],
+    "test-T1-0431": [
+      "SODIUM C14-16 OLEN SULFONATE"
+    ],
+    "test-T1-0434": [
+      "1,2 - HEXANEDIOL"
+    ],
+    "test-T1-0435": [
+      "BIS-METHOXYPROPYLAMIDO ISODOCOSAME"
+    ],
+    "test-T1-0436": [
+      "ALPHA-ISOMETHYL LONONE"
+    ],
+    "test-T1-0438": [
+      "PROPYLÈNE GLYCOL"
+    ],
+    "test-T1-0441": [
+      "COCAMIDOPROPYL BETAÏNE"
+    ],
+    "test-T1-0444": [
+      "AMMONIUM HYDROXIDE. MAY CONTAIN: CI 77266 (BLACK 2) (NANO)"
+    ],
+    "test-T1-0448": [
+      "LIPPIA CITRIODORA LEAF EXTRACT"
+    ],
+    "test-T1-0450": [
+      "SODIUM MONOFLOUROPHOSPHATE"
+    ],
+    "test-T1-0451": [
+      "COCAMIDOPROPYL BETAIN"
+    ],
+    "test-T1-0453": [
+      "ALUMINIUM CHLOROHYDRATE"
+    ],
+    "test-T1-0458": [
+      "LIMONENE. CONTAINS: SODIUM FLUORIDE TOTAL FLUORIDE CONTENT: 1450 PPM"
+    ],
+    "test-T1-0459": [
+      "SODIUM STARCHOCTENYLSUCCINATE",
+      "HYDROLYSED CORN STARCH OCTENYLSUCCINATE",
+      "CAPRYLIC/CAPRICTRIGLYCERIDE"
+    ],
+    "test-T1-0462": [
+      "HYDROLYZED _SWEET ALMOND_ PROTEIN"
+    ],
+    "test-T1-0464": [
+      "SODIUM COCO SULFATE",
+      "ASCORBYL PALMITATE. ** INGREDIENTS FROM CERTIFIED ORGANIC AGRICULTURE *** FROM NATURAL ESSENTIAL OILS"
+    ],
+    "test-T1-0469": [
+      "CI 42090 (BLUE 1). ALCOHOL OF VEGETAL ORIGIN VOL. FSC MIX PACKAGING FSC C095159 65055742 04 3 349668 515660 FR 41651"
+    ],
+    "test-T1-0473": [
+      "BENZYL SALYCYLATE"
+    ],
+    "test-T1-0474": [
+      "_PRUNUS AMYGDALUS_ DULCIS FLOWER EXTRACT"
+    ],
+    "test-T1-0482": [
+      "TOCOPHEROL. * INGRÉDIENTS ISSUS DE L'AGRICULTURE BIOLOGIQUE"
+    ],
+    "test-T1-0485": [
+      "HYDROXYSOHEXYL 3-CYCLOHEXENE CARBOXALDEHYDE"
+    ],
+    "test-T1-0489": [
+      "CAPRYLYLGLYCOL"
+    ],
+    "test-T1-0490": [
+      "AOMMONIUM LAURYL SULFATE"
+    ],
+    "test-T1-0495": [
+      "VACCINIUM MACROCARPON EXTRACT"
+    ],
+    "test-T1-0496": [
+      "CETEARYL ALCOHOL PARAFFINUM LIQUIDUM/ MINERALOIL DIPALMITOYLETHYL HYDROXYETMYLMONIUM METHOSULFATE",
+      "MICA SESAMUM INDICUM SEED OIL / SESAME SEED OIL",
+      "BUTYLPHENY METHYLPROPIONAL"
+    ],
+    "test-T1-0499": [
+      "PEG-100 STEARATE. (CODE F.I.L. Y70015639/1)"
+    ],
+    "test-T1-0500": [
+      "CARICA PABAYA FRUIT EXTRACT",
+      "POLYQUATEMIUM-37",
+      "FOPYLENE GLYCOL",
+      "DMDM MYDANTOIN"
+    ],
+    "test-T1-0501": [
+      "BUTYL METHOXYDIBENZOYLMETHANE BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE",
+      "POTASSIUM SORBATE. (F.I.L. Z70015318/1). *HORS COLORANTS"
+    ],
+    "test-T1-0502": [
+      "POLYQUATERNIUM-7. CITRIC ACID",
+      "PEG-200 HYDROGENATED GLYCERYL PALMATE. SODIUM BENZOATE"
+    ],
+    "test-T1-0503": [
+      "TETRAPOTASSIUM PYROPHSPHATE",
+      "ALLANOIN"
+    ],
+    "test-T1-0505": [
+      "TODOPROPYNYL BUTYLCARBAMATE"
+    ],
+    "test-T1-0506": [
+      "SORBITAN SESQUICPRYLATE"
+    ],
+    "test-T1-0509": [
+      "HYDROXYPROPYLTRIMONIUM CHLORIDE"
+    ],
+    "test-T1-0515": [
+      "SODIUM CAURETH SULFATE",
+      "PPG-5 - CETETH-20"
+    ],
+    "test-T1-0516": [
+      "PELARGONIUM GRAVEOLENS STEM LEAF OIL"
+    ],
+    "test-T1-0517": [
+      "POTASSIUM LAURY SULFATE",
+      "CITRAL. *INGRÉDIENT ISSU DE L'AGRICULTURE BIOLOGIQUE"
+    ],
+    "test-T1-0521": [
+      "ALPHA-LSOMETHYL IONONE"
+    ],
+    "test-T1-0522": [
+      "COCAMIDOPROPYL BETAIN"
+    ],
+    "test-T1-0524": [
+      "SODIUM PCA PHYLLANTHUS EMBLICA FRUIT EXTRACT",
+      "PCA FUCUS VESICULOSUS EXTRACT",
+      "SPIRULINA MAXIMA EXTRACT ASCOPHYLLUM NODOSUM EXTRACT",
+      "PORPHYRA UMBILICALIS EXTRACT TOCOPHEROL",
+      "HISTIDINE PHENYLALANINE"
+    ],
+    "test-T1-0525": [
+      "OCTOCRYLENE. PHENYLBENZIMIDAZOLE SULFONIC ACID",
+      "DISODIUM EDTA. PHENOXYETHANOL",
+      "ALPHA-ISOMETHYLIONONE"
+    ],
+    "test-T1-0528": [
+      "LAURETH SULFATE",
+      "CERYL COCOATE",
+      "PEG-7GLYCERIL COCOATE"
+    ],
+    "test-T1-0534": [
+      "BIS - ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE"
+    ],
+    "test-T1-0535": [
+      "BUTYROSPERMUM PARKII LEAF"
+    ],
+    "test-T1-0537": [
+      "EXT. VIOLET 2"
+    ],
+    "test-T1-0540": [
+      "BENZY ALCOHOL",
+      "LINALOOL**. *NATURAL FRAGRANCE **COMPONENT OF NATURAL FRAGRANCE"
+    ],
+    "test-T1-0542": [
+      "ETHYLEXYL METHOXYCINNAMATE",
+      "DIETHILAMINO HYDROXYBENZOYL HEXYL BENZOATE"
+    ],
+    "test-T1-0545": [
+      "SODIUM FLUORIDE W/W"
+    ],
+    "test-T1-0547": [
+      "HYDROLYSED CORN STARCH OCTENYLSUCCINATE"
+    ],
+    "test-T1-0549": [
+      "CI 42051. CONTAINS W/W SODIUM FLUORIDE (225 PPM F)"
+    ],
+    "test-T1-0550": [
+      "PARFUM GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE"
+    ],
+    "test-T1-0552": [
+      ". INGREDIENTS: GLYCERIN"
+    ],
+    "test-T1-0559": [
+      "POLYGLYCERYL-3 DICITRATE/ STEARATE",
+      "CI 47005. TESTÉ SOUS CONTRÔLE DERMATOLOGIQUE. LIDL 12 M FSC MIXTE EMBALLAGE FSC* C128270"
+    ],
+    "test-T1-0560": [
+      "DISODIUM LAURETH SULFOCCINATE",
+      "COCOGLUCOSIDE",
+      "POLYSORBATE-20"
+    ],
+    "test-T1-0561": [
+      "AMMONIUM C12-16 AKYL SULFATE",
+      "LAURETH SULFATE",
+      "SODIUM FERRACYANIDE",
+      "METHYLCHLORISOTHIAZOLINONE"
+    ],
+    "test-T1-0562": [
+      "SODIUM LAURYL SUTFATE",
+      "PARAFFI - NUM LIQUIDUM",
+      "LINALOOL. 1490 PPM FLUORID"
+    ],
+    "test-T1-0565": [
+      "PHENOXY - ETHANOL"
+    ],
+    "test-T1-0566": [
+      "ETHYLHEXYLGLYCERIN PARFUM"
+    ],
+    "test-T1-0569": [
+      "BUTYL ESTER OF PVM/MACOPOLYMER"
+    ],
+    "test-T1-0571": [
+      "(F.I.L. C49073/1)"
+    ],
+    "test-T1-0572": [
+      "CALENDULA OFFICINALISFLOWER EXTRACT",
+      "ACRYLATES/C10-30 ALKYLACRYLATE CROSSPOLYMER"
+    ],
+    "test-T1-0573": [
+      "HEXAMETHYLINDANOPYRAN. TESTOWA"
+    ],
+    "test-T1-0576": [
+      "MIPA - LAURETH SULFATE"
+    ],
+    "test-T1-0584": [
+      "DIMETHYCONE",
+      "GUAR HYDROXYPROPYLTRIMONOUM CHLORIDE",
+      "TRIDECETH 10",
+      "PEG 100 STEARATE",
+      "STEARETH 6",
+      "COCO BETHAINE",
+      "TRIDECETH 3"
+    ],
+    "test-T1-0585": [
+      "CAPRYLIC/CARPIC TRIGLYCERIDE",
+      "PEG -100 STEARATE",
+      "AKRYL ACRYLATE CROSSPOLYMER"
+    ],
+    "test-T1-0586": [
+      "BAHEXADECANE"
+    ],
+    "test-T1-0591": [
+      "COCAMIDOPRPYL BETAINE",
+      "DECYL GLUECOSIDE",
+      "ALIANTOIN",
+      "LAURETH-211"
+    ],
+    "test-T1-0592": [
+      "_MACADAMIA_ TERNIFOLIA SEED EXTRACT"
+    ],
+    "test-T1-0593": [
+      "SODIUM HYALURONATE CH"
+    ],
+    "test-T1-0598": [
+      "ORBITOL"
+    ],
+    "test-T1-0600": [
+      "COCAMIDOPROPYL BETAINE SODIUM CHLORIDE",
+      "PUNICA GRANATUM FRUIT EXTRACT BENZYL BENZOATE"
+    ],
+    "test-T1-0601": [
+      "CITRUS LEMON PEEL OIL"
+    ],
+    "test-T1-0602": [
+      "LODOPROPYNYL BUTYLCARBAMATE"
+    ],
+    "test-T1-0603": [
+      "LAMIUM ALBUM FLOWER / LEAF / STEM EXTRACT",
+      "LIPPIA CITRIODORA LEAF EXTRACT"
+    ],
+    "test-T1-0604": [
+      "COCOGLUCOSIDE"
+    ],
+    "test-T1-0605": [
+      "SODIUM PHYTATE TOCOPHEROL",
+      "CITRAL LIMONENE"
+    ],
+    "test-T1-0607": [
+      "LANOLIN. OCTYLDODECANOL",
+      "HYDROGENATED CASTOR OIL. HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL",
+      "BUTYL METHOXYDIBENZOYL - METHANE",
+      "BETA-CAROTENE. TOCOPHEROL"
+    ],
+    "test-T1-0609": [
+      "COCO-CAPRYLATE CAPRATE",
+      "POLYGLYCERYL-3 DICITRATE STEARATE"
+    ],
+    "test-T1-0610": [
+      "GLYCERINE"
+    ],
+    "test-T1-0612": [
+      "GLYCERYL STÉARATE",
+      "PEG-100 STÉARATE"
+    ],
+    "test-T1-0614": [
+      "BUTYL METHOXYDIBENZOLMETHANE",
+      "SODIUM ACRYLATES/C10-30 ALKYL ACRYLAE CROSSPOLYMER"
+    ],
+    "test-T1-0625": [
+      "AQUA WATER",
+      "GERANIOL ARGANIA SPINOSA KERNEL OIL",
+      "TOCOPHERCOL",
+      "BENZYL ALCOHOL PARFUM / FRAGRANCE. (FIL.L C53740/6)"
+    ],
+    "test-T1-0626": [
+      "CALCIUM ALUMINUM BROSILICATE",
+      "IRON OXIDES (CI 77491, CI 77492, CI 77499)"
+    ],
+    "test-T1-0628": [
+      "ALUMINUM SESCHICHLORHYDRATE",
+      "PROPYLÈNE CARBONATE"
+    ],
+    "test-T1-0630": [
+      "URTICA DIOLCA EXTRACT"
+    ],
+    "test-T1-0632": [
+      "2-BROMO - 2-NITOPROPANE-1,3-DIOL"
+    ],
+    "test-T1-0635": [
+      "CHLORPPHENESIN",
+      "ALPHA - ISOMETHYL IONONE"
+    ],
+    "test-T1-0640": [
+      "SODIUM CHLORIDE MENTHOL"
+    ],
+    "test-T1-0642": [
+      "BENZYL SALICYCLATE",
+      "BUTYLPHENYL METHYL - PROPIONAL"
+    ],
+    "test-T1-0643": [
+      "COOO-GLUCOSIDE",
+      "CITRIC ACID. @TRUEFOREVERYBODY TRUEFOREVERYBODY.COM"
+    ],
+    "test-T1-0644": [
+      "HYDROXYPROPY! GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE",
+      "ALPHO-ISOMETHYL LONONE"
+    ],
+    "test-T1-0645": [
+      "STEARAMIDOPROPYL DIME THYLAMINE",
+      "ISOPROPYL MY FISTATE",
+      "LYSINE HCI",
+      "PHE NOXYETHANOL"
+    ],
+    "test-T1-0646": [
+      "ALUMINIUM CHLOROHYDRATE",
+      "CAPRYLIC/CAPRIC TRIGLYCERIDE GELATIN CROSSPOLYMER"
+    ],
+    "test-T1-0647": [
+      "SODIUM BENZOATE SODIUM TALLOWATE"
+    ],
+    "test-T1-0648": [
+      "S COCO-GLUCOSIDE",
+      "ALOE - BARBADENSIS LEAF JUICE",
+      "F POLYGLYCERYL-3 PCA",
+      "DISODIUM COCOYL I GLUTAMATE",
+      "SODIUM V BENZOATE",
+      "POTASSIUM SORBATE. *DA AGRICOLTURA BIOLOGICA. H **PREBIOTICO NATURALE"
+    ],
+    "test-T1-0649": [
+      "CETYL ESTER"
+    ],
+    "test-T1-0650": [
+      "VP/DIMETHYLAMINOETHYL METHACRYLATE COPOLYMER"
+    ],
+    "test-T1-0653": [
+      "BENZYI ALCOHOL",
+      "ALOE BARBADENSLS LEAF JUICE POWDER"
+    ],
+    "test-T1-0656": [
+      "COCAMIDOPROPVL BETAINE",
+      "SODIUM SACCHARIN. CONTIENT DU FLUORURE DE SODIUM (1400 PPM DE FLUOR). A CONSERVER À UNE TEMPÉRATURE INFERIEURE À 300C"
+    ],
+    "test-T1-0657": [
+      "12-HEXANEDIOL",
+      "CITRIC ACID. POTASSIUM PHOSPHATE"
+    ],
+    "test-T1-0663": [
+      "CI 42090. INNEHÅLLER/INNEHOLDER/INDEHOLDER/SISÄLTÄÄ: NATRIUMFLUORID"
+    ],
+    "test-T1-0665": [
+      "DIETHYL - AMINO HYDROXYBENZOYL HEXYL BENZOATE",
+      "CARBOMER DISODIUM EDTA",
+      "TOCOPHERYL ACETATE. 1,2-HEXANEDIOL",
+      "BLOSACCHARIDE GUM-4",
+      "POTASSIUM SORBATE. TOCOPHEROL"
+    ],
+    "test-T1-0667": [
+      "ALPHA-ISOMETHYL LONONE"
+    ],
+    "test-T1-0668": [
+      "CITRUS AURANTIUM BERGAMIA OIL",
+      "TETRAMETHYL ACETYLOCTAHYDRONAPHTHA - LENES"
+    ],
+    "test-T1-0669": [
+      "POLYQUARTERNIUM-7",
+      "ALPHA-ISOMETHYL LONONE"
+    ],
+    "test-T1-0670": [
+      "MYRISTIL ALCOHOL"
+    ],
+    "test-T1-0673": [
+      "D-LIMONENE"
+    ],
+    "test-T1-0678": [
+      "PRUNIUS AMYGDALUS DULCIS OIL",
+      "BENZIL BENZOATE"
+    ],
+    "test-T1-0681": [
+      "BENZYL SALICYLATE. (F.I.L C170695/1)"
+    ],
+    "test-T1-0683": [
+      "CITRAL. HYDROXYCITRONELLAL"
+    ],
+    "test-T1-0684": [
+      "COCO GLUCOSIDE",
+      "MENTHYL LACTATE POLYQUATERNIUM-7"
+    ],
+    "test-T1-0686": [
+      "BUTYLPHENYL METHYLPROPONAL"
+    ],
+    "test-T1-0690": [
+      "LAURYL BETAINE POLYSORBATE 20",
+      "CARAMEL CETEARETH-60 MYRISTYL GLYCOL",
+      ".GLYCERYL OLEATE"
+    ],
+    "test-T1-0692": [
+      "HYDROXYETHYLCELULOSE"
+    ],
+    "test-T1-0698": [
+      "DIETHYBERYL BUTAMIDO TRIAZONE",
+      "PHENYLBENZIMIDAZOLE SULFONIC ACID TOCOPHERYL ACETATE"
+    ],
+    "test-T1-0701": [
+      "_ARACHIDYL_ ALCOHOL",
+      "OLEIC/LINOLEIC/LINOLEIC POLYGLYCERIDES",
+      "_ARACHIDYL_ GLUCOSIDE",
+      "VANILLA PLANIFOLIA EXTRACT"
+    ],
+    "test-T1-0703": [
+      "PRUNICA GRANATUM SEED OIL",
+      "PARFUM. *INGRÉDIENTS ISSUS DE L'AGRICULTURE BIOLOGIQUE - D'ORIGINE NATURELLE"
+    ],
+    "test-T1-0704": [
+      "LIMONENE. *INGRÉDIENTS ISSUS DE L'AGRICULTURE BIOLOGIQUE"
+    ],
+    "test-T1-0713": [
+      "CI 42090. CONTAINS SODIUM FLUORIDE W/W (1450 PPM FLUORIDE)"
+    ],
+    "test-T1-0714": [
+      "DIMETHICONE BUTYROSPERMUM PARKII BUTTER",
+      "ISOPROPUL PALMITATE",
+      "ZEA MAVS STARCH",
+      "HYDROGENATED VEGETABLE OIL MYRISTYL ALCOHOL",
+      "ACRYLATES/C10-30 ALKYL ACRYLETE CROSSPOLYMER"
+    ],
+    "test-T1-0720": [
+      "C14-22 ALCOHOL",
+      "CITRAL BENZYL BENZOATE"
+    ],
+    "test-T1-0722": [
+      "POLYSORBA - TE 20",
+      "C.I. 42090 (BLUE 1)",
+      "C.I. 19140 (YELLOW 5)"
+    ],
+    "test-T1-0726": [
+      "_LIMONENE_",
+      "_LINALOOL_",
+      "_CITRONELLOL_"
+    ],
+    "test-T1-0728": [
+      "HIDROXYCITRONELLAL",
+      "LINALCOOL"
+    ],
+    "test-T1-0739": [
+      "BENZOTRIAZOLYL"
+    ],
+    "test-T1-0742": [
+      "SODIUM XYLENESULFONATE COCAMIDOPROPYL BETAINE"
+    ],
+    "test-T1-0747": [
+      "LAVANDULA HYBRIDA HERB OIL"
+    ],
+    "test-T1-0750": [
+      "HYDROLYSED CORN STARCHOCTENYLSUCCINATE"
+    ],
+    "test-T1-0751": [
+      "TETRADECYL ALCOHOL"
+    ],
+    "test-T1-0752": [
+      "SELAGINELLA LEPIDOPHYLLA AERIAL EXTRACT"
+    ],
+    "test-T1-0753": [
+      "DISODIUM COCOAMPHO - DIPROPIONATE",
+      "ETHYLHEXYLGLYCERIN. 123144"
+    ],
+    "test-T1-0754": [
+      "HYDROXYCITRONEL-LAL"
+    ],
+    "test-T1-0755": [
+      "ACHILLEA MILLEFOBUM EXTRACT",
+      "HYPERICURN PERFORATUM FLOWER/LEAF/STERN EXTRACT"
+    ],
+    "test-T1-0756": [
+      "BERZYL BENZOATE",
+      "ALPHA-ISOMETHYL LONONE"
+    ],
+    "test-T1-0758": [
+      "LAURYL GLUCOSTDE"
+    ],
+    "test-T1-0764": [
+      "COCO-GLUCO-SIDE"
+    ],
+    "test-T1-0767": [
+      "POLYURETHANE 48",
+      "POLYGLYCERL-3 METHYLGLUCOSIDE DISTEARATE"
+    ],
+    "test-T1-0771": [
+      "LINALOOL. WARNINGS: AVOID CONTACT WITH EYES. IN CASE OF CONTACT",
+      "FLUSH EYES WITH WATER. KEEP OUT OF REACH OF CHILDREN. FOR EXTERNAL USE ONLY"
+    ],
+    "test-T1-0780": [
+      "ALPHA-ISOMETHYL LONONE"
+    ],
+    "test-T1-0781": [
+      "ALUMINIUM CHLOROHYDRATE"
+    ],
+    "test-T1-0788": [
+      "POLYQUATERNIUM-7. (F.I.L C1965938/1)"
+    ],
+    "test-T1-0789": [
+      "BUTYROSPERMUM PARKII (SHEA BUTTER)"
+    ],
+    "test-T1-0790": [
+      "COCOAMIDOPROPYL BETAINE"
+    ],
+    "test-T1-0795": [
+      "FLOWER EXTRACT"
+    ],
+    "test-T1-0796": [
+      "COCO GLUCOSIDE"
+    ],
+    "test-T1-0797": [
+      "BUTYROSPERMUM PARKII (SHEA BUTTER)"
+    ],
+    "test-T3-1300": [
+      "SODIUM LAURYL SULPHATE"
+    ],
+    "test-T3-1304": [
+      "CELLU - LOSE GUM",
+      "LACTOFER - RIN",
+      "CALENDULA OFFICINALIS FLOWER EXT - RACT"
+    ],
+    "test-T3-1305": [
+      "BUTYLENE GLYCOL DICAPRYLATE / DICAPRATE"
+    ],
+    "test-T3-1306": [
+      "1,3-BUTYLENE GLYCOL",
+      "PROPANEDI - OL",
+      "HYDROXYACE - TOPHENONE",
+      "AMMONIUM ACRYLOYLDI - METHYLTAURATE/VP COPOLYMER",
+      "D-PANTHENOL"
+    ],
+    "test-T3-1309": [
+      "GARDENIA TAHITENSIS FLOWER EXTRACT"
+    ],
+    "test-T3-1310": [
+      "SODUM LAURYL SULFATE",
+      "CI 7416"
+    ],
+    "test-T3-1311": [
+      "CI 42090. ENTHÄLT/CONTIENT: ZINNFLUORID/ FLUORURE STANNEUX W/W",
+      "NATRIUMFLUORID/SODIUM FLUORIDE W/W (1450 PPM FLUORID). HALEON. LEVICE 934 01. SK"
+    ],
+    "test-T3-1312": [
+      "CARVONE. CONTIENE: SODIO FLUORURO"
+    ],
+    "test-T3-1313": [
+      "CALENDULA OFFICINVALLIS FLOWER EXTRACT",
+      "HYDROXYPROPYLTRIMONIUM CHLORIDE",
+      "ANSALDEHYDE"
+    ],
+    "test-T3-1315": [
+      "TRIETHIL CITRATE"
+    ],
+    "test-T3-1316": [
+      "TETRAMETHYL ACETYLOCTAHY - DRONAPHTHALENES"
+    ],
+    "test-T3-1317": [
+      "SODIUM HEXAMETHAPHOSPHATE"
+    ],
+    "test-T3-1319": [
+      "HC BLUE NO.16"
+    ],
+    "test-T3-1325": [
+      "METHYL-2-OCTYNOATE"
+    ],
+    "test-T3-1327": [
+      "HYDROXYHEXYL 3-CYCLOHEXENE CARBOXALDEHYDE"
+    ],
+    "test-T3-1328": [
+      "HYDRATED SILICA SODIUM LAURYL SULFATE",
+      "CELLULOSE GUM SODIUM FLUORIDE"
+    ],
+    "test-T3-1329": [
+      "COCAMIDE MEA LINALOOL"
+    ],
+    "test-T3-1332": [
+      "DISTEARYL ETHER PARFUM",
+      "POLYQUATERNIUM-10P",
+      "PANTHENOL GLYCERIN",
+      "ISOAMYL P-METHOXYCINNAMATE PROPYLENE GLYCOL",
+      "HYDROLIZED SOY PROTEIN"
+    ],
+    "test-T3-1333": [
+      "OLEAMINOPROPYLAMINETH-3 HCI",
+      "MENTHOL. ZAH"
+    ],
+    "test-T3-1334": [
+      "CI 77007. *INNRÉDIENTS ISSUS DE LAGRICULTURE"
+    ],
+    "test-T3-1335": [
+      "BISETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE"
+    ],
+    "test-T3-1336": [
+      "BUTYROSPERMUM PARKII SHEA BUTTER"
+    ],
+    "test-T3-1338": [
+      "GLYCERIN ALCOHOL",
+      "D-LIMONENE",
+      "ACETYLCEDRENE",
+      "TETRAMETHYL ACETYLOCTAHYDRONAPHTALENES"
+    ],
+    "test-T3-1339": [
+      "GLYCERIN COCONUT ACID",
+      "SODIUM CAPROY/LAUROYL LACTYLATE"
+    ],
+    "test-T3-1341": [
+      "ETHYL - HEXYL SALICYLATE"
+    ],
+    "test-T3-1343": [
+      "ARGININE HCI"
+    ],
+    "test-T3-1344": [
+      "PARFUM³",
+      "BENZYL SALICYLATE³",
+      "MENTHA SUAVEOLENS LEAF EXTRACT²",
+      "ACTINIDIA DELICIOSA FRUIT EXTRACT2"
+    ],
+    "test-T3-1346": [
+      "CI77491",
+      "EUGENIOL"
+    ],
+    "test-T3-1347": [
+      "XANTHAN GUM MENTHA PIPERITA OIL",
+      "SODIUM FLOURIDE"
+    ],
+    "test-T3-1349": [
+      "CI 42090. CONTAINS: SODIUM FLUORIDE TOTAL FLUORIDE CONTENT: 1450 PPM"
+    ],
+    "test-T3-1352": [
+      "COCAMIDOPROP BETAINE",
+      "CITR ACID"
+    ],
+    "test-T3-1355": [
+      "MELALEUCA ALTERNIFOLIA OIL"
+    ],
+    "test-T3-1358": [
+      "GLYCERIN. PENTASODIUM TRIPHOSPHATE. PEG-6",
+      "AROMA. XANTHAN GUM. COCAMIDOPROPYL BETAINE",
+      "074160. CONTIENT : DU FLUORURE DE SODIUM (1450 PPM DE FLUOR)"
+    ],
+    "test-T3-1359": [
+      "LAURY! GLUCOSIDE",
+      "CITRUS AURANTIUM AMARA WATER"
+    ],
+    "test-T3-1360": [
+      "BENZYLSALICYLATE",
+      "BUTY METHOXYDIBENZOYLMETHANE",
+      "COTRONELLOL"
+    ],
+    "test-T3-1361": [
+      "POTASSIUM OLIVOYL HYDROLYZED OAK PROTEIN"
+    ],
+    "test-T3-1365": [
+      "TRIMETHYLBENZENEPROPANOL. MAY CONTAIN: CI 77891"
+    ],
+    "test-T3-1368": [
+      "COCO BETAINE"
+    ],
+    "test-T3-1373": [
+      "SODIUM LAUREL SULFATE",
+      "SODIUM MONOFLUROPHOSPHATE"
+    ],
+    "test-T3-1375": [
+      "ALCOHOL DEBAT",
+      "ALPHA-ISOMETHYL LONONE"
+    ],
+    "test-T3-1380": [
+      "EUGENOL*. *NATURAL MINT"
+    ],
+    "test-T3-1381": [
+      "SODIUM CHLORIDE GLYCERIN",
+      "COCO-GLUCOSIDE ALOE BARBADENSIS LEAF EXTRACT",
+      "POTASSIUM SORBATE METHYLCHLOROISOTHIAZOLINONE",
+      "MAGNESIUM NITRATE MAGNESIUM CHLORIDE"
+    ],
+    "test-T3-1384": [
+      "BUTYLPHENYL METHYLPROPIANOL"
+    ],
+    "test-T3-1387": [
+      "TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES. A UNILEVER BRAND *ETHYL ALCOHOL UNILEVER RA"
+    ],
+    "test-T3-1389": [
+      "ALPHA-ISOMETHYL LONONE",
+      "ISOEUGENOL JUNIPERUS VIRGINIANA OIL",
+      "LAVANDULA OIL/EXTRACT LIMONENE",
+      "PELARGONIUM 05 GRAVEOLENS FLOWER OIL",
+      "ROSE KETONE"
+    ],
+    "test-T3-1394": [
+      "CHONDRUS CRISPS EXTRACT",
+      "TERMINALIA BELERICA FRUIT EXTRACT",
+      "SALVADORA PERSICA ROOT EXTRACT",
+      "ISOEUGENOL*. *FROM REAL ESSENTIAL OILS/ NATURAL INGREDIENTS NOT SUITABLE FOR CHILDREN UNDER THE AGE OF SIX"
+    ],
+    "test-T3-1395": [
+      "AGAVE TEQUILARIA LEAF EXTRACT",
+      "PAULLINA CUPANA SEED EXTRACT"
+    ],
+    "test-T3-1406": [
+      "PICRORHIZA SCROPHULARIFLORA ROOT EXTRACT"
+    ],
+    "test-T3-1407": [
+      "SODIUN FLUORIDE"
+    ],
+    "test-T3-1409": [
+      "HELAINTHUS ANNUUS SEED OIL"
+    ],
+    "test-T3-1414": [
+      "PPG - 3 MYRISTYL ETHER",
+      "ALPHA - ISOMETHYL IONONE"
+    ],
+    "test-T3-1415": [
+      "PARAFFINUM LIGUIDUM"
+    ],
+    "test-T3-1418": [
+      "SALVIA OFFIICINALIS LEAF EXTRACT",
+      "CI75810"
+    ],
+    "test-T3-1419": [
+      "DIMETHICONOI",
+      "COCAMIDE MEA GLYCOL DISTEARATE",
+      "HYDROXYCITRONELLAI",
+      "PROPYLENE GLYCOL. TRIETHYLENE GLYCOL",
+      "AVENA SATIVA KERNEL EXTRACT CIK"
+    ],
+    "test-T3-1421": [
+      "SODIUM CHLORIDE. COCAMIDOPROPYL BETAINE"
+    ],
+    "test-T3-1425": [
+      "AQUA WATER",
+      "GERANIOL ARGANIA SPINOSA KERNEL OIL",
+      "TOCOPHERCOL",
+      "BENZYL ALCOHOL PARFUM / FRAGRANCE. (FIL.L C53740/6)"
+    ],
+    "test-T3-1426": [
+      "PYRIDOXINE HCI"
+    ],
+    "test-T3-1427": [
+      "CI 42090. * A/B: VOIR CODE DE PRODUCTION/ZIE PRODUCTIECODE"
+    ],
+    "test-T3-1429": [
+      "THRIBEHENIN"
+    ],
+    "test-T3-1431": [
+      "COTRONELLOL",
+      "ALPHA-ISOMETHYLIONONE"
+    ],
+    "test-T3-1438": [
+      "CITRONNELLOL"
+    ],
+    "test-T3-1442": [
+      "MANGO BUTTER DIMER DILINOLEYL ESTERS / DIMER DILINOLEATE COPOLYMER"
+    ],
+    "test-T3-1444": [
+      "CITRUS AURANTIUM DULCIS EXTRACT"
+    ],
+    "test-T3-1447": [
+      "CETEARYL ALCOHOL PARAFFINUM LIQUIDUM/ MINERALOIL DIPALMITOYLETHYL HYDROXYETMYLMONIUM METHOSULFATE",
+      "MICA SESAMUM INDICUM SEED OIL / SESAME SEED OIL",
+      "BUTYLPHENY METHYLPROPIONAL"
+    ],
+    "test-T3-1448": [
+      "GLYCERIN SODIUM CHLORIDE",
+      "SODIUM BENZOATE HYDROXYCITRONELLAL",
+      "HEYL CINNAMAL"
+    ],
+    "test-T3-1451": [
+      "COCOGLUCOSIDE"
+    ],
+    "test-T3-1454": [
+      "BUTYROSPERMUM PARKING BUTTER"
+    ],
+    "test-T3-1455": [
+      "PPG-14 BUTHYL ETHER",
+      "ALUMINIUM"
+    ],
+    "test-T3-1457": [
+      "CARICA PABAYA FRUIT EXTRACT",
+      "POLYQUATEMIUM-37",
+      "FOPYLENE GLYCOL",
+      "DMDM MYDANTOIN"
+    ],
+    "test-T3-1458": [
+      "_LIMONENE_",
+      "_LINALOOL_",
+      "_CITRONELLOL_"
+    ],
+    "test-T3-1459": [
+      "CI77891"
+    ],
+    "test-T3-1463": [
+      "CAPRYLIC/CAPRIC TRIGLY - CERIDE"
+    ],
+    "test-T3-1467": [
+      "LINALOOL LINALYL ACETATE",
+      "CI 42090. 30.004A"
+    ],
+    "test-T3-1468": [
+      "LAVANDULA HYBRIDA OLL"
+    ],
+    "test-T3-1471": [
+      "COCA-MIDOPROPYL BETAINE",
+      "PENTHENOL"
+    ],
+    "test-T3-1473": [
+      "PARAFFINUM LIQUIDIUM"
+    ],
+    "test-T3-1476": [
+      "D-LIMONENE"
+    ],
+    "test-T3-1479": [
+      "ALCOHOL'"
+    ],
+    "test-T3-1480": [
+      "IRON OXIDES (CI 77491, CI 77492, CI 77499)"
+    ],
+    "test-T3-1481": [
+      "VP/DIMETHYLAMINOETHYL METHACRYLATE COPOLYMER"
+    ],
+    "test-T3-1482": [
+      "SODIUM COCYL ISETHONATE",
+      "BUTYLPHENYL MEHTYLPROPONIAL"
+    ],
+    "test-T3-1483": [
+      "SODIUM STARCHOCTENYLSUCCINATE",
+      "HYDROLYSED CORN STARCH OCTENYLSUCCINATE",
+      "CAPRYLIC/CAPRICTRIGLYCERIDE"
+    ],
+    "test-T3-1484": [
+      "PROPANE CITRAL"
+    ],
+    "test-T3-1487": [
+      "LIPPIA CITRIODORA LEAF EXTRACT"
+    ],
+    "test-T3-1490": [
+      "BENZOTRIAZOLYL"
+    ],
+    "test-T3-1491": [
+      "STEARY ALCOHOL",
+      "HYDROXYCITRONELAL",
+      "ALPHA-ISOMETHYL LONONE",
+      "CITRONELOL"
+    ],
+    "test-T3-1493": [
+      "COCAMIDO-PROPYL BETAINE",
+      "PARFUM HEXYL CINNAMAL"
+    ],
+    "test-T3-1496": [
+      "ALCOHOL* DENAT"
+    ],
+    "test-T3-1500": [
+      "COCAMIDOPROPYL BETAINE SODIUM CHLORIDE",
+      "PUNICA GRANATUM FRUIT EXTRACT BENZYL BENZOATE"
+    ],
+    "test-T3-1501": [
+      "METHYLCHLOROISOTHIAZOLINONE MAGNESIUM CHLORIDE"
+    ],
+    "test-T3-1506": [
+      "TETRASODIUM GLUTAMATE DÍACETATE"
+    ],
+    "test-T3-1509": [
+      "SODIUM CHLORIDE MENTHOL",
+      "PEG-40 HYDROGENATED CASTOR OIL ALCOHOL DENAT",
+      "SODIUM SULFATE DISODIUM EDTA"
+    ],
+    "test-T3-1510": [
+      "TRITIUM SPELTA SEED WATER"
+    ],
+    "test-T3-1513": [
+      "TRIS(TETRAMETHYLHYDROXYPIPERIDINOL) CITRAL"
+    ],
+    "test-T3-1514": [
+      "BENZOTRIAZOLYL"
+    ],
+    "test-T3-1518": [
+      "LINALOOL. WARNINGS: AVOID CONTACT WITH EYES. IN CASE OF CONTACT",
+      "FLUSH EYES WITH WATER. KEEP OUT OF REACH OF CHILDREN. FOR EXTERNAL USE ONLY"
+    ],
+    "test-T3-1520": [
+      "ORBITOL"
+    ],
+    "test-T3-1521": [
+      "STEARETH-20 GLYCERYL CAPRYLATE"
+    ],
+    "test-T3-1525": [
+      "CAPRYLIC/CARPIC TRIGLYCERIDE",
+      "PEG -100 STEARATE",
+      "AKRYL ACRYLATE CROSSPOLYMER"
+    ],
+    "test-T3-1527": [
+      "ALKOHOL DENAT"
+    ],
+    "test-T3-1531": [
+      "CI 42090. CONTAINS SODIUM FLUORIDE W/W (1450 PPM FLUORIDE)"
+    ],
+    "test-T3-1532": [
+      "SODIUM CHLORIDE PEG-4 RAPESEEDAMIDE",
+      "OCTADECYL DI-T-BUTYL-4 - HYDROXYHYDROCINNAMATE"
+    ],
+    "test-T3-1533": [
+      "DILINOLEC ACID",
+      "ALPHAISOMETHYL IONONE"
+    ],
+    "test-T3-1537": [
+      "CHLORPPHENESIN",
+      "ALPHA - ISOMETHYL IONONE"
+    ],
+    "test-T3-1538": [
+      "BENZYL BENZOATE BETA-CARYOPHYLLENE",
+      "POGOSTEMON CABIN OIL"
+    ],
+    "test-T3-1539": [
+      "SODIUM COCO - SULFATE",
+      "- POLYGLYCERYL-4 CAPRATE",
+      "TETRAMETHYL ACETYLOCTAHYDRON - APHTHALENES"
+    ],
+    "test-T3-1542": [
+      "MENTHA ARVENSIS OIL",
+      "KRAMERIA TRIANDRA EXTRACT",
+      "COMMIPHORA MYRRHA EXTRACT"
+    ],
+    "test-T3-1547": [
+      "CERA MICROCRYSTALLINA"
+    ],
+    "test-T3-1551": [
+      "SODIUM SHEABUTTERATE"
+    ],
+    "test-T3-1553": [
+      "SODIUM CAPROY/LAUROYL LACTYLATE"
+    ],
+    "test-T3-1554": [
+      "PHENOXY - ETHANOL"
+    ],
+    "test-T3-1555": [
+      "HEXYL CINNAMAL. (F.IL. C159052/1)"
+    ],
+    "test-T3-1562": [
+      "POLYURETHANE 48",
+      "POLYGLYCERL-3 METHYLGLUCOSIDE DISTEARATE"
+    ],
+    "test-T3-1567": [
+      "PYRIDOXINE HCI"
+    ],
+    "test-T3-1568": [
+      "SODIUM LAURYL SULFATE CELLULOSE GUM"
+    ],
+    "test-T3-1569": [
+      "COCAMIDOPROPUL BETAINE"
+    ],
+    "test-T3-1570": [
+      "COCAMIDOPROPYL BETAIN"
+    ],
+    "test-T3-1574": [
+      "12-HEXANEDIOL",
+      "CITRIC ACID. POTASSIUM PHOSPHATE"
+    ],
+    "test-T3-1577": [
+      "COCAMIDROPOPYL BETAINE",
+      "XANTHAM GUM",
+      "SODIUM HYDROXYDE"
+    ],
+    "test-T3-1579": [
+      "CI 74160. CONTAINS NATRIUMFLUORIDE"
+    ],
+    "test-T3-1582": [
+      "ALPHA-ISOMETHYL LONONE"
+    ],
+    "test-T3-1589": [
+      "CITRAL GERANIOL"
+    ],
+    "test-T3-1594": [
+      "VACCINIUM MACROCARPON EXTRACT"
+    ],
+    "test-T3-1595": [
+      "BUTYROSPERMUM PARKII LEAF"
+    ],
+    "test-T3-1596": [
+      "CERA MICROCRYSTALLINA"
+    ],
+    "test-T3-1599": [
+      "GLYCERIN STEARATE SE",
+      "ROSMARINUS OFFICINALS LEAF EXTRACT",
+      "CITRONELLOL. * INGRÉDIENTS ISSUS DE L'AGRICULTURE BIOLOGIQUE"
+    ],
+    "test-T5-1601": [
+      "SODIUM BENZOATE. (F.I.L. Z70042387/3)"
+    ],
+    "test-T5-1610": [
+      "POLYQUATERNIUM-231",
+      "CL 45430. CONTIENT DU FLUORURE DE SODIUM : 1000 PPM D'ION FLUOR"
+    ],
+    "test-T5-1611": [
+      "C12-C15 ALKYL BENZOATE",
+      "CETOSTEARYL ALCOHOL",
+      "PEG-10 DIMETHICONE. POLYMETHYLSILSESQUIOXANE",
+      "CI 15850:1"
+    ],
+    "test-T5-1612": [
+      "LEVULLINIC ACID"
+    ],
+    "test-T5-1613": [
+      "% 0,32 A/A SODYUM FLORÜR (1450 PPM F\") IÇERIR. BILEŞIMI: GLYCERIN"
+    ],
+    "test-T5-1615": [
+      "ALCOHOL DEBAT",
+      "ALPHA-ISOMETHYL LONONE"
+    ],
+    "test-T5-1616": [
+      "POLYQUATERNIUM-231"
+    ],
+    "test-T5-1620": [
+      "TRIS (TETRAMETHYLHYDROXYPIPERIDINOL) CITRATE",
+      "MANGANESE GLYCEROPHOSPHONATE"
+    ],
+    "test-T5-1622": [
+      "CI 47005. *A/B: VOIR CODE DE PRODUCTION SUR LE FLACON"
+    ],
+    "test-T5-1623": [
+      "AQUA WATER"
+    ],
+    "test-T5-1624": [
+      "TOCOPHEROL (VITAMIN E) OIL. *CERTIFIED ORGANIC"
+    ],
+    "test-T5-1625": [
+      "POTASSIUM OLIVOYL HYDROLYZED OAK PROTEIN"
+    ],
+    "test-T5-1626": [
+      "GLYCERINE",
+      "TETRA SODIUM EDTA"
+    ],
+    "test-T5-1627": [
+      "LAVANDULA ANGUSTIFOLIA HERB OIL"
+    ],
+    "test-T5-1628": [
+      "ETHYLEXYLGLYCERIN"
+    ],
+    "test-T5-1630": [
+      "SODIUM LAURYL SULFATE CELLULOSE GUM"
+    ],
+    "test-T5-1631": [
+      "AMYLGLUCOSIDASE"
+    ],
+    "test-T5-1633": [
+      "CITRIC ACID. TETRASODIUM EDTA"
+    ],
+    "test-T5-1634": [
+      "CALENDULA OFFI - CINALIS EXTRACT",
+      "COMMIPHORA MYRRHA RESIN EX - TRACT"
+    ],
+    "test-T5-1640": [
+      "ARGANIA SPINOSA KERNEI OIL*. COCO-CAPRYLATE/CAPRATE",
+      "COCO-CAPRFLATE",
+      "GLYCINE SOJA (SOYBEAN) OIL. * INGRÉDIENTS ISSUS DE LIAGRICULTURE BIOLOGIQUE./ INGREDIENTS FROM ORGANIC FARMING"
+    ],
+    "test-T5-1641": [
+      "NONAPEPTIDE-77 AMIDE"
+    ],
+    "test-T5-1646": [
+      "1,3-BUTYLENE GLYCOL",
+      "PROPANEDI - OL",
+      "HYDROXYACE - TOPHENONE",
+      "AMMONIUM ACRYLOYLDI - METHYLTAURATE/VP COPOLYMER",
+      "D-PANTHENOL"
+    ],
+    "test-T5-1648": [
+      "MANGANESE GLYCEROPHOSPHONATE"
+    ],
+    "test-T5-1649": [
+      "MANGANESE GLYCEROPHOSPHONATE"
+    ],
+    "test-T5-1652": [
+      "MANGANESE GLYCEROPHOSPHONATE"
+    ],
+    "test-T5-1653": [
+      "CAMELLIA SINENSIS OIL"
+    ],
+    "test-T5-1654": [
+      "CITRONELLOL GERANIOL. *INGREDIENTE BIOLOGICO"
+    ],
+    "test-T5-1656": [
+      "TETRASODIUM EDTA CENTAUREA CYANUS FLOWER EXTRACT CITRUS LIMON FRUIT EXTRACT. PANTOLACTONE"
+    ],
+    "test-T5-1657": [
+      "XANATHAN GUM",
+      "SODIUM HYDROXYDE"
+    ],
+    "test-T5-1658": [
+      "CARVONE. CONTIENE: SODIO FLUORURO"
+    ],
+    "test-T5-1659": [
+      "ALUMINIUM STARCH OCTENYLSUCCINATE"
+    ],
+    "test-T5-1663": [
+      "CI 47005. CONTIENT DU FLUORURE DE SODIUM: 1450 PPM D'ION FLUOR"
+    ],
+    "test-T5-1664": [
+      "ACETATE TRIBUTYL CITRATE"
+    ],
+    "test-T5-1667": [
+      "* ALOE BARBADENSIS LEAF EXTRACT",
+      "*PRUNUS AMYGDALUS DULCIS OIL",
+      "*BUTYROSPERMUM PARKII BUTTER",
+      "TOCOPHEROLS",
+      "*LITSEA CUBEBA FRUIT OIL",
+      "*CANANGA ODORATA FLOWER OIL",
+      "AZCORBIC ACID",
+      "BENZYL SALICYLATE. * INGRÉDIENTS ISSUS DE L'AGRICULTURE BIOLOGIQUE"
+    ],
+    "test-T5-1668": [
+      "LIME EXTRACT"
+    ],
+    "test-T5-1671": [
+      "ALPHA-ISOMETHYL LONONE"
+    ],
+    "test-T5-1673": [
+      "SODIUM BENZOATE. DIRK BOSEMANN GMBH ISERNHÄGENER STR. 16"
+    ],
+    "test-T5-1676": [
+      "SODIUM MYRISTOYL KETOGLUTARATE"
+    ],
+    "test-T5-1677": [
+      "L-LIMONENE"
+    ],
+    "test-T5-1678": [
+      "C15-C19 ALKANE"
+    ],
+    "test-T5-1681": [
+      "SODIUM COCO SULFATE"
+    ],
+    "test-T5-1682": [
+      "POLYQUATERNIUM-231"
+    ],
+    "test-T5-1685": [
+      "MANGANESE GLYCEROPHOSPHONATE"
+    ],
+    "test-T5-1686": [
+      "BUTYROS PERMUM PARKII BUTTER",
+      "POLYQUATERNIUM-231"
+    ],
+    "test-T5-1687": [
+      "BENZYLSALICYLATE",
+      "BUTY METHOXYDIBENZOYLMETHANE",
+      "COTRONELLOL"
+    ],
+    "test-T5-1689": [
+      "TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES. A UNILEVER BRAND *ETHYL ALCOHOL UNILEVER RA"
+    ],
+    "test-T5-1695": [
+      "PENTAERITHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE"
+    ],
+    "test-T5-1696": [
+      "PPG - 3 MYRISTYL ETHER",
+      "ALPHA - ISOMETHYL IONONE"
+    ],
+    "test-T5-1697": [
+      "ALPHA-ISOMETHYLIONONE",
+      "AMYLCINNAMAL",
+      "BUTYL METHOXYDIBENZOYL METHANE"
+    ],
+    "test-T5-1699": [
+      "VANILLA PLANIFOLIA EXTRACT"
+    ],
+    "test-T5-1701": [
+      "ALCOOL DENAT",
+      "CITRAL. (F.I.L. C189314/1)"
+    ],
+    "test-T5-1704": [
+      "FOENICULUM VULGARE"
+    ],
+    "test-T5-1705": [
+      "BUTANE ISOBUTANE",
+      "BENZYL SALICYLATE CITRONELLOL"
+    ],
+    "test-T5-1711": [
+      "NONAPEPTIDE-77 AMIDE"
+    ],
+    "test-T5-1715": [
+      "COCO-CAPRYLATE CAPRATE",
+      "GLYCERIN BUTYROSPERMUM PARKII (SHEA) BUTTER",
+      "TETRAMETHYL ACETYLOCTAHYDRONAPHTALENES",
+      "TRIMETHYLBENZENE PROPANOL",
+      "TETRASODIUM EDTA. *ORGANIC"
+    ],
+    "test-T5-1717": [
+      "HYDROLYSED CORN STARCH OCTENYLSUCCINATE"
+    ],
+    "test-T5-1720": [
+      "SODIUM MYRISTOYL KETOGLUTARATE"
+    ],
+    "test-T5-1722": [
+      "HELIANTHUUS ANNUUS HYBRID OIL"
+    ],
+    "test-T5-1723": [
+      "MANGANESE GLYCEROPHOSPHONATE"
+    ],
+    "test-T5-1725": [
+      "HYDROXYCITRONELLAL CITRAL CITRONELLOL",
+      "GERANIOL ALCOHOL OF VEGETAL ORIGIN VOL. - 0--0-10 - 0000"
+    ],
+    "test-T5-1726": [
+      "TRIMETHYL PENTANYL DI - ISOBUTYRATE"
+    ],
+    "test-T5-1728": [
+      "TRIMETHYLSILOXYSI LICATE",
+      "DIAT OMACEOUS EARTH",
+      "ZINC SULFAT E"
+    ],
+    "test-T5-1729": [
+      "COCO - CAPRYLATE/CAPRATE"
+    ],
+    "test-T5-1730": [
+      "GLYCERINE",
+      "TOCOPHERYL"
+    ],
+    "test-T5-1731": [
+      "TRI (POLYGLYCERYL-3/LAURYL) HYDROGENATED TRILINOLEATE",
+      "C 77491"
+    ],
+    "test-T5-1732": [
+      "VPIEICOSENE COPOLYMER"
+    ],
+    "test-T5-1733": [
+      "PENTAERITHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE"
+    ],
+    "test-T5-1734": [
+      "LIQUIDAMBAR STYRACIFLUA BALSAM OIL"
+    ],
+    "test-T5-1735": [
+      "E ACTIVO: FLUORURO DE SODIO . INGREDIENTES: SORBITOL",
+      "PEG-12 CELLULOSE GUM/ GOMA DE CELULOSA",
+      "EUGENOL. CONTEM FLUORETO DE SODIO/ CONTIENE FLUORURO DE SODIO (1000 PPM DE FLUOR) (1000 UG/Q DE FLUOR) |"
+    ],
+    "test-T5-1737": [
+      "NONAPEPTIDE-77 AMIDE"
+    ],
+    "test-T5-1738": [
+      "SODIUM MYRISTOYL KETOGLUTARATE"
+    ],
+    "test-T5-1740": [
+      "BUTYL METHOXYDIBENZOYLMETHAN"
+    ],
+    "test-T5-1742": [
+      "MANGANESE GLYCEROPHOSPHONATE"
+    ],
+    "test-T5-1743": [
+      "MANGANESE GLYCEROPHOSPHONATE"
+    ],
+    "test-T5-1744": [
+      "LAVANDULA OIL / EXTRACT"
+    ],
+    "test-T5-1745": [
+      "CI 42090. CONTIENE FLUORURO DE SODIO (450 PPM DE FLÚOR)"
+    ],
+    "test-T5-1746": [
+      "NONAPEPTIDE-77 AMIDE"
+    ],
+    "test-T5-1748": [
+      "POLYSOR - BATE 20"
+    ],
+    "test-T5-1749": [
+      "SODIUM MYRISTOYL KETOGLUTARATE"
+    ],
+    "test-T5-1750": [
+      "CI77491",
+      "EUGENIOL"
+    ],
+    "test-T5-1751": [
+      "CETYL-ESTERS"
+    ],
+    "test-T5-1754": [
+      "OCTORYLENE"
+    ],
+    "test-T5-1756": [
+      "EUGENOL. CONTIENE FLUORURO DE SODIO (1450 PPM DE FLUOR) (1450 �G/G DE FLUOR)"
+    ],
+    "test-T5-1759": [
+      "BENZOYL BENZOATE",
+      "BENZYL METHOXYDIBENZOYLMETHANE"
+    ],
+    "test-T5-1761": [
+      "POLYQUATERNIUM-231",
+      "PENTHENOL"
+    ],
+    "test-T5-1763": [
+      "COCAMIDO - PROPYL BETAINE",
+      "GLYCOL STEA - RATE",
+      "PAN - TOLACTONE"
+    ],
+    "test-T5-1769": [
+      "POLYQUATERNIUM-231",
+      "NONAPEPTIDE-77 AMIDE"
+    ],
+    "test-T5-1773": [
+      "CAPRYLIC / CAPRIC TRIGLYCERIDE",
+      "CETYL PALAMITATE"
+    ],
+    "test-T5-1774": [
+      "COCAMIDOPROPYL BÉTAÏNE"
+    ],
+    "test-T5-1776": [
+      "GLYCERIN SILICA",
+      "ARUM MACULATUM ROOT EXTRACT"
+    ],
+    "test-T5-1777": [
+      "SODIUM SUNFLOWERATE",
+      "LAVANDULA OFFICINALIS FLOWER OIL"
+    ],
+    "test-T5-1778": [
+      "CALCIUM PENTOTHENATE"
+    ],
+    "test-T5-1779": [
+      "LINALOOL LINALYL ACETATE",
+      "CI 42090. 30.004A"
+    ],
+    "test-T5-1780": [
+      "OCTYLACRYLAMIDE/ACRYLATES/BUTYLAMINOETHYL METHACRYLATE"
+    ],
+    "test-T5-1781": [
+      "POLYQUATERNIUM-7 GLYCERIN",
+      "SALICYLIC ACID CARAMEL",
+      "CETEARYL ALCOHOL BEHENTRIMONIUM CHLORIDE",
+      "ISOPROPY ALCOHOL",
+      "BENZOI ACID"
+    ],
+    "test-T5-1782": [
+      "LAUROYL / MYRISTOYL METHYL GLUCAMIDE",
+      "CAPRYLOYL / CAPROYL METHYL GLUCAMIDE",
+      "COCO-GLUCOSE"
+    ],
+    "test-T5-1784": [
+      "SODIUM MYRISTOYL KETOGLUTARATE"
+    ],
+    "test-T5-1786": [
+      "POLYQUATERNIUM-231",
+      "COCOA NUCIFERA OIL"
+    ],
+    "test-T5-1788": [
+      "BUTYROSPERMUM PARKII"
+    ],
+    "test-T5-1789": [
+      "CI77891"
+    ],
+    "test-T5-1794": [
+      "NONAPEPTIDE-77 AMIDE"
+    ],
+    "test-T5-1795": [
+      "LIMONENE LINALOOL"
+    ],
+    "test-T5-1797": [
+      "CAPRYLIC / CAPRIC TRIGLYCERIDE"
+    ],
+    "test-T5-1798": [
+      "CITRAL GERANIOL"
+    ],
+    "test-T5-1799": [
+      "SODIUM COCO - SULFATE"
+    ],
+    "test-T5-1801": [
+      "PANTHENOL. GLYCOL DISTEARATE"
+    ],
+    "test-T5-1802": [
+      "HYDROLYZED VEGETABLE PROTEIN PG-PROPYL SILANET"
+    ],
+    "test-T5-1803": [
+      "TETRASODIUM GLUTAMATE DÍACETATE"
+    ],
+    "test-T5-1804": [
+      "PENTAERYTHRITYL",
+      "TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE"
+    ],
+    "test-T5-1805": [
+      "METHYLENE BIS-BENZOTRIAZOLYL TETRAMETHYLBUTYLPHENOL [NANO]",
+      "DISOPROPYL ADIPATE",
+      "PROPYLENE GLYCOL DECYL GLUCOSIDE",
+      "POLYQUATERNIUM-231"
+    ],
+    "test-T5-1807": [
+      "BENZOTRIAZOLYL"
+    ],
+    "test-T5-1813": [
+      "DISODIUM COCAMPHODIACETATE"
+    ],
+    "test-T5-1814": [
+      "CAPRILIC/CAPRIC TRIGLYCERIDE",
+      "SCHINUS TEREBINTHIFOLIUS SEED EXTRACT",
+      "NONAPEPTIDE-77 AMIDE"
+    ],
+    "test-T5-1815": [
+      "MANGANESE GLYCEROPHOSPHONATE"
+    ],
+    "test-T5-1819": [
+      "COCAMIDOPROPYL BETAINE. PROPANEDIOL",
+      "HYDROXYETHYL UREA. ALOE BARBADENSIS LEAF JUICE",
+      "CITRIC ACID. TETRASODIUM GLUTAMATE DIACETATE. GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE",
+      "TOCOPHERYL ACETATE. BUTYROSPERMUM PARKII (SHEA) BUTTER EXTRACT. BENZOPHENONE-4. METHYLCHLOROISOTHIAZOLINONE"
+    ],
+    "test-T5-1821": [
+      "COCO - BETAINE"
+    ],
+    "test-T5-1823": [
+      "MANGANESE GLYCEROPHOSPHONATE"
+    ],
+    "test-T5-1824": [
+      "PARAFFINUM LIQUIDIUM",
+      "POLYQUATERNIUM-231"
+    ],
+    "test-T5-1829": [
+      "POLYQUATERNIUM-231"
+    ],
+    "test-T5-1833": [
+      "POLYQUATERNIUM-231"
+    ],
+    "test-T5-1834": [
+      "CI 42090. * A/B: VOIR CODE DE PRODUCTION/ZIE PRODUCTIECODE"
+    ],
+    "test-T5-1835": [
+      "TOCOPHEROL ETHYLHEXYLGLYCERIN",
+      "PANTHENOL XANTHAN GUM",
+      "AVENA SATIVA OAT KERNEL EXTRACT",
+      "CITRIC OD HYDROGENATED VEGETABLE GLYCERIDES CITRATE"
+    ],
+    "test-T5-1838": [
+      "TETRASODIUM PYROPHOS PHATE"
+    ],
+    "test-T5-1839": [
+      "NONAPEPTIDE-77 AMIDE"
+    ],
+    "test-T5-1840": [
+      "SODIUM MYRISTOYL KETOGLUTARATE",
+      "CYMBOPOGON FLEXUOSUS HERB OIL"
+    ],
+    "test-T5-1841": [
+      "TRIS(TETRAMETHYLHYDROXYPIPERIDINOL) CITRAL"
+    ],
+    "test-T5-1844": [
+      "HYDROLYZED WHEAT PROTEIN. ETHYLTRIMONIUM CHLORIDE METHACRYLATE/HYDROLYZED WHEAT PROTEIN COPOLYMER. DIMETHICONOL",
+      "FOLYQUATERNIUM-37. PROPYLENE GLYCO! DICAPRYLATE/DICAPRATE",
+      "METHYLCHLOROISOTHIAZOLINONE. METHY'S HARD INCRE MAGNESIUM CHLORIDE"
+    ],
+    "test-T5-1846": [
+      "PHENOXY - ETHANOL",
+      "NONAPEPTIDE-77 AMIDE"
+    ],
+    "test-T5-1848": [
+      "BENZYL SALICYLATE PHENOXYETHANOL"
+    ],
+    "test-T5-1849": [
+      "ETHYL LAUROYL ARGINATE HCI (LAE) W/W. OTHER INGREDIENTS: PURIFIED WATER",
+      "SODIUM BENZOATE. [REF] [PR-013135]"
+    ],
+    "test-T5-1852": [
+      "COCO GLUCOSIDE"
+    ],
+    "test-T5-1853": [
+      "C12-22 ALKYLACRYLATE/HYDROXYETHYLACRYLATE COPOLYMER",
+      "DIISOPROPYLADIPATE",
+      "ACRYLATE CROSSPOLYMER",
+      "SODIUM POLYACRYLAE"
+    ],
+    "test-T5-1859": [
+      "SODIUM POLYMAPHTHALENESULFONATE"
+    ],
+    "test-T5-1864": [
+      "SODIUM COCOYLISETHIONATE",
+      "SODIUM METHYL2-SULFOLAURATE",
+      "COCONUTACID",
+      "SODIUM METHYLISETHIONATE",
+      "SODIUM LAURATE. TRIDECETH-5",
+      "C160730/EXT. VIOLET2",
+      "C161570/GREEN 5. 004608 274865"
+    ],
+    "test-T5-1866": [
+      "COCO GLUCOSIDE"
+    ],
+    "test-T5-1867": [
+      "COCA MIDOPROPYL BETAINE",
+      "MACADARMIA TERNIFOLIA SEED OIL",
+      "BEHENAMIDOPROPYL DIMETHYLARMINE",
+      "NONAPEPTIDE-77 AMIDE",
+      "HYDROXYPROPYL GUAR HYDROXYPROPYTRIMONIUM CHLORIDE"
+    ],
+    "test-T5-1871": [
+      "BIS-ETHYLHEXYLOXYPHENOL METHOXYPHEN TRIAZINE GLYCERIN",
+      "TOCOPHEROL HYDROXYACETOPHENONE",
+      "ACRYLATES COPOLYMER ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER"
+    ],
+    "test-T5-1874": [
+      "D-PANTHENOL"
+    ],
+    "test-T5-1876": [
+      "ANISYL ALCOHOL'. *ORGANIC. 'COMPONENT OF FLAVOR. 0126"
+    ],
+    "test-T5-1877": [
+      "PANTHENOL AMMONIUM POLYACRYLOYLDIMETHYL TAURATE"
+    ],
+    "test-T5-1878": [
+      "SODIUM COCO - SULFATE",
+      "SODIUM LAUROYL GLU - TAMATE",
+      "PRUNUS AMYGDA - LUS DULCIS OIL"
+    ],
+    "test-T5-1879": [
+      "TRIS (TETRAMETHYLHYDROXYPIPERIDINOL) CITRATE"
+    ],
+    "test-T5-1880": [
+      "NONAPEPTIDE-77 AMIDE"
+    ],
+    "test-T5-1881": [
+      "ETHYL - HEXYL STEARATE",
+      "ETHYLHEXYLGLYCERIN. PRAWIDŁOWA"
+    ],
+    "test-T5-1882": [
+      "POLYSORBATE-80"
+    ],
+    "test-T5-1883": [
+      "BUTYROSPERMUM PARKING BUTTER",
+      "MANGANESE GLYCEROPHOSPHONATE"
+    ],
+    "test-T5-1884": [
+      "MÉTHYLCHLOROISOTHIAZOLINONE",
+      "MÉTHYLISOTHIAZOLINONE"
+    ],
+    "test-T5-1887": [
+      "STEARETH-100 BEHENETH-10",
+      "SODIUM HYDROXIDE COUMARIN",
+      "PARFUM FRAGRANCE (F.I.L. B215716/1)"
+    ],
+    "test-T5-1888": [
+      "WP/HEXADECENE COPOLYMER",
+      "PHENYLBENZIMIDAZOLE SUFONIC ACID",
+      "CELLULASE GUM"
+    ],
+    "test-T5-1890": [
+      "HYDRGENATED PALM GLYCERIDES CITRATE",
+      "NONAPEPTIDE-77 AMIDE",
+      "BENZYL SAUCYLATE"
+    ],
+    "test-T5-1892": [
+      "SODIUM MYRISTOYL KETOGLUTARATE"
+    ],
+    "test-T5-1894": [
+      "HYDROCLARIC ACID"
+    ],
+    "test-T5-1895": [
+      "BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZONE"
+    ],
+    "test-T5-1896": [
+      "WATER (AQUA, EAU). MINERAL OIL (PARAFFINUM LIQUIDUM, HUILE MINÉRALE). CYCLOPENTASILOXANE",
+      "TRIETHANOLAMINE. ETHYLHEXYL METHOXYCINNAMATE",
+      "ACETYLATED LANOLIN ALCOHOL. BUTYROSPERMUM PARKII (SHEA) BUTTER",
+      "TOCOPHERYL ACETATE. LIMONENE",
+      "BENZYL BENZOATE CITRAL"
+    ],
+    "test-T5-1900": [
+      "COCO-GLUCOSIDE GLYCERYL OLEATE",
+      "BENZYL ALCOHOL. VEGANE FORMEL - FORMULE VEGAN III"
+    ],
+    "test-T5-1901": [
+      "NONAPEPTIDE-77 AMIDE",
+      "COCOS NUCIFERA FRUIT EXTRACT. \"INGREDIENTS OF NATURAL ORIGIN ACCORDING TO ISO 16128"
+    ],
+    "test-T5-1903": [
+      "POLYQUATERNIUM-231"
+    ],
+    "test-T5-1909": [
+      "FLUORIDZAHNPASTA ENTHÄLT: NATRIUMFLUORID. FLUORIDGEHALT 1450 PPM. INGREDIENTS: AQUA",
+      "PEG-12 TETRAPOTASSIUM PYROPHOSPHATE",
+      "CL 77891. FÜR KINDER AB 7 JAHREN GEEIGNET"
+    ],
+    "test-T5-1915": [
+      "NONAPEPTIDE-77 AMIDE",
+      "COCO GLUCOSIDE",
+      "WHEAT AMINOACIDS",
+      "SOY AMINOACIDS",
+      "ARGININE HCI"
+    ],
+    "test-T5-1917": [
+      "GUAR HYDROXYPROPYLTRIMONIUM CHILORIDE"
+    ],
+    "test-T5-1918": [
+      "BASIC RED-51",
+      "SODIUM MYRISTOYL KETOGLUTARATE"
+    ],
+    "test-T5-1922": [
+      "COCO GLUCOSIDE"
+    ],
+    "test-T5-1923": [
+      "ETHYL OLEATE PROPYLHEPTYL CAPRYLATE",
+      "NIACINAMIDE TREHALOSE. PANTHENOL",
+      "BETAINE HYALURONIC ACID. SODIUM HYALURONATE. HYDROLYZED HYALURONIC ACID. SODIUM HYALURONATE CROSSPOLYMER",
+      "MAGNESIUM PCA ZINC PCA",
+      "MANGANESE GLYCEROPHOSPHONATE",
+      "MANGANESE PCA. INULIN",
+      "FRUCTOSE. GLUCOSE",
+      "LECITHIN. TOCOPHEROL",
+      "CETYL HYDROXYETHYLCELLULOSE. ETHYLHEXYLGLYCERIN",
+      "LACTIC ACID. POLYGLUCURONIC ACID"
+    ],
+    "test-T5-1926": [
+      "BUTYLPHENYL METHYLPOPIONAL"
+    ],
+    "test-T5-1928": [
+      "TETRSODIUM EDTA"
+    ],
+    "test-T5-1935": [
+      "PARFUM 2-METHYL 5-CYCLOHEXYLPENTANOL",
+      "PEG-40 HYDROGENATED CASTOR OIL CITRIC ACID"
+    ],
+    "test-T5-1936": [
+      "PROPANE - DIOL",
+      "ASIATICOSI - DE",
+      "PALMITOYL TETRAPEPTI - DE-7",
+      "PALMITO - YL DIPEPTIDE-10",
+      "PO - LYGLYCERYL-10 LAURATE",
+      "POLYGLYC - ERYL-10 MYRISTATE",
+      "GLYCERYL STE - ARATE",
+      "CER - AMIDE NP",
+      "PANCRATIUM MARI - TIMUM EXTRACT"
+    ],
+    "test-T5-1937": [
+      "POLYQUATERNIUM-231"
+    ],
+    "test-T5-1940": [
+      "SODIUM CITRATE. (*KONSERVERINGSMIDDEL)"
+    ],
+    "test-T5-1942": [
+      "HELIANTHUS ANNUS SEED OIL"
+    ],
+    "test-T5-1943": [
+      "COCAMIDOPROPUL BETAINE"
+    ],
+    "test-T5-1946": [
+      "MANGANESE GLYCEROPHOSPHONATE"
+    ],
+    "test-T5-1948": [
+      "PEG-40 HYDROGENATD CASTOR OIL"
+    ],
+    "test-T5-1949": [
+      "LEVULI - NIC ACID",
+      "LIMONENE³",
+      "PARFUM³",
+      "BENZYL ALCOHOL³",
+      "LINUM USITATISSIMUM SEED EXTRACT²",
+      "VITIS VINIFERA SEED EXTRACT2",
+      "ASCORBYL PALMITATE. ²INGREDIENTS FROM CERTIFIED ORGANIC AGRICULTURE ³FROM NATURAL ESSENTIAL OILS"
+    ],
+    "test-T5-1950": [
+      "NONAPEPTIDE-77 AMIDE",
+      "LAVANDULA ANGUSTIFOLIA LEAF EXTRACT"
+    ],
+    "test-T5-1952": [
+      "PYRIDOXINE HCI"
+    ],
+    "test-T5-1954": [
+      "HEXYL CINNAMAL LINALOOL",
+      "PEG-7 GLYCERYL COCOATE PEG-12 DIMETHICONE"
+    ],
+    "test-T5-1955": [
+      "BUTYROSPERMUM PARKII",
+      "SODIUM MYRISTOYL KETOGLUTARATE"
+    ],
+    "test-T5-1956": [
+      "AMMONIUMLAURIL SULFATE",
+      "DECYLGLUCOSIDE",
+      "GARDENIA TAHITENSIS FLOWER EXTRACT"
+    ],
+    "test-T5-1958": [
+      "NONAPEPTIDE-77 AMIDE"
+    ],
+    "test-T5-1959": [
+      "DIBUTYLADIPATE",
+      "PROPANEDIOL BUTYL METHOXYDIBENZOYLMETHANE",
+      "POLYQUATERNIUM-231"
+    ],
+    "test-T5-1962": [
+      "IRON OXIDES (CI 77491, CI 77492, CI 77499)"
+    ],
+    "test-T5-1963": [
+      "POLYQUATERNIUM-231"
+    ],
+    "test-T5-1967": [
+      "BEHENTRLMONLUM CHLORIDE"
+    ],
+    "test-T5-1971": [
+      "POLYQUATERNIUM - 10"
+    ],
+    "test-T5-1974": [
+      "LAURYL BETALNE",
+      "(F.I.L. C34988/1)"
+    ],
+    "test-T5-1975": [
+      "ALUMINIUM SUCROSE OCTASULFATE",
+      "STEARYL GLYCYRRHENATE"
+    ],
+    "test-T5-1979": [
+      "PROPANE CITRAL"
+    ],
+    "test-T5-1980": [
+      "BENZYL SALI - CYLATE"
+    ],
+    "test-T5-1982": [
+      "MANGANESE GLYCEROPHOSPHONATE"
+    ],
+    "test-T5-1983": [
+      "ALUMINIUM CHLOROHYDRATE",
+      "LINAOOL"
+    ],
+    "test-T5-1990": [
+      "CALCIUM SODIUM BERSILICATE",
+      "CITRUS AURANTIUM POOL OIL",
+      "BENZYL SLICYLAE",
+      "SYNTHETIC FLUORPHLAGOPITE",
+      "PINIONE. ROSE KATONES"
+    ],
+    "test-T5-1993": [
+      "ARACHDYL ALCOHOL",
+      "LEVULINC ACID",
+      "TOCOPHROL",
+      "LILNALOOL"
+    ],
+    "test-T5-1995": [
+      "GLYCOL DISTEARATE DIMETHICONE",
+      "GUAR HY - DROXYPROPYLTRIMONIUM CHLORIDE",
+      "POLYQUATERNI - UM-6",
+      "PANTHENYL ETHYL ETHER METHYLCHLOROISOTHIAZOLINONE"
+    ],
+    "test-T5-1996": [
+      "NONAPEPTIDE-77 AMIDE",
+      "STEARY ALCOHOL",
+      "SODIUM MYRISTOYL KETOGLUTARATE",
+      "HYDROXYCITRONELAL",
+      "ALPHA-ISOMETHYL LONONE",
+      "CITRONELOL"
+    ],
+    "test-T5-1997": [
+      "COCO GLUCOSIDE"
+    ],
+    "test-T5-1998": [
+      "OLIVE EXTRACT",
+      "GLYCERINE"
+    ],
+    "test-T5-1999": [
+      "PROPANEDIOL (CORN DERIVED). PHENOXYETHANOL"
+    ]
+  }
+}

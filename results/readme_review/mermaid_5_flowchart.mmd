@@ -1,0 +1,16 @@
+%%{init: {"flowchart": {"wrappingWidth": 420} } }%%
+flowchart LR
+  repo["Pramaan"] --> data["data<br/>rule table, glossary, source hashes"]
+  repo --> src["src/pramaan<br/>verifier, scorer, evaluation"]
+  repo --> scripts["scripts<br/>one command per build step"]
+  repo --> tests["tests<br/>checks for code and documents"]
+  repo --> kaggle["kaggle<br/>evaluation and public notebooks"]
+  repo --> docs["docs<br/>cards, limitations, figures"]
+  repo --> results["results<br/>answers, scores, GPU checks"]
+  classDef source fill:#F6FAFC,stroke:#193D56,color:#111B31
+  classDef step fill:#E6F2F1,stroke:#193D56,color:#111B31
+  classDef ours fill:#177D79,stroke:#111B31,color:#FFFFFF
+  class repo source
+  class data,scripts,tests,kaggle,docs,results step
+  class src ours
+  linkStyle default stroke:#5B8A95,stroke-width:2px

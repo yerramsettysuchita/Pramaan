@@ -1,0 +1,1830 @@
+{
+  "fn": [
+    {
+      "id": "val-T1-0000",
+      "task": "T1",
+      "name": "COCO-GLUCOSIDE PEG-7 GLYCERYL COCOATE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0000",
+      "task": "T1",
+      "name": "POTASSIUM SORBATE SODIUM BENZOATE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0002",
+      "task": "T1",
+      "name": "BEET ROOT EXTRACT POWDER",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0002",
+      "task": "T1",
+      "name": "INULIN (CHICORY ROOT) POWDER",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0002",
+      "task": "T1",
+      "name": "STRAWBERRY FLAVORING",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0006",
+      "task": "T1",
+      "name": "CETEARYL ALCOHOL. ETHYLHEXYL STEARATE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0006",
+      "task": "T1",
+      "name": "CETEARYL GLUCOSIDE. BUTYROSPERMUM PARKII BUTTER",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0006",
+      "task": "T1",
+      "name": "TETRASODIUM GLUTAMATE DIACETATE. HYDROXYPHENYL POPAMIDOBENZOIC ACID",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0007",
+      "task": "T1",
+      "name": "ARGININE AUTRES INGRÉDIENTS OVERIGE INGREDIËNTEN / WEITERE INHALTSSTOFFE: CALCIUM CARBONATE",
+      "class": "listed in another form"
+    },
+    {
+      "id": "val-T1-0007",
+      "task": "T1",
+      "name": "CL 77891",
+      "class": "listed in another form"
+    },
+    {
+      "id": "val-T1-0007",
+      "task": "T1",
+      "name": "COCAMIDOPROXYL BETAINE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0009",
+      "task": "T1",
+      "name": "POLYQUATERNUM-10",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0011",
+      "task": "T1",
+      "name": "ADDITIVES",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0011",
+      "task": "T1",
+      "name": "ALL YOU NEED TO KNOW ISOPROPYL PALMITATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0011",
+      "task": "T1",
+      "name": "C12-22 ALKYL ACRYLATE / HYDROXY - ETHYLACRYLATE COPOLYMER",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0011",
+      "task": "T1",
+      "name": "HYDROXY - ACETOPHENONE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0011",
+      "task": "T1",
+      "name": "LABELS AND PUMPS. **VITAMIN CG = VITAMIN C DERIVATIVE. RINSE BOTTLE PUMP RECYCLE DO NOT 12 M",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0012",
+      "task": "T1",
+      "name": "ALPHA ISOMETHYLIONONE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0012",
+      "task": "T1",
+      "name": "CAPRYLYLCAPRYL GLUCOSIDE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0012",
+      "task": "T1",
+      "name": "CETEARETH 20",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0012",
+      "task": "T1",
+      "name": "COCO GLUCOSIDE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0012",
+      "task": "T1",
+      "name": "GLYCERYL STEARATE CETEARYL ALCOHOL",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0015",
+      "task": "T1",
+      "name": "CITRIC ACID. * INGRÉDIENTS ISSUS DE L'AGRICULTURE BIOLOGIQUE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0015",
+      "task": "T1",
+      "name": "SIMMONDSIA CHINENSIS OIL",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0016",
+      "task": "T1",
+      "name": "COCOMIDOPROPYL BETAINE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0016",
+      "task": "T1",
+      "name": "MAGNESIUM CHLORIDE. POLYQUATERNIUM-7",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0016",
+      "task": "T1",
+      "name": "ULVA LADUCA EXTRACT",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0021",
+      "task": "T1",
+      "name": "ROSMARINUS OFFICINALIS (ROSEMARY) OIL",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0024",
+      "task": "T1",
+      "name": "STEARÁMIDE AMP",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0032",
+      "task": "T1",
+      "name": "RED33",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0032",
+      "task": "T1",
+      "name": "YELLOW5",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0035",
+      "task": "T1",
+      "name": "COCAMIDOPROPYL GLYCERIN",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0036",
+      "task": "T1",
+      "name": "FLAVOR",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0036",
+      "task": "T1",
+      "name": "GREEN 3",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0036",
+      "task": "T1",
+      "name": "RED 33",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0042",
+      "task": "T1",
+      "name": "ALPHA-ISOMETHYL IONONE. [PR-0001700]",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0043",
+      "task": "T1",
+      "name": "LINALOO",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0044",
+      "task": "T1",
+      "name": "PRUNUS DULCIS OIL",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0045",
+      "task": "T1",
+      "name": "GLUTAMATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0045",
+      "task": "T1",
+      "name": "SODIUM STEAROYL",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0049",
+      "task": "T1",
+      "name": "METHYLISOTHIAZOLINONE MAGNESIUM CHLORIDE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0050",
+      "task": "T1",
+      "name": "ARGAN OIL",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0053",
+      "task": "T1",
+      "name": "EUGENOL. *ZUTATEN AUS BIOLOGISCHER",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0055",
+      "task": "T1",
+      "name": "- C.N. 21 PAR 2X S ON",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0055",
+      "task": "T1",
+      "name": "LIMONENE. U.I UNILEVER RA",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0060",
+      "task": "T1",
+      "name": "SUCRASE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0062",
+      "task": "T1",
+      "name": "PROPYLTRIMONIUM CHLORIDE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0064",
+      "task": "T1",
+      "name": "VANILLA FLAVOR",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T1-0065",
+      "task": "T1",
+      "name": "OLEA EUROPEAN FRUIT OIL",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0065",
+      "task": "T1",
+      "name": "PRUNUS AMYGDALES DULCIS OIL",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0067",
+      "task": "T1",
+      "name": "TOCOPHEROL (VITAMIN E) OIL. *CERTIFIED ORGANIC",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0071",
+      "task": "T1",
+      "name": "GLYCEROL DISTEARATE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0072",
+      "task": "T1",
+      "name": "PEG-55 PROPYLENE GLYCOL",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0079",
+      "task": "T1",
+      "name": "COC/ MIDOPROPYL BETAINE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0130",
+      "task": "T3",
+      "name": "ALUMINIUM STARCH OCTENYLSUCCINATES",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0130",
+      "task": "T3",
+      "name": "HYDROGENATED COCO GLYCERIDES",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0132",
+      "task": "T3",
+      "name": "SODIUM ACRYLATES / BEHENETH-25 METHACRYLATE CROSSPOLYMER",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0135",
+      "task": "T3",
+      "name": "BITTER ORANGE FLOWER EXTRACT",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T3-0136",
+      "task": "T3",
+      "name": "EAU",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T3-0136",
+      "task": "T3",
+      "name": "STEARYL ALCOHOL CETEARETH-33",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0138",
+      "task": "T3",
+      "name": "VANILLA PLANIFOLIA EXTRACT",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0144",
+      "task": "T3",
+      "name": "ACQUA",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0147",
+      "task": "T3",
+      "name": "CAPRYLIC/CAPRIC TRIGLYCEROL",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0147",
+      "task": "T3",
+      "name": "CITRUS AURANTIUM DULCIS OIL EXPRESSED",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0147",
+      "task": "T3",
+      "name": "HIDROGENATED CASTOR OIL",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0147",
+      "task": "T3",
+      "name": "STEARYL ISONONANOATE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0150",
+      "task": "T3",
+      "name": "SO - DIUM CHLORIDE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0151",
+      "task": "T3",
+      "name": "DO NOT USE NEAR FIRE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T3-0151",
+      "task": "T3",
+      "name": "FLAME OR HEAT",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T3-0151",
+      "task": "T3",
+      "name": "LINALOOL. INFLAMMABLE : NE PAS VAPORISER VERS UNE FLAMME. CAUTION: FLAMMABLE UNTIL DRY",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0152",
+      "task": "T3",
+      "name": "GARDENIA TAHITENSIS FLOWER EXTRACT",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0152",
+      "task": "T3",
+      "name": "GOSSYPIUM HERBACEUM OIL / COTTON SEED OIL",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T3-0153",
+      "task": "T3",
+      "name": "100 ML.E EAU DE PARFUM VAPORISATEUR NATURAL SPRAY 3.4 FL. OZ. INGREDIENTS: ALCOHOL DENAT",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0153",
+      "task": "T3",
+      "name": "CITRONELLOL. ISOEUGENOL",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0159",
+      "task": "T3",
+      "name": "HYDROLYZED SOY PEG-150 POLYQUATERNIUM-10 TETRASTEARATE PEG-6 GLYCERIDES PEG-7 LAURETH-7",
+      "class": "listed in another form"
+    },
+    {
+      "id": "val-T3-0159",
+      "task": "T3",
+      "name": "PPG-2 HYDROXYETHYL COCO/LSOSTEARAMIDE ARUNDINACEA STEM EXTRACT PROTEIN",
+      "class": "listed in another form"
+    },
+    {
+      "id": "val-T3-0159",
+      "task": "T3",
+      "name": "НЕXYL CINNAMAL",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0160",
+      "task": "T5",
+      "name": "HELIANTHUS ANNUUS (SUNFICWER) SEED OILT",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0160",
+      "task": "T5",
+      "name": "NIGELLA SATIVA (BLACK CUMIN) SEED OILT",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0162",
+      "task": "T5",
+      "name": "CAPISCUM ANNUUM EXTRACT",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0162",
+      "task": "T5",
+      "name": "MAGNESIUM CAPRYLOYL FURANATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0162",
+      "task": "T5",
+      "name": "PASSIFLORA EDULIS OIL",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0162",
+      "task": "T5",
+      "name": "PENTARYTHRITYL TETRA-DI-T BUTYL HYDROXYHYDROXINNAMATE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0162",
+      "task": "T5",
+      "name": "SIMMONDSIA CHINENSIS OIL",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0162",
+      "task": "T5",
+      "name": "SODIUM MYRISTOYL KETOGLUTARATE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0165",
+      "task": "T5",
+      "name": "POTASSIUM SORBATE. PROPYLENE GLYCOL",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0166",
+      "task": "T5",
+      "name": "PARFUM. NEUTROGENA COM. LA USA",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0167",
+      "task": "T5",
+      "name": "(L03)",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0167",
+      "task": "T5",
+      "name": "TRISODIUM LACTOYL PHOSPHONATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0168",
+      "task": "T5",
+      "name": "FLAVOR",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0169",
+      "task": "T5",
+      "name": "CALCIUM LINOLEYL NIACINATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0171",
+      "task": "T5",
+      "name": "1-DIPHOSPHONIC AD MENTHOL",
+      "class": "listed in another form"
+    },
+    {
+      "id": "val-T5-0171",
+      "task": "T5",
+      "name": "HYDROXYETHYLIDENE-1",
+      "class": "listed in another form"
+    },
+    {
+      "id": "val-T5-0171",
+      "task": "T5",
+      "name": "PALM KERNELATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0171",
+      "task": "T5",
+      "name": "SODIUM C14 OLEFIN SULFONATE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0172",
+      "task": "T5",
+      "name": "PEG-14 OXETANE DIMETHICONE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0173",
+      "task": "T5",
+      "name": "COCOS NUCIFERS (COCONUT) OIL",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0176",
+      "task": "T5",
+      "name": "NGERENTS: AQUA",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0177",
+      "task": "T5",
+      "name": "POTASSIUM COCOYL ORNITHINATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0177",
+      "task": "T5",
+      "name": "TETRAMETHYL CYCLOHEXENYL GLUCOSIDE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0178",
+      "task": "T5",
+      "name": "CITRONELLA",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0179",
+      "task": "T5",
+      "name": "ORANGE 4 (CI 15010)",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0179",
+      "task": "T5",
+      "name": "PPG-7 CINNAMYL DIOLEATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0180",
+      "task": "T5",
+      "name": "POLYQUATERNIUM-231",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0182",
+      "task": "T5",
+      "name": "POTASSIUL SORBATE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0183",
+      "task": "T5",
+      "name": "POLYGLYCERYL-9 MORPHOLATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0185",
+      "task": "T5",
+      "name": "DIISOSTEARATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0185",
+      "task": "T5",
+      "name": "POLYGLYCERYL-3",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0187",
+      "task": "T5",
+      "name": "METHYLISOTHIAZOLINONE. *NO ANIMAL-DERIVED INGREDIENTS",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0187",
+      "task": "T5",
+      "name": "TRIDECYL QUINOLAMIDE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0188",
+      "task": "T5",
+      "name": "ALOE BARBADENSIS LEAF JUICE POWDER. PARFUM",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0188",
+      "task": "T5",
+      "name": "TOCO - PHERYL ACETATE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0189",
+      "task": "T5",
+      "name": "LIMONENE. * PARFUM À L'HUILE ESSENTIELLE D'EUCALYPTUS GLOBULUS",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0189",
+      "task": "T5",
+      "name": "POTASSIUM LAURELATE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0191",
+      "task": "T5",
+      "name": "POTASSIUM COCOYL ORNITHINATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0194",
+      "task": "T5",
+      "name": "STEARYL OXAZOLIDINONE ACETATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0196",
+      "task": "T5",
+      "name": "GLYCERYL ISOVANILLATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0196",
+      "task": "T5",
+      "name": "PLANT-DERIVED FRAGRANCE - CERTIFIED ORGANIC",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0196",
+      "task": "T5",
+      "name": "PPG-7 CINNAMYL DIOLEATE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0196",
+      "task": "T5",
+      "name": "SIMMONDSIA CHINENSIS (JOJOBA) OIL",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0198",
+      "task": "T5",
+      "name": "TRIDECYL QUINOLAMIDE",
+      "class": "truly unknown name missed"
+    },
+    {
+      "id": "val-T5-0199",
+      "task": "T5",
+      "name": "FLAVOUR",
+      "class": "truly unknown name missed"
+    }
+  ],
+  "fp": [
+    {
+      "id": "val-T1-0002",
+      "task": "T1",
+      "name": "CALCIUM HYDROXYAPATITE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0003",
+      "task": "T1",
+      "name": "SODIUM SULFATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0006",
+      "task": "T1",
+      "name": "HYDROXYPHENYL POPAMIDOBENZOIC ACID",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T1-0009",
+      "task": "T1",
+      "name": "THEOBROMA CACAO SEED BUTTER (COCOA SEED BUTTER)",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0010",
+      "task": "T1",
+      "name": "BEHENTRIMONIUM METHOSULFATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0010",
+      "task": "T1",
+      "name": "CETEARYL ISONONANOATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0010",
+      "task": "T1",
+      "name": "TRISODIUM ETHYLENEDIAMINE DISUCCINATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0013",
+      "task": "T1",
+      "name": "COCAMIDE MEA",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0013",
+      "task": "T1",
+      "name": "MAGNESIUM CARBONATE HYDROXIDE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0013",
+      "task": "T1",
+      "name": "MAGNESIUM CHLORIDE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0013",
+      "task": "T1",
+      "name": "MAGNESIUM NITRATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0013",
+      "task": "T1",
+      "name": "SODIUM POLYNAPHTHALENESULFONATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0013",
+      "task": "T1",
+      "name": "SODIUM XYLENESULFONATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0014",
+      "task": "T1",
+      "name": "LACTIS SERUM PROTEINUM",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0014",
+      "task": "T1",
+      "name": "SODIUM C12-13 PARETH SULFATE (*A) / SODIUM LAURETH SULFATE (*B)",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0014",
+      "task": "T1",
+      "name": "STYRENE/ACRYLATES COPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0020",
+      "task": "T1",
+      "name": "CITRUS MEDICA VULGARIS FRUIT EXTRACT",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0020",
+      "task": "T1",
+      "name": "ERUCA SATIVA LEAF EXTRACT",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0020",
+      "task": "T1",
+      "name": "HEDERA HELIX LEAF/STEM EXTRACT",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0020",
+      "task": "T1",
+      "name": "NASTURTIUM OFFICINALE FLOWER/LEAF EXTRACT",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0020",
+      "task": "T1",
+      "name": "PIMPINELLA ANISUM SEED EXTRACT",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0020",
+      "task": "T1",
+      "name": "URTICA DIOICA LEAF EXTRACT",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0021",
+      "task": "T1",
+      "name": "EDTA",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0021",
+      "task": "T1",
+      "name": "HYDROGENATED PALM GLYCERIDES CITRATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0022",
+      "task": "T1",
+      "name": "CI 77891",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0022",
+      "task": "T1",
+      "name": "HYDROGENATED STARCH HYDROLYSATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0022",
+      "task": "T1",
+      "name": "PEG-32",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0022",
+      "task": "T1",
+      "name": "PVM/MA COPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0022",
+      "task": "T1",
+      "name": "SODIUM SACCHARIN",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0023",
+      "task": "T1",
+      "name": "GLYCOL STEARATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0023",
+      "task": "T1",
+      "name": "HYDROLYZED MILK PROTEIN",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0023",
+      "task": "T1",
+      "name": "PPG-9",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0023",
+      "task": "T1",
+      "name": "SODIUM C12-13 PARETH SULFATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0023",
+      "task": "T1",
+      "name": "STEARAMIDE AMP",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0025",
+      "task": "T1",
+      "name": "ACRYLATES COPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0025",
+      "task": "T1",
+      "name": "ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0025",
+      "task": "T1",
+      "name": "C12-15 ALKYL BENZOATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0025",
+      "task": "T1",
+      "name": "ETHYLHEXYLGLYCERIN",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0025",
+      "task": "T1",
+      "name": "TRIACONTANYL PVP",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0027",
+      "task": "T1",
+      "name": "MYRISTAMIDOPROPYL PG-DIMONIUM CHLORIDE PHOSPHATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0027",
+      "task": "T1",
+      "name": "SWEET ALMOND OIL PEG-8 ESTERS",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0028",
+      "task": "T1",
+      "name": "HYDROGENATED COCONUT OIL",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0032",
+      "task": "T1",
+      "name": "TRIDECETH-10",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0033",
+      "task": "T1",
+      "name": "AMMONIUM POLYACRYLOYLDIMETHYL TAURATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0033",
+      "task": "T1",
+      "name": "DISODIUM EDTA",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0033",
+      "task": "T1",
+      "name": "HYDROGENATED STARCH HYDROLYSATE (IDROLIZZATO DI AMIDO IDROGENATO)",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0033",
+      "task": "T1",
+      "name": "VP/ACRYLATES/LAURYL METHACRYLATE COPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0035",
+      "task": "T1",
+      "name": "MEL EXTRACT",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0035",
+      "task": "T1",
+      "name": "PEG-200 HYDROGENATED GLYCERYL PALMATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0035",
+      "task": "T1",
+      "name": "PEG-7 GLYCERYL COCOATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0036",
+      "task": "T1",
+      "name": "POLOXAMER 407",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0037",
+      "task": "T1",
+      "name": "CYCLOPENTASILOXANE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0038",
+      "task": "T1",
+      "name": "ACRYLATES COPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0038",
+      "task": "T1",
+      "name": "CAPRYLOYL GLYCINE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0038",
+      "task": "T1",
+      "name": "PPG-9",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0038",
+      "task": "T1",
+      "name": "SODIUM LAUROYL GLYCINATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0038",
+      "task": "T1",
+      "name": "UNDECYLENOYL GLYCINE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0041",
+      "task": "T1",
+      "name": "HYDROGENATED PALM GLYCERIDES CITRATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0041",
+      "task": "T1",
+      "name": "PEG-7 GLYCERYL COCOATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0042",
+      "task": "T1",
+      "name": "DICAPRYLYL ETHER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0042",
+      "task": "T1",
+      "name": "GLYCERYL OLEATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0045",
+      "task": "T1",
+      "name": "ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0045",
+      "task": "T1",
+      "name": "CAPRYLHYDROXAMIC ACID",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0045",
+      "task": "T1",
+      "name": "COCOS NUCIFERA OIL",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0045",
+      "task": "T1",
+      "name": "ETHYLHEXYL COCOATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0048",
+      "task": "T1",
+      "name": "PERSEA GRATISSIMA OIL",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0048",
+      "task": "T1",
+      "name": "STEARETH-21",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0051",
+      "task": "T1",
+      "name": "LACTOGLOBULIN",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0051",
+      "task": "T1",
+      "name": "STYRENE/ACRYLATES COPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0052",
+      "task": "T1",
+      "name": "OLAFLUR (1000 PPM F)",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0054",
+      "task": "T1",
+      "name": "COCOS NUCIFERA FRUIT EXTRACT",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0054",
+      "task": "T1",
+      "name": "GLYCINE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0054",
+      "task": "T1",
+      "name": "HYDROGENATED STARCH HYDROLYSATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0054",
+      "task": "T1",
+      "name": "LACTIC ACID",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0054",
+      "task": "T1",
+      "name": "PEG-40 HYDROGENATED CASTOR OIL",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0054",
+      "task": "T1",
+      "name": "PROPYLENE GLYCOL",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0054",
+      "task": "T1",
+      "name": "SODIUM LAURYL SULFATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0054",
+      "task": "T1",
+      "name": "SODIUM SACCHARIN",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0056",
+      "task": "T1",
+      "name": "BUTYLOCTYL SALICYLATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0056",
+      "task": "T1",
+      "name": "CETEARYL OLIVATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0056",
+      "task": "T1",
+      "name": "HYDROXYACETOPHENONE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0056",
+      "task": "T1",
+      "name": "HYDROXYETHYL ACRYLATE/SODIUM ACRYLOYLDIMETHYL TAURATE COPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0056",
+      "task": "T1",
+      "name": "POLY C10-30 ALKYL ACRYLATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0056",
+      "task": "T1",
+      "name": "POLYGLYCERYL-10 LAURATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0056",
+      "task": "T1",
+      "name": "POLYGLYCERYL-10 STEARATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0056",
+      "task": "T1",
+      "name": "POLYHYDROXYSTEARIC ACID",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0056",
+      "task": "T1",
+      "name": "SORBITAN OLIVATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0060",
+      "task": "T1",
+      "name": "CHONDRUS CRISPUS POWDER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0064",
+      "task": "T1",
+      "name": "METHYLSTYRENE/VINYLTOLUENE COPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0065",
+      "task": "T1",
+      "name": "GLYCERYL CAPRYLATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0065",
+      "task": "T1",
+      "name": "SODIUM ANISATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0065",
+      "task": "T1",
+      "name": "SODIUM LEVULINATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0070",
+      "task": "T1",
+      "name": "CORN STARCH/MALTODEXTRIN CROSSPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0071",
+      "task": "T1",
+      "name": "CI 77891",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0071",
+      "task": "T1",
+      "name": "MAGNESIUM NITRATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0072",
+      "task": "T1",
+      "name": "714655 05 - AQUA/WATER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0073",
+      "task": "T1",
+      "name": "CHONDRUS CRISPUS (CARRAGEENAN)",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0078",
+      "task": "T1",
+      "name": "AMMONIUM ACRYLOYLDIMETHYLTAURATE/VP COPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0079",
+      "task": "T1",
+      "name": "HYDROGENATED PALM GLYCERIDES CITRATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T1-0079",
+      "task": "T1",
+      "name": "SINE ADIPE LAC",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0130",
+      "task": "T3",
+      "name": "BUTYLPHENYL METHYLPROPIONAL",
+      "class": "resolver knows: has rule"
+    },
+    {
+      "id": "val-T3-0132",
+      "task": "T3",
+      "name": "C12-15 ALKYL BENZOATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0132",
+      "task": "T3",
+      "name": "DIBUTYL ADIPATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0132",
+      "task": "T3",
+      "name": "GLYCERYL STEARATE CITRATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0132",
+      "task": "T3",
+      "name": "LAURYL GLUCOSIDE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0132",
+      "task": "T3",
+      "name": "PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0132",
+      "task": "T3",
+      "name": "PRUNUS AMYGDALUS DULCIS OIL",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0132",
+      "task": "T3",
+      "name": "SODIUM HYDROXIDE",
+      "class": "resolver knows: has rule"
+    },
+    {
+      "id": "val-T3-0132",
+      "task": "T3",
+      "name": "SODIUM POLYACRYLATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0132",
+      "task": "T3",
+      "name": "TRIDECETH-6",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0133",
+      "task": "T3",
+      "name": "ACRYLAMIDOPROPYLTRIMONIUM CHLORIDE/ACRYLAMIDE COPOLYMER",
+      "class": "resolver knows: has rule"
+    },
+    {
+      "id": "val-T3-0133",
+      "task": "T3",
+      "name": "CITRUS AURANTIUM PEEL OIL",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0133",
+      "task": "T3",
+      "name": "POLOXAMER 407",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0133",
+      "task": "T3",
+      "name": "PPG-6",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0135",
+      "task": "T3",
+      "name": "TETRASODIUM GLUTAMATE DIACETATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0136",
+      "task": "T3",
+      "name": "ACRYLATES COPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0136",
+      "task": "T3",
+      "name": "MANGANESE PCA",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0139",
+      "task": "T3",
+      "name": "OLAFLUR",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0145",
+      "task": "T3",
+      "name": "COCOS NUCIFERA OIL",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0145",
+      "task": "T3",
+      "name": "GLYCERIN",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0145",
+      "task": "T3",
+      "name": "HYDROLYZED KERATIN",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0145",
+      "task": "T3",
+      "name": "HYDROXYPROPYL METHYLCELLULOSE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0145",
+      "task": "T3",
+      "name": "PHOSPHORIC ACID",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0145",
+      "task": "T3",
+      "name": "POLYQUATERNIUM-10",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0145",
+      "task": "T3",
+      "name": "TETRASODIUM EDTA",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0145",
+      "task": "T3",
+      "name": "TOCOPHERYL ACETATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0150",
+      "task": "T3",
+      "name": "HYDROGENATED VEGETABLE GLYCERIDES CITRATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0153",
+      "task": "T3",
+      "name": "100 ML.E EAU DE PARFUM VAPORISATEUR NATURAL SPRAY 3.4 FL. OZ.",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T3-0154",
+      "task": "T3",
+      "name": "AQUA/GARDENIA TAHITENSUS",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0155",
+      "task": "T3",
+      "name": "ACRYLATES/HYDROXYESTERS ACRYLATES COPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0155",
+      "task": "T3",
+      "name": "ACRYLATES/STEARETH-20 METHACRYLATE CROSSPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T3-0155",
+      "task": "T3",
+      "name": "BENZOTRIAZOLYL DODECYL P-CRESOL",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0160",
+      "task": "T5",
+      "name": "CETEARYL OLIVATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0160",
+      "task": "T5",
+      "name": "POLYGLYCERYL-3 POLYRICINOLEATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0160",
+      "task": "T5",
+      "name": "POLYHYDROXYSTEARIC ACID",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0160",
+      "task": "T5",
+      "name": "SORBITAN OLIVATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0161",
+      "task": "T5",
+      "name": "PEG-40 SORBITAN PERISOSTEARATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0161",
+      "task": "T5",
+      "name": "POLYGLYCERYL-3 DIISOSTEARATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0163",
+      "task": "T5",
+      "name": "CAPRYLYL GLYCOL",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0163",
+      "task": "T5",
+      "name": "GLYCERYL OLEATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0164",
+      "task": "T5",
+      "name": "SODIUM SACCHARIN",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0165",
+      "task": "T5",
+      "name": "CAMELLIA SINENSIS LEAF EXTRACT",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0165",
+      "task": "T5",
+      "name": "THYMUS VULGARIS LEAF WATER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0166",
+      "task": "T5",
+      "name": "NEUTROGENA COM. LA USA",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0167",
+      "task": "T5",
+      "name": "MARGARITA (PEARL) POWDER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0167",
+      "task": "T5",
+      "name": "PEG-4 RAPESEEDAMIDE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0168",
+      "task": "T5",
+      "name": "POLOXAMER 407",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0170",
+      "task": "T5",
+      "name": "CI 77891",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0170",
+      "task": "T5",
+      "name": "LACTOPEROXIDASE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0170",
+      "task": "T5",
+      "name": "POTASSIUM THIOCYANATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0171",
+      "task": "T5",
+      "name": "ACRYLATES COPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0171",
+      "task": "T5",
+      "name": "HYDROXYETHYLIDENE-1, 1-DIPHOSPHONIC AD MENTHOL",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0172",
+      "task": "T5",
+      "name": "MAGNESIUM CARBONATE HYDROXIDE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0172",
+      "task": "T5",
+      "name": "SODIUM POLYNAPHTHALENESULFONATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0175",
+      "task": "T5",
+      "name": "HYDROGENATED PALM GLYCERIDES CITRATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0176",
+      "task": "T5",
+      "name": "HYDROGENATED VEGETABLE GLYCERIDES CITRATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0178",
+      "task": "T5",
+      "name": "OCTENIDINE HCL",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0179",
+      "task": "T5",
+      "name": "PALMITOYL MYRISTYL SERINATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0179",
+      "task": "T5",
+      "name": "PEG-8/SMDI COPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0179",
+      "task": "T5",
+      "name": "SODIUM POLYACRYLATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0180",
+      "task": "T5",
+      "name": "HYDROGENATED PALM GLYCERIDES CITRATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0181",
+      "task": "T5",
+      "name": "HYDROXYAPATITE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0182",
+      "task": "T5",
+      "name": "BACILLUS FERMENT",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0183",
+      "task": "T5",
+      "name": "OCTADECYL DI-T-BUTYL-4-HYDROXYHYDROCINNAMATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0183",
+      "task": "T5",
+      "name": "PEG-4 RAPESEEDAMIDE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0184",
+      "task": "T5",
+      "name": "CI 77891",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0187",
+      "task": "T5",
+      "name": "METHYLCHLOROISOTHIAZOLINONE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0187",
+      "task": "T5",
+      "name": "METHYLISOTHIAZOLINONE",
+      "class": "gold split/OCR artifact"
+    },
+    {
+      "id": "val-T5-0188",
+      "task": "T5",
+      "name": "HELIOPHYL ACETATE",
+      "class": "other: not an input name"
+    },
+    {
+      "id": "val-T5-0188",
+      "task": "T5",
+      "name": "MYRISTYL MYRISTATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0191",
+      "task": "T5",
+      "name": "COCAMIDE MEA",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0191",
+      "task": "T5",
+      "name": "POLYQUATERNIUM-10",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0191",
+      "task": "T5",
+      "name": "PPG-9",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0191",
+      "task": "T5",
+      "name": "VETIVERIA ZIZANOIDES ROOT OIL",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0192",
+      "task": "T5",
+      "name": "C10-30 CHOLESTEROL/LANOSTEROL ESTERS",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0192",
+      "task": "T5",
+      "name": "CI 77891",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0192",
+      "task": "T5",
+      "name": "PHENYL TRIMETHICONE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0192",
+      "task": "T5",
+      "name": "POLYHYDROXYSTEARIC ACID",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0193",
+      "task": "T5",
+      "name": "POTASSIUM OLIVATE",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0195",
+      "task": "T5",
+      "name": "ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0197",
+      "task": "T5",
+      "name": "HEXYLENE GLYCOL",
+      "class": "resolver knows: no rule"
+    },
+    {
+      "id": "val-T5-0197",
+      "task": "T5",
+      "name": "PARFUM / FRAGRANCE (F.I.L. C50057/6)",
+      "class": "resolver knows: no rule"
+    }
+  ]
+}

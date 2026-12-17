@@ -1,0 +1,44 @@
+2026-12-02T17:42:30Z
+available credits: 1029.0
+dataset ab93b234-0b14-49d3-9e0e-0608f7f57996 (pramaan-e3-train): rows 2000, status succeeded
+model Qwen/Qwen3.5-4B: methods ['sft', 'dpo'], training types ['lora', 'full'], context 262144.0
+dataset columns ['original_prompt', 'original_completion', 'enhanced_prompt', 'enhanced_completion']; mapped {'prompt': 'original_prompt', 'completion': 'original_completion'} present, completion non-empty in all 2000 rows
+
+payload for autoscientist create (E3):
+{
+  "dataset_id": "ab93b234-0b14-49d3-9e0e-0608f7f57996",
+  "model": "Qwen/Qwen3.5-4B",
+  "training_method": "instruction",
+  "data_format": "chat",
+  "column_mapping": {
+    "prompt": "original_prompt",
+    "completion": "original_completion"
+  },
+  "hyperparams": {
+    "training_type": "lora",
+    "n_epochs": 2.0,
+    "learning_rate": 0.0001,
+    "batch_size": "max",
+    "lora_r": 16.0,
+    "lora_alpha": 32.0,
+    "lora_dropout": 0.0,
+    "lora_trainable_modules": "all-linear",
+    "lr_scheduler_type": "cosine",
+    "min_lr_ratio": 0.1,
+    "scheduler_num_cycles": 0.5,
+    "warmup_ratio": 0.03,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.0,
+    "train_on_inputs": false
+  },
+  "augmentation_domain_rows": 0,
+  "augmentation_general_rows": 0,
+  "max_iterations": 1,
+  "idempotency_key": "pramaan-train-e3-v2"
+}
+launched experiment f9ef183d-f1d5-4591-927c-127cd7d30df1: status running, model Qwen/Qwen3.5-4B, max_iterations 1, target win rate 0.7
+17:42:43 status running, iterations 0/1, best win rate None
+18:28:05 status succeeded, iterations 1/1, best win rate 0.2549
+credits before 1029.0, after 1029.0, spent 0.0
+downloaded models\e3_v1\adaption_qwen3_5_4b_dataset_f9ef183d.tgz (82,198,117 bytes), sha256 2c98e3b7c1fa679b6f305a45f7607c3456b6dea5e60d9eac458f3fb5e047a182
+exit 0

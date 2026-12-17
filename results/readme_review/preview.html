@@ -1,0 +1,500 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><base href="file:///C:/Projects/Pramaan/"><style>body{margin:0;background:#fff;overflow-wrap:break-word;color:#1f2328;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:900px;margin:0 auto;padding:32px}@media(max-width:600px){main{padding:16px}}
+img{max-width:100%;height:auto;vertical-align:middle}h1,h2{border-bottom:1px solid #d1d9e0b3;padding-bottom:.3em}
+h1{font-size:2em}h2{font-size:1.5em;margin:24px 0 16px}h3{font-size:1.25em;margin:24px 0 16px}a{color:#0969da;text-decoration:none}
+table{border-collapse:collapse;display:block;max-width:100%;overflow:auto;width:max-content;margin:0 0 16px}
+td,th{border:1px solid #d1d9e0;padding:6px 13px}tr:nth-child(2n){background:#f6f8fa}
+code{background:#818b981f;border-radius:6px;padding:.2em .4em;font-size:85%;font-family:Consolas,monospace}
+pre{background:#f6f8fa;border-radius:6px;padding:16px;overflow:auto}pre code{background:none;padding:0}
+details{margin:0 0 16px}summary{cursor:pointer}li{margin:.25em 0}.markdown-alert{border-left:4px solid #888;padding:8px 16px;margin:0 0 16px}.markdown-alert svg{display:none}.markdown-alert-title{font-weight:600;margin:0 0 6px}.markdown-alert-note{border-color:#0969da}.markdown-alert-tip{border-color:#1a7f37}.markdown-alert-important{border-color:#8250df}.markdown-alert-warning{border-color:#9a6700}.markdown-alert-caution{border-color:#cf222e}</style><main><h1>Pramaan, Proof-Backed Cosmetic Ingredient AI</h1>
+<p><a target="_blank" rel="noopener noreferrer" href="docs/assets/banner.png"><img src="docs/assets/banner.png" alt="Pramaan. Proof-backed EU cosmetic ingredient checks with a 4B model. On 2,000 test items adapter E5 gives 24.8% exact answers and 76.8% flag F1, and 0.6% of the ingredients it names are not in the list." style="max-width: 100%;"></a></p>
+<p><strong>Ask if a cosmetic's ingredient list is allowed in the EU, and see every claim in the answer checked against the law.</strong></p>
+<p><a href="https://github.com/yerramsettysuchita/Pramaan/blob/main/LICENSE"><img src="https://img.shields.io/badge/code-Apache_2.0-193D56" style="max-width: 100%;"></a> <a href="https://github.com/yerramsettysuchita/Pramaan/blob/main/NOTICE"><img src="https://img.shields.io/badge/data-ODbL_1.0-193D56" style="max-width: 100%;"></a> <a href="https://huggingface.co/yerramsettysuchita/pramaan-qwen3.5-4b-eu-cosmetics" rel="nofollow"><img src="https://img.shields.io/badge/Hugging_Face-model-177D79" style="max-width: 100%;"></a> <a href="https://huggingface.co/datasets/yerramsettysuchita/pramaan-certified-inci" rel="nofollow"><img src="https://img.shields.io/badge/Hugging_Face-dataset-177D79" style="max-width: 100%;"></a> <a href="https://www.kaggle.com/code/suchitayerramsetty/pramaan-results" rel="nofollow"><img src="https://img.shields.io/badge/Kaggle-research_notebook-177D79" style="max-width: 100%;"></a> <a href="https://www.kaggle.com/code/suchitayerramsetty/pramaan-try-v1" rel="nofollow"><img src="https://img.shields.io/badge/Kaggle-try_it-177D79" style="max-width: 100%;"></a> <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/35a2fa727951db770d5eb5c35257d625c3053dd038436e250e62ab610d608577/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f707974686f6e2d332e31312b2d313933443536"><img src="https://img.shields.io/badge/python-3.11+-193D56" style="max-width: 100%;"></a> <a href="https://huggingface.co/Qwen/Qwen3.5-4B" rel="nofollow"><img src="https://img.shields.io/badge/base_model-Qwen3.5--4B-193D56" style="max-width: 100%;"></a> <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/cfcc7556389a13c526e98c9d7f4d2a7667cadc0f41caaa0a80a62978216980a8/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c616e6775616765732d656e5f66725f68695f74652d313933443536"><img src="https://img.shields.io/badge/languages-en_fr_hi_te-193D56" style="max-width: 100%;"></a></p>
+<p><a href="https://huggingface.co/yerramsettysuchita/pramaan-qwen3.5-4b-eu-cosmetics" rel="nofollow">Model</a> · <a href="https://huggingface.co/datasets/yerramsettysuchita/pramaan-certified-inci" rel="nofollow">Dataset</a> · <a href="https://www.kaggle.com/code/suchitayerramsetty/pramaan-results" rel="nofollow">Results notebook</a> · <a href="https://www.kaggle.com/code/suchitayerramsetty/pramaan-try-v1" rel="nofollow">Try it</a> · <a href="https://github.com/yerramsettysuchita/Pramaan">GitHub</a> · <a href="https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-eu-cosmetic-rules" rel="nofollow">Kaggle data</a> · <a href="docs/RELEASE_LINKS.md">All versions</a></p>
+<div class="markdown-alert markdown-alert-note"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Note</p><p>Scope is cosmetic regulatory information only. No diagnosis, no medical advice and no legal advice. The rules are EU Annexes II to VI.</p>
+</div>
+<h2>In one minute, a small model answers and a verifier checks every claim</h2>
+<ul>
+<li><strong>The problem.</strong> EU cosmetics law has 2,385 annex entries with scopes, limits and label duties. The untrained Qwen3.5-4B model answers only 3.2% of our test items exactly.</li>
+<li><strong>What Pramaan does.</strong> It trains small add-ons (LoRA adapters) on data that a rule verifier has certified. The same verifier then checks each claim of every answer.</li>
+<li><strong>The result.</strong> On 2,000 test items, training with rule rows lifts exact answers from 11.3% (E1) to 24.8% (E5). Most answers are still not exact, so use the verifier and the legal text before you rely on one.</li>
+</ul>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Measured on test_v1, n = 2,000</th>
+<th>E5, trained with rule rows</th>
+<th>E1, untrained, same rule rows</th>
+<th>E5 minus E1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exact answers</td>
+<td><strong>24.8%</strong> [22.9%, 26.8%]</td>
+<td>11.3% [10.0%, 12.8%]</td>
+<td>+13.5 pp [+11.9, +15.1]</td>
+</tr>
+<tr>
+<td>Flag F1</td>
+<td><strong>76.8%</strong> [75.6%, 78.1%]</td>
+<td>22.3% [21.2%, 23.4%]</td>
+<td>+54.5 pp [+52.9, +55.9]</td>
+</tr>
+<tr>
+<td>Invented ingredients (lower is better)</td>
+<td><strong>0.6%</strong> [0.5%, 0.8%]</td>
+<td>3.4% [2.9%, 3.8%]</td>
+<td>-2.8 pp [-3.2, -2.3]</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p>Brackets hold 95% bootstrap intervals. E5's rule rows come from the same name resolver that computed the gold answers, so every needed row is there by construction, and recall on real-world labels is not yet measured.</p>
+<h2>Who this is for, and where to start</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>You are</th>
+<th>What you get</th>
+<th>Start here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A challenge judge</td>
+<td>One worked answer, the test results and what did not work</td>
+<td><a href="#see-it-work-on-one-face-cream">See it work</a>, then <a href="#results-show-that-e5-gains-with-rule-rows-while-e3-falls-below-plain-seed-rows">the results</a></td>
+</tr>
+<tr>
+<td>An ML researcher</td>
+<td>Eight arms scored on a frozen test set, with intervals and failure reports</td>
+<td><a href="https://www.kaggle.com/code/suchitayerramsetty/pramaan-results" rel="nofollow">Results notebook</a> and the <a href="docs/MODEL_CARD.md">model card</a></td>
+</tr>
+<tr>
+<td>In a cosmetics brand or regulatory team</td>
+<td>A first check of an ingredient list, with a rule ID for each flag</td>
+<td><a href="https://www.kaggle.com/code/suchitayerramsetty/pramaan-try-v1" rel="nofollow">Try notebook</a></td>
+</tr>
+<tr>
+<td>A developer</td>
+<td>A verifier that runs on a CPU and three adapters you can load</td>
+<td><a href="#quick-start-for-the-verifier-and-the-adapters">Quick start</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<h2>See it work on one face cream</h2>
+<p>We asked E5 about a leave-on face cream in the public Try notebook. This is one real answer, not a measure of accuracy.</p>
+<pre lang="text" class="notranslate"><code class="notranslate">Product       face cream, leave-on
+Ingredients   AQUA, GLYCERIN, HYDROQUINONE, PHENOXYETHANOL, LINALOOL, PARFUM
+Question      Is everything allowed in the EU?
+</code></pre>
+<p>The verifier sorted the model's claims into three groups.</p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Group</th>
+<th>Claims in this answer</th>
+<th>What the group means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Confirmed</strong></td>
+<td>PHENOXYETHANOL, <code class="notranslate">check_limit (EU-V-29)</code><br>LINALOOL, label declaration</td>
+<td>The rule table supports the claim</td>
+</tr>
+<tr>
+<td><strong>Needs a check</strong></td>
+<td>HYDROQUINONE, <code class="notranslate">not_allowed (EU-II-1339)</code></td>
+<td>The verifier cannot decide, so a person must read the rule</td>
+</tr>
+<tr>
+<td><strong>Rejected</strong></td>
+<td>none in this answer</td>
+<td>The claim does not match the rule table</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p>E5 is right that hydroquinone is not allowed in a face cream. The law has one exception, for artificial nail systems. The verifier does not read the product context, so it cannot rule that exception out and leaves the claim open.</p>
+<div class="markdown-alert markdown-alert-warning"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-alert mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Warning</p><p>"Needs a check" does not mean "allowed". Here the open claim is about a prohibited ingredient. Read the cited rule before you act.</p>
+</div>
+<p>Check your own product in the <a href="https://www.kaggle.com/code/suchitayerramsetty/pramaan-try-v1" rel="nofollow">Try notebook</a>. Running it needs a Kaggle account.</p>
+<h2>How it works, with one verifier before and after the model</h2>
+<p>The verifier is built from the legal text. It certifies the training rows first, and later it checks the answers.</p>
+<p><img src="results/readme_review/mermaid_1_flowchart_light.png" style="max-width:100%"></p>
+<p>At answer time the verifier looks up every claim the model makes. E5 reads the matching rule rows before the question, while E3 and E4 read the question alone.</p>
+<p><img src="results/readme_review/mermaid_2_sequenceDiagram_light.png" style="max-width:100%"></p>
+<h2>Certified data, where most adapted answers needed repair</h2>
+<p>Adaption's output for our training data had 6,000 rows. The verifier kept 174 answers as they were, repaired 5,452 and dropped 374.</p>
+<p><img src="results/readme_review/mermaid_3_flowchart_light.png" style="max-width:100%"></p>
+<p><a target="_blank" rel="noopener noreferrer" href="docs/assets/funnel.png"><img src="docs/assets/funnel.png" alt="Stacked bars of certification decisions. Seed v2, 108 kept, 3,643 repaired, 249 dropped; seed v3-extra, 66 kept, 1,809 repaired, 125 dropped; translated rows in E4, 73 kept, 2,731 repaired." style="max-width: 100%;"></a></p>
+<p><strong>Figure 1.</strong> What certification did to Adaption's output. Seed v2 kept 108, repaired 3,643 and dropped 249 of 4,000 rows. Of the 2,804 translated rows in E4, 73 kept Adaption's answer and 2,731 were repaired. Sources <code class="notranslate">results/certification_funnel.json</code> and <code class="notranslate">docs/ADAPTION_RUNS.md</code>.</p>
+<p>A repaired row keeps Adaption's question, and its whole answer is replaced by the verifier's verdict and our template text. A dropped row had lost or changed part of the question. The reasons are counted in <a href="docs/CERTIFICATION_FUNNEL.md">the certification funnel</a>.</p>
+<h2>Results show that E5 gains with rule rows, while E3 falls below plain seed rows</h2>
+<p><strong>The eight arms.</strong> E0 is the untrained base model, E0-3shot adds three worked examples and E1 adds rule rows. The other five are trained. S0 uses plain seed rows, E2 uses Adaption's uncertified rows, E3 uses certified rows, E4 uses certified rows in four languages and E5 uses certified rows with rule rows in the prompt.</p>
+<h3>Trained with rule rows, E5 answers 24.8% of items exactly</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="docs/assets/results_test.png"><img src="docs/assets/results_test.png" alt="Bar chart of exact answers and flag F1 on test_v1. E0 3.2% and 4.3%; E0-3shot 11.2% and 40.3%; E1 11.3% and 22.3%; S0 14.5% and 57.3%; E2 0.5% and 11.3%; E3 10.4% and 55.2%; E4 15.5% and 63.3%; E5 24.8% and 76.8%." style="max-width: 100%;"></a></p>
+<p><strong>Figure 2.</strong> All eight arms on test_v1 with 95% intervals, n = 2,000. The untrained model with the same rule rows (E1) reaches 11.3%, and the plain seed rows (S0) beat the certified rows (E3), 14.5% to 10.4%. Source <code class="notranslate">results/analysis_test.json</code>.</p>
+<h3>E5 gains clearly, while E3 falls below the plain seed rows</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="docs/assets/paired_test.png"><img src="docs/assets/paired_test.png" alt="Forest plot of paired differences in exact answers. E5 minus E0-3shot +13.6 pp (+11.9 to +15.2), clear gain; E5 minus E1 +13.5 pp (+11.9 to +15.1), clear gain; E4 minus E0-3shot +4.2 pp (+2.4 to +5.9), clear gain; E4 minus S0 +1.0 pp (-0.4 to +2.3), no clear difference; E3 minus S0 -4.1 pp (-5.5 to -2.7), clear loss; E3 minus E2 +9.8 pp (+8.5 to +11.4), clear gain." style="max-width: 100%;"></a></p>
+<p><strong>Figure 3.</strong> Paired differences in exact answers with 95% intervals, n = 2,000. Four differences are clear gains, E4 minus S0 is not clear (+1.0 pp [-0.4, +2.3]), and E3 minus S0 is a clear loss (-4.1 pp [-5.5, -2.7]). Sources <code class="notranslate">results/analysis_test.json</code> and <code class="notranslate">results/posthoc/paired_extra.json</code>.</p>
+<h3>E4 leads in all four languages, and E3 drops outside English</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="docs/assets/languages.png"><img src="docs/assets/languages.png" alt="Bar chart of exact answers by language. English E0-3shot 11.5%, E3 11.5%, E4 15.5%; French E0-3shot 12.4%, E3 4.7%, E4 15.3%; Hindi E0-3shot 10.9%, E3 6.2%, E4 14.5%; Telugu E0-3shot 12.1%, E3 1.6%, E4 12.6%." style="max-width: 100%;"></a></p>
+<p><strong>Figure 4.</strong> Exact answers on val_multi_v1, n = 753. E4's lead over E0-3shot is not a clear gain, +2.8 pp [-0.4, +6.0] over all items (post-hoc). Sources <code class="notranslate">results/analysis_val_multi.json</code> and <code class="notranslate">results/posthoc/paired_extra.json</code>.</p>
+<p>E4 has the highest exact accuracy of the three in every language, and E3, trained in English only, drops in the other three. On consistency E4 is behind. It gives the same verdict as its own English answer on 38.8% / 33.7% / 25.3% of the French / Hindi / Telugu items, <strong>below E0-3shot</strong> (42.9% / 42.0% / 37.9%) and above E3 (16.5% / 14.0% / 7.9%).</p>
+<details>
+<summary><b>Headline results.</b> Table of four arms on test_v1 with exact answers, flag F1, rule-ID consistency and hallucinated ingredients</summary>
+<p>Headline on test_v1 (2,000 items, scored once, 95% bootstrap intervals). The full tables are in <a href="docs/MODEL_CARD.md">docs/MODEL_CARD.md</a>.</p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Arm</th>
+<th>Exact answer</th>
+<th>Flag F1</th>
+<th>Rule-ID consistency</th>
+<th>Hallucinated ingredients</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E0 base model, zero-shot</td>
+<td>3.2% [2.5%, 4.0%]</td>
+<td>4.3%</td>
+<td>0.0%</td>
+<td>4.7%</td>
+</tr>
+<tr>
+<td>E3 certified adapter</td>
+<td>10.4% [9.1%, 11.9%]</td>
+<td>55.2%</td>
+<td>30.4%</td>
+<td>1.5%</td>
+</tr>
+<tr>
+<td>E4 certified + fr / hi / te</td>
+<td>15.5% [13.9%, 17.2%]</td>
+<td>63.3%</td>
+<td>40.8%</td>
+<td>1.4%</td>
+</tr>
+<tr>
+<td>E5 certified + oracle rule rows</td>
+<td>24.8% [22.9%, 26.8%]</td>
+<td>76.8%</td>
+<td>99.9%</td>
+<td>0.6%</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p>The float32 repetition check passed for E4 (17 Dec 2026). The checked answer repeats itself in float32 too, word for word, so this is the model's own behaviour and not a float16 fault. Answers like that count as wrong (<a href="docs/LIMITATIONS.md">docs/LIMITATIONS.md</a>).</p>
+<p>E5 (like the E1 prompting arm) gets rule rows in its prompt. Rule rows come from our deterministic name resolver, the same one that computed the gold answers, so retrieval recall on this benchmark is perfect by construction. It runs on any ingredient list, but its recall on real-world labels is not yet measured. Simple name matching, without that resolver, recovers 97.2% (val) and 96.6% (test) of the rule rows the gold answers need. The benchmark kept only lists the resolver could read at 70% or more. On 300 products that this rule left out, the resolver recognised 42.6% [39.6, 45.5] of the ingredient names (post-hoc, coverage only), and correctness on such labels is still unmeasured.</p>
+</details>
+<details>
+<summary><b>Results by language.</b> Table of exact answers in English, French, Hindi and Telugu, and where E4's translations come from</summary>
+<p>Exact answers on val_multi_v1, which holds the 200 validation items in English and their checked translations, 753 items in all.</p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Arm</th>
+<th>English</th>
+<th>French</th>
+<th>Hindi</th>
+<th>Telugu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E0-3shot (untrained, 3 examples)</td>
+<td>11.5%</td>
+<td>12.4%</td>
+<td>10.9%</td>
+<td>12.1%</td>
+</tr>
+<tr>
+<td>E3 (certified English rows)</td>
+<td>11.5%</td>
+<td>4.7%</td>
+<td>6.2%</td>
+<td>1.6%</td>
+</tr>
+<tr>
+<td>E4 (+ certified fr / hi / te rows)</td>
+<td>15.5%</td>
+<td>15.3%</td>
+<td>14.5%</td>
+<td>12.6%</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p>E4's French, Hindi and Telugu questions come from an Adaption translate job: 2,804 of 2,804 are identical to Adaption's output. Certification kept 73 of Adaption's answers and repaired the other 2,731 (<a href="docs/ADAPTION_RUNS.md">docs/ADAPTION_RUNS.md</a>).</p>
+</details>
+<h2>How we kept it honest, with frozen sets and one test run</h2>
+<p><img src="results/readme_review/mermaid_4_timeline_light.png" style="max-width:100%"></p>
+<ul>
+<li><strong>Scored once.</strong> test_v1 was run a single time, and nothing was tuned on it.</li>
+<li><strong>Frozen files.</strong> The SHA-256 of test_v1 starts with <code class="notranslate">ae339e52032f</code>, val_v1 with <code class="notranslate">c73eb1fcc6fe</code> and val_multi_v1 with <code class="notranslate">dad564baf50b</code>. The filler refuses a results file with another hash.</li>
+<li><strong>Paired bootstrap.</strong> Every difference compares two arms on the same resampled items, with 1,000 resamples.</li>
+<li><strong>One tokenizer per arm.</strong> Each adapter is tested with the tokenizer it was trained with.</li>
+<li><strong>Rule before the check.</strong> The float32 decision rule was written at 11:57 IST on 17 Dec 2026, before the checks ran. The test results were already known then, and <a href="docs/LIMITATIONS.md">the limitations</a> say so.</li>
+<li><strong>Post-hoc is labelled.</strong> Comparisons that we added after seeing results are marked post-hoc.</li>
+</ul>
+<h2>How we used Adaption, and what its win rate did not tell us</h2>
+<p>Adaption rewrote and translated our questions, scored the data and trained all five adapters.</p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Tool</th>
+<th>What we used it for</th>
+<th>Rows</th>
+<th>Dataset ID</th>
+<th>Run ID</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adaptive Data, enhance and Translate</td>
+<td>Rewrote the first seed rows and added French, Hindi and Telugu</td>
+<td>1,000 in, 4,000 out</td>
+<td><code class="notranslate">0109892e-861a-4041-b4ad-11b344bb8295</code></td>
+<td><code class="notranslate">dataset-183b6ef0-33ae-4193-b67d-cb77b30dbcb1-1796215747095</code></td>
+</tr>
+<tr>
+<td>Adaptive Data, enhance</td>
+<td>Rewrote the extra English seed rows</td>
+<td>2,000</td>
+<td><code class="notranslate">50e5b29c-0fb9-4e0e-af08-6679e89a0f77</code></td>
+<td><code class="notranslate">dataset-d4a0392f-d50a-4607-822e-2552296772a2-1796219480155</code></td>
+</tr>
+<tr>
+<td>Translate</td>
+<td>Translated the validation questions for val_multi_v1</td>
+<td>200 in, 800 out</td>
+<td><code class="notranslate">975481c7-29bb-4aca-8c73-cc9822ac4f73</code></td>
+<td><code class="notranslate">dataset-1a7fe9b9-e503-4ea3-81e4-4ee5d03e6257-1797253385604</code></td>
+</tr>
+<tr>
+<td>AutoScientist, S0</td>
+<td>Trained on plain seed rows</td>
+<td>2,000</td>
+<td><code class="notranslate">9e4f5614-c59b-4d1c-88da-0df73249771a</code></td>
+<td><code class="notranslate">7bec6f01-279f-4ffb-aacf-5057324167a4</code></td>
+</tr>
+<tr>
+<td>AutoScientist, E2</td>
+<td>Trained on uncertified rows</td>
+<td>2,000</td>
+<td><code class="notranslate">8c033eb0-3142-4a78-83bc-faa2151ce6da</code></td>
+<td><code class="notranslate">61ec63a0-b448-42bc-a101-36f419bd0bcf</code></td>
+</tr>
+<tr>
+<td>AutoScientist, E3</td>
+<td>Trained on certified rows</td>
+<td>2,000</td>
+<td><code class="notranslate">ab93b234-0b14-49d3-9e0e-0608f7f57996</code></td>
+<td><code class="notranslate">f9ef183d-f1d5-4591-927c-127cd7d30df1</code></td>
+</tr>
+<tr>
+<td>AutoScientist, E4</td>
+<td>Trained on certified rows in four languages</td>
+<td>4,804</td>
+<td><code class="notranslate">c240b3b9-97fe-47df-abf7-14507e6934b5</code></td>
+<td><code class="notranslate">be01dc35-9202-4b78-9257-72f4511359f4</code></td>
+</tr>
+<tr>
+<td>AutoScientist, E5</td>
+<td>Trained on certified rows with rule rows</td>
+<td>2,000</td>
+<td><code class="notranslate">ccbf1725-a211-4117-b6d5-dc55221908f1</code></td>
+<td><code class="notranslate">b2307207-1754-49b5-97b9-05a810291497</code></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p><strong>One recipe for every arm.</strong> All five runs used 1 iteration with learning rate 0.0001, 2 epochs and LoRA rank 16 / alpha 32. Differences between the trained arms come from their data and not from tuning. E4 has more rows, so it also trained for more steps. A sixth run of the account trained a Gemma model and is in no result.</p>
+<p><strong>Dataset quality evaluation.</strong> Adaption's headline score rose from 5 to 8 on the first dataset, 5 to 7.9 on the second and 6 to 7.8 on the third. The gain depends on which of Adaption's numbers you read. For the second dataset the headline says +58%, and the detailed results say -2.6%. All of these scores describe the data before our certification.</p>
+<h3>The adapter with the lowest win rate gives the most exact answers</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="docs/assets/winrate_vs_accuracy.png"><img src="docs/assets/winrate_vs_accuracy.png" alt="Scatter plot of Adaption best win rate against exact answers on test_v1. S0 0.5377 and 14.5%; E2 0.6711 and 0.5%; E3 0.2549 and 10.4%; E4 0.2831 and 15.5%; E5 0.0284 and 24.8%." style="max-width: 100%;"></a></p>
+<p><strong>Figure 5.</strong> Adaption's best win rate against exact answers on test_v1, n = 2,000. Spearman rank correlation -0.7 over five adapters, descriptive only. The win rate compares each adapter with the base model on evaluations derived from its training set, and its judge is not documented. Sources <code class="notranslate">docs/ADAPTION_RUNS.md</code> and <code class="notranslate">results/analysis_test.json</code>.</p>
+<p>The two numbers measure different things, and five adapters are too few for a test. We choose between adapters by checking answers against the rules. Every ID and setting is in <a href="docs/ADAPTION_RUNS.md">docs/ADAPTION_RUNS.md</a>.</p>
+<h2>How we used Adaption, in its own app</h2>
+<p>These six screenshots show the work in the Adaption app. The run and dataset IDs are those of <a href="docs/ADAPTION_RUNS.md">docs/ADAPTION_RUNS.md</a>.</p>
+<p><a target="_blank" rel="noopener noreferrer" href="docs/assets/adaption/autoscientist_runs.png"><img src="docs/assets/adaption/autoscientist_runs.png" alt="List of datasets and AutoScientist runs in the Adaption app, with the gain of each run" style="max-width: 100%;"></a></p>
+<p><strong>Screenshot 1, the list of datasets and runs.</strong> The Gain of each arm equals its best win rate in the API, with E2 at 67.1%, S0 at 53.8%, E4 at 28.3%, E3 at 25.5% and E5 at 2.8%. The Gemma row <code class="notranslate">eu_cosmetics_compliance_qa (augmented)</code> is run <code class="notranslate">cc976886-3da5-4eb4-a73d-351a1392cbd5</code>, an earlier exploration and not a Pramaan arm.</p>
+<p><strong>Screenshot 2, the run that trained E5</strong> (run <code class="notranslate">b2307207-1754-49b5-97b9-05a810291497</code>, dataset <code class="notranslate">ccbf1725-a211-4117-b6d5-dc55221908f1</code>). Adaption's judge prefers E5 in 3% of comparisons and the base model in 97%, while our verifier-scored test gives E5 24.8% exact answers and the base model 3.2%. The two metrics measure different things, and the Adaption judge is undocumented.</p>
+<details>
+<summary>Open the screenshot of the E5 run</summary>
+<p><a target="_blank" rel="noopener noreferrer" href="docs/assets/adaption/run_e5.png"><img src="docs/assets/adaption/run_e5.png" alt="AutoScientist page of the E5 run, win rate of the base model and of the adapted model" style="max-width: 100%;"></a></p>
+</details>
+<p><strong>Screenshot 3, the run that trained E4</strong> (run <code class="notranslate">be01dc35-9202-4b78-9257-72f4511359f4</code>, dataset <code class="notranslate">c240b3b9-97fe-47df-abf7-14507e6934b5</code>). It trained on 4,804 rows in four languages, and the judge prefers E4 in 28% of comparisons.</p>
+<details>
+<summary>Open the screenshot of the E4 run</summary>
+<p><a target="_blank" rel="noopener noreferrer" href="docs/assets/adaption/run_e4.png"><img src="docs/assets/adaption/run_e4.png" alt="AutoScientist page of the E4 run, win rate of the base model and of the adapted model" style="max-width: 100%;"></a></p>
+</details>
+<p><strong>Screenshot 4, the quality evaluation of the translated validation questions</strong> (dataset <code class="notranslate">975481c7-29bb-4aca-8c73-cc9822ac4f73</code>, shown in the app as its adapted version <code class="notranslate">1a7fe9b9-e503-4ea3-81e4-4ee5d03e6257</code>). Adaption translated our 200 validation items into French, Hindi and Telugu, and its quality score went from 6 to 7.8. This is validation data, and no model was trained on it.</p>
+<details>
+<summary>Open the screenshot of the quality evaluation</summary>
+<p><a target="_blank" rel="noopener noreferrer" href="docs/assets/adaption/quality_eval_valmulti.png"><img src="docs/assets/adaption/quality_eval_valmulti.png" alt="Adaption quality evaluation of the translated validation dataset, quality before and after" style="max-width: 100%;"></a></p>
+</details>
+<p><strong>Screenshot 5, Visualize on the same validation dataset</strong> (dataset <code class="notranslate">975481c7-29bb-4aca-8c73-cc9822ac4f73</code>). Its suggested charts count the ingredients and annexes that the questions and answers name.</p>
+<details>
+<summary>Open the screenshot of the Visualize charts</summary>
+<p><a target="_blank" rel="noopener noreferrer" href="docs/assets/adaption/visualize_valmulti.png"><img src="docs/assets/adaption/visualize_valmulti.png" alt="Adaption Visualize, suggested charts for the validation dataset" style="max-width: 100%;"></a></p>
+</details>
+<p><strong>Screenshot 6, the Visualize chat on the extra English training rows</strong> (dataset <code class="notranslate">50e5b29c-0fb9-4e0e-af08-6679e89a0f77</code>). The chat covered the first 1,000 of the 2,000 uploaded rows, before our certification.</p>
+<details>
+<summary>Open the screenshot of the Visualize chat</summary>
+<p><a target="_blank" rel="noopener noreferrer" href="docs/assets/adaption/visualize_chat.png"><img src="docs/assets/adaption/visualize_chat.png" alt="Adaption Visualize chat, completion lengths before and after, and the share of rows with a different or additional regulatory fact" style="max-width: 100%;"></a></p>
+</details>
+<p><strong>What Visualize showed us.</strong> We used it to see how Adaption's rewriting changed the answers, and it showed that they became 3.35 times as long and that 992 of 1,000 (99.2%) name a different or additional annex, entry number or percentage limit. Different or additional does not mean wrong, and Visualize does not check facts against the law. Our certification step does that.</p>
+<p><strong>Two questions are still open.</strong> On 17 Dec 2026 we asked in the HackCulture #adaption-hackathon channel whether <code class="notranslate">togethercomputer/Qwen3.5-4B</code> has the same weights as <code class="notranslate">Qwen/Qwen3.5-4B</code>, and how AutoScientist computes win rate and Gain. Both were unanswered at release.</p>
+<h2>What did not work, and two silent failures you may hit</h2>
+<div class="markdown-alert markdown-alert-important"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-report mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Important</p>
+<ul>
+<li><strong>Certified rows did not beat plain seed rows.</strong> E3 minus S0 is -4.1 pp [-5.5, -2.7] in exact answers.</li>
+<li><strong>E3 did not beat three worked examples.</strong> E3 minus E0-3shot is -0.9 pp [-2.6, +0.8], which is not a clear difference.</li>
+<li><strong>E4 is not clearly better than the seed rows.</strong> E4 minus S0 is +1.0 pp [-0.4, +2.3] (post-hoc).</li>
+<li><strong>Without rule rows, the adapters rarely cite the right rule.</strong> Only 0.9% of E3's answers and 1.7% of E4's are exact and also cite a right rule.</li>
+<li><strong>The verifier lowers the exact answers of E3 and E4.</strong> It removes correct flags that cite a wrong rule, so E3 goes from 10.4% to 5.3% and E4 from 15.5% to 8.3%.</li>
+<li><strong>Rules that were held out of training stay hard.</strong> E5 answers 14.6% of those items exactly, against 30.5% of the others.</li>
+</ul>
+</div>
+<div class="markdown-alert markdown-alert-caution"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-stop mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M4.47.22A.749.749 0 0 1 5 0h6c.199 0 .389.079.53.22l4.25 4.25c.141.14.22.331.22.53v6a.749.749 0 0 1-.22.53l-4.25 4.25A.749.749 0 0 1 11 16H5a.749.749 0 0 1-.53-.22L.22 11.53A.749.749 0 0 1 0 11V5c0-.199.079-.389.22-.53Zm.84 1.28L1.5 5.31v5.38l3.81 3.81h5.38l3.81-3.81V5.31L10.69 1.5ZM8 4a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5A.75.75 0 0 1 8 4Zm0 8a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Caution</p><p><strong>Hindi and Telugu can be read differently without any warning.</strong> The adapters ship a tokenizer that splits words at combining marks, and transformers 5.18 or later does not. All 383 Hindi and Telugu validation prompts are encoded differently by the two. Load the <code class="notranslate">tokenizer.json</code> in the adapter folder for these languages. The evidence is in <a href="docs/ADAPTION_FINDINGS.md">docs/ADAPTION_FINDINGS.md</a>.</p>
+</div>
+<div class="markdown-alert markdown-alert-caution"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-stop mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M4.47.22A.749.749 0 0 1 5 0h6c.199 0 .389.079.53.22l4.25 4.25c.141.14.22.331.22.53v6a.749.749 0 0 1-.22.53l-4.25 4.25A.749.749 0 0 1 11 16H5a.749.749 0 0 1-.53-.22L.22 11.53A.749.749 0 0 1 0 11V5c0-.199.079-.389.22-.53Zm.84 1.28L1.5 5.31v5.38l3.81 3.81h5.38l3.81-3.81V5.31L10.69 1.5ZM8 4a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5A.75.75 0 0 1 8 4Zm0 8a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Caution</p><p><strong>The text-only class drops the adapter without an error.</strong> Load the base model with <code class="notranslate">AutoModelForImageTextToText</code>. With <code class="notranslate">AutoModelForCausalLM</code>, peft created LoRA modules with 128 <code class="notranslate">lora_B</code> weights and 0 of them were non-zero, so you get the untrained model. <code class="notranslate">examples/infer.py</code> stops if that happens.</p>
+</div>
+<h2>Quick start for the verifier and the adapters</h2>
+<div class="markdown-alert markdown-alert-tip"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-light-bulb mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p><p>The <a href="https://www.kaggle.com/code/suchitayerramsetty/pramaan-try-v1" rel="nofollow">Try notebook</a> needs no setup on your computer. Copy it on Kaggle, change the product and run all cells.</p>
+</div>
+<p><strong>1. Get the files.</strong> The adapters, the verifier package and the example script are in the Hugging Face model repo.</p>
+<pre class="notranslate"><code class="notranslate">pip install huggingface_hub
+hf download yerramsettysuchita/pramaan-qwen3.5-4b-eu-cosmetics --local-dir pramaan-model
+cd pramaan-model
+</code></pre>
+<p><strong>2. Install.</strong> The verifier alone runs on a CPU.</p>
+<pre class="notranslate"><code class="notranslate">pip install pramaan_package/pramaan_verifier-1.0.0-py3-none-any.whl     # verifier only: CPU, pandas, pyarrow
+pip install torch transformers peft                                     # only to run the model
+</code></pre>
+<p><strong>3. Ask a question and check the answer.</strong></p>
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">import</span> <span class="pl-s1">sys</span>
+<span class="pl-s1">sys</span>.<span class="pl-c1">path</span>.<span class="pl-c1">insert</span>(<span class="pl-c1">0</span>, <span class="pl-s">"examples"</span>)
+<span class="pl-k">from</span> <span class="pl-s1">infer</span> <span class="pl-k">import</span> <span class="pl-s1">load</span>, <span class="pl-s1">answer</span>                      <span class="pl-c"># examples/infer.py</span>
+<span class="pl-k">from</span> <span class="pl-s1">pramaan</span>.<span class="pl-s1">certify_text</span> <span class="pl-k">import</span> <span class="pl-s1">certify_answer</span>     <span class="pl-c"># pramaan_package/</span>
+
+<span class="pl-s1">inci</span> <span class="pl-c1">=</span> <span class="pl-s">"AQUA, GLYCERIN, HYDROQUINONE, LINALOOL"</span>
+<span class="pl-s1">item</span> <span class="pl-c1">=</span> {<span class="pl-s">"inci_text"</span>: <span class="pl-s1">inci</span>, <span class="pl-s">"product_type"</span>: <span class="pl-s">"leave_on"</span>, <span class="pl-s">"product_context"</span>: <span class="pl-s">"face cream"</span>}
+<span class="pl-s1">question</span> <span class="pl-c1">=</span> (<span class="pl-s">f"I'm checking a leave-on product (face cream). Ingredients: <span class="pl-s1"><span class="pl-kos">{</span><span class="pl-s1">inci</span><span class="pl-kos">}</span></span>. Is everything allowed in the EU? "</span>
+            <span class="pl-s">"Flag any prohibited or restricted ingredient, any required label declaration, and any name you cannot verify."</span>)
+
+<span class="pl-s1">tok</span>, <span class="pl-s1">model</span> <span class="pl-c1">=</span> <span class="pl-en">load</span>(<span class="pl-s">"e4"</span>)                             <span class="pl-c"># downloads the base model; a GPU is recommended</span>
+<span class="pl-s1">text</span> <span class="pl-c1">=</span> <span class="pl-en">answer</span>(<span class="pl-s1">tok</span>, <span class="pl-s1">model</span>, <span class="pl-s1">question</span>)
+
+<span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-en">certify_answer</span>(<span class="pl-s1">text</span>, <span class="pl-s1">item</span>)                 <span class="pl-c"># checks every claim against the rule table; no model needed</span>
+<span class="pl-en">print</span>(<span class="pl-s">"certified:"</span>, <span class="pl-s1">result</span>[<span class="pl-s">"certified"</span>])            <span class="pl-c"># the confirmed claims, or None if the answer has no valid block</span>
+<span class="pl-en">print</span>(<span class="pl-s">"to check: "</span>, <span class="pl-s1">result</span>[<span class="pl-s">"needs_check"</span>])          <span class="pl-c"># not refuted: the verifier cannot decide. Never read these as allowed</span>
+<span class="pl-en">print</span>(<span class="pl-s">"rejected: "</span>, [<span class="pl-s1">c</span> <span class="pl-k">for</span> <span class="pl-s1">c</span> <span class="pl-c1">in</span> <span class="pl-s1">result</span>[<span class="pl-s">"claims"</span>] <span class="pl-k">if</span> <span class="pl-s1">c</span>[<span class="pl-c1">3</span>]])      <span class="pl-c"># (kind, ingredient, detail, reason), with the ones to check</span>
+<span class="pl-en">print</span>(<span class="pl-s">"added:    "</span>, <span class="pl-s1">result</span>[<span class="pl-s">"added"</span>])                <span class="pl-c"># required by the rule table, not said by the model</span></pre></div>
+<p><strong>E5 needs rule rows before the question.</strong> Build them from the same item, then ask.</p>
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">pramaan</span> <span class="pl-k">import</span> <span class="pl-s1">eval_infer</span>
+<span class="pl-s1">text</span> <span class="pl-c1">=</span> <span class="pl-en">answer</span>(<span class="pl-c1">*</span><span class="pl-en">load</span>(<span class="pl-s">"e5"</span>), <span class="pl-s1">eval_infer</span>.<span class="pl-c1">user_message</span>({<span class="pl-c1">**</span><span class="pl-s1">item</span>, <span class="pl-s">"prompt"</span>: <span class="pl-s1">question</span>}, <span class="pl-s">"E5"</span>))</pre></div>
+<p>With the question alone, E5 is outside the setting it was trained and measured in.</p>
+<p>Steps 2 and 3 were run on a Kaggle T4 on 17 Dec 2026 (transformers 5.20.2, peft 0.21.2). The answers were identical to those of our evaluation on 5 of 5 validation items for E4 and 5 of 5 for E5. The <a href="docs/MODEL_CARD.md">model card</a> has the notes on versions.</p>
+<h2>Reproduce the numbers without a GPU</h2>
+<p>The frozen question sets are on Hugging Face and not in this repository, so the second command fetches them. The models' answers are in the <code class="notranslate">results/*.zip</code> files.</p>
+<pre class="notranslate"><code class="notranslate">pip install -r requirements.txt pytest huggingface_hub
+hf download yerramsettysuchita/pramaan-certified-inci --repo-type dataset --include "data/processed/*" --local-dir .
+python scripts/analyse_results.py --val "results/Pramaan Evaluation.zip" --val-multi "results/Pramaan Evaluation 2.zip" --test-a "results/Evaluation - Test A.zip" --test-b "results/Evaluation - Test B.zip" --fp32-checks results/gpu_checks/fp32_repeat_checks.json --out results/recheck
+python -m pytest tests/test_verifier.py tests/test_score.py
+</code></pre>
+<p>Compare <code class="notranslate">results/recheck/analysis_test.json</code> with <code class="notranslate">results/fp32_checked/analysis_test.json</code>. The two files are byte-identical on our machine. <code class="notranslate">python scripts/fill_results.py</code> then writes the numbers into this README and the cards. To run the models again, follow <a href="kaggle/UPLOAD_STEPS.md">kaggle/UPLOAD_STEPS.md</a>.</p>
+<p><img src="results/readme_review/mermaid_5_flowchart_light.png" style="max-width:100%"></p>
+<details>
+<summary><b>Documents.</b> Lists the cards, the write-up and the record of what went wrong</summary>
+<ul>
+<li><a href="docs/MODEL_CARD.md">docs/MODEL_CARD.md</a> has the adapters, all 8 arms, paired differences, seen vs unseen rules, the Certified Pramaan rows, cross-lingual consistency and the Indic tokenizer finding.</li>
+<li><a href="docs/DATASET_CARD.md">docs/DATASET_CARD.md</a> has the rule table, evaluation sets and training sets.</li>
+<li><a href="docs/HACKCULTURE_SUBMISSION.md">docs/HACKCULTURE_SUBMISSION.md</a> is the challenge write-up.</li>
+<li><a href="docs/LIMITATIONS.md">docs/LIMITATIONS.md</a> records what was measured to go wrong.</li>
+<li><a href="docs/RELEASE_LINKS.md">docs/RELEASE_LINKS.md</a> has versions and commits. The current release is v1.1.</li>
+<li>Kaggle holds <a href="https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-eu-cosmetic-rules" rel="nofollow">the adapters, data and results</a> and <a href="https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-code" rel="nofollow">the evaluation code</a>.</li>
+</ul>
+</details>
+<details>
+<summary><b>Source files.</b> Lists the original downloads behind the rule table and the questions, which are not in git</summary>
+<p><code class="notranslate">data/raw/</code> holds the original downloads and is never edited. <code class="notranslate">data/SOURCES_MANIFEST.json</code> has the SHA-256 and origin of every source file.</p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Folder</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code class="notranslate">eu_annexes/</code></td>
+<td>CosIng exports of Annexes II to VI, last update 13 Nov 2026</td>
+</tr>
+<tr>
+<td><code class="notranslate">eu_glossary/</code></td>
+<td>Implementing Decision (EU) 2025/1175, 30,418 ingredient names</td>
+</tr>
+<tr>
+<td><code class="notranslate">eu_regulation/</code></td>
+<td>Regulation 1223/2009 consolidated 18 May 2026, the original 2009 text, Regulation 2023/1545</td>
+</tr>
+<tr>
+<td><code class="notranslate">india/</code></td>
+<td>Cosmetics Rules 2020 (CDSCO)</td>
+</tr>
+<tr>
+<td><code class="notranslate">openbeautyfacts/</code></td>
+<td><code class="notranslate">beauty.parquet</code>, 81,618 products (ODbL licence)</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+</details>
+<details>
+<summary><b>Setup on Windows.</b> Lists four steps with a check for each</summary>
+<ol>
+<li>Put the project in a short path, for example <code class="notranslate">C:\Projects\Pramaan</code>.<br>
+Check that the folder contains <code class="notranslate">README.md</code>, <code class="notranslate">data</code>, <code class="notranslate">src</code> and <code class="notranslate">scripts</code>.</li>
+<li>Open a terminal in that folder and create a virtual environment.
+<pre class="notranslate"><code class="notranslate">python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+</code></pre>
+Check that the prompt starts with <code class="notranslate">(.venv)</code> and <code class="notranslate">pip list</code> shows pandas and pyarrow.</li>
+<li>If you have the original downloads in <code class="notranslate">data/raw/</code>, verify them.
+<pre class="notranslate"><code class="notranslate">python scripts/verify_sources.py
+</code></pre>
+Check that the last line reads <code class="notranslate">ALL OK (12/12 files)</code>.</li>
+<li>Optional, only to rebuild the glossary table yourself. Install poppler so <code class="notranslate">pdftotext</code> works, then run <code class="notranslate">python scripts/build_glossary.py</code>.<br>
+Check for <code class="notranslate">entries 30418 / expected 30418 · missing 0</code>. The JSON is already included, so this step can be skipped.</li>
+</ol>
+</details>
+<h2>Limitations to know before you rely on an answer</h2>
+<ul>
+<li><strong>Most answers are not exact.</strong> E5 answers 24.8% of the test items exactly.</li>
+<li><strong>Perfect retrieval.</strong> E1 and E5 get their rule rows from the resolver that computed the gold answers, so a real label may go worse.</li>
+<li><strong>Annex II exceptions.</strong> The verifier answers <code class="notranslate">check_scope</code> even where a product is clearly outside an exception. Gold answers inherit this in 99 of 6,505 gold flags on test_v1 (post-hoc count).</li>
+<li><strong>float16 can change an answer.</strong> The evaluation ran in float16 on T4 cards. In a transformers check of five items, one verdict changed against float32.</li>
+<li><strong>EU only.</strong> It covers Annexes II to VI of one regulation and no other jurisdiction.</li>
+</ul>
+<p>The full record, with the file behind each statement, is in <a href="docs/LIMITATIONS.md">docs/LIMITATIONS.md</a>.</p>
+<h2>Licences, citation and thanks</h2>
+<p><strong>Licences.</strong> Code is Apache 2.0. Evaluation and training data are ODbL-1.0, derived from Open Beauty Facts. The adapters are Apache 2.0 for our weights delta, on top of Qwen3.5-4B (Apache 2.0). <a href="NOTICE">NOTICE</a> lists every source.</p>
+<p><strong>Data rules.</strong></p>
+<ul>
+<li>Ground truth comes only from binding legal text (EU annexes, glossary, regulations). Comedogenic ratings, "clean beauty" lists and app scores are excluded.</li>
+<li>Files in <code class="notranslate">data/raw/</code> are never edited. Every derived table is rebuilt by a script.</li>
+<li>Open Beauty Facts data is ODbL, so any derived product split is released under ODbL with attribution.</li>
+<li>IS 4707 (India, BIS) is copyrighted and is not stored here.</li>
+</ul>
+<p><strong>Citation.</strong></p>
+<div class="highlight highlight-text-bibtex"><pre class="notranslate"><span class="pl-k">@misc</span>{<span class="pl-en">pramaan2026</span>,
+  <span class="pl-s">title</span>  = <span class="pl-s"><span class="pl-pds">{</span>Pramaan: Certified Data Adaptation for EU Cosmetic Ingredient Compliance in a 4B Model<span class="pl-pds">}</span></span>,
+  <span class="pl-s">author</span> = <span class="pl-s"><span class="pl-pds">{</span>Yerramsetty Sai Venkata Suchita<span class="pl-pds">}</span></span>,
+  <span class="pl-s">year</span>   = <span class="pl-s"><span class="pl-pds">{</span>2026<span class="pl-pds">}</span></span>,
+  <span class="pl-s">month</span>  = dec,
+  <span class="pl-s">url</span>    = <span class="pl-s"><span class="pl-pds">{</span>https://huggingface.co/yerramsettysuchita/pramaan-qwen3.5-4b-eu-cosmetics<span class="pl-pds">}</span></span>
+}</pre></div>
+<p><strong>Acknowledgements.</strong> Thanks to <a href="https://adaptionlabs.ai" rel="nofollow">Adaption Labs</a> for Adaptive Data and AutoScientist, to HackCulture for the Adaptive Intelligence Challenge (submission window 10 to 17 Dec 2026), to the <a href="https://world.openbeautyfacts.org" rel="nofollow">Open Beauty Facts</a> contributors for the product labels, and to EUR-Lex and CosIng for the legal text and annex tables.</p>
+<p><strong>Author.</strong> Yerramsetty Sai Venkata Suchita, on <a href="https://github.com/yerramsettysuchita">GitHub</a>, <a href="https://huggingface.co/yerramsettysuchita" rel="nofollow">Hugging Face</a> and <a href="https://www.kaggle.com/suchitayerramsetty" rel="nofollow">Kaggle</a>.</p></main>

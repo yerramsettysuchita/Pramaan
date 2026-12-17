@@ -1,0 +1,95 @@
+{
+ "pramaan_try": {
+  "mixed_cells": [],
+  "asterisks": 0,
+  "underscores": 0,
+  "markdown_links": 0,
+  "repeated_sentences": {
+   "The rule table says the same.": 10
+  },
+  "hero": {
+   "1440": {
+    "pills": 7,
+    "underlined": 0,
+    "outside": 0,
+    "broken": 0,
+    "rows": 2,
+    "links": [
+     "Model (HF) https://huggingface.co/yerramsettysuchita/pramaan-qwen3.5-4b-eu-cosmetics",
+     "Dataset (HF) https://huggingface.co/datasets/yerramsettysuchita/pramaan-certified-inci",
+     "GitHub https://github.com/yerramsettysuchita/Pramaan",
+     "Adapters (Kaggle) https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-adapters",
+     "E5 adapter (Kaggle) https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-adapters-e5",
+     "Rules and code (Kaggle) https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-eu-cosmetic-rules",
+     "Results notebook https://www.kaggle.com/code/suchitayerramsetty/pramaan-results"
+    ]
+   },
+   "390": {
+    "pills": 7,
+    "underlined": 0,
+    "outside": 0,
+    "broken": 0,
+    "rows": 5,
+    "links": [
+     "Model (HF) https://huggingface.co/yerramsettysuchita/pramaan-qwen3.5-4b-eu-cosmetics",
+     "Dataset (HF) https://huggingface.co/datasets/yerramsettysuchita/pramaan-certified-inci",
+     "GitHub https://github.com/yerramsettysuchita/Pramaan",
+     "Adapters (Kaggle) https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-adapters",
+     "E5 adapter (Kaggle) https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-adapters-e5",
+     "Rules and code (Kaggle) https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-eu-cosmetic-rules",
+     "Results notebook https://www.kaggle.com/code/suchitayerramsetty/pramaan-results"
+    ]
+   }
+  }
+ },
+ "pramaan_results": {
+  "mixed_cells": [],
+  "asterisks": 0,
+  "underscores": 0,
+  "markdown_links": 0,
+  "repeated_sentences": {
+   "Main metrics with 95% bootstrap intervals.": 3,
+   "Certified rows show a model answer filtered by the verifier (pramaan.verifier); the verifier is the gold engine, so this row shows what verification-gated output keeps, not independent accuracy.": 3,
+   "Flags exact compares flags only and ignores declarations and unverifiable names.": 3,
+   "Certified rows carry our template explanations, so no explanation rate is given for them.": 3,
+   "Exact with the right rule is a secondary metric that was not declared in advance.": 3,
+   "Paired differences over the same items, first arm minus second arm.": 3,
+   "Exact answers by rules seen in training or held out.": 3,
+   "Length and form of the answers, in items unless stated.": 3
+  },
+  "hero": {
+   "1440": {
+    "pills": 7,
+    "underlined": 0,
+    "outside": 0,
+    "broken": 0,
+    "rows": 1,
+    "links": [
+     "Model (HF) https://huggingface.co/yerramsettysuchita/pramaan-qwen3.5-4b-eu-cosmetics",
+     "Dataset (HF) https://huggingface.co/datasets/yerramsettysuchita/pramaan-certified-inci",
+     "GitHub https://github.com/yerramsettysuchita/Pramaan",
+     "Adapters (Kaggle) https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-adapters",
+     "E5 adapter (Kaggle) https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-adapters-e5",
+     "Rules and code (Kaggle) https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-eu-cosmetic-rules",
+     "Try notebook https://www.kaggle.com/code/suchitayerramsetty/pramaan-try-v1"
+    ]
+   },
+   "390": {
+    "pills": 7,
+    "underlined": 0,
+    "outside": 0,
+    "broken": 0,
+    "rows": 5,
+    "links": [
+     "Model (HF) https://huggingface.co/yerramsettysuchita/pramaan-qwen3.5-4b-eu-cosmetics",
+     "Dataset (HF) https://huggingface.co/datasets/yerramsettysuchita/pramaan-certified-inci",
+     "GitHub https://github.com/yerramsettysuchita/Pramaan",
+     "Adapters (Kaggle) https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-adapters",
+     "E5 adapter (Kaggle) https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-adapters-e5",
+     "Rules and code (Kaggle) https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-eu-cosmetic-rules",
+     "Try notebook https://www.kaggle.com/code/suchitayerramsetty/pramaan-try-v1"
+    ]
+   }
+  }
+ }
+}

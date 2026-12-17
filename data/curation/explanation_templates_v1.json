@@ -1,0 +1,118 @@
+{
+  "purpose": "Two-sentence explanations built only from rule-table facts, per language. INCI names, annex numbers, entry numbers and percentages are inserted unchanged (placeholders {inci}, {annex}, {entry}, {limit}, {scope}, {product_type}, {n}, {names}). The English text reproduces pramaan.bench.explanation exactly. Translations drop the branch scope text (it is free English text from the rule table) and keep only the limit.",
+  "languages": {
+    "en": {
+      "needs_human_review": false,
+      "sentence_flag": "{inci} is {status} (Annex {annex}/{entry}){limit_part}; {verdict}.",
+      "limit_part": " up to {limit} %",
+      "limit_part_scoped": " up to {limit} % in {scope}",
+      "no_flags": "No ingredient is prohibited or restricted under EU Annexes II to VI.",
+      "more_flags": "{n} more restricted-ingredient flag(s) are listed in the verdict",
+      "allergens": "fragrance-allergen labelling applies to {names}",
+      "cannot_verify": "{names} cannot be verified against the EU glossary",
+      "and_more": " and {n} more",
+      "joiner": "; ",
+      "end": ".",
+      "product_type": {"leave_on": "leave-on", "rinse_off": "rinse-off"},
+      "status": {
+        "prohibited": "a prohibited substance",
+        "restricted": "a restricted substance",
+        "allowed_colourant": "a permitted colourant",
+        "allowed_preservative": "a permitted preservative",
+        "allowed_uv_filter": "a permitted UV filter"
+      },
+      "verdict": {
+        "not_allowed": "it must not be used in this product",
+        "within_limit": "this product's level is within it",
+        "over_limit": "this product's level exceeds it",
+        "check_limit": "the concentration is not given, so it must be checked",
+        "check_scope": "check whether its conditions apply to this product",
+        "not_allowed_for_product_type": "it is not allowed in this product type"
+      }
+    },
+    "fr": {
+      "needs_human_review": false,
+      "sentence_flag": "{inci} est {status} (Annexe {annex}/{entry}){limit_part} ; {verdict}.",
+      "limit_part": ", jusqu'à {limit} %",
+      "no_flags": "Aucun ingrédient n'est interdit ou soumis à restrictions selon les annexes II à VI de l'UE.",
+      "more_flags": "{n} autre(s) signalement(s) d'ingrédient réglementé figurent dans le verdict",
+      "allergens": "l'étiquetage des allergènes de parfum s'applique à {names}",
+      "cannot_verify": "{names} ne peut (peuvent) pas être vérifié(s) dans le glossaire de l'UE",
+      "and_more": " et {n} autre(s)",
+      "joiner": " ; ",
+      "end": ".",
+      "product_type": {"leave_on": "sans rinçage", "rinse_off": "à rincer"},
+      "status": {
+        "prohibited": "une substance interdite",
+        "restricted": "une substance soumise à restrictions",
+        "allowed_colourant": "un colorant autorisé",
+        "allowed_preservative": "un conservateur autorisé",
+        "allowed_uv_filter": "un filtre UV autorisé"
+      },
+      "verdict": {
+        "not_allowed": "il ne doit pas être utilisé dans ce produit",
+        "within_limit": "la teneur de ce produit respecte cette limite",
+        "over_limit": "la teneur de ce produit dépasse cette limite",
+        "check_limit": "la concentration n'est pas indiquée, elle doit donc être vérifiée",
+        "check_scope": "vérifiez si ses conditions s'appliquent à ce produit",
+        "not_allowed_for_product_type": "il n'est pas autorisé dans les produits {product_type}"
+      }
+    },
+    "hi": {
+      "needs_human_review": true,
+      "sentence_flag": "{inci} {status} है (अनुलग्नक {annex}/{entry}){limit_part}; {verdict}।",
+      "limit_part": ", अधिकतम {limit} %",
+      "no_flags": "यूरोपीय संघ के अनुलग्नक II से VI के अंतर्गत कोई भी घटक निषिद्ध या सीमित नहीं है।",
+      "more_flags": "{n} और सीमित-घटक संकेत वर्डिक्ट में सूचीबद्ध हैं",
+      "allergens": "{names} पर सुगंध-एलर्जेन लेबलिंग लागू होती है",
+      "cannot_verify": "{names} को यूरोपीय संघ की शब्दावली में सत्यापित नहीं किया जा सकता",
+      "and_more": " और {n} अन्य",
+      "joiner": "; ",
+      "end": "।",
+      "product_type": {"leave_on": "लीव-ऑन", "rinse_off": "रिंस-ऑफ"},
+      "status": {
+        "prohibited": "एक निषिद्ध पदार्थ",
+        "restricted": "एक सीमित उपयोग वाला पदार्थ",
+        "allowed_colourant": "एक अनुमत रंजक",
+        "allowed_preservative": "एक अनुमत परिरक्षक",
+        "allowed_uv_filter": "एक अनुमत यूवी फ़िल्टर"
+      },
+      "verdict": {
+        "not_allowed": "इसे इस उत्पाद में उपयोग नहीं किया जाना चाहिए",
+        "within_limit": "इस उत्पाद में इसकी मात्रा इस सीमा के भीतर है",
+        "over_limit": "इस उत्पाद में इसकी मात्रा इस सीमा से अधिक है",
+        "check_limit": "सांद्रता नहीं दी गई है, इसलिए इसकी जाँच आवश्यक है",
+        "check_scope": "जाँचें कि इसकी शर्तें इस उत्पाद पर लागू होती हैं या नहीं",
+        "not_allowed_for_product_type": "{product_type} उत्पादों में इसकी अनुमति नहीं है"
+      }
+    },
+    "te": {
+      "needs_human_review": true,
+      "sentence_flag": "{inci} {status} (అనుబంధం {annex}/{entry}){limit_part}; {verdict}.",
+      "limit_part": ", గరిష్ఠంగా {limit} %",
+      "no_flags": "EU అనుబంధాలు II నుండి VI ప్రకారం ఏ పదార్థమూ నిషేధించబడలేదు లేదా పరిమితం కాలేదు.",
+      "more_flags": "మరో {n} పరిమిత-పదార్థ సూచనలు వర్డిక్ట్‌లో ఉన్నాయి",
+      "allergens": "{names} విషయంలో సువాసన-అలెర్జెన్ లేబులింగ్ వర్తిస్తుంది",
+      "cannot_verify": "{names} ని EU పదకోశంలో ధృవీకరించలేము",
+      "and_more": " మరియు మరో {n}",
+      "joiner": "; ",
+      "end": ".",
+      "product_type": {"leave_on": "లీవ్-ఆన్", "rinse_off": "రిన్స్-ఆఫ్"},
+      "status": {
+        "prohibited": "నిషేధిత పదార్థం",
+        "restricted": "పరిమితులు ఉన్న పదార్థం",
+        "allowed_colourant": "అనుమతించబడిన రంగు పదార్థం",
+        "allowed_preservative": "అనుమతించబడిన సంరక్షణకారి",
+        "allowed_uv_filter": "అనుమతించబడిన UV ఫిల్టర్"
+      },
+      "verdict": {
+        "not_allowed": "దీనిని ఈ ఉత్పత్తిలో ఉపయోగించకూడదు",
+        "within_limit": "ఈ ఉత్పత్తిలో దాని స్థాయి ఈ పరిమితిలోనే ఉంది",
+        "over_limit": "ఈ ఉత్పత్తిలో దాని స్థాయి ఈ పరిమితిని మించింది",
+        "check_limit": "గాఢత ఇవ్వలేదు, కాబట్టి దానిని తనిఖీ చేయాలి",
+        "check_scope": "దాని షరతులు ఈ ఉత్పత్తికి వర్తిస్తాయో లేదో తనిఖీ చేయండి",
+        "not_allowed_for_product_type": "{product_type} ఉత్పత్తుల్లో దీనికి అనుమతి లేదు"
+      }
+    }
+  }
+}

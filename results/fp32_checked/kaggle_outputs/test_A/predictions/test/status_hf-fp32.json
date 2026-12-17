@@ -1,0 +1,12 @@
+{
+  "E0-3shot": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "1d81893ceee15d78b5c280afc71a87ef8eb13edca30e7dcb336911401793309d",
+    "seconds": 4626.6,
+    "gate_notes": [
+      "test-T5-1864: degenerate repetition in float16, reproduced in float32: model behaviour, kept and scored as wrong"
+    ]
+  }
+}

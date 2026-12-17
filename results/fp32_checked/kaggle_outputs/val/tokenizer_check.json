@@ -1,0 +1,83 @@
+{
+  "policy": "per-arm-v1",
+  "mode": "val",
+  "split": "val_v1",
+  "intended": {
+    "E0": "AutoTokenizer(base)",
+    "E0-3shot": "AutoTokenizer(base)",
+    "E1": "AutoTokenizer(base)",
+    "E3": "training tokenizer.json",
+    "S0": "training tokenizer.json",
+    "E2": "training tokenizer.json",
+    "E4": "training tokenizer.json",
+    "E5": "training tokenizer.json"
+  },
+  "training_tokenizer_sha256": {
+    "e3_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+    "s0_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+    "e2_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+    "e4_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+    "e5_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+  },
+  "texts": {
+    "val_v1 \u00b7 E0": 200,
+    "val_v1 \u00b7 E0-3shot": 200,
+    "val_v1 \u00b7 E1": 200,
+    "val_v1 \u00b7 E3": 200,
+    "val_v1 \u00b7 S0": 200,
+    "val_v1 \u00b7 E2": 200,
+    "val_v1 \u00b7 E4": 200,
+    "val_v1 \u00b7 E5": 200,
+    "e3_train \u00b7 prompt": 2000,
+    "e3_train \u00b7 full example": 2000
+  },
+  "inference_tokenizer": "AutoTokenizer(Qwen/Qwen3.5-4B@851bf6e8): Qwen3_5Tokenizer",
+  "transformers": "5.20.2",
+  "tokenizers": "0.23.3",
+  "worker_vs_intended": {
+    "val_v1 \u00b7 E0": 0,
+    "val_v1 \u00b7 E0-3shot": 0,
+    "val_v1 \u00b7 E1": 0,
+    "val_v1 \u00b7 E3": 0,
+    "val_v1 \u00b7 S0": 0,
+    "val_v1 \u00b7 E2": 0,
+    "val_v1 \u00b7 E4": 0,
+    "val_v1 \u00b7 E5": 0,
+    "e3_train \u00b7 prompt": 0,
+    "e3_train \u00b7 full example": 0
+  },
+  "worker_vs_vllm_text_tokenization": {
+    "val_v1 \u00b7 E0": 0,
+    "val_v1 \u00b7 E0-3shot": 0,
+    "val_v1 \u00b7 E1": 0,
+    "val_v1 \u00b7 E3": 0,
+    "val_v1 \u00b7 S0": 0,
+    "val_v1 \u00b7 E2": 0,
+    "val_v1 \u00b7 E4": 0,
+    "val_v1 \u00b7 E5": 0,
+    "e3_train \u00b7 prompt": 0,
+    "e3_train \u00b7 full example": 0
+  },
+  "training_tokenizer_vs_vllm_text_tokenization": {
+    "val_v1 \u00b7 E0": 0,
+    "val_v1 \u00b7 E0-3shot": 0,
+    "val_v1 \u00b7 E1": 0,
+    "val_v1 \u00b7 E3": 0,
+    "val_v1 \u00b7 S0": 0,
+    "val_v1 \u00b7 E2": 0,
+    "val_v1 \u00b7 E4": 0,
+    "val_v1 \u00b7 E5": 0,
+    "e3_train \u00b7 prompt": 0,
+    "e3_train \u00b7 full example": 0
+  },
+  "longest_prompt": {
+    "val_v1 \u00b7 E0": 601,
+    "val_v1 \u00b7 E0-3shot": 1746,
+    "val_v1 \u00b7 E1": 2144,
+    "val_v1 \u00b7 E3": 427,
+    "val_v1 \u00b7 S0": 427,
+    "val_v1 \u00b7 E2": 427,
+    "val_v1 \u00b7 E4": 427,
+    "val_v1 \u00b7 E5": 1970
+  }
+}

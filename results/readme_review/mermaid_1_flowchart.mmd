@@ -1,0 +1,21 @@
+%%{init: {"flowchart": {"wrappingWidth": 420} } }%%
+flowchart TB
+  reg["EU Regulation 1223/2009<br/>Annexes II to VI"] --> rules["Rule table<br/>2,385 rules"]
+  glo["EU ingredient glossary<br/>30,418 names"] --> ver
+  rules --> ver["Verifier<br/>built on the rules"]
+  obf["Open Beauty Facts<br/>real product labels"] --> ada["Adaption Adaptive Data<br/>enhance"]
+  ada --> tra["Adaption Translate<br/>French, Hindi, Telugu"]
+  ada --> cert["Certification by the verifier<br/>keep, repair or drop"]
+  tra --> cert
+  ver --> cert
+  cert --> sci["Adaption AutoScientist<br/>LoRA on Qwen3.5-4B"]
+  sci --> e3["E3<br/>certified English rows"]
+  sci --> e4["E4<br/>plus French, Hindi, Telugu"]
+  sci --> e5["E5<br/>rule rows in the prompt"]
+  classDef source fill:#F6FAFC,stroke:#193D56,color:#111B31
+  classDef step fill:#E6F2F1,stroke:#193D56,color:#111B31
+  classDef ours fill:#177D79,stroke:#111B31,color:#FFFFFF
+  class reg,glo,obf,rules source
+  class ada,tra,sci step
+  class ver,cert,e3,e4,e5 ours
+  linkStyle default stroke:#5B8A95,stroke-width:2px

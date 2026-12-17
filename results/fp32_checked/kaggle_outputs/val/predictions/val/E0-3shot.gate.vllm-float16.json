@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "verdict": "passed",
+  "reasons": [],
+  "model_behaviour": [],
+  "pending_fp32_check": [],
+  "findings": [],
+  "item_ids": [
+    "val-T1-0000",
+    "val-T2-0080",
+    "val-T3-0130",
+    "val-T5-0160",
+    "val-T1-0011"
+  ],
+  "outputs": [
+    {
+      "id": "val-T1-0000",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"POTASSIUM SORBATE SODIUM BENZOATE\",\"rule_id\":\"EU-V-4\",\"verdict\":\"check_limit\"},{\"inci\":\"POTASSIUM SORBATE SODIUM BENZOATE\",\"rule_id\":\"EU-V-1\",\"verdict\":\"check_limit\"},{\"inci\":\"ALPHA-ISOMETHYL IONONE\",\"rule_id\":\"EU-III-26\",\"verdict\":\"check_limit\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-III-45\",\"verdict\":\"check_scope\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-V-34\",\"verdict\":\"check_limit\"},{\"inci\":\"SODIUM OLIVAM - PHOACETATE\",\"rule_id\":\"EU-VI-30\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"ALPHA-ISOMETHYL IONONE\",\"BENZYL ALCOHOL\"],\"cannot_verify\":[\"SODIUM OLIVAM - PHOACETATE\"]}</verdict>\nPOTASSIUM SORBATE SODIUM BENZOATE is a permitted preservative (Annex V/4) up to 0.1 %; the concentration is not given, so it must be checked. 4 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to ALPHA-ISOMETHYL IONONE and BENZYL ALCOHOL; SODIUM OLIVAM - PHOACETATE cannot be verified against the EU glossary.",
+      "n_output_tokens": 334
+    },
+    {
+      "id": "val-T2-0080",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"HC YELLOW NO 7\",\"rule_id\":\"EU-III-270\",\"verdict\":\"within_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\nHC YELLOW NO 7 is permitted at up to 0.4% in oxidative hair dye substances, so 0.325% is within the limit.",
+      "n_output_tokens": 80
+    },
+    {
+      "id": "val-T3-0130",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"METHYLISOTHIAZOLINONE\",\"rule_id\":\"EU-V-1\",\"verdict\":\"check_limit\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-III-45\",\"verdict\":\"check_scope\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-V-34\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"BENZYL ALCOHOL\"],\"cannot_verify\":[]}</verdict>\nYes, BENZYL ALCOHOL must be declared because it is a fragrance allergen present at 0.0012%, which exceeds the 0.001% exemption threshold for leave-on products. Additionally, METHYLISOTHIAZOLINONE is flagged as a restricted preservative requiring a concentration check.",
+      "n_output_tokens": 175
+    },
+    {
+      "id": "val-T5-0160",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"BUTYLOCTYL SALICYLATE\",\"rule_id\":\"EU-V-10\",\"verdict\":\"check_limit\"},{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-1\",\"verdict\":\"check_limit\"},{\"inci\":\"CAPRYLHYDROXAMIC ACID\",\"rule_id\":\"EU-V-1\",\"verdict\":\"check_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\nBUTYLOCTYL SALICYLATE is a permitted UV filter (Annex V/10) up to 6 %; PHENOXYETHANOL and CAPRYLHYDROXAMIC ACID are permitted preservatives (Annex V/1) up to 0.8 % and 0.4 % respectively. All listed ingredients are verified and within their respective limits for a leave-on sunscreen.",
+      "n_output_tokens": 189
+    },
+    {
+      "id": "val-T1-0011",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"ETHYLHEXYL TRIAZONE\",\"rule_id\":\"EU-V-10\",\"verdict\":\"check_limit\"},{\"inci\":\"BUTYL METHOXYDIBENZOYLMETHANE\",\"rule_id\":\"EU-V-11\",\"verdict\":\"check_limit\"},{\"inci\":\"BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE\",\"rule_id\":\"EU-V-12\",\"verdict\":\"check_limit\"},{\"inci\":\"DROMETRIZOLE TRISILOXANE\",\"rule_id\":\"EU-V-13\",\"verdict\":\"check_limit\"},{\"inci\":\"HYDROXY - ACETOPHENONE\",\"rule_id\":\"EU-V-14\",\"verdict\":\"check_limit\"},{\"inci\":\"PARFUM / FRAGRANCE\",\"rule_id\":\"EU-IV-1\",\"verdict\":\"check_scope\"}],\"label_warnings\":[\"FRAGRANCE\"],\"cannot_verify\":[]}</verdict>\nThe sunscreen contains six UV filters (Annex V/10-14) that are permitted only up to 10% each, so their concentrations must be verified. Additionally, the presence of FRAGRANCE requires a label warning for the 26 fragrance allergens.",
+      "n_output_tokens": 258
+    }
+  ]
+}

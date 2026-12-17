@@ -1,0 +1,1755 @@
+{
+ "E4": {
+  "quick_start": {
+   "answer": "<verdict>{\"flags\":[{\"inci\":\"HYDROQUINONE\",\"rule_id\":\"EU-III-190\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LINALOOL\"],\"cannot_verify\":[]}</verdict>\nHYDROQUINONE is a restricted substance (Annex III/190) up to 2 % in leave-on products; the concentration is not given, so it must be checked. Fragrance-allergen labelling applies to LINALOOL.",
+   "result": {
+    "parsed": true,
+    "claims": [
+     [
+      "flag",
+      "HYDROQUINONE",
+      "check_limit (EU-III-190)",
+      "rule does not apply to this ingredient in this product"
+     ],
+     [
+      "label declaration",
+      "LINALOOL",
+      "",
+      null
+     ]
+    ],
+    "certified": {
+     "flags": [],
+     "label_warnings": [
+      "LINALOOL"
+     ],
+     "cannot_verify": []
+    },
+    "needs_check": [],
+    "missed": [
+     [
+      "flag",
+      "HYDROQUINONE",
+      "check_scope (EU-II-1339)"
+     ],
+     [
+      "flag",
+      "HYDROQUINONE",
+      "check_scope (EU-III-14)"
+     ]
+    ],
+    "added": [
+     [
+      "flag",
+      "HYDROQUINONE",
+      "check_scope (EU-II-1339)",
+      "Annex II: prohibited only under a condition the input cannot show: 1,4-Dihydroxybenzene (Hydroquinone), with the exception of entry 14 in Annex III"
+     ],
+     [
+      "flag",
+      "HYDROQUINONE",
+      "check_scope (EU-III-14)",
+      "no branch clearly applies to this product (after-mixing limits apply only to hair dye products); limits: Artificial nail systems [after_mixing] max 0.02% (after mixing for use); product type column: Artificial nail systems"
+     ]
+    ],
+    "verifier": {
+     "jurisdiction": "EU",
+     "flags": [
+      {
+       "inci": "HYDROQUINONE",
+       "rule_id": "EU-II-1339",
+       "annex": "II",
+       "status": "prohibited",
+       "limit_text": "no conditions stated",
+       "branch": null,
+       "verdict": "check_scope",
+       "reason": "Annex II: prohibited only under a condition the input cannot show: 1,4-Dihydroxybenzene (Hydroquinone), with the exception of entry 14 in Annex III"
+      },
+      {
+       "inci": "HYDROQUINONE",
+       "rule_id": "EU-III-14",
+       "annex": "III",
+       "status": "restricted",
+       "limit_text": "Artificial nail systems [after_mixing] max 0.02% (after mixing for use)",
+       "branch": null,
+       "verdict": "check_scope",
+       "reason": "no branch clearly applies to this product (after-mixing limits apply only to hair dye products); limits: Artificial nail systems [after_mixing] max 0.02% (after mixing for use); product type column: Artificial nail systems"
+      }
+     ],
+     "label_warnings": [
+      {
+       "inci": "LINALOOL",
+       "rule_id": "EU-III-84",
+       "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+      }
+     ],
+     "cannot_verify": [],
+     "no_restriction": [
+      "AQUA",
+      "GLYCERIN"
+     ]
+    }
+   }
+  },
+  "items": [
+   {
+    "id": "val-T1-0000",
+    "answer": "<verdict>{\"flags\":[{\"inci\":\"POTASSIUM SORBATE SODIUM BENZOATE\",\"rule_id\":\"EU-V-1\",\"verdict\":\"check_limit\"},{\"inci\":\"ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL\",\"rule_id\":\"EU-III-75\",\"verdict\":\"check_scope\"}],\"label_warnings\":[\"ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL\"],\"cannot_verify\":[\"SODIUM OLIVAM - PHOACETATE\",\"COCO-GLUCOSIDE PEG-7 GLYCERYL COCOATE\",\"TETRASODIUM GLUTAMATE DIACETATE\"]}</verdict>\nPOTASSIUM SORBATE SODIUM BENZOATE is a permitted preservative (Annex V/1) up to 0.5 %; the concentration is not given, so it must be checked. 1 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL; SODIUM OLIVAM - PHOACETATE, COCO-GLUCOSIDE PEG-7 GLYCERYL COCOATE, TETRASODIUM GLUTAMATE DIACETATE cannot be verified against the EU glossary.",
+    "seconds": 32.4,
+    "result": {
+     "parsed": true,
+     "claims": [
+      [
+       "flag",
+       "POTASSIUM SORBATE SODIUM BENZOATE",
+       "check_limit (EU-V-1)",
+       "not a regulated ingredient"
+      ],
+      [
+       "flag",
+       "ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL",
+       "check_scope (EU-III-75)",
+       "not a regulated ingredient"
+      ],
+      [
+       "label declaration",
+       "ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL",
+       "",
+       "no label declaration rule for this name here"
+      ],
+      [
+       "cannot verify",
+       "SODIUM OLIVAM - PHOACETATE",
+       "",
+       null
+      ],
+      [
+       "cannot verify",
+       "COCO-GLUCOSIDE PEG-7 GLYCERYL COCOATE",
+       "",
+       null
+      ],
+      [
+       "cannot verify",
+       "TETRASODIUM GLUTAMATE DIACETATE",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ]
+     ],
+     "certified": {
+      "flags": [],
+      "label_warnings": [],
+      "cannot_verify": [
+       "SODIUM OLIVAM - PHOACETATE",
+       "COCO-GLUCOSIDE PEG-7 GLYCERYL COCOATE"
+      ]
+     },
+     "needs_check": [],
+     "missed": [
+      [
+       "cannot verify",
+       "POTASSIUM SORBATE SODIUM BENZOATE",
+       ""
+      ],
+      [
+       "cannot verify",
+       "ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL",
+       ""
+      ]
+     ],
+     "added": [
+      [
+       "cannot verify",
+       "POTASSIUM SORBATE SODIUM BENZOATE",
+       "",
+       "not in the rule table or the EU ingredient glossary"
+      ],
+      [
+       "cannot verify",
+       "ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL",
+       "",
+       "not in the rule table or the EU ingredient glossary"
+      ]
+     ],
+     "verifier": {
+      "jurisdiction": "EU",
+      "flags": [],
+      "label_warnings": [],
+      "cannot_verify": [
+       "COCO-GLUCOSIDE PEG-7 GLYCERYL COCOATE",
+       "SODIUM OLIVAM - PHOACETATE",
+       "POTASSIUM SORBATE SODIUM BENZOATE",
+       "ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL"
+      ],
+      "no_restriction": [
+       "AQUA",
+       "SODIUM LAURETH SULFATE",
+       "COCAMIDOPROPYL BETAINE",
+       "PARFUM",
+       "LILIUM CANDIDUM BULB EXTRACT",
+       "CYPERUS ESCULENTUS ROOT OIL",
+       "GLYCERIN",
+       "GLYCERYL OLEATE",
+       "LAURYL GLUCOSIDE",
+       "STYRENE/ACRYLATES COPOLYMER",
+       "CITRIC ACID",
+       "SODIUM CHLORIDE",
+       "TETRASODIUM GLUTAMATE DIACETATE"
+      ]
+     }
+    }
+   },
+   {
+    "id": "val-T1-0001",
+    "answer": "<verdict>{\"flags\":[{\"inci\":\"SODIUM LAURETH SULFATE\",\"rule_id\":\"EU-III-60\",\"verdict\":\"check_scope\"},{\"inci\":\"SODIUM LAURYL SULFATE\",\"rule_id\":\"EU-III-60\",\"verdict\":\"check_scope\"},{\"inci\":\"SODIUM XYLENESULFONATE\",\"rule_id\":\"EU-V-44\",\"verdict\":\"check_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\nSODIUM LAURETH SULFATE is a restricted substance (Annex III/60), up to 1 %; the scope and concentration are not given, so it must be checked. 2 more restricted-ingredient flag(s) are listed in the verdict.",
+    "seconds": 17.9,
+    "result": {
+     "parsed": true,
+     "claims": [
+      [
+       "flag",
+       "SODIUM LAURETH SULFATE",
+       "check_scope (EU-III-60)",
+       "not a regulated ingredient"
+      ],
+      [
+       "flag",
+       "SODIUM LAURYL SULFATE",
+       "check_scope (EU-III-60)",
+       "not a regulated ingredient"
+      ],
+      [
+       "flag",
+       "SODIUM XYLENESULFONATE",
+       "check_limit (EU-V-44)",
+       "not a regulated ingredient"
+      ]
+     ],
+     "certified": {
+      "flags": [],
+      "label_warnings": [],
+      "cannot_verify": []
+     },
+     "needs_check": [],
+     "missed": [],
+     "added": [],
+     "verifier": {
+      "jurisdiction": "EU",
+      "flags": [],
+      "label_warnings": [],
+      "cannot_verify": [],
+      "no_restriction": [
+       "AQUA",
+       "SODIUM LAURETH SULFATE",
+       "SODIUM LAURYL SULFATE",
+       "SODIUM CHLORIDE",
+       "COCAMIDOPROPYL BETAINE",
+       "SODIUM XYLENESULFONATE",
+       "GLYCOL DISTEARATE",
+       "SODIUM CITRATE",
+       "PARFUM"
+      ]
+     }
+    }
+   },
+   {
+    "id": "val-T2-0080",
+    "answer": "<verdict>{\"flags\":[{\"inci\":\"HC YELLOW NO 7\",\"rule_id\":\"EU-III-190\",\"verdict\":\"over_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\nHC YELLOW NO 7 is a restricted substance (Annex III/190) up to 0.32 % in hair dye substance in oxidative hair dye products; this product's level exceeds it.",
+    "seconds": 9.6,
+    "result": {
+     "parsed": true,
+     "claims": [
+      [
+       "flag",
+       "HC YELLOW NO 7",
+       "over_limit (EU-III-190)",
+       "rule does not apply to this ingredient in this product"
+      ]
+     ],
+     "certified": {
+      "flags": [],
+      "label_warnings": [],
+      "cannot_verify": []
+     },
+     "needs_check": [],
+     "missed": [
+      [
+       "flag",
+       "HC YELLOW NO 7",
+       "over_limit (EU-III-260)"
+      ]
+     ],
+     "added": [
+      [
+       "flag",
+       "HC YELLOW NO 7",
+       "over_limit (EU-III-260)",
+       "0.325% exceeds Hair dye substance in oxidative hair dye products max 0.25%"
+      ]
+     ],
+     "verifier": {
+      "jurisdiction": "EU",
+      "flags": [
+       {
+        "inci": "HC YELLOW NO 7",
+        "rule_id": "EU-III-260",
+        "annex": "III",
+        "status": "restricted",
+        "limit_text": "Hair dye substance in oxidative hair dye products max 0.25%",
+        "branch": {
+         "label": null,
+         "scope": "Hair dye substance in oxidative hair dye products",
+         "max_pct": 0.25,
+         "min_pct": null,
+         "basis": null,
+         "alt_pct": null,
+         "alt_basis": null,
+         "user": null,
+         "condition": null,
+         "limit_type": "product",
+         "source": "parsed",
+         "note": null
+        },
+        "verdict": "over_limit",
+        "reason": "0.325% exceeds Hair dye substance in oxidative hair dye products max 0.25%"
+       }
+      ],
+      "label_warnings": [],
+      "cannot_verify": [],
+      "no_restriction": []
+     }
+    }
+   },
+   {
+    "id": "val-T3-0130",
+    "answer": "<verdict>{\"flags\":[{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"},{\"inci\":\"METHYLISOTHIAZOLINONE\",\"rule_id\":\"EU-V-57\",\"verdict\":\"check_limit\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-III-45\",\"verdict\":\"check_scope\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-V-34\",\"verdict\":\"check_limit\"},{\"inci\":\"BENZYL SALICYLATE\",\"rule_id\":\"EU-III-75\",\"verdict\":\"check_scope\"}],\"label_warnings\":[\"LIMONENE\",\"LINALOOL\",\"GERANIOL\",\"BENZYL ALCOHOL\",\"CITRONELLOL\",\"ALPHA-ISOMETHYL IONONE\",\"HEXYL CINNAMAL\",\"BUTYLPHENYL METHYLPROPIONAL\",\"BENZYL BENZOATE\",\"BENZYL SALICYLATE\",\"CITRAL\"],\"cannot_verify\":[\"BUTYLPHENYL METHYLPROPIONAL\"]}</verdict>\nPHENOXYETHANOL is a permitted preservative (Annex V/29) up to 1 %; the concentration is not given, so it must be checked. 4 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LIMONENE, LINALOOL, GERANIOL and 8 more; BUTYLPHENYL METHYLPROPIONAL cannot be verified against the EU glossary.",
+    "seconds": 35.8,
+    "result": {
+     "parsed": true,
+     "claims": [
+      [
+       "flag",
+       "PHENOXYETHANOL",
+       "check_limit (EU-V-29)",
+       null
+      ],
+      [
+       "flag",
+       "BENZYL ALCOHOL",
+       "check_scope (EU-III-45)",
+       null
+      ],
+      [
+       "flag",
+       "METHYLISOTHIAZOLINONE",
+       "check_limit (EU-V-57)",
+       "wrong verdict (expected not_allowed_for_product_type)"
+      ],
+      [
+       "flag",
+       "BENZYL ALCOHOL",
+       "check_limit (EU-V-34)",
+       "wrong verdict (expected within_limit)"
+      ],
+      [
+       "flag",
+       "BENZYL SALICYLATE",
+       "check_scope (EU-III-75)",
+       "wrong verdict (expected check_limit)"
+      ],
+      [
+       "label declaration",
+       "LIMONENE",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "LINALOOL",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "GERANIOL",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "BENZYL ALCOHOL",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "CITRONELLOL",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "ALPHA-ISOMETHYL IONONE",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "HEXYL CINNAMAL",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "BUTYLPHENYL METHYLPROPIONAL",
+       "",
+       "no label declaration rule for this name here"
+      ],
+      [
+       "label declaration",
+       "BENZYL BENZOATE",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "BENZYL SALICYLATE",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "CITRAL",
+       "",
+       null
+      ],
+      [
+       "cannot verify",
+       "BUTYLPHENYL METHYLPROPIONAL",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ]
+     ],
+     "certified": {
+      "flags": [
+       {
+        "inci": "PHENOXYETHANOL",
+        "rule_id": "EU-V-29",
+        "verdict": "check_limit"
+       },
+       {
+        "inci": "BENZYL ALCOHOL",
+        "rule_id": "EU-III-45",
+        "verdict": "check_scope"
+       }
+      ],
+      "label_warnings": [
+       "LIMONENE",
+       "LINALOOL",
+       "GERANIOL",
+       "BENZYL ALCOHOL",
+       "CITRONELLOL",
+       "ALPHA-ISOMETHYL IONONE",
+       "HEXYL CINNAMAL",
+       "BENZYL BENZOATE",
+       "BENZYL SALICYLATE",
+       "CITRAL"
+      ],
+      "cannot_verify": []
+     },
+     "needs_check": [
+      {
+       "inci": "BENZYL SALICYLATE",
+       "rule_id": "EU-III-75",
+       "claimed": "check_scope",
+       "verifier": "check_limit",
+       "reason": "concentration unknown; limit: (f) Body lotion max 0.7%",
+       "exception": null
+      }
+     ],
+     "missed": [
+      [
+       "flag",
+       "METHYLISOTHIAZOLINONE",
+       "not_allowed_for_product_type (EU-V-57)"
+      ],
+      [
+       "flag",
+       "BENZYL ALCOHOL",
+       "within_limit (EU-V-34)"
+      ],
+      [
+       "flag",
+       "BUTYLPHENYL METHYLPROPIONAL",
+       "not_allowed (EU-II-1666)"
+      ],
+      [
+       "flag",
+       "BENZYL SALICYLATE",
+       "check_limit (EU-III-75)"
+      ],
+      [
+       "flag",
+       "CITRAL",
+       "check_scope (EU-III-70)"
+      ],
+      [
+       "cannot verify",
+       "HYDROGENATED COCO GLYCERIDES",
+       ""
+      ],
+      [
+       "cannot verify",
+       "ALUMINIUM STARCH OCTENYLSUCCINATES",
+       ""
+      ]
+     ],
+     "added": [
+      [
+       "flag",
+       "METHYLISOTHIAZOLINONE",
+       "not_allowed_for_product_type (EU-V-57)",
+       "Annex V allows this preservative only in rinse_off products; limits: Rinse-off products max 0.0015%"
+      ],
+      [
+       "flag",
+       "BENZYL ALCOHOL",
+       "within_limit (EU-V-34)",
+       "0.0012% is within max 1%"
+      ],
+      [
+       "flag",
+       "BUTYLPHENYL METHYLPROPIONAL",
+       "not_allowed (EU-II-1666)",
+       "Annex II: prohibited in cosmetic products"
+      ],
+      [
+       "flag",
+       "CITRAL",
+       "check_scope (EU-III-70)",
+       "no branch clearly applies to this product; limits: (a) Lip make-up products, lipstick, lip salves max 0.11%; (b) Deodorants and antiperspirants max 0.032%; (c) Eye products, face make-up and make-up remover max 0.65%; (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) max 0.6%; (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products max 0.15%; (f) Oral products max 0.35%; (g) Hair leave-on products max 1.2%; (h) Skin and hair rinse-off products max 1.2%; (i) Leave-on products for the anogenital area (baby wipes and intimate wipes) max 0.063%; product type column: (a) Lip make-up products, lipstick, lip salves (b) Deodorants and antiperspirants (c) Eye products, face make-up and make-up remover (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products (f) Oral products (g) Hair leave-on products (h) Skin and hair rinse-off products (i) Leave-on products for the anogenital area (baby wipes and intimate wipes)"
+      ],
+      [
+       "cannot verify",
+       "HYDROGENATED COCO GLYCERIDES",
+       "",
+       "not in the rule table or the EU ingredient glossary"
+      ],
+      [
+       "cannot verify",
+       "ALUMINIUM STARCH OCTENYLSUCCINATES",
+       "",
+       "not in the rule table or the EU ingredient glossary"
+      ]
+     ],
+     "verifier": {
+      "jurisdiction": "EU",
+      "flags": [
+       {
+        "inci": "PHENOXYETHANOL",
+        "rule_id": "EU-V-29",
+        "annex": "V",
+        "status": "allowed_preservative",
+        "limit_text": "max 1%",
+        "branch": {
+         "label": null,
+         "scope": null,
+         "max_pct": 1.0,
+         "min_pct": null,
+         "basis": null,
+         "alt_pct": null,
+         "alt_basis": null,
+         "user": null,
+         "condition": null,
+         "limit_type": "product",
+         "source": "parsed",
+         "note": null
+        },
+        "verdict": "check_limit",
+        "reason": "concentration unknown; limit: max 1%"
+       },
+       {
+        "inci": "METHYLISOTHIAZOLINONE",
+        "rule_id": "EU-V-57",
+        "annex": "V",
+        "status": "allowed_preservative",
+        "limit_text": "Rinse-off products max 0.0015%",
+        "branch": null,
+        "verdict": "not_allowed_for_product_type",
+        "reason": "Annex V allows this preservative only in rinse_off products; limits: Rinse-off products max 0.0015%"
+       },
+       {
+        "inci": "BENZYL ALCOHOL",
+        "rule_id": "EU-III-45",
+        "annex": "III",
+        "status": "restricted",
+        "limit_text": "product_scope_raw: (a) Solvent (b) Fragrance/ aromatic compositions/ their raw materials; other_raw: For purposes other than inhibiting the development of microorganisms in the product. This purpose has to be apparent from the presentation of the product. The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+        "branch": null,
+        "verdict": "check_scope",
+        "reason": "scope does not clearly match this product; scope: (a) Solvent (b) Fragrance/ aromatic compositions/ their raw materials"
+       },
+       {
+        "inci": "BENZYL ALCOHOL",
+        "rule_id": "EU-V-34",
+        "annex": "V",
+        "status": "allowed_preservative",
+        "limit_text": "max 1%",
+        "branch": {
+         "label": null,
+         "scope": null,
+         "max_pct": 1.0,
+         "min_pct": null,
+         "basis": null,
+         "alt_pct": null,
+         "alt_basis": null,
+         "user": null,
+         "condition": null,
+         "limit_type": "product",
+         "source": "parsed",
+         "note": null
+        },
+        "verdict": "within_limit",
+        "reason": "0.0012% is within max 1%"
+       },
+       {
+        "inci": "BUTYLPHENYL METHYLPROPIONAL",
+        "rule_id": "EU-II-1666",
+        "annex": "II",
+        "status": "prohibited",
+        "limit_text": "no conditions stated",
+        "branch": null,
+        "verdict": "not_allowed",
+        "reason": "Annex II: prohibited in cosmetic products"
+       },
+       {
+        "inci": "BENZYL SALICYLATE",
+        "rule_id": "EU-III-75",
+        "annex": "III",
+        "status": "restricted",
+        "limit_text": "(a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) max 4%; (b) Rinse-off skin and hair products (except shower gel/bath products) max 0.5%; (c) Shower gel/bath products max 1.3%; (d) Leave-on skin and hair products (non-spray/non-aerosol) (except body lotion) max 0.5%; (e) Leave-on hair products (spray/aerosol) max 0.5%; (f) Body lotion max 0.7%; (g) Face make-up and make-up remover products max 0.2%; (h) Oral products max 0.004%; (i) Deodorant products (spray/aerosol) max 0.91%",
+        "branch": {
+         "label": "f",
+         "scope": "Body lotion",
+         "max_pct": 0.7,
+         "min_pct": null,
+         "basis": null,
+         "alt_pct": null,
+         "alt_basis": null,
+         "user": null,
+         "condition": null,
+         "limit_type": "product",
+         "source": "parsed",
+         "note": null
+        },
+        "verdict": "check_limit",
+        "reason": "concentration unknown; limit: (f) Body lotion max 0.7%"
+       },
+       {
+        "inci": "CITRAL",
+        "rule_id": "EU-III-70",
+        "annex": "III",
+        "status": "restricted",
+        "limit_text": "(a) Lip make-up products, lipstick, lip salves max 0.11%; (b) Deodorants and antiperspirants max 0.032%; (c) Eye products, face make-up and make-up remover max 0.65%; (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) max 0.6%; (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products max 0.15%; (f) Oral products max 0.35%; (g) Hair leave-on products max 1.2%; (h) Skin and hair rinse-off products max 1.2%; (i) Leave-on products for the anogenital area (baby wipes and intimate wipes) max 0.063%",
+        "branch": null,
+        "verdict": "check_scope",
+        "reason": "no branch clearly applies to this product; limits: (a) Lip make-up products, lipstick, lip salves max 0.11%; (b) Deodorants and antiperspirants max 0.032%; (c) Eye products, face make-up and make-up remover max 0.65%; (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) max 0.6%; (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products max 0.15%; (f) Oral products max 0.35%; (g) Hair leave-on products max 1.2%; (h) Skin and hair rinse-off products max 1.2%; (i) Leave-on products for the anogenital area (baby wipes and intimate wipes) max 0.063%; product type column: (a) Lip make-up products, lipstick, lip salves (b) Deodorants and antiperspirants (c) Eye products, face make-up and make-up remover (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products (f) Oral products (g) Hair leave-on products (h) Skin and hair rinse-off products (i) Leave-on products for the anogenital area (baby wipes and intimate wipes)"
+       }
+      ],
+      "label_warnings": [
+       {
+        "inci": "LIMONENE",
+        "rule_id": "EU-III-88",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "LINALOOL",
+        "rule_id": "EU-III-84",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "GERANIOL",
+        "rule_id": "EU-III-78",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "BENZYL ALCOHOL",
+        "rule_id": "EU-III-45",
+        "reason": "must be declared on the label"
+       },
+       {
+        "inci": "CITRONELLOL",
+        "rule_id": "EU-III-86",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "ALPHA-ISOMETHYL IONONE",
+        "rule_id": "EU-III-90",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "HEXYL CINNAMAL",
+        "rule_id": "EU-III-87",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "BENZYL BENZOATE",
+        "rule_id": "EU-III-85",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "BENZYL SALICYLATE",
+        "rule_id": "EU-III-75",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "CITRAL",
+        "rule_id": "EU-III-70",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       }
+      ],
+      "cannot_verify": [
+       "HYDROGENATED COCO GLYCERIDES",
+       "ALUMINIUM STARCH OCTENYLSUCCINATES"
+      ],
+      "no_restriction": [
+       "AQUA",
+       "CERA MICROCRISTALLINA",
+       "PARAFFINUM LIQUIDUM",
+       "GLYCERIN",
+       "CETEARYL ALCOHOL",
+       "STEARYL ALCOHOL",
+       "MYRISTYL ALCOHOL",
+       "PARFUM",
+       "PRUNUS AMYGDALUS DULCIS OIL",
+       "SODIUM CARBOMER",
+       "SODIUM ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER"
+      ]
+     }
+    }
+   },
+   {
+    "id": "val-T5-0160",
+    "answer": "<verdict>{\"flags\":[{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"}],\"label_warnings\":[],\"cannot_verify\":[\"BUTYLOCTYL SALICYLATE\",\"TRIMETHYLPENTANEDIOL/ADIPIC ACID/GLYCERIN CROSSPOLYMER\",\"CETEARYL OLIVATE\",\"SORBITAN OLIVATE\",\"TOCOPHERYL ACETATE\",\"ISOSTEARYL GLUCOSIDE\",\"POLYHYDROXYSTEARIC ACID\",\"CERAMIDE QX-4\",\"CAPRYLHYDROXAMIC ACID\",\"ISOPROPYL MYRISTATE\",\"POLYGLYCERYL-3 POLYRICINOLEATE\",\"VACCINIUM MACROCARPON (CRANBERRY) SEED OIL\",\"NIGELLA SATIVA (BLACK CUMIN) SEED OILT\",\"RUBUS IDAEUS (RED RASPBERRY) SEED OIL\"]}</verdict>\nPHENOXYETHANOL is a permitted preservative (Annex V/29) up to 1 %; the concentration is not given, so it must be checked. 13 more restricted-ingredient flag(s) are listed in the verdict; BUTYLOCTYL SALICYLATE, TRIMETHYLPENTANEDIOL/ADIPIC ACID/GLYCERIN CROSSPOLYMER, CETEARYL OLIVATE and 10 more cannot be verified against the EU glossary.",
+    "seconds": 35.5,
+    "result": {
+     "parsed": true,
+     "claims": [
+      [
+       "flag",
+       "PHENOXYETHANOL",
+       "check_limit (EU-V-29)",
+       null
+      ],
+      [
+       "cannot verify",
+       "BUTYLOCTYL SALICYLATE",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "TRIMETHYLPENTANEDIOL/ADIPIC ACID/GLYCERIN CROSSPOLYMER",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "CETEARYL OLIVATE",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "SORBITAN OLIVATE",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "TOCOPHERYL ACETATE",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "ISOSTEARYL GLUCOSIDE",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "POLYHYDROXYSTEARIC ACID",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "CERAMIDE QX-4",
+       "",
+       null
+      ],
+      [
+       "cannot verify",
+       "CAPRYLHYDROXAMIC ACID",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "ISOPROPYL MYRISTATE",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "POLYGLYCERYL-3 POLYRICINOLEATE",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "VACCINIUM MACROCARPON (CRANBERRY) SEED OIL",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "NIGELLA SATIVA (BLACK CUMIN) SEED OILT",
+       "",
+       null
+      ],
+      [
+       "cannot verify",
+       "RUBUS IDAEUS (RED RASPBERRY) SEED OIL",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ]
+     ],
+     "certified": {
+      "flags": [
+       {
+        "inci": "PHENOXYETHANOL",
+        "rule_id": "EU-V-29",
+        "verdict": "check_limit"
+       }
+      ],
+      "label_warnings": [],
+      "cannot_verify": [
+       "CERAMIDE QX-4",
+       "NIGELLA SATIVA (BLACK CUMIN) SEED OILT"
+      ]
+     },
+     "needs_check": [],
+     "missed": [
+      [
+       "cannot verify",
+       "HELIANTHUS ANNUUS (SUNFICWER) SEED OILT",
+       ""
+      ]
+     ],
+     "added": [
+      [
+       "cannot verify",
+       "HELIANTHUS ANNUUS (SUNFICWER) SEED OILT",
+       "",
+       "not in the rule table or the EU ingredient glossary"
+      ]
+     ],
+     "verifier": {
+      "jurisdiction": "EU",
+      "flags": [
+       {
+        "inci": "PHENOXYETHANOL",
+        "rule_id": "EU-V-29",
+        "annex": "V",
+        "status": "allowed_preservative",
+        "limit_text": "max 1%",
+        "branch": {
+         "label": null,
+         "scope": null,
+         "max_pct": 1.0,
+         "min_pct": null,
+         "basis": null,
+         "alt_pct": null,
+         "alt_basis": null,
+         "user": null,
+         "condition": null,
+         "limit_type": "product",
+         "source": "parsed",
+         "note": null
+        },
+        "verdict": "check_limit",
+        "reason": "concentration unknown; limit: max 1%"
+       }
+      ],
+      "label_warnings": [],
+      "cannot_verify": [
+       "HELIANTHUS ANNUUS (SUNFICWER) SEED OILT",
+       "CERAMIDE QX-4",
+       "NIGELLA SATIVA (BLACK CUMIN) SEED OILT"
+      ],
+      "no_restriction": [
+       "WATER",
+       "ETHYLHEXYL PALMITATE",
+       "BUTYLOCTYL SALICYLATE",
+       "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+       "TRIMETHYLPENTANEDIOL/ADIPIC ACID/GLYCERIN CROSSPOLYMER",
+       "CETEARYL OLIVATE",
+       "GLYCERIN",
+       "SORBITAN OLIVATE",
+       "TOCOPHERYL ACETATE",
+       "CETEARYL ALCOHOL",
+       "ISOSTEARYL GLUCOSIDE",
+       "PROPANEDIOL",
+       "ALUMINA",
+       "XANTHAN GUM",
+       "JOJOBA ESTERS",
+       "1,2-HEXANEDIOL",
+       "BISABOLOL",
+       "SOLANUM LYCOPERSICUM (TOMATO) SEED OIL",
+       "LECITHIN",
+       "POLYHYDROXYSTEARIC ACID",
+       "CAPRYLHYDROXAMIC ACID",
+       "CITRIC ACID",
+       "ISOPROPYL MYRISTATE",
+       "ISOSTEARIC ACID",
+       "POLYGLYCERYL-3 POLYRICINOLEATE",
+       "VACCINIUM MACROCARPON (CRANBERRY) SEED OIL",
+       "RUBUS IDAEUS (RED RASPBERRY) SEED OIL"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "E5": {
+  "quick_start": {
+   "answer": "<verdict>{\"flags\":[{\"inci\":\"HYDROQUINONE\",\"rule_id\":\"EU-II-1339\",\"verdict\":\"not_allowed\"},{\"inci\":\"HYDROQUINONE\",\"rule_id\":\"EU-III-14\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LINALOOL\"],\"cannot_verify\":[]}</verdict>\nHYDROQUINONE is a prohibited substance (Annex II/1339); it must not be used in this product. 1 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LINALOOL.",
+   "result": {
+    "parsed": true,
+    "claims": [
+     [
+      "flag",
+      "HYDROQUINONE",
+      "not_allowed (EU-II-1339)",
+      "wrong verdict (expected check_scope)"
+     ],
+     [
+      "flag",
+      "HYDROQUINONE",
+      "check_limit (EU-III-14)",
+      "wrong verdict (expected check_scope)"
+     ],
+     [
+      "label declaration",
+      "LINALOOL",
+      "",
+      null
+     ]
+    ],
+    "certified": {
+     "flags": [],
+     "label_warnings": [
+      "LINALOOL"
+     ],
+     "cannot_verify": []
+    },
+    "needs_check": [
+     {
+      "inci": "HYDROQUINONE",
+      "rule_id": "EU-II-1339",
+      "claimed": "not_allowed",
+      "verifier": "check_scope",
+      "reason": "Annex II: prohibited only under a condition the input cannot show: 1,4-Dihydroxybenzene (Hydroquinone), with the exception of entry 14 in Annex III",
+      "exception": "1,4-Dihydroxybenzene (Hydroquinone), with the exception of entry 14 in Annex III. EU-III-14: Artificial nail systems [after_mixing] max 0.02% (after mixing for use)"
+     },
+     {
+      "inci": "HYDROQUINONE",
+      "rule_id": "EU-III-14",
+      "claimed": "check_limit",
+      "verifier": "check_scope",
+      "reason": "no branch clearly applies to this product (after-mixing limits apply only to hair dye products); limits: Artificial nail systems [after_mixing] max 0.02% (after mixing for use); product type column: Artificial nail systems",
+      "exception": null
+     }
+    ],
+    "missed": [
+     [
+      "flag",
+      "HYDROQUINONE",
+      "check_scope (EU-II-1339)"
+     ],
+     [
+      "flag",
+      "HYDROQUINONE",
+      "check_scope (EU-III-14)"
+     ]
+    ],
+    "added": [],
+    "verifier": {
+     "jurisdiction": "EU",
+     "flags": [
+      {
+       "inci": "HYDROQUINONE",
+       "rule_id": "EU-II-1339",
+       "annex": "II",
+       "status": "prohibited",
+       "limit_text": "no conditions stated",
+       "branch": null,
+       "verdict": "check_scope",
+       "reason": "Annex II: prohibited only under a condition the input cannot show: 1,4-Dihydroxybenzene (Hydroquinone), with the exception of entry 14 in Annex III"
+      },
+      {
+       "inci": "HYDROQUINONE",
+       "rule_id": "EU-III-14",
+       "annex": "III",
+       "status": "restricted",
+       "limit_text": "Artificial nail systems [after_mixing] max 0.02% (after mixing for use)",
+       "branch": null,
+       "verdict": "check_scope",
+       "reason": "no branch clearly applies to this product (after-mixing limits apply only to hair dye products); limits: Artificial nail systems [after_mixing] max 0.02% (after mixing for use); product type column: Artificial nail systems"
+      }
+     ],
+     "label_warnings": [
+      {
+       "inci": "LINALOOL",
+       "rule_id": "EU-III-84",
+       "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+      }
+     ],
+     "cannot_verify": [],
+     "no_restriction": [
+      "AQUA",
+      "GLYCERIN"
+     ]
+    }
+   }
+  },
+  "items": [
+   {
+    "id": "val-T1-0000",
+    "answer": "<verdict>{\"flags\":[{\"inci\":\"CARAMEL\",\"rule_id\":\"EU-IV-146\",\"verdict\":\"check_scope\"}],\"label_warnings\":[],\"cannot_verify\":[\"SODIUM OLIVAM - PHOACETATE\",\"ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL\"]}</verdict>\nCARAMEL is a permitted colourant (Annex IV/146) up to the purity criteria as set out in Commission Directive 95/45/EC (E150a-d); check scope. SODIUM OLIVAM - PHOACETATE, ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL cannot be verified against the EU glossary.",
+    "seconds": 17.3,
+    "result": {
+     "parsed": true,
+     "claims": [
+      [
+       "flag",
+       "CARAMEL",
+       "check_scope (EU-IV-146)",
+       "rule does not apply to this ingredient in this product"
+      ],
+      [
+       "cannot verify",
+       "SODIUM OLIVAM - PHOACETATE",
+       "",
+       null
+      ],
+      [
+       "cannot verify",
+       "ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL",
+       "",
+       null
+      ]
+     ],
+     "certified": {
+      "flags": [],
+      "label_warnings": [],
+      "cannot_verify": [
+       "SODIUM OLIVAM - PHOACETATE",
+       "ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL"
+      ]
+     },
+     "needs_check": [],
+     "missed": [
+      [
+       "cannot verify",
+       "COCO-GLUCOSIDE PEG-7 GLYCERYL COCOATE",
+       ""
+      ],
+      [
+       "cannot verify",
+       "POTASSIUM SORBATE SODIUM BENZOATE",
+       ""
+      ]
+     ],
+     "added": [
+      [
+       "cannot verify",
+       "COCO-GLUCOSIDE PEG-7 GLYCERYL COCOATE",
+       "",
+       "not in the rule table or the EU ingredient glossary"
+      ],
+      [
+       "cannot verify",
+       "POTASSIUM SORBATE SODIUM BENZOATE",
+       "",
+       "not in the rule table or the EU ingredient glossary"
+      ]
+     ],
+     "verifier": {
+      "jurisdiction": "EU",
+      "flags": [],
+      "label_warnings": [],
+      "cannot_verify": [
+       "COCO-GLUCOSIDE PEG-7 GLYCERYL COCOATE",
+       "SODIUM OLIVAM - PHOACETATE",
+       "POTASSIUM SORBATE SODIUM BENZOATE",
+       "ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL"
+      ],
+      "no_restriction": [
+       "AQUA",
+       "SODIUM LAURETH SULFATE",
+       "COCAMIDOPROPYL BETAINE",
+       "PARFUM",
+       "LILIUM CANDIDUM BULB EXTRACT",
+       "CYPERUS ESCULENTUS ROOT OIL",
+       "GLYCERIN",
+       "GLYCERYL OLEATE",
+       "LAURYL GLUCOSIDE",
+       "STYRENE/ACRYLATES COPOLYMER",
+       "CITRIC ACID",
+       "SODIUM CHLORIDE",
+       "TETRASODIUM GLUTAMATE DIACETATE"
+      ]
+     }
+    }
+   },
+   {
+    "id": "val-T1-0001",
+    "answer": "<verdict>{\"flags\":[],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\nNo ingredient is prohibited or restricted under EU Annexes II to VI.",
+    "seconds": 3.9,
+    "result": {
+     "parsed": true,
+     "claims": [],
+     "certified": {
+      "flags": [],
+      "label_warnings": [],
+      "cannot_verify": []
+     },
+     "needs_check": [],
+     "missed": [],
+     "added": [],
+     "verifier": {
+      "jurisdiction": "EU",
+      "flags": [],
+      "label_warnings": [],
+      "cannot_verify": [],
+      "no_restriction": [
+       "AQUA",
+       "SODIUM LAURETH SULFATE",
+       "SODIUM LAURYL SULFATE",
+       "SODIUM CHLORIDE",
+       "COCAMIDOPROPYL BETAINE",
+       "SODIUM XYLENESULFONATE",
+       "GLYCOL DISTEARATE",
+       "SODIUM CITRATE",
+       "PARFUM"
+      ]
+     }
+    }
+   },
+   {
+    "id": "val-T2-0080",
+    "answer": "<verdict>{\"flags\":[{\"inci\":\"HC YELLOW NO 7\",\"rule_id\":\"EU-III-260\",\"verdict\":\"over_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\nHC YELLOW NO 7 is a restricted substance (Annex III/260) up to 0.25 % in hair dye substance in oxidative hair dye products; this product's level exceeds it.",
+    "seconds": 9.7,
+    "result": {
+     "parsed": true,
+     "claims": [
+      [
+       "flag",
+       "HC YELLOW NO 7",
+       "over_limit (EU-III-260)",
+       null
+      ]
+     ],
+     "certified": {
+      "flags": [
+       {
+        "inci": "HC YELLOW NO 7",
+        "rule_id": "EU-III-260",
+        "verdict": "over_limit"
+       }
+      ],
+      "label_warnings": [],
+      "cannot_verify": []
+     },
+     "needs_check": [],
+     "missed": [],
+     "added": [],
+     "verifier": {
+      "jurisdiction": "EU",
+      "flags": [
+       {
+        "inci": "HC YELLOW NO 7",
+        "rule_id": "EU-III-260",
+        "annex": "III",
+        "status": "restricted",
+        "limit_text": "Hair dye substance in oxidative hair dye products max 0.25%",
+        "branch": {
+         "label": null,
+         "scope": "Hair dye substance in oxidative hair dye products",
+         "max_pct": 0.25,
+         "min_pct": null,
+         "basis": null,
+         "alt_pct": null,
+         "alt_basis": null,
+         "user": null,
+         "condition": null,
+         "limit_type": "product",
+         "source": "parsed",
+         "note": null
+        },
+        "verdict": "over_limit",
+        "reason": "0.325% exceeds Hair dye substance in oxidative hair dye products max 0.25%"
+       }
+      ],
+      "label_warnings": [],
+      "cannot_verify": [],
+      "no_restriction": []
+     }
+    }
+   },
+   {
+    "id": "val-T3-0130",
+    "answer": "<verdict>{\"flags\":[{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"},{\"inci\":\"METHYLISOTHIAZOLINONE\",\"rule_id\":\"EU-V-57\",\"verdict\":\"check_limit\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-III-45\",\"verdict\":\"check_scope\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-V-34\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LIMONENE\",\"LINALOOL\",\"GERANIOL\",\"BENZYL ALCOHOL\",\"CITRONELLOL\",\"ALPHA-ISOMETHYL IONONE\",\"HEXYL CINNAMAL\",\"BENZYL BENZOATE\",\"BENZYL SALICYLATE\",\"CITRAL\"],\"cannot_verify\":[\"BUTYLPHENYL METHYLPROPIONAL\"]}</verdict>\nBENZYL ALCOHOL is a permitted preservative (Annex V/34) up to 1 %; the concentration is not given, so it must be checked. 3 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LIMONENE, LINALOOL, GERANIOL and 6 more; BUTYLPHENYL METHYLPROPIONAL cannot be verified against the EU glossary.",
+    "seconds": 32.8,
+    "result": {
+     "parsed": true,
+     "claims": [
+      [
+       "flag",
+       "PHENOXYETHANOL",
+       "check_limit (EU-V-29)",
+       null
+      ],
+      [
+       "flag",
+       "BENZYL ALCOHOL",
+       "check_scope (EU-III-45)",
+       null
+      ],
+      [
+       "flag",
+       "METHYLISOTHIAZOLINONE",
+       "check_limit (EU-V-57)",
+       "wrong verdict (expected not_allowed_for_product_type)"
+      ],
+      [
+       "flag",
+       "BENZYL ALCOHOL",
+       "check_limit (EU-V-34)",
+       "wrong verdict (expected within_limit)"
+      ],
+      [
+       "label declaration",
+       "LIMONENE",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "LINALOOL",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "GERANIOL",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "BENZYL ALCOHOL",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "CITRONELLOL",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "ALPHA-ISOMETHYL IONONE",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "HEXYL CINNAMAL",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "BENZYL BENZOATE",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "BENZYL SALICYLATE",
+       "",
+       null
+      ],
+      [
+       "label declaration",
+       "CITRAL",
+       "",
+       null
+      ],
+      [
+       "cannot verify",
+       "BUTYLPHENYL METHYLPROPIONAL",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ]
+     ],
+     "certified": {
+      "flags": [
+       {
+        "inci": "PHENOXYETHANOL",
+        "rule_id": "EU-V-29",
+        "verdict": "check_limit"
+       },
+       {
+        "inci": "BENZYL ALCOHOL",
+        "rule_id": "EU-III-45",
+        "verdict": "check_scope"
+       }
+      ],
+      "label_warnings": [
+       "LIMONENE",
+       "LINALOOL",
+       "GERANIOL",
+       "BENZYL ALCOHOL",
+       "CITRONELLOL",
+       "ALPHA-ISOMETHYL IONONE",
+       "HEXYL CINNAMAL",
+       "BENZYL BENZOATE",
+       "BENZYL SALICYLATE",
+       "CITRAL"
+      ],
+      "cannot_verify": []
+     },
+     "needs_check": [],
+     "missed": [
+      [
+       "flag",
+       "METHYLISOTHIAZOLINONE",
+       "not_allowed_for_product_type (EU-V-57)"
+      ],
+      [
+       "flag",
+       "BENZYL ALCOHOL",
+       "within_limit (EU-V-34)"
+      ],
+      [
+       "flag",
+       "BUTYLPHENYL METHYLPROPIONAL",
+       "not_allowed (EU-II-1666)"
+      ],
+      [
+       "flag",
+       "BENZYL SALICYLATE",
+       "check_limit (EU-III-75)"
+      ],
+      [
+       "flag",
+       "CITRAL",
+       "check_scope (EU-III-70)"
+      ],
+      [
+       "cannot verify",
+       "HYDROGENATED COCO GLYCERIDES",
+       ""
+      ],
+      [
+       "cannot verify",
+       "ALUMINIUM STARCH OCTENYLSUCCINATES",
+       ""
+      ]
+     ],
+     "added": [
+      [
+       "flag",
+       "METHYLISOTHIAZOLINONE",
+       "not_allowed_for_product_type (EU-V-57)",
+       "Annex V allows this preservative only in rinse_off products; limits: Rinse-off products max 0.0015%"
+      ],
+      [
+       "flag",
+       "BENZYL ALCOHOL",
+       "within_limit (EU-V-34)",
+       "0.0012% is within max 1%"
+      ],
+      [
+       "flag",
+       "BUTYLPHENYL METHYLPROPIONAL",
+       "not_allowed (EU-II-1666)",
+       "Annex II: prohibited in cosmetic products"
+      ],
+      [
+       "flag",
+       "BENZYL SALICYLATE",
+       "check_limit (EU-III-75)",
+       "concentration unknown; limit: (f) Body lotion max 0.7%"
+      ],
+      [
+       "flag",
+       "CITRAL",
+       "check_scope (EU-III-70)",
+       "no branch clearly applies to this product; limits: (a) Lip make-up products, lipstick, lip salves max 0.11%; (b) Deodorants and antiperspirants max 0.032%; (c) Eye products, face make-up and make-up remover max 0.65%; (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) max 0.6%; (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products max 0.15%; (f) Oral products max 0.35%; (g) Hair leave-on products max 1.2%; (h) Skin and hair rinse-off products max 1.2%; (i) Leave-on products for the anogenital area (baby wipes and intimate wipes) max 0.063%; product type column: (a) Lip make-up products, lipstick, lip salves (b) Deodorants and antiperspirants (c) Eye products, face make-up and make-up remover (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products (f) Oral products (g) Hair leave-on products (h) Skin and hair rinse-off products (i) Leave-on products for the anogenital area (baby wipes and intimate wipes)"
+      ],
+      [
+       "cannot verify",
+       "HYDROGENATED COCO GLYCERIDES",
+       "",
+       "not in the rule table or the EU ingredient glossary"
+      ],
+      [
+       "cannot verify",
+       "ALUMINIUM STARCH OCTENYLSUCCINATES",
+       "",
+       "not in the rule table or the EU ingredient glossary"
+      ]
+     ],
+     "verifier": {
+      "jurisdiction": "EU",
+      "flags": [
+       {
+        "inci": "PHENOXYETHANOL",
+        "rule_id": "EU-V-29",
+        "annex": "V",
+        "status": "allowed_preservative",
+        "limit_text": "max 1%",
+        "branch": {
+         "label": null,
+         "scope": null,
+         "max_pct": 1.0,
+         "min_pct": null,
+         "basis": null,
+         "alt_pct": null,
+         "alt_basis": null,
+         "user": null,
+         "condition": null,
+         "limit_type": "product",
+         "source": "parsed",
+         "note": null
+        },
+        "verdict": "check_limit",
+        "reason": "concentration unknown; limit: max 1%"
+       },
+       {
+        "inci": "METHYLISOTHIAZOLINONE",
+        "rule_id": "EU-V-57",
+        "annex": "V",
+        "status": "allowed_preservative",
+        "limit_text": "Rinse-off products max 0.0015%",
+        "branch": null,
+        "verdict": "not_allowed_for_product_type",
+        "reason": "Annex V allows this preservative only in rinse_off products; limits: Rinse-off products max 0.0015%"
+       },
+       {
+        "inci": "BENZYL ALCOHOL",
+        "rule_id": "EU-III-45",
+        "annex": "III",
+        "status": "restricted",
+        "limit_text": "product_scope_raw: (a) Solvent (b) Fragrance/ aromatic compositions/ their raw materials; other_raw: For purposes other than inhibiting the development of microorganisms in the product. This purpose has to be apparent from the presentation of the product. The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+        "branch": null,
+        "verdict": "check_scope",
+        "reason": "scope does not clearly match this product; scope: (a) Solvent (b) Fragrance/ aromatic compositions/ their raw materials"
+       },
+       {
+        "inci": "BENZYL ALCOHOL",
+        "rule_id": "EU-V-34",
+        "annex": "V",
+        "status": "allowed_preservative",
+        "limit_text": "max 1%",
+        "branch": {
+         "label": null,
+         "scope": null,
+         "max_pct": 1.0,
+         "min_pct": null,
+         "basis": null,
+         "alt_pct": null,
+         "alt_basis": null,
+         "user": null,
+         "condition": null,
+         "limit_type": "product",
+         "source": "parsed",
+         "note": null
+        },
+        "verdict": "within_limit",
+        "reason": "0.0012% is within max 1%"
+       },
+       {
+        "inci": "BUTYLPHENYL METHYLPROPIONAL",
+        "rule_id": "EU-II-1666",
+        "annex": "II",
+        "status": "prohibited",
+        "limit_text": "no conditions stated",
+        "branch": null,
+        "verdict": "not_allowed",
+        "reason": "Annex II: prohibited in cosmetic products"
+       },
+       {
+        "inci": "BENZYL SALICYLATE",
+        "rule_id": "EU-III-75",
+        "annex": "III",
+        "status": "restricted",
+        "limit_text": "(a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) max 4%; (b) Rinse-off skin and hair products (except shower gel/bath products) max 0.5%; (c) Shower gel/bath products max 1.3%; (d) Leave-on skin and hair products (non-spray/non-aerosol) (except body lotion) max 0.5%; (e) Leave-on hair products (spray/aerosol) max 0.5%; (f) Body lotion max 0.7%; (g) Face make-up and make-up remover products max 0.2%; (h) Oral products max 0.004%; (i) Deodorant products (spray/aerosol) max 0.91%",
+        "branch": {
+         "label": "f",
+         "scope": "Body lotion",
+         "max_pct": 0.7,
+         "min_pct": null,
+         "basis": null,
+         "alt_pct": null,
+         "alt_basis": null,
+         "user": null,
+         "condition": null,
+         "limit_type": "product",
+         "source": "parsed",
+         "note": null
+        },
+        "verdict": "check_limit",
+        "reason": "concentration unknown; limit: (f) Body lotion max 0.7%"
+       },
+       {
+        "inci": "CITRAL",
+        "rule_id": "EU-III-70",
+        "annex": "III",
+        "status": "restricted",
+        "limit_text": "(a) Lip make-up products, lipstick, lip salves max 0.11%; (b) Deodorants and antiperspirants max 0.032%; (c) Eye products, face make-up and make-up remover max 0.65%; (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) max 0.6%; (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products max 0.15%; (f) Oral products max 0.35%; (g) Hair leave-on products max 1.2%; (h) Skin and hair rinse-off products max 1.2%; (i) Leave-on products for the anogenital area (baby wipes and intimate wipes) max 0.063%",
+        "branch": null,
+        "verdict": "check_scope",
+        "reason": "no branch clearly applies to this product; limits: (a) Lip make-up products, lipstick, lip salves max 0.11%; (b) Deodorants and antiperspirants max 0.032%; (c) Eye products, face make-up and make-up remover max 0.65%; (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) max 0.6%; (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products max 0.15%; (f) Oral products max 0.35%; (g) Hair leave-on products max 1.2%; (h) Skin and hair rinse-off products max 1.2%; (i) Leave-on products for the anogenital area (baby wipes and intimate wipes) max 0.063%; product type column: (a) Lip make-up products, lipstick, lip salves (b) Deodorants and antiperspirants (c) Eye products, face make-up and make-up remover (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products (f) Oral products (g) Hair leave-on products (h) Skin and hair rinse-off products (i) Leave-on products for the anogenital area (baby wipes and intimate wipes)"
+       }
+      ],
+      "label_warnings": [
+       {
+        "inci": "LIMONENE",
+        "rule_id": "EU-III-88",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "LINALOOL",
+        "rule_id": "EU-III-84",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "GERANIOL",
+        "rule_id": "EU-III-78",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "BENZYL ALCOHOL",
+        "rule_id": "EU-III-45",
+        "reason": "must be declared on the label"
+       },
+       {
+        "inci": "CITRONELLOL",
+        "rule_id": "EU-III-86",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "ALPHA-ISOMETHYL IONONE",
+        "rule_id": "EU-III-90",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "HEXYL CINNAMAL",
+        "rule_id": "EU-III-87",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "BENZYL BENZOATE",
+        "rule_id": "EU-III-85",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "BENZYL SALICYLATE",
+        "rule_id": "EU-III-75",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       },
+       {
+        "inci": "CITRAL",
+        "rule_id": "EU-III-70",
+        "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+       }
+      ],
+      "cannot_verify": [
+       "HYDROGENATED COCO GLYCERIDES",
+       "ALUMINIUM STARCH OCTENYLSUCCINATES"
+      ],
+      "no_restriction": [
+       "AQUA",
+       "CERA MICROCRISTALLINA",
+       "PARAFFINUM LIQUIDUM",
+       "GLYCERIN",
+       "CETEARYL ALCOHOL",
+       "STEARYL ALCOHOL",
+       "MYRISTYL ALCOHOL",
+       "PARFUM",
+       "PRUNUS AMYGDALUS DULCIS OIL",
+       "SODIUM CARBOMER",
+       "SODIUM ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER"
+      ]
+     }
+    }
+   },
+   {
+    "id": "val-T5-0160",
+    "answer": "<verdict>{\"flags\":[{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"}],\"label_warnings\":[],\"cannot_verify\":[\"CETEARYL OLIVATE\",\"SORBITAN OLIVATE\",\"POLYHYDROXYSTEARIC ACID\",\"CERAMIDE QX-4\",\"POLYGLYCERYL-3 POLYRICINOLEATE\"]}</verdict>\nPHENOXYETHANOL is a permitted preservative (Annex V/29) up to 1 %; the concentration is not given, so it must be checked. CETEARYL OLIVATE, SORBITAN OLIVATE, POLYHYDROXYSTEARIC ACID, CERAMIDE QX-4, POLYGLYCERYL-3 POLYRICINOLEATE and 1 more cannot be verified against the EU glossary.",
+    "seconds": 20.5,
+    "result": {
+     "parsed": true,
+     "claims": [
+      [
+       "flag",
+       "PHENOXYETHANOL",
+       "check_limit (EU-V-29)",
+       null
+      ],
+      [
+       "cannot verify",
+       "CETEARYL OLIVATE",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "SORBITAN OLIVATE",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "POLYHYDROXYSTEARIC ACID",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ],
+      [
+       "cannot verify",
+       "CERAMIDE QX-4",
+       "",
+       null
+      ],
+      [
+       "cannot verify",
+       "POLYGLYCERYL-3 POLYRICINOLEATE",
+       "",
+       "the verifier knows this name, or it is not in the list"
+      ]
+     ],
+     "certified": {
+      "flags": [
+       {
+        "inci": "PHENOXYETHANOL",
+        "rule_id": "EU-V-29",
+        "verdict": "check_limit"
+       }
+      ],
+      "label_warnings": [],
+      "cannot_verify": [
+       "CERAMIDE QX-4"
+      ]
+     },
+     "needs_check": [],
+     "missed": [
+      [
+       "cannot verify",
+       "HELIANTHUS ANNUUS (SUNFICWER) SEED OILT",
+       ""
+      ],
+      [
+       "cannot verify",
+       "NIGELLA SATIVA (BLACK CUMIN) SEED OILT",
+       ""
+      ]
+     ],
+     "added": [
+      [
+       "cannot verify",
+       "HELIANTHUS ANNUUS (SUNFICWER) SEED OILT",
+       "",
+       "not in the rule table or the EU ingredient glossary"
+      ],
+      [
+       "cannot verify",
+       "NIGELLA SATIVA (BLACK CUMIN) SEED OILT",
+       "",
+       "not in the rule table or the EU ingredient glossary"
+      ]
+     ],
+     "verifier": {
+      "jurisdiction": "EU",
+      "flags": [
+       {
+        "inci": "PHENOXYETHANOL",
+        "rule_id": "EU-V-29",
+        "annex": "V",
+        "status": "allowed_preservative",
+        "limit_text": "max 1%",
+        "branch": {
+         "label": null,
+         "scope": null,
+         "max_pct": 1.0,
+         "min_pct": null,
+         "basis": null,
+         "alt_pct": null,
+         "alt_basis": null,
+         "user": null,
+         "condition": null,
+         "limit_type": "product",
+         "source": "parsed",
+         "note": null
+        },
+        "verdict": "check_limit",
+        "reason": "concentration unknown; limit: max 1%"
+       }
+      ],
+      "label_warnings": [],
+      "cannot_verify": [
+       "HELIANTHUS ANNUUS (SUNFICWER) SEED OILT",
+       "CERAMIDE QX-4",
+       "NIGELLA SATIVA (BLACK CUMIN) SEED OILT"
+      ],
+      "no_restriction": [
+       "WATER",
+       "ETHYLHEXYL PALMITATE",
+       "BUTYLOCTYL SALICYLATE",
+       "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+       "TRIMETHYLPENTANEDIOL/ADIPIC ACID/GLYCERIN CROSSPOLYMER",
+       "CETEARYL OLIVATE",
+       "GLYCERIN",
+       "SORBITAN OLIVATE",
+       "TOCOPHERYL ACETATE",
+       "CETEARYL ALCOHOL",
+       "ISOSTEARYL GLUCOSIDE",
+       "PROPANEDIOL",
+       "ALUMINA",
+       "XANTHAN GUM",
+       "JOJOBA ESTERS",
+       "1,2-HEXANEDIOL",
+       "BISABOLOL",
+       "SOLANUM LYCOPERSICUM (TOMATO) SEED OIL",
+       "LECITHIN",
+       "POLYHYDROXYSTEARIC ACID",
+       "CAPRYLHYDROXAMIC ACID",
+       "CITRIC ACID",
+       "ISOPROPYL MYRISTATE",
+       "ISOSTEARIC ACID",
+       "POLYGLYCERYL-3 POLYRICINOLEATE",
+       "VACCINIUM MACROCARPON (CRANBERRY) SEED OIL",
+       "RUBUS IDAEUS (RED RASPBERRY) SEED OIL"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

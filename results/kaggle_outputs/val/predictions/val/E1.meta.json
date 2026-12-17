@@ -1,0 +1,71 @@
+{
+  "base_model": "/root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "base_model_repo": "Qwen/Qwen3.5-4B",
+  "base_model_commit": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "engine": "vllm",
+  "dtype": "float16",
+  "fake": false,
+  "batch_size": null,
+  "hf_oom_splits": null,
+  "hf_kernels": null,
+  "vllm_settings": {
+    "dtype": "float16",
+    "enforce_eager": true,
+    "gpu_memory_utilization": 0.85,
+    "max_model_len": 8192,
+    "max_num_seqs": 64,
+    "limit_mm_per_prompt": {
+      "image": 0,
+      "video": 0
+    },
+    "enable_lora": true,
+    "max_lora_rank": 16,
+    "max_loras": 1,
+    "seed": 0
+  },
+  "cuda_visible_devices": "1",
+  "worker": "vllm-gpu1",
+  "adapter_dir": null,
+  "adapter_sha256": null,
+  "tokenizer": {
+    "policy": "per-arm-v1",
+    "kind": "base",
+    "source": "AutoTokenizer.from_pretrained(base_model)"
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "max_tokens": 2048,
+    "stop": [
+      "<|im_end|>"
+    ],
+    "seed": 0
+  },
+  "dataset": "val_v1.jsonl",
+  "dataset_sha256": "c73eb1fcc6fe96c3f8f15c4caeb55d6cd7c6e512a1d69d36e4b1a2d27f71e9d7",
+  "prompt_sha256": "b414492db8577aea591dc04847fc7b4592de5e6236a07a01d77048890dce12ff",
+  "gate": {
+    "passed": true,
+    "verdict": "passed",
+    "reasons": [],
+    "item_ids": [
+      "val-T1-0000",
+      "val-T2-0080",
+      "val-T3-0130",
+      "val-T5-0160",
+      "val-T3-0133"
+    ],
+    "model_behaviour": [],
+    "pending_fp32_check": []
+  },
+  "degenerate_repetition_items": 0,
+  "seconds": 324.7,
+  "output_tokens": 42357,
+  "repetition_check": "span20>5",
+  "arm": "E1",
+  "arm_note": "base model + oracle rule-row retrieval (our name index; same resolver as gold)",
+  "n_items": 200,
+  "prompt_builder": "pramaan-prompt-v2",
+  "predictions_file": "E1.jsonl",
+  "predictions_sha256": "6576e32fb9eb7a38163c863f9172c44d857300d7a34ba5f6cd72a2f2435d8902",
+  "written_utc": "2026-12-16T17:31:09+00:00"
+}

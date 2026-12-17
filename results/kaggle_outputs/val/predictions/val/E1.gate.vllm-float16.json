@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "verdict": "passed",
+  "reasons": [],
+  "model_behaviour": [],
+  "pending_fp32_check": [],
+  "findings": [],
+  "item_ids": [
+    "val-T1-0000",
+    "val-T2-0080",
+    "val-T3-0130",
+    "val-T5-0160",
+    "val-T3-0133"
+  ],
+  "outputs": [
+    {
+      "id": "val-T1-0000",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"CARAMEL\",\"rule_id\":\"EU-IV-146\",\"verdict\":\"within_limit\"}],\"label_warnings\":[\"ALPHA-ISOMETHYL IONONE\"],\"cannot_verify\":[]}</verdict>\n\nThe ingredient CARAMEL is permitted in rinse-off products under EU-IV-146 provided it meets purity criteria. ALPHA-ISOMETHYL IONONE is a fragrance allergen that must be declared on the label if present in sufficient quantities.",
+      "n_output_tokens": 104
+    },
+    {
+      "id": "val-T2-0080",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"HC YELLOW NO 7\",\"rule_id\":\"EU-III-260\",\"verdict\":\"over_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\nThe ingredient HC YELLOW NO 7 is restricted to a maximum of 0.25% in oxidative hair dye products, and the product contains it at 0.325%, which exceeds this limit.",
+      "n_output_tokens": 89
+    },
+    {
+      "id": "val-T3-0130",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"BUTYLPHENYL METHYLPROPIONAL\",\"rule_id\":\"EU-II-1666\",\"verdict\":\"not_allowed\"},{\"inci\":\"METHYLISOTHIAZOLINONE\",\"rule_id\":\"EU-V-57\",\"verdict\":\"not_allowed_for_product_type\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-III-45\",\"verdict\":\"check_scope\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-V-34\",\"verdict\":\"check_limit\"},{\"inci\":\"LIMONENE\",\"rule_id\":\"EU-III-88\",\"verdict\":\"check_limit\"},{\"inci\":\"LINALOOL\",\"rule_id\":\"EU-III-84\",\"verdict\":\"check_limit\"},{\"inci\":\"GERANIOL\",\"rule_id\":\"EU-III-78\",\"verdict\":\"check_limit\"},{\"inci\":\"CITRONELLOL\",\"rule_id\":\"EU-III-86\",\"verdict\":\"check_limit\"},{\"inci\":\"ALPHA-ISOMETHYL IONONE\",\"rule_id\":\"EU-III-90\",\"verdict\":\"check_limit\"},{\"inci\":\"HEXYL CINNAMAL\",\"rule_id\":\"EU-III-87\",\"verdict\":\"check_limit\"},{\"inci\":\"BENZYL BENZOATE\",\"rule_id\":\"EU-III-85\",\"verdict\":\"check_limit\"},{\"inci\":\"BENZYL SALICYLATE\",\"rule_id\":\"EU-III-75\",\"verdict\":\"check_limit\"},{\"inci\":\"CITRAL\",\"rule_id\":\"EU-III-70\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LIMONENE\",\"LINALOOL\",\"GERANIOL\",\"CITRONELLOL\",\"ALPHA-ISOMETHYL IONONE\",\"HEXYL CINNAMAL\",\"BENZYL BENZOATE\",\"BENZYL SALICYLATE\",\"CITRAL\"],\"cannot_verify\":[]}</verdict>\n\nNo, Benzyl Alcohol does not need to be declared because its concentration (0.0012%) is below the 0.001% threshold for leave-on products, and it is not listed as a fragrance allergen. However, the product contains prohibited ingredients (Butylphenyl Methylpropional) and restricted preservatives (Methylisothiazolinone) that are not allowed in this product type.",
+      "n_output_tokens": 494
+    },
+    {
+      "id": "val-T5-0160",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"within_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\n\nThe ingredient PHENOXYETHANOL is permitted in leave-on products with a maximum limit of 1%, and the provided list does not exceed this threshold. No other ingredients in the list are prohibited, restricted, or require specific label warnings based on the EU Cosmetics Regulation.",
+      "n_output_tokens": 101
+    },
+    {
+      "id": "val-T3-0133",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"SODIUM BENZOATE\",\"rule_id\":\"EU-V-1\",\"verdict\":\"within_limit\"},{\"inci\":\"MENTHOL\",\"rule_id\":\"EU-III-338\",\"verdict\":\"within_limit\"},{\"inci\":\"PIROCTONE OLAMINE\",\"rule_id\":\"EU-V-35\",\"verdict\":\"within_limit\"},{\"inci\":\"ACRYLAMIDOPROPYLTRIMONIUM CHLORIDE/ACRYLAMIDE COPOLYMER\",\"rule_id\":\"EU-III-66\",\"verdict\":\"within_limit\"},{\"inci\":\"TEA-DODECYLBENZENESULFONATE\",\"rule_id\":\"EU-III-62\",\"verdict\":\"within_limit\"},{\"inci\":\"TEA-SULFATE\",\"rule_id\":\"EU-III-62\",\"verdict\":\"within_limit\"},{\"inci\":\"SODIUM HYDROXIDE\",\"rule_id\":\"EU-III-15a\",\"verdict\":\"within_limit\"},{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"within_limit\"},{\"inci\":\"CITRUS LIMON JUICE\",\"rule_id\":\"EU-II-358\",\"verdict\":\"not_allowed\"},{\"inci\":\"BENZYL SALICYLATE\",\"rule_id\":\"EU-III-75\",\"verdict\":\"within_limit\"},{\"inci\":\"HEXYL CINNAMAL\",\"rule_id\":\"EU-III-87\",\"verdict\":\"within_limit\"},{\"inci\":\"LIMONENE\",\"rule_id\":\"EU-III-88\",\"verdict\":\"within_limit\"},{\"inci\":\"LINALOOL\",\"rule_id\":\"EU-III-84\",\"verdict\":\"within_limit\"},{\"inci\":\"LINALYL ACETATE\",\"rule_id\":\"EU-III-337\",\"verdict\":\"within_limit\"},{\"inci\":\"TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES\",\"rule_id\":\"EU-III-344\",\"verdict\":\"within_limit\"},{\"inci\":\"CI 42090\",\"rule_id\":\"EU-III-190\",\"verdict\":\"within_limit\"},{\"inci\":\"CI 47005\",\"rule_id\":\"EU-III-326\",\"verdict\":\"within_limit\"},{\"inci\":\"CI 77891\",\"rule_id\":\"EU-IV-76\",\"verdict\":\"within_limit\"}],\"label_warnings\":[\"HEXYL CINNAMAL\",\"LIMONENE\",\"LINALOOL\",\"LINALYL ACETATE\",\"TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES\"],\"cannot_verify\":[]}</verdict>\n\nThe product contains Citrus Limon Juice, which is prohibited in rinse-off products under EU Annex II. Additionally, the fragrance allergens Hexyl Cinnamal, Limonene, Linalool, Linalyl Acetate, and Tetramethyl Acetyloctahydronaphthalenes must be declared on the label because their concentration (0.005%) exceeds the 0.001% threshold for rinse-off products.",
+      "n_output_tokens": 650
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "E0": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "d5cabf0b302201e4427682d07b353a416ff6974b6e263ab55ae66de13943e103",
+    "seconds": 426.0,
+    "gate_notes": [
+      "val-T1-0011: degenerate repetition in float16, reproduced in float32 earlier (fp32_repetition_evidence_v1.json: Kaggle run 1, transformers float32 gate (E0.gate.hf-float32.json)): model behaviour, kept and scored as wrong"
+    ]
+  },
+  "E0-3shot": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "df5f4ac8237c288552238301baad7d9e52c116f476a8df8c33ca5e9acc3180bb",
+    "seconds": 411.2,
+    "gate_notes": []
+  },
+  "S0": {
+    "status": "pending_fp32_check",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "db902f86477aaa4148fde179b21cdd048a3974fdfc8a01d591885c0efda11a9f",
+    "pending_fp32_check": [
+      "val-T1-0000"
+    ],
+    "reason": "val-T1-0000: degenerate repetition in float16; float32 check pending",
+    "seconds": 708.7
+  },
+  "E4": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "8fd663488c13ec8ced4e92502011bddc2a54baf5cdf6929d4e4b9eb3f14c568f",
+    "seconds": 453.7,
+    "gate_notes": []
+  }
+}

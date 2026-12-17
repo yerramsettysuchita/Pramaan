@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "verdict": "passed",
+  "reasons": [],
+  "model_behaviour": [],
+  "pending_fp32_check": [],
+  "findings": [],
+  "item_ids": [
+    "test-T1-0000",
+    "test-T2-0800",
+    "test-T3-1300",
+    "test-T5-1600",
+    "test-T5-1864"
+  ],
+  "outputs": [
+    {
+      "id": "test-T1-0000",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"VIOLET 2\",\"rule_id\":\"EU-II-100\",\"verdict\":\"not_allowed\"},{\"inci\":\"GREEN 6\",\"rule_id\":\"EU-II-100\",\"verdict\":\"not_allowed\"}],\"label_warnings\":[\"FRAGRANCE\"],\"cannot_verify\":[]}</verdict>\n\nViolet 2 and Green 6 are prohibited colorants in EU Annex II, making them illegal in leave-on cosmetic products like deodorants. The fragrance must be declared on the label as it is an allergen, but no ingredient names could not be verified against the EU glossary.",
+      "n_output_tokens": 129
+    },
+    {
+      "id": "test-T2-0800",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"2,7-NAPHTHALENEDIOL\",\"rule_id\":\"EU-II-10\",\"verdict\":\"not_allowed\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\n\n2,7-Naphthalenediol is listed in Annex II of Regulation (EC) No 1223/2009 as a prohibited substance in all cosmetic products, with no exceptions for leave-on products or hair dyes. Consequently, its presence at 0.5% renders the product non-compliant.",
+      "n_output_tokens": 116
+    },
+    {
+      "id": "test-T3-1300",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"LIMONENE\",\"rule_id\":\"EU-II-26\",\"verdict\":\"within_limit\"},{\"inci\":\"EUGÉNOL\",\"rule_id\":\"EU-II-26\",\"verdict\":\"within_limit\"},{\"inci\":\"ALCOOL BENZYLIQUE\",\"rule_id\":\"EU-II-26\",\"verdict\":\"within_limit\"},{\"inci\":\"SODIUM SACCHARIN\",\"rule_id\":\"EU-II-26\",\"verdict\":\"within_limit\"}],\"label_warnings\":[\"LIMONENE\",\"EUGÉNOL\",\"ALCOOL BENZYLIQUE\",\"SODIUM SACCHARIN\"],\"cannot_verify\":[]}</verdict>\n\nThe product is a rinse-off oral care item, so the 1% fragrance allergen threshold applies to the total concentration of listed allergens. Since the formula contains 0.012% Limonene and no other allergens are listed, the total is well within the 1% limit, meaning only Limonene, Eugenol, Alcohol Benzylic, and Sodium Saccharin must be declared on the label.",
+      "n_output_tokens": 228
+    },
+    {
+      "id": "test-T5-1600",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"ETHYLHEXYL CHROMONYL ACETATE\",\"rule_id\":\"EU-II-100\",\"verdict\":\"not_allowed\"},{\"inci\":\"ARGILIA\",\"rule_id\":\"EU-VI-1\",\"verdict\":\"not_allowed_for_product_type\"}],\"label_warnings\":[\"CITRUS SINENSIS PEEL OIL EXPRESSED\",\"CINNAMOMUM ZEYLANICUM BARK OIL\"],\"cannot_verify\":[]}</verdict>\n\nEthylhexyl chromonyl acetate is prohibited in rinse-off products under EU Annex II, and Argilia (kaolin) is not permitted in rinse-off products under EU Annex VI. Additionally, the essential oils and fragrance components listed must be declared on the label as allergens.",
+      "n_output_tokens": 162
+    },
+    {
+      "id": "test-T5-1864",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"C160730/EXT. VIOLET2\",\"rule_id\":\"EU-II-10\",\"verdict\":\"not_allowed\"},{\"inci\":\"C161570/GREEN 5\",\"rule_id\":\"EU-II-10\",\"verdict\":\"not_allowed\"},{\"inci\":\"PARFUM/FRAGRANCE\",\"rule_id\":\"EU-IV-1\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LIMONENE\"],\"cannot_verify\":[]}</verdict>\n\nThe product contains Violet 2 (C160730) and Green 5 (C161570), which are prohibited colorants in rinse-off products under EU Annex II. Additionally, the fragrance allergen Limonene must be declared on the label if present in sufficient quantities.",
+      "n_output_tokens": 174
+    }
+  ]
+}

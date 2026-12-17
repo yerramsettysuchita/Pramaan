@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "verdict": "passed",
+  "reasons": [],
+  "model_behaviour": [],
+  "pending_fp32_check": [],
+  "findings": [],
+  "item_ids": [
+    "val-T1-0000",
+    "val-T2-0080",
+    "val-T3-0130",
+    "val-T5-0160",
+    "val-T3-0133"
+  ],
+  "outputs": [
+    {
+      "id": "val-T1-0000",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"CARAMEL\",\"rule_id\":\"EU-IV-146\",\"verdict\":\"check_scope\"}],\"label_warnings\":[],\"cannot_verify\":[\"SODIUM OLIVAM - PHOACETATE\",\"ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL\"]}</verdict>\nCARAMEL is a permitted colourant (Annex IV/146) up to the purity criteria as set out in Commission Directive 95/45/EC (E150a-d); check scope. SODIUM OLIVAM - PHOACETATE, ALPHA-ISOMETHYL IONONE BENZYL ALCOHOL cannot be verified against the EU glossary.",
+      "n_output_tokens": 159
+    },
+    {
+      "id": "val-T2-0080",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"HC YELLOW NO 7\",\"rule_id\":\"EU-III-260\",\"verdict\":\"over_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\nHC YELLOW NO 7 is a restricted substance (Annex III/260) up to 0.25 % in hair dye substance in oxidative hair dye products; this product's level exceeds it.",
+      "n_output_tokens": 89
+    },
+    {
+      "id": "val-T3-0130",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"},{\"inci\":\"METHYLISOTHIAZOLINONE\",\"rule_id\":\"EU-V-57\",\"verdict\":\"check_limit\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-III-45\",\"verdict\":\"check_scope\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-V-34\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LIMONENE\",\"LINALOOL\",\"GERANIOL\",\"BENZYL ALCOHOL\",\"CITRONELLOL\",\"ALPHA-ISOMETHYL IONONE\",\"HEXYL CINNAMAL\",\"BENZYL BENZOATE\",\"BENZYL SALICYLATE\",\"CITRAL\"],\"cannot_verify\":[\"BUTYLPHENYL METHYLPROPIONAL\"]}</verdict>\nBENZYL ALCOHOL is a permitted preservative (Annex V/34) up to 1 %; the concentration is not given, so it must be checked. 3 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LIMONENE, LINALOOL, GERANIOL and 6 more; BUTYLPHENYL METHYLPROPIONAL cannot be verified against the EU glossary.",
+      "n_output_tokens": 292
+    },
+    {
+      "id": "val-T5-0160",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"}],\"label_warnings\":[],\"cannot_verify\":[\"CETEARYL OLIVATE\",\"SORBITAN OLIVATE\",\"POLYHYDROXYSTEARIC ACID\",\"CERAMIDE QX-4\",\"POLYGLYCERYL-3 POLYRICINOLEATE\"]}</verdict>\nPHENOXYETHANOL is a permitted preservative (Annex V/29) up to 1 %; the concentration is not given, so it must be checked. CETEARYL OLIVATE, SORBITAN OLIVATE, POLYHYDROXYSTEARIC ACID, CERAMIDE QX-4, POLYGLYCERYL-3 POLYRICINOLEATE and 1 more cannot be verified against the EU glossary.",
+      "n_output_tokens": 191
+    },
+    {
+      "id": "val-T3-0133",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"SODIUM BENZOATE\",\"rule_id\":\"EU-V-1\",\"verdict\":\"check_limit\"},{\"inci\":\"PIROCTONE OLAMINE\",\"rule_id\":\"EU-III-61\",\"verdict\":\"check_scope\"},{\"inci\":\"PIROCTONE OLAMINE\",\"rule_id\":\"EU-V-35\",\"verdict\":\"check_limit\"},{\"inci\":\"ACRYLAMIDOPROPYLTRIMONIUM CHLORIDE/ACRYLAMIDE COPOLYMER\",\"rule_id\":\"EU-III-66\",\"verdict\":\"check_scope\"},{\"inci\":\"TEA-DODECYLBENZENESULFONATE\",\"rule_id\":\"EU-III-62\",\"verdict\":\"check_limit\"},{\"inci\":\"TEA-SULFATE\",\"rule_id\":\"EU-III-62\",\"verdict\":\"check_limit\"},{\"inci\":\"SODIUM HYDROXIDE\",\"rule_id\":\"EU-III-15a\",\"verdict\":\"check_scope\"},{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"},{\"inci\":\"BENZYL SALICYLATE\",\"rule_id\":\"EU-III-75\",\"verdict\":\"check_limit\"},{\"inci\":\"CI 42090\",\"rule_id\":\"EU-III-190\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 47005\",\"rule_id\":\"EU-III-326\",\"verdict\":\"check_scope\"}],\"label_warnings\":[\"MENTHOL\",\"HEXYL CINNAMAL\",\"LIMONENE\",\"LINALOOL\",\"LINALYL ACETATE\",\"TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES\"],\"cannot_verify\":[\"ACRYLAMIDOPROPYLTRIMONIUM CHLORIDE/ACRYLAMIDE COPOLYMER\",\"POLOXAMER 407\",\"PPG-6\",\"CITRUS AURANTIUM PEEL OIL\"]}</verdict>\nMENTHOL, HEXYL CINNAMAL, LIMONENE, LINALOOL, LINALYL ACETATE, TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES",
+      "n_output_tokens": 471
+    }
+  ]
+}

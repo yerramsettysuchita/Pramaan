@@ -1,0 +1,1413 @@
+﻿"n","row_id","lang","task","source","decision","reasons","adaption_verdict","product_type","product_context","inci_text","concentrations","gold_verdict","adaption_prompt","adaption_completion","certified_completion","label_adaption_answer","label_certifier_right","label_notes"
+"1","seed-00122","hi","T1","seed v2","repair","explanation length: 1570 characters","other_schema","rinse_off","soap","SODIUM PALMATE, SODIUM COCOATE, AQUA (WATER), GLYCERIN, PARFUM, BUTYROSPERMUM PARKII (SHEA) BUTTER, DONKEY MILK, MEL, SODIUM CHLORIDE, TETRASODIUM GLUTAMATE DIACETATE","","{""flags"": [], ""label_warnings"": [], ""cannot_verify"": []}","मैं एक रिन्स-ऑफ प्रोडक्ट (साबुन) की जाँच कर रहा हूँ।
+
+सामग्री सूची:
+SODIUM PALMATE, SODIUM COCOATE, AQUA (WATER), GLYCERIN, PARFUM, BUTYROSPERMUM PARKII (SHEA) BUTTER, DONKEY MILK, MEL, SODIUM CHLORIDE, TETRASODIUM GLUTAMATE DIACETATE
+
+कृपया यूरोपीय संघ (EU) के कॉस्मेटिक रेगुलेशन के अनुसार निम्नलिखित विश्लेषण प्रदान करें:
+
+1. **अनुमति स्थिति**: पुष्टि करें कि क्या सूचीबद्ध सभी सामग्रियाँ EU में उपयोग के लिए अनुमत हैं।
+2. **निषिद्ध या प्रतिबंधित सामग्री**: यदि कोई भी सामग्री निषिद्ध है या किसी विशिष्ट प्रतिबंध (जैसे अधिकतम सांद्रता) के अधीन है, तो उसे चिह्नित करें।
+3. **आवश्यक लेबल घोषणाएं**: उन किसी भी सामग्रियों की पहचान करें जिनके लिए EU नियमों के तहत लेबल पर विशेष घोषणा (जैसे एलर्जेन चेतावनी) अनिवार्य है।
+4. **असत्यापित नाम**: उन किसी भी रासायनिक या व्यापारिक नामों को हाइलाइट करें जिन्हें सत्यापित करना कठिन हो सकता है या जो असामान्य प्रतीत होते हैं।
+
+कृपया अपने उत्तर को स्पष्ट खंडों में व्यवस्थित करें और जहाँ लागू हो, बुलेट पॉइंट्स का उपयोग करें।","यूरोपीय संघ (EU) कॉस्मेटिक रेगुलेशन (EC) No 1223/2009 के आधार पर आपके द्वारा दी गई सामग्री सूची का विश्लेषण नीचे दिया गया है:
+
+**1. अनुमति स्थिति**
+* सूचीबद्ध सभी सामग्रियाँ (SODIUM PALMATE, SODIUM COCOATE, AQUA, GLYCERIN, PARFUM, BUTYROSPERMUM PARKII BUTTER, DONKEY MILK, MEL, SODIUM CHLORIDE, TETRASODIUM GLUTAMATE DIACETATE) EU कॉस्मेटिक रेगुलेशन के तहत उपयोग के लिए अनुमत हैं। सोडियम पामेट और सोडियम कोकोट साबुन के आधार के रूप में मानक स्वीकृत सामग्रियाँ हैं।
+
+**2. निषिद्ध या प्रतिबंधित सामग्री**
+* **निषिद्ध**: इस सूची में कोई भी सामग्री निषिद्ध पदार्थों की सूची (Annex II) के अंतर्गत नहीं आती है।
+* **प्रतिबंधित**: इस सूची में ऐसी कोई सामग्री नहीं है जो Annex III के तहत विशिष्ट सांद्रता प्रतिबंधों के अधीन हो।
+* **डोनकी मिल्क (Donkey Milk)**: यह पशु व्युत्पन्न सामग्री है। गैर-रूमिनेंट (non-ruminant) होने के कारण इस पर BSE/TSE संबंधी कड़े प्रतिबंध नहीं हैं, लेकिन सुरक्षा मूल्यांकन के तहत स्रोत की पुष्टि आवश्यक है।
+
+**3. आवश्यक लेबल घोषणाएं**
+* **PARFUM (सुगंध)**: यदि इसमें Annex III में सूचीबद्ध 26 संभावित एलरर्जेन में से कोई भी पदार्थ रिन्स-ऑफ उत्पाद में 0.01% से अधिक सांद्रता में मौजूद है, तो उसे अवयव सूची में अलग से नामित करना अनिवार्य है।
+* अन्य सभी सामग्रियों के लिए कोई विशेष चेतावनी या अनिवार्य घोषणा आवश्यक नहीं है।
+
+**4. असत्यापित नाम**
+* सभी रासायनिक और व्यापारिक नाम मानक INCI प्रारूप का पालन करते हैं। कोई भी नाम असामान्य या असत्यापित नहीं है।
+* 'DONKEY MILK' एक स्वीकार्य INCI नाम है (वैकल्पिक रूप से LAC ASINUM का भी उपयोग किया जा सकता है)।
+* 'MEL' (शहद) और 'TETRASODIUM GLUTAMATE DIACETATE' (कीलेटिंग एजेंट) सही ढंग से नामित मान्य अवयव हैं।
+
+<verdict>
+{
+  ""permitted"": true,
+  ""prohibited"": [],
+  ""restricted"": [],
+  ""mandatory_labeling"": [
+    ""Fragrance allergens (if present above 0.01% in rinse-off products)""
+  ],
+  ""unverified_names"": []
+}
+</verdict>","<verdict>{""flags"":[],""label_warnings"":[],""cannot_verify"":[]}</verdict>
+यूरोपीय संघ के अनुलग्नक II से VI के अंतर्गत कोई भी घटक निषिद्ध या सीमित नहीं है।","","",""
+"2","seed-00328","hi","T1","seed v2","repair","explanation length: 1920 characters","other_schema","rinse_off","shampoo, hair","AQUA, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, COCO-GLUCOSIDE, GLYCERIN, ZINC COCO-SULFATE, GLYCOL DISTEARATE, PARFUM, PANTHENOL, PEG-200 HYDROGENATED GLYCERYL PALMATE, PEG-7 GLYCERYL COCOATE, SODIUM CHLORIDE, SALICYLIC ACID, SODIUM BENZOATE, PEG-40 HYDROGENATED CASTOR OIL, BUTYLENE GLYCOL, POLYQUATERNIUM-7, C12-13 ALKYL LACTATE, GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, MENTHOL, SODIUM LAUROYL LACTYLATE, SODIUM CAPROYL LACTYLATE, POLYSORBATE 20, LINALOOL, LIMONENE, BENZYL SALICYLATE, PIPER NIGRUM FRUIT EXTRACT, PROPYLENE GLYCOL, MENTHA PIPERITA LEAF EXTRACT, METHYLCHLOROISOTHIAZOLINONE, INGA ALBA BARK EXTRACT, METHYLISOTHIAZOLINONE, CI 19140, CI 42090","","{""flags"": [{""inci"": ""ZINC COCO-SULFATE"", ""rule_id"": ""EU-III-24"", ""verdict"": ""check_limit""}, {""inci"": ""SALICYLIC ACID"", ""rule_id"": ""EU-III-98"", ""verdict"": ""check_limit""}, {""inci"": ""SALICYLIC ACID"", ""rule_id"": ""EU-V-3"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""POLYQUATERNIUM-7"", ""rule_id"": ""EU-III-66"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL SALICYLATE"", ""rule_id"": ""EU-III-75"", ""verdict"": ""check_limit""}, {""inci"": ""METHYLCHLOROISOTHIAZOLINONE"", ""rule_id"": ""EU-V-39"", ""verdict"": ""check_limit""}, {""inci"": ""METHYLISOTHIAZOLINONE"", ""rule_id"": ""EU-V-39"", ""verdict"": ""check_limit""}, {""inci"": ""METHYLISOTHIAZOLINONE"", ""rule_id"": ""EU-V-57"", ""verdict"": ""check_limit""}, {""inci"": ""CI 19140"", ""rule_id"": ""EU-III-189"", ""verdict"": ""check_scope""}, {""inci"": ""CI 42090"", ""rule_id"": ""EU-III-190"", ""verdict"": ""check_scope""}], ""label_warnings"": [""MENTHOL"", ""LINALOOL"", ""LIMONENE"", ""BENZYL SALICYLATE""], ""cannot_verify"": [""PIPER NIGRUM FRUIT EXTRACT""]}","आप एक विन्यासित रसायन विशेषज्ञ और यूरोपीय संघ (EU) के कॉस्मेटिक विनियमन (Regulation (EC) No 1223/2009) के विशेषज्ञ हैं। मैं एक रिंस-ऑफ प्रोडक्ट (शैम्पू) की जांच कर रहा/रही हूं।
+
+कृपया नीचे दी गई सामग्री सूची का विश्लेषण करें:
+
+""AQUA, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, COCO-GLUCOSIDE, GLYCERIN, ZINC COCO-SULFATE, GLYCOL DISTEARATE, PARFUM, PANTHENOL, PEG-200 HYDROGENATED GLYCERYL PALMATE, PEG-7 GLYCERYL COCOATE, SODIUM CHLORIDE, SALICYLIC ACID, SODIUM BENZOATE, PEG-40 HYDROGENATED CASTOR OIL, BUTYLENE GLYCOL, POLYQUATERNIUM-7, C12-13 ALKYL LACTATE, GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, MENTHOL, SODIUM LAUROYL LACTYLATE, SODIUM CAPROYL LACTYLATE, POLYSORBATE 20, LINALOOL, LIMONENE, BENZYL SALICYLATE, PIPER NIGRUM FRUIT EXTRACT, PROPYLENE GLYCOL, MENTHA PIPERITA LEAF EXTRACT, METHYLCHLOROISOTHIAZOLINONE, INGA ALBA BARK EXTRACT, METHYLISOTHIAZOLINONE, CI 19140, CI 42090""
+
+अपने विश्लेषण में निम्नलिखित बिंदुओं को स्पष्ट रूप से संबोधित करें:
+
+1. **EU अनुपालन स्थिति**: पुष्टि करें कि क्या यूरोपीय संघ में इस उत्पाद की सभी सूचीबद्ध सामग्रियां अनुमत हैं।
+2. **निषिद्ध या प्रतिबंधित सामग्री**: यदि कोई भी सामग्री पूरी तरह से निषिद्ध है या विशिष्ट सांद्रता सीमाओं (limits) या चेतावनियों के अधीन है, तो उनकी पहचान करें और संबंधित नियम बताएं।
+3. **अनिवार्य लेबल घोषणाएं**: EU नियमों के अनुसार, इस उत्पाद के लेबल पर किन विशिष्ट सामग्रियों (जैसे एलर्जन या संरक्षक) को अनिवार्य रूप से घोषित करना आवश्यक है?
+4. **असत्यापित नाम**: ऐसे किसी भी रासायनिक नाम या संक्षिप्त रूप को चिह्नित करें जो अस्पष्ट हैं या जिन्हें सार्वजनिक डेटाबेस में सत्यापित करना कठिन हो सकता है।
+
+कृपया अपना उत्तर संरचित, तथ्यात्मक और हिंदी भाषा में प्रदान करें।","**1. EU अनुपालन स्थिति**
+प्रदान की गई सामग्री सूची यूरोपीय संघ के कॉस्मेटिक विनियमन (EC) No 1223/2009 के सामान्य प्रावधानों के अनुरूप प्रतीत होती है, बशर्ते कि सभी प्रतिबंधित सामग्रियां निर्धारित सांद्रता सीमाओं के भीतर हों और उत्पाद सुरक्षा मूल्यांकन पूरा किया गया हो।
+
+**2. निषिद्ध या प्रतिबंधित सामग्री**
+*   **Salicylic Acid:** अनुलग्नक III (Annex III) के तहत प्रतिबंधित। रिंस-ऑफ हेयर प्रोडक्ट्स में अधिकतम 3.0% तक अनुमत है। यदि इसका उपयोग संरक्षक के रूप में किया जाता है, तो सीमा 0.5% है।
+*   **Methylchloroisothiazolinone और Methylisothiazolinone (MCI/MI):** अनुलग्नक V (Annex V) के तहत संरक्षक। लीव-ऑन उत्पादों में इनका उपयोग निषिद्ध है। रिंस-ऑफ उत्पादों में इनकी संयुक्त सांद्रता अधिकतम 0.0015% (15 ppm) होनी चाहिए (3:1 के अनुपात में)।
+*   **Zinc Coco-Sulfate:** अनुलग्नक III के तहत प्रतिबंधित; अन्य उत्पादों में 1% तक सीमित। चूंकि सांद्रता नहीं दी गई है, इसलिए इसकी जांच की जानी चाहिए।
+*   **CI 19140 और CI 42090:** अनुलग्नक IV (Annex IV) के तहत अनुमत रंगक हैं, बशर्ते वे शुद्धता मानदंडों को पूरा करें।
+
+**3. अनिवार्य लेबल घोषणाएं**
+EU नियमों के अनुसार, लेबल पर निम्नलिखित घोषणाएं अनिवार्य हैं:
+*   **संरक्षक चेतावनी:** यदि MCI और MI मौजूद हैं, तो लेबल पर स्पष्ट रूप से ""Contains methylchloroisothiazolinone and methylisothiazolinone: may produce an allergic reaction"" अंकित होना आवश्यक है।
+*   **सैलिसिलिक एसिड:** यदि इसका उपयोग संरक्षक के अलावा अन्य उद्देश्य के लिए किया गया है, तो लेबल पर ""Contains salicylic acid"" और ""Do not use on children under 3 years of age"" अंकित होना आवश्यक है।
+*   **सुगंध एलर्जन:** Linalool, Limonene, और Benzyl Salicylate को सामग्री सूची में स्पष्ट रूप से सूचीबद्ध किया जाना चाहिए (यदि रिंस-ऑफ उत्पादों में सांद्रता 0.001% से अधिक है)।
+
+**4. असत्यापित नाम**
+सूची में उपयोग किए गए अधिकांश रासायनिक नाम मानक INCI शब्दावली के अनुसार मान्य और सत्यापित हैं। हालांकि, ""PIPER NIGRUM FRUIT EXTRACT"" को EU की मानक INCI शब्दावली के खिलाफ सत्यापित करना कठिन है, इसलिए इसकी जांच की जानी चाहिए।
+
+<verdict>
+{
+  ""compliance_status"": ""Generally compliant, subject to concentration limits of restricted ingredients"",
+  ""restricted_ingredients"": [
+    {
+      ""ingredient"": ""Salicylic Acid"",
+      ""restriction"": ""Maximum 3.0% in rinse-off hair products (0.5% if used as a preservative)""
+    },
+    {
+      ""ingredient"": ""Methylchloroisothiazolinone / Methylisothiazolinone"",
+      ""restriction"": ""Maximum 0.0015% (15 ppm) in rinse-off products""
+    },
+    {
+      ""ingredient"": ""Zinc Coco-Sulfate"",
+      ""restriction"": ""Maximum 1% in other products; concentration must be verified""
+    }
+  ],
+  ""mandatory_declarations"": [
+    ""Methylchloroisothiazolinone (Warning)"",
+    ""Methylisothiazolinone (Warning)"",
+    ""Salicylic Acid (Warning)"",
+    ""Linalool"",
+    ""Limonene"",
+    ""Benzyl Salicylate""
+  ],
+  ""unverified_names"": [
+    ""PIPER NIGRUM FRUIT EXTRACT""
+  ]
+}
+</verdict>","<verdict>{""flags"":[{""inci"":""ZINC COCO-SULFATE"",""rule_id"":""EU-III-24"",""verdict"":""check_limit""},{""inci"":""SALICYLIC ACID"",""rule_id"":""EU-III-98"",""verdict"":""check_limit""},{""inci"":""SALICYLIC ACID"",""rule_id"":""EU-V-3"",""verdict"":""check_limit""},{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""POLYQUATERNIUM-7"",""rule_id"":""EU-III-66"",""verdict"":""check_scope""},{""inci"":""BENZYL SALICYLATE"",""rule_id"":""EU-III-75"",""verdict"":""check_limit""},{""inci"":""METHYLCHLOROISOTHIAZOLINONE"",""rule_id"":""EU-V-39"",""verdict"":""check_limit""},{""inci"":""METHYLISOTHIAZOLINONE"",""rule_id"":""EU-V-39"",""verdict"":""check_limit""},{""inci"":""METHYLISOTHIAZOLINONE"",""rule_id"":""EU-V-57"",""verdict"":""check_limit""},{""inci"":""CI 19140"",""rule_id"":""EU-III-189"",""verdict"":""check_scope""},{""inci"":""CI 42090"",""rule_id"":""EU-III-190"",""verdict"":""check_scope""}],""label_warnings"":[""MENTHOL"",""LINALOOL"",""LIMONENE"",""BENZYL SALICYLATE""],""cannot_verify"":[""PIPER NIGRUM FRUIT EXTRACT""]}</verdict>
+ZINC COCO-SULFATE एक सीमित उपयोग वाला पदार्थ है (अनुलग्नक III/24), अधिकतम 1 %; सांद्रता नहीं दी गई है, इसलिए इसकी जाँच आवश्यक है। 10 और सीमित-घटक संकेत वर्डिक्ट में सूचीबद्ध हैं; MENTHOL, LINALOOL, LIMONENE और 1 अन्य पर सुगंध-एलर्जेन लेबलिंग लागू होती है; PIPER NIGRUM FRUIT EXTRACT को यूरोपीय संघ की शब्दावली में सत्यापित नहीं किया जा सकता।","","",""
+"3","seedx-00464","en","T1","seed v3-extra","repair","explanation length: 993 characters | explanation regulation: Regulation (EC) No 1272/2008","other_schema","leave_on","nail polish, nail","BUTYL ACETATE, ETHYL ACETATE, NITROCELLULOSE, ADIPIC ACID/NEOPENTYL GLYCOL/TRIMELLITIC ANHYDRIDE COPOLYMER, ACETYL TRIBUTYL CITRATE, ALCOHOL, STARALKONIUM BENTONITE, ISOPROPYL ALCOHOL, N-BUTYL ALCOHOL, PHOSPHORIC ACID, DIACETONE ALCOHOL, DIATOMACEOUS EARTH","","{""flags"": [], ""label_warnings"": [], ""cannot_verify"": [""STARALKONIUM BENTONITE""]}","Analyze the following cosmetic ingredient list and product type against EU Cosmetics Regulation Annexes II (Prohibited), III (Restricted), IV (Allowed Colorants), V (Allowed Preservatives), and VI (Allowed UV Filters).
+
+**Input Data:**
+- **Ingredients:** BUTYL ACETATE, ETHYL ACETATE, NITROCELLULOSE, ADIPIC ACID/NEOPENTYL GLYCOL/TRIMELLITIC ANHYDRIDE COPOLYMER, ACETYL TRIBUTYL CITRATE, ALCOHOL, STARALKONIUM BENTONITE, ISOPROPYL ALCOHOL, N-BUTYL ALCOHOL, PHOSPHORIC ACID, DIACETONE ALCOHOL, DIATOMACEOUS EARTH
+- **Product Type:** leave-on product (nail polish, nail)
+
+**Required Analysis:**
+1. **Restrictions:** Identify any ingredients listed in Annexes III, IV, V, or VI and report their specific usage limits, conditions of use, or purity criteria applicable to this product type.
+2. **Label Warnings:** Extract mandatory labeling statements (e.g., warnings, precautions) associated with any restricted ingredients found.
+3. **Unverifiable Names:** Identify any ingredient names in the provided list that do not match standard INCI (International Nomenclature of Cosmetic Ingredients) names or appear to be misspelled (e.g., potential typos), flagging them as unverifiable.
+
+Present the findings clearly, separating restrictions, warnings, and unverifiable names.","<verdict>
+{
+  ""restrictions"": ""None of the listed ingredients are subject to specific usage limits or conditions under Annexes III, IV, V, or VI."",
+  ""warnings"": ""None mandatory under the Cosmetics Regulation Annexes."",
+  ""unverifiable_names"": ""STARALKONIUM BENTONITE""
+}
+</verdict>
+
+### 1. Restrictions (Annexes III, IV, V, VI)
+None of the listed ingredients are currently subject to specific usage limits, conditions of use, or purity criteria under Annexes III, IV, V, or VI of Regulation (EC) No 1223/2009 for leave-on nail products. The solvents and film formers identified are generally permitted without specific annex restrictions.
+
+### 2. Label Warnings
+No mandatory warning statements under the Cosmetics Regulation Annexes are triggered by this ingredient list. Note that flammability warnings may be required under CLP Regulation (EC) No 1272/2008 due to the presence of volatile solvents (e.g., Butyl Acetate, Ethyl Acetate, Alcohols), though this falls outside the Cosmetics Regulation Annex labeling requirements.
+
+### 3. Unverifiable Names
+- **STARALKONIUM BENTONITE:** This does not match a valid INCI name and is likely a typographical error for **STEARALKONIUM BENTONITE**. Verification with the supplier is recommended to ensure correct labeling compliance.","<verdict>{""flags"":[],""label_warnings"":[],""cannot_verify"":[""STARALKONIUM BENTONITE""]}</verdict>
+No ingredient is prohibited or restricted under EU Annexes II to VI. STARALKONIUM BENTONITE cannot be verified against the EU glossary.","","",""
+"4","seedx-00502","en","T1","seed v3-extra","repair","explanation length: 1828 characters | explanation annex_entry: Annex III/12 | explanation annex_entry: Annex III/45","other_schema","rinse_off","toothpaste, oral","AQUA, GLYCERIN, HYDRATED SILICA, CELLULOSE GUM, SODIUM LAURYL SULFATE, AROMA, SODIUM FLUORIDE, SODIUM SACCHARIN","","{""flags"": [{""inci"": ""SODIUM FLUORIDE"", ""rule_id"": ""EU-III-31"", ""verdict"": ""check_limit""}], ""label_warnings"": [], ""cannot_verify"": []}","Act as an expert regulatory compliance specialist for cosmetics and oral care products in the European Union. Analyze the following rinse-off oral product (toothpaste) ingredient list against current EU regulations (specifically Regulation (EC) No 1223/2009).
+
+Product Ingredient List:
+AQUA, GLYCERIN, HYDRATED SILICA, CELLULOSE GUM, SODIUM LAURYL SULFATE, AROMA, SODIUM FLUORIDE, SODIUM SACCHARIN
+
+Your task is to:
+1. Verify if every ingredient is allowed for use in rinse-off oral products in the EU.
+2. Flag any ingredients that are prohibited or subject to specific restrictions (e.g., concentration limits, purity criteria, or specific warnings).
+3. Identify any mandatory label declarations required for these ingredients (such as specific warning statements for fluoride or conditions of use).
+4. Explicitly note any ingredient names you cannot verify against official EU databases or inventories.
+
+Present your findings clearly, distinguishing between compliant ingredients, restricted/prohibited items, and labeling requirements.","### Regulatory Compliance Analysis: Regulation (EC) No 1223/2009
+
+#### 1. Compliant Ingredients
+The following ingredients are permitted for use in rinse-off oral products without specific concentration limits or prohibitions under Regulation (EC) No 1223/2009, subject to general safety assessment requirements:
+*   **AQUA**
+*   **GLYCERIN**
+*   **HYDRATED SILICA** (unless used in nano form, which requires specific labeling and CPNP notification)
+*   **CELLULOSE GUM**
+*   **SODIUM LAURYL SULFATE**
+*   **SODIUM SACCHARIN**
+
+#### 2. Restricted Ingredients
+*   **SODIUM FLUORIDE:** 
+    *   **Status:** Authorized under Annex III, Entry 12.
+    *   **Maximum Concentration:** 0.15% expressed as Fluorine (F). The concentration is not provided in the ingredient list, so it must be verified against this limit.
+    *   **Purity:** Must comply with specified purity criteria.
+
+#### 3. Mandatory Labeling and Declarations
+*   **Sodium Fluoride:**
+    *   The ingredient list must include ""Contains sodium fluoride.""
+    *   The concentration of fluoride must be clearly stated on the label in **ppm** or **mg/kg**.
+    *   Mandatory warning statements include:
+        *   ""Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimize swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.""
+        *   ""Keep out of reach of children.""
+*   **AROMA:** 
+    *   If the aroma contains any of the regulated fragrance allergens (Annex III, Entries 45-81) above the threshold limit (0.01% for rinse-off products), each allergen must be listed individually in the ingredients list.
+
+#### 4. Unverifiable Ingredients
+All listed ingredient names correspond to standard INCI nomenclature and are verifiable within the EU CosIng database. No unverified names were identified.
+
+<verdict>
+{
+  ""compliant"": [
+    ""AQUA"",
+    ""GLYCERIN"",
+    ""HYDRATED SILICA"",
+    ""CELLULOSE GUM"",
+    ""SODIUM LAURYL SULFATE"",
+    ""SODIUM SACCHARIN""
+  ],
+  ""restricted"": [
+    ""SODIUM FLUORIDE""
+  ],
+  ""labeling_requirements"": [
+    ""Sodium Fluoride: 'Contains sodium fluoride' declaration"",
+    ""Sodium Fluoride: Concentration in ppm/mg/kg"",
+    ""Sodium Fluoride: Child safety and usage warnings"",
+    ""Aroma: Disclosure of Annex III allergens if thresholds are exceeded""
+  ],
+  ""unverifiable"": []
+}
+</verdict>","<verdict>{""flags"":[{""inci"":""SODIUM FLUORIDE"",""rule_id"":""EU-III-31"",""verdict"":""check_limit""}],""label_warnings"":[],""cannot_verify"":[]}</verdict>
+SODIUM FLUORIDE is a restricted substance (Annex III/31) up to 0.15 % in oral products; the concentration is not given, so it must be checked.","","",""
+"5","seed-00105","te","T1","seed v2","repair","explanation length: 1060 characters","missing","rinse_off","soap","AQUA, POTASSIUM OLIVATE, LAVANDULA, ANGUSTIFOLIA FLOWER WATER, POTASSIUM COCOATE, SODIUM CHLORIDE, CITRIC ACID","","{""flags"": [], ""label_warnings"": [], ""cannot_verify"": [""LAVANDULA"", ""ANGUSTIFOLIA FLOWER WATER""]}","మీరు ఒక కాస్మెటిక్ భద్రతా నిపుణులు. కింద ఇవ్వబడిన ఉత్పత్తి సమాచారాన్ని EU కాస్మెటిక్స్ రెగ్యులేషన్ (EC) No 1223/2009 యొక్క అనుబంధాలు II (నిషిద్ధ పదార్థాలు), III (నిబంధనలకు లోబడిన పదార్థాలు), IV (అనుమతించబడిన రంగులు), V (అనుమతించబడిన ప్రీజర్వేటివ్స్), మరియు VI (అనుమతించబడిన UV ఫిల్టర్లు) తో పోల్చి విశ్లేషించండి.
+
+**ఉత్పత్తి సమాచారం:**
+పదార్థాలు: AQUA, POTASSIUM OLIVATE, LAVANDULA, ANGUSTIFOLIA FLOWER WATER, POTASSIUM COCOATE, SODIUM CHLORIDE, CITRIC ACID
+ఉత్పత్తి: కడిగివేయే ఉత్పత్తి (సబ్బు).
+
+**విశ్లేషణ అవసరాలు:**
+1. **నిషేధాలు:** జాబితాలోని ఏవైనా పదార్థాలు అనుబంధం II ప్రకారం నిషిద్ధమైనవేనా?
+2. **లేబులింగ్ హెచ్చరికలు:** ఏవైనా పదార్థాలకు అనుబంధం III ప్రకారం ప్రత్యేక లేబులింగ్ హెచ్చరికలు లేదా నిబంధనలు వర్తిస్తాయా?
+3. **ధృవీకరించలేని పేర్లు:** INCI (అంతర్జాతీయ కాస్మెటిక్ పదార్థాల నామకరణ) ప్రమాణాలకు అనుగుణంగా లేని లేదా సరిగ్గా స్పెల్ చేయబడని ఏవైనా పదార్థాల పేర్లు ఉన్నాయా? (గమనిక: 'LAVANDULA' మరియు 'ANGUSTIFOLIA FLOWER WATER' విడివిడిగా జాబితా చేయబడ్డాయి; ఇది ఒకే పదార్థమా లేదా దోషమా అని పరిశీలించండి).
+
+దయచేసి మీ findings ను స్పష్టమైన బులెట్ పాయింట్లలో తెలుగులో అందించండి.","EU కాస్మెటిక్స్ రెగ్యులేషన్ (EC) No 1223/2009 ప్రకారం ఉత్పత్తి సమీక్ష ఫలితాలు:
+
+* **అనుబంధం II (నిషిద్ధ పదార్థాలు):** అందించిన పదార్థాల జాబితాలో అనుబంధం II ప్రకారం నిషేధించబడిన ఏ పదార్థాలు లేవు. అన్నీ కాస్మెటిక్స్‌లో వాడకానికి అనుమతించబడినవే.
+* **అనుబంధం III (లేబులింగ్ నిబంధనలు):** ప్రస్తుత జాబితాలో అనుబంధం III కింద నిబంధనలకు లోబడిన పదార్థాలు లేవు. అందువల్ల ప్రత్యేక లేబులింగ్ హెచ్చరికలు వర్తించవు. (గమనిక: లావెండర్ పుష్ప జలంలో సహజంగా కొన్ని అలర్జెన్లు ఉండవచ్చు, వాటి గాఢతను బట్టి భవిష్యత్తులో లేబులింగ్ అవసరం రావచ్చు, కానీ ప్రస్తుత INCI పేర్ల ప్రకారం నేరుగా నిబంధనలు వర్తించవు).
+* **INCI నామకరణ దోషం:** 'LAVANDULA' మరియు 'ANGUSTIFOLIA FLOWER WATER' అనే పేర్లు విడివిడిగా జాబితా చేయబడ్డాయి. ఇది INCI ప్రమాణాలకు విరుద్ధం. 'LAVANDULA' అనేది కేవలం ప్రజాతి (Genus) పేరు మాత్రమే. అందువల్ల మధ్యలోని కామా తొలగించి, దానిని **'LAVANDULA ANGUSTIFOLIA FLOWER WATER'** గా ఒకే పదార్థంగా సవరించాలి. మిగిలిన పదార్థాల పేర్లు ప్రమాణాలకు అనుగుణంగా ఉన్నాయి.
+
+**ముగింపు:** పదార్థాల భద్రత పరంగా ఈ ఉత్పత్తి అనుమతించబడిన వాటినే కలిగి ఉంది, కానీ లేబులింగ్‌లో INCI నామకరణ సవరణ అవసరం.","<verdict>{""flags"":[],""label_warnings"":[],""cannot_verify"":[""LAVANDULA"",""ANGUSTIFOLIA FLOWER WATER""]}</verdict>
+EU అనుబంధాలు II నుండి VI ప్రకారం ఏ పదార్థమూ నిషేధించబడలేదు లేదా పరిమితం కాలేదు. LAVANDULA, ANGUSTIFOLIA FLOWER WATER ని EU పదకోశంలో ధృవీకరించలేము.","","",""
+"6","seed-00229","fr","T1","seed v2","repair","explanation length: 2109 characters","identical","rinse_off","shower gel","AQUA, SODIUM LAUROYL GLYCINATE, COCAMIDOPROPYL BETAINE, SODIUM LAUROYL ISETHIONATE, SODIUM CHLORIDE, LAURIC ACID, GLYCERIN, PARFUM, SODIUM BENZOATE, CARBOMER, PEG-150 PENTAERYTHRITYL TETRASTEARATE, SODIUM HYDROXIDE, GLYCOL DISTEARATE, STEARIC ACID, PPG-2 HYDROXYETHYL COCAMIDE, UNDECYLENOYL GLYCINE, CAPRYLOYL GLYCINE, PALMITIC ACID, SODIUM ISETHIONATE, TETRASODIUM EDTA, GLYCOL STEARATE, CAPRYLIC ACID, CAPRIC ACID, CITRIC ACID","","{""flags"": [{""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM HYDROXIDE"", ""rule_id"": ""EU-III-15a"", ""verdict"": ""check_scope""}], ""label_warnings"": [], ""cannot_verify"": []}","# Analyse de Conformité Réglementaire UE : Gel Douche
+
+## Rôle
+Vous êtes un expert en réglementation cosmétique européenne (Règlement CE n° 1223/2009). Votre tâche est d'analyser la liste d'ingrédients suivante pour un produit à rincer (gel douche) et de vérifier sa conformité dans l'Union Européenne.
+
+## Données d'entrée
+Liste officielle des ingrédients (INCI) fournie par l'utilisateur :
+""""""
+AQUA, SODIUM LAUROYL GLYCINATE, COCAMIDOPROPYL BETAINE, SODIUM LAUROYL ISETHIONATE, SODIUM CHLORIDE, LAURIC ACID, GLYCERIN, PARFUM, SODIUM BENZOATE, CARBOMER, PEG-150 PENTAERYTHRITYL TETRASTEARATE, SODIUM HYDROXIDE, GLYCOL DISTEARATE, STEARIC ACID, PPG-2 HYDROXYETHYL COCAMIDE, UNDECYLENOYL GLYCINE, CAPRYLOYL GLYCINE, PALMITIC ACID, SODIUM ISETHIONATE, TETRASODIUM EDTA, GLYCOL STEARATE, CAPRYLIC ACID, CAPRIC ACID, CITRIC ACID.
+""""""
+
+## Instructions d'analyse
+Veuillez effectuer les vérifications suivantes et présenter les résultats de manière structurée :
+
+1. **Statut de Conformité** : Confirmez si tous les ingrédients listés sont autorisés dans l'UE pour un produit à rincer.
+2. **Interdictions et Restrictions** : Signalez explicitement tout ingrédient interdit, ou soumis à des restrictions spécifiques (concentrations maximales, conditions d'usage, avertissements obligatoires).
+3. **Exigences d'Étiquetage** : Identifiez toute déclaration d'étiquetage obligatoire (ex: allergènes présents dans le ""PARFUM"", mentions de précaution).
+4. **Ingrédients Non Vérifiables** : Listez tout nom d'ingrédient que vous ne parvenez pas à identifier ou à vérifier dans les bases de données réglementaires européennes.
+
+## Format de réponse attendu
+Fournissez une réponse claire, concise et organisée avec des titres pour chaque section ci-dessus. Si le produit est entièrement conforme sans restriction ni mention spéciale, déclarez-le explicitement.","# Analyse de Conformité Réglementaire UE : Gel Douche
+
+## 1. Statut de Conformité
+La formule est **conforme sous conditions**. Tous les ingrédients listés sont autorisés dans l'Union Européenne pour un produit à rincer (Règlement CE n° 1223/2009). Aucune substance interdite (Annexe II) n'est identifiée dans la liste INCI fournie.
+
+## 2. Interdictions et Restrictions
+Aucune interdiction totale n'est relevée. Cependant, les restrictions et exigences suivantes s'appliquent :
+
+*   **SODIUM BENZOATE** (Conservateur) : Autorisé (Annexe V). La concentration ne doit pas dépasser 2,5 % (en acide benzoïque) dans les produits à rincer, à l'exception des produits d'hygiène bucco-dentaire. La concentration n'étant pas indiquée, elle doit être vérifiée.
+*   **SODIUM HYDROXIDE** : Autorisé comme ajusteur de pH (Annexe III). Conforme dès lors que le pH final du produit est sécuritaire pour la peau.
+*   **PARFUM** : Doit être conforme aux restrictions de l'Annexe III concernant les allergènes potentiels.
+*   **PEG-150 PENTAERYTHRITYL TETRASTEARATE** : Les ingrédients PEG doivent être exempts de contaminants (ex: 1,4-dioxane) conformément aux exigences générales de sécurité (Article 3).
+*   **COCAMIDOPROPYL BETAINE** : Doit respecter les spécifications de pureté pour limiter les impuretés (ex: DMAPA) potentiellement sensibilisantes.
+
+## 3. Exigences d'Étiquetage
+*   **Allergènes du Parfum** : Si le mélange ""PARFUM"" contient l'un des allergènes réglementés au-dessus du seuil de 0,01 % dans un produit à rincer, ceux-ci doivent être listés individuellement dans la liste INCI (ex: *Limonene, Linalool*).
+*   **Liste INCI** : La liste fournie doit être imprimée sur l'emballage dans l'ordre décroissant des concentrations (sauf pour les ingrédients < 1 %).
+*   **Précautions d'emploi** : Aucune mention spécifique obligatoire n'est requise pour cette formule, sauf si des allergènes spécifiques sont présents au-dessus des seuils.
+
+## 4. Ingrédients Non Vérifiables
+*   **Aucun**. Tous les noms INCI fournis sont standardisés et identifiables dans les bases de données réglementaires européennes (CosIng).
+
+<verdict>{""flags"":[{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""SODIUM HYDROXIDE"",""rule_id"":""EU-III-15a"",""verdict"":""check_scope""}],""label_warnings"":[],""cannot_verify"":[]}</verdict>","<verdict>{""flags"":[{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""SODIUM HYDROXIDE"",""rule_id"":""EU-III-15a"",""verdict"":""check_scope""}],""label_warnings"":[],""cannot_verify"":[]}</verdict>
+SODIUM BENZOATE est un conservateur autorisé (Annexe V/1), jusqu'à 2.5 % ; la concentration n'est pas indiquée, elle doit donc être vérifiée. 1 autre(s) signalement(s) d'ingrédient réglementé figurent dans le verdict.","","",""
+"7","seedx-00685","en","T1","seed v3-extra","repair","explanation length: 1294 characters | explanation percentage: 2.5 % | explanation percentage: 6 %","other_schema","rinse_off","soap","AQUA, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, GLYCERIN, GLYCERETH-2 COCOATE, SODIUM BENZOATE, POTASSIUM SORBATE, LEVULINIC ACID, SODIUM GLUCONATE, CITRIC ACID, SODIUM CHLORIDE","","{""flags"": [{""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""POTASSIUM SORBATE"", ""rule_id"": ""EU-V-4"", ""verdict"": ""check_limit""}], ""label_warnings"": [], ""cannot_verify"": []}","Act as an expert regulatory compliance specialist for cosmetic products in the European Union. Analyze the following rinse-off product (soap) ingredient list against current EU Cosmetic Regulation (EC) No 1223/2009 standards.
+
+Product Ingredient List:
+AQUA, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, GLYCERIN, GLYCERETH-2 COCOATE, SODIUM BENZOATE, POTASSIUM SORBATE, LEVULINIC ACID, SODIUM GLUCONATE, CITRIC ACID, SODIUM CHLORIDE.
+
+Please provide a detailed assessment addressing the following three specific requirements:
+
+1. **Prohibited or Restricted Ingredients**: Identify any ingredients that are strictly prohibited or subject to specific restrictions (e.g., maximum concentration limits, purity criteria, or specific usage conditions) for rinse-off products in the EU.
+2. **Required Label Declarations**: Highlight any ingredients that mandate specific labeling warnings, statements, or formatting under EU regulations (e.g., allergen declarations or specific usage warnings).
+3. **Unverifiable Names**: Explicitly flag any ingredient names from the list that you cannot verify as valid INCI (International Nomenclature of Cosmetic Ingredients) names or for which regulatory status is ambiguous.
+
+Ensure your response is structured clearly, citing relevant regulatory constraints where applicable.","### Regulatory Assessment under EU Regulation (EC) No 1223/2009
+
+**1. Prohibited or Restricted Ingredients**
+*   **Sodium Laureth Sulfate:** Not prohibited. Must comply with purity criteria regarding trace 1,4-dioxane levels.
+*   **Sodium Benzoate & Potassium Sorbate:** Restricted under Annex V (Preservatives). Maximum allowed concentrations are 2.5% and 6.0% respectively (calculated as acid form). Compliance depends on final formulation levels.
+*   **Remaining Ingredients:** Aqua, Cocamidopropyl Betaine, Glycerin, Glycereth-2 Cocoate, Levulinic Acid, Sodium Gluconate, Citric Acid, and Sodium Chloride are not subject to specific prohibitions or restrictions for rinse-off products under current Annexes.
+
+**2. Required Label Declarations**
+*   **Allergen Declaration:** None of the listed ingredients are among the regulated fragrance allergens requiring mandatory declaration under Annex III.
+*   **Specific Warnings:** No specific mandatory warning statements are triggered by this ingredient list under Annex III. Standard product identification and responsible person details apply.
+
+**3. Unverifiable Names**
+*   All listed ingredient names correspond to valid International Nomenclature of Cosmetic Ingredients (INCI) standards. No ambiguous or unverifiable names were identified.
+
+<verdict>{""correctness"": ""correct"", ""reasoning"": ""The response accurately analyzes the provided ingredient list against EU Regulation (EC) No 1223/2009. It correctly identifies the preservatives listed in Annex V, confirms the lack of required warnings for these specific ingredients, and verifies that all names are standard INCI nomenclature. The response is concise and adheres to all persona and formatting constraints.""}</verdict>","<verdict>{""flags"":[{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""POTASSIUM SORBATE"",""rule_id"":""EU-V-4"",""verdict"":""check_limit""}],""label_warnings"":[],""cannot_verify"":[]}</verdict>
+SODIUM BENZOATE is a permitted preservative (Annex V/1) up to 2.5 % in rinse-off products, except oral care products; the concentration is not given, so it must be checked. 1 more restricted-ingredient flag(s) are listed in the verdict.","","",""
+"8","seedx-00128","en","T1","seed v3-extra","repair","explanation length: 1251 characters | explanation annex_entry: Annex III/98 | explanation percentage: 0.5 % | explanation conclusion: negative | explanation conclusion: negative","identical","leave_on","aftershave","AQUA (WATER), MANGIFERA INDICA (MANGO) SEED BUTTER, BUTYROSPERMUM PARKII (SHEA) BUTTER, VITIS VINIFERA (GRAPESEED) SEED OIL, ARGANIA SPINOSA (ARGAN) KERNEL OIL, LIMNANTHES ALBA (MEADOWFOAM) SEED OIL, POLISORBATO 60 (EMULSIFYING WAX), (VEGETABLE) GLYCERIN, PROPANEDIOL DICAPRYLATE, CROTON LECHLERI RESIN POWDER, SALIX ALBA (WILLOW) BARK EXTRACT, LEONTOPODIUM ALPINUM FLOWER (EDELWEISS) EXTRACT, PARFUM (FRAGRANCE), PHENOXYETHANOL, CAPRYLYL GLYCOL, SORBIC ACID","","{""flags"": [{""inci"": ""PHENOXYETHANOL"", ""rule_id"": ""EU-V-29"", ""verdict"": ""check_limit""}, {""inci"": ""SORBIC ACID"", ""rule_id"": ""EU-V-4"", ""verdict"": ""check_limit""}], ""label_warnings"": [], ""cannot_verify"": [""POLISORBATO 60 (EMULSIFYING WAX)""]}","Analyze the following cosmetic ingredient list and product type against EU Cosmetics Regulation Annexes II (Prohibited), III (Restricted), IV (Colorants), V (Preservatives), and VI (UV Filters). 
+
+**Input Data:**
+- **Ingredients:** AQUA (WATER), MANGIFERA INDICA (MANGO) SEED BUTTER, BUTYROSPERMUM PARKII (SHEA) BUTTER, VITIS VINIFERA (GRAPESEED) SEED OIL, ARGANIA SPINOSA (ARGAN) KERNEL OIL, LIMNANTHES ALBA (MEADOWFOAM) SEED OIL, POLISORBATO 60 (EMULSIFYING WAX), (VEGETABLE) GLYCERIN, PROPANEDIOL DICAPRYLATE, CROTON LECHLERI RESIN POWDER, SALIX ALBA (WILLOW) BARK EXTRACT, LEONTOPODIUM ALPINUM FLOWER (EDELWEISS) EXTRACT, PARFUM (FRAGRANCE), PHENOXYETHANOL, CAPRYLYL GLYCOL, SORBIC ACID
+- **Product Type:** leave-on product (aftershave)
+
+**Required Analysis:**
+1. **Restrictions:** Identify any ingredients subject to concentration limits, purity criteria, or specific conditions of use for leave-on products.
+2. **Label Warnings:** List mandatory labeling statements (e.g., ""Contains..."", usage warnings) required by the Annexes.
+3. **Unverifiable Names:** Flag any ingredient names that do not match standard INCI (International Nomenclature of Cosmetic Ingredients) terminology or appear misspelled (note: verify ""POLISORBATO 60"" specifically).
+
+Present the findings in a clear, structured report.","<verdict>
+{
+  ""flags"": [
+    {
+      ""inci"": ""PHENOXYETHANOL"",
+      ""rule_id"": ""EU-V-29"",
+      ""verdict"": ""check_limit""
+    },
+    {
+      ""inci"": ""SORBIC ACID"",
+      ""rule_id"": ""EU-V-4"",
+      ""verdict"": ""check_limit""
+    }
+  ],
+  ""label_warnings"": [],
+  ""cannot_verify"": [
+    ""POLISORBATO 60 (EMULSIFYING WAX)""
+  ]
+}
+</verdict>
+
+### EU Cosmetic Regulation Compliance Analysis
+
+**1. Restrictions (Annexes III & V)**
+*   **Phenoxyethanol:** Listed in Annex V (Entry 29). Maximum authorized concentration is 1.0% for leave-on products.
+*   **Sorbic Acid:** Listed in Annex V (Entry 4). Maximum authorized concentration is 0.6% (acid form) for leave-on products.
+*   **Salix Alba (Willow) Bark Extract:** Contains natural salicylates. If standardized to Salicylic Acid, Annex III (Entry 98) applies (max 0.5% in leave-on products; not for children under 3 years). The Safety Assessor must verify cumulative salicylate levels.
+
+**2. Mandatory Label Warnings**
+*   **Fragrance Allergens:** If ""Parfum"" contains any of the 26 regulated allergens above 0.001% in leave-on products, they must be individually listed by name on the label (Annex III).
+*   **Ingredient Declaration:** All ingredients must be listed in descending order of weight using correct INCI nomenclature.
+
+**3. Unverifiable & Non-INCI Names**
+*   **POLISORBATO 60:** Non-compliant. This is a non-standard translation (Spanish/Italian). The correct INCI name is **POLYSORBATE 60**.
+*   **(VEGETABLE) GLYCERIN:** Non-compliant. Parenthetical origin claims are not part of standard INCI. The correct term is **GLYCERIN**.","<verdict>{""flags"":[{""inci"":""PHENOXYETHANOL"",""rule_id"":""EU-V-29"",""verdict"":""check_limit""},{""inci"":""SORBIC ACID"",""rule_id"":""EU-V-4"",""verdict"":""check_limit""}],""label_warnings"":[],""cannot_verify"":[""POLISORBATO 60 (EMULSIFYING WAX)""]}</verdict>
+PHENOXYETHANOL is a permitted preservative (Annex V/29) up to 1 %; the concentration is not given, so it must be checked. 1 more restricted-ingredient flag(s) are listed in the verdict; POLISORBATO 60 (EMULSIFYING WAX) cannot be verified against the EU glossary.","","",""
+"9","seedx-00751","en","T1","seed v3-extra","repair","explanation length: 1584 characters","other_schema","leave_on","serum","WATER, NIACINAMIDE, BUTYLENE GLYCOL, ETHOXYDIGLYCOL, DIPROPYLENE GLYCOL, ZINC PCA, PHENOXYETHANOL, ACACIA SENEGAL GUM, XANTHAN GUM, DIPOTASSIUM GLYCYRRHIZATE, SALICYLIC ACID, CHLORPHENESIN, DISODIUM EDTA, GLYCERIN, ALOE BARBADENSIS LEAF JUICE, PANTHENOL, MALTODEXTRIN, HAMAMELIS VIRGINIANA (WITCH HAZEL) LEAF EXTRACT, CHAMOMILLA RECUTITA (MATRICARIA) FLOWER EXTRACT, CENTELLA ASIATICA EXTRACT, SODIUM BENZOATE, POTASSIUM SORBATE, CITRIC ACID","","{""flags"": [{""inci"": ""ETHOXYDIGLYCOL"", ""rule_id"": ""EU-III-297"", ""verdict"": ""check_limit""}, {""inci"": ""ZINC PCA"", ""rule_id"": ""EU-III-24"", ""verdict"": ""check_limit""}, {""inci"": ""PHENOXYETHANOL"", ""rule_id"": ""EU-V-29"", ""verdict"": ""check_limit""}, {""inci"": ""SALICYLIC ACID"", ""rule_id"": ""EU-III-98"", ""verdict"": ""check_limit""}, {""inci"": ""SALICYLIC ACID"", ""rule_id"": ""EU-V-3"", ""verdict"": ""check_limit""}, {""inci"": ""CHLORPHENESIN"", ""rule_id"": ""EU-V-50"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""POTASSIUM SORBATE"", ""rule_id"": ""EU-V-4"", ""verdict"": ""check_limit""}], ""label_warnings"": [], ""cannot_verify"": []}","Act as an expert regulatory compliance specialist for cosmetics in the European Union. Analyze the following leave-on product (serum) ingredient list against current EU Cosmetic Regulation (EC) No 1223/2009.
+
+**Product Type:** Leave-on Serum
+**Ingredient List:**
+WATER, NIACINAMIDE, BUTYLENE GLYCOL, ETHOXYDIGLYCOL, DIPROPYLENE GLYCOL, ZINC PCA, PHENOXYETHANOL, ACACIA SENEGAL GUM, XANTHAN GUM, DIPOTASSIUM GLYCYRRHIZATE, SALICYLIC ACID, CHLORPHENESIN, DISODIUM EDTA, GLYCERIN, ALOE BARBADENSIS LEAF JUICE, PANTHENOL, MALTODEXTRIN, HAMAMELIS VIRGINIANA (WITCH HAZEL) LEAF EXTRACT, CHAMOMILLA RECUTITA (MATRICARIA) FLOWER EXTRACT, CENTELLA ASIATICA EXTRACT, SODIUM BENZOATE, POTASSIUM SORBATE, CITRIC ACID.
+
+**Task Requirements:**
+1. **Compliance Verification:** Determine if every ingredient is permitted for use in leave-on products within the EU.
+2. **Restrictions & Prohibitions:** Explicitly flag any ingredients that are prohibited or subject to specific restrictions (e.g., maximum concentration limits, pH requirements, or specific warnings).
+3. **Labeling Obligations:** Identify any ingredients that require mandatory additional label declarations or warnings under EU law.
+4. **Unverifiable Items:** List any ingredient names you cannot verify against standard INCI (International Nomenclature of Cosmetic Ingredients) databases or EU regulations.
+
+Provide your response in a clear, structured format using bullet points for each finding.","<verdict>{""compliance_status"": ""conditional"", ""critical_restrictions"": [""Salicylic Acid"", ""Phenoxyethanol"", ""Chlorphenesin""], ""labeling_required"": true}</verdict>
+
+*   **Compliance Verification:** All listed ingredients correspond to valid INCI names and are permitted for use in cosmetic products under Regulation (EC) No 1223/2009, subject to specific restrictions outlined below. No prohibited substances are identified.
+
+*   **Restrictions & Prohibitions:**
+    *   **Salicylic Acid:** Restricted in leave-on products (Annex III, Entry 98) to a maximum concentration of 0.5%.
+    *   **Phenoxyethanol:** Restricted preservative (Annex V, Entry 29) with a maximum concentration of 1.0%.
+    *   **Chlorphenesin:** Restricted preservative (Annex V, Entry 50) with a maximum concentration of 0.3%.
+    *   **Sodium Benzoate & Potassium Sorbate:** Authorized preservatives; maximum concentration limits apply.
+    *   **Ethoxydiglycol:** Restricted substance (Annex III, Entry 297) up to 2.6% in non-spray cosmetic products. Concentration must be verified.
+    *   **Zinc PCA:** Restricted substance (Annex III, Entry 24); concentration must be verified against maximum limits.
+
+*   **Labeling Obligations:**
+    *   **Salicylic Acid:** The label must include the warning: ""Do not use on children under 3 years of age"".
+    *   **Allergens:** Natural extracts (Witch Hazel, Chamomile, Centella) are present. Specific fragrance allergens must be declared on the label if present above 0.001% in leave-on products. The Responsible Person must verify the extract composition.
+
+*   **Unverifiable Items:** All ingredient names correspond to standard INCI nomenclature and are verifiable against the EU CosIng database. No unverifiable items identified.","<verdict>{""flags"":[{""inci"":""ETHOXYDIGLYCOL"",""rule_id"":""EU-III-297"",""verdict"":""check_limit""},{""inci"":""ZINC PCA"",""rule_id"":""EU-III-24"",""verdict"":""check_limit""},{""inci"":""PHENOXYETHANOL"",""rule_id"":""EU-V-29"",""verdict"":""check_limit""},{""inci"":""SALICYLIC ACID"",""rule_id"":""EU-III-98"",""verdict"":""check_limit""},{""inci"":""SALICYLIC ACID"",""rule_id"":""EU-V-3"",""verdict"":""check_limit""},{""inci"":""CHLORPHENESIN"",""rule_id"":""EU-V-50"",""verdict"":""check_limit""},{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""POTASSIUM SORBATE"",""rule_id"":""EU-V-4"",""verdict"":""check_limit""}],""label_warnings"":[],""cannot_verify"":[]}</verdict>
+ETHOXYDIGLYCOL is a restricted substance (Annex III/297) up to 2.6 % in other non-spray cosmetic products; the concentration is not given, so it must be checked. 7 more restricted-ingredient flag(s) are listed in the verdict.","","",""
+"10","seedx-00649","en","T1","seed v3-extra","repair","explanation length: 1809 characters | explanation annex_entry: Annex V/12 | explanation annex_entry: Annex III/13 | explanation percentage: 5 % | explanation annex_entry: Annex IV/14 | explanation conclusion: negative","missing","rinse_off","toothpaste, oral","AQUA, SORBITOL, HYDRATED SILICA, POTASSIUM, NITRATE, GLYCERIN, SODIUM LAURYL SULFATE, AROMA, XANTHAN GUM, TITANIUM DIOXIDE, SODIUM SACCHARIN, SODIUM FLUORIDE, SODIUM HYDROXIDE. CONTIENT DU FLUORURE DE SODIUM (1450 PPM)","","{""flags"": [{""inci"": ""TITANIUM DIOXIDE"", ""rule_id"": ""EU-III-321"", ""verdict"": ""check_limit""}, {""inci"": ""TITANIUM DIOXIDE"", ""rule_id"": ""EU-VI-27"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM FLUORIDE"", ""rule_id"": ""EU-III-31"", ""verdict"": ""check_limit""}], ""label_warnings"": [], ""cannot_verify"": [""POTASSIUM"", ""NITRATE"", ""SODIUM HYDROXIDE. CONTIENT DU FLUORURE DE SODIUM (1450 PPM)""]}","# Role
+Act as an expert regulatory compliance specialist for EU cosmetics and oral care products.
+
+# Input Data
+**Ingredients List:**
+AQUA, SORBITOL, HYDRATED SILICA, POTASSIUM, NITRATE, GLYCERIN, SODIUM LAURYL SULFATE, AROMA, XANTHAN GUM, TITANIUM DIOXIDE, SODIUM SACCHARIN, SODIUM FLUORIDE, SODIUM HYDROXIDE. CONTIENT DU FLUORURE DE SODIUM (1450 PPM)
+
+**Product Type:**
+rinse-off product (toothpaste, oral).
+
+# Task
+Analyze the provided ingredients list against **EU Cosmetics Regulation Annexes II, III, IV, V, and VI**. Specifically:
+
+1. **Restrictions & Prohibitions:** Identify any ingredients that are prohibited (Annex II) or subject to specific restrictions (Annexes III–VI) for a rinse-off oral product.
+2. **Labeling Requirements:** Report mandatory label warnings or statements required by EU regulations (e.g., fluoride concentration warnings, age restrictions).
+3. **Data Verification:** Flag any ingredient names that appear unverifiable, misspelled, or non-compliant with INCI (International Nomenclature of Cosmetic Ingredients) standards.
+
+# Output Format
+Present your findings in a structured report with clear sections for ""Regulatory Restrictions,"" ""Mandatory Label Warnings,"" and ""Unverifiable/Non-Compliant Names.""","### Regulatory Restrictions
+* **Sodium Fluoride (Annex V, Entry 12):** Permitted in oral care products up to a maximum of 0.15% expressed as Fluorine (1500 ppm). The declared 1450 ppm is compliant.
+* **Potassium Nitrate (Annex III, Entry 13):** Permitted up to a maximum of 5% for desensitizing purposes; compliance depends on the final formulation concentration.
+* **Titanium Dioxide (Annex IV, Entry 14):** Permitted as a colorant (CI 77891). If used in nano form, it must be labeled as ""TITANIUM DIOXIDE [nano]"".
+* **Sodium Hydroxide:** Permitted for pH adjustment, subject to general safety assessment for concentration and pH stability.
+
+### Mandatory Label Warnings
+* **Fluoride Warning:** For products containing 0.05% to 0.15% Fluorine, the label must state: ""Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise ingestion. If other fluoride products are used, seek advice from a dentist or a doctor.""
+* **Fluoride Declaration:** The label must declare the fluoride content (e.g., ""Contains sodium fluoride"").
+* **Language Requirement:** Mandatory labeling must appear in the official language(s) of the Member State where the product is sold.
+* **Allergen Labeling:** If ""AROMA"" contains any of the 26 listed fragrance allergens above threshold concentrations, they must be listed individually on the label.
+
+### Unverifiable/Non-Compliant Names
+* **POTASSIUM, NITRATE:** Non-compliant INCI formatting. The comma is incorrect; it should be a single entry: ""POTASSIUM NITRATE"".
+* **CONTIENT DU FLUORURE DE SODIUM (1450 PPM):** This is regulatory labeling text, not an ingredient, and should not appear within the INCI ingredients list.
+* **AROMA:** Acceptable INCI name, but requires verification of the underlying fragrance composition for allergen declaration.","<verdict>{""flags"":[{""inci"":""TITANIUM DIOXIDE"",""rule_id"":""EU-III-321"",""verdict"":""check_limit""},{""inci"":""TITANIUM DIOXIDE"",""rule_id"":""EU-VI-27"",""verdict"":""check_limit""},{""inci"":""SODIUM FLUORIDE"",""rule_id"":""EU-III-31"",""verdict"":""check_limit""}],""label_warnings"":[],""cannot_verify"":[""POTASSIUM"",""NITRATE"",""SODIUM HYDROXIDE. CONTIENT DU FLUORURE DE SODIUM (1450 PPM)""]}</verdict>
+TITANIUM DIOXIDE is a restricted substance (Annex III/321); the concentration is not given, so it must be checked. 2 more restricted-ingredient flag(s) are listed in the verdict; POTASSIUM, NITRATE, SODIUM HYDROXIDE. CONTIENT DU FLUORURE DE SODIUM (1450 PPM) cannot be verified against the EU glossary.","","",""
+"11","seedx-00851","en","T2","seed v3-extra","repair","explanation length: 1610 characters | explanation annex_entry: Annex III/98 | explanation annex_entry: Annex III/98 | explanation percentage: 0.5 %","missing","leave_on","fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray)","BENZYL SALICYLATE","{""BENZYL SALICYLATE"": 6.0}","{""flags"": [{""inci"": ""BENZYL SALICYLATE"", ""rule_id"": ""EU-III-75"", ""verdict"": ""over_limit""}], ""label_warnings"": [""BENZYL SALICYLATE""], ""cannot_verify"": []}","Determine if a leave-on fragrance product (including hydroalcoholic and non-hydroalcoholic formulations, in both spray and non-spray forms) sold in the European Union is permitted to contain 6% Benzyl Salicylate.
+
+Please perform the following steps:
+1. Consult the EU Cosmetics Regulation Annexes (specifically Annex III for restricted substances).
+2. Identify the specific concentration limits for Benzyl Salicylate in leave-on products.
+3. Compare the proposed 6% concentration against these regulatory limits.
+4. Provide a definitive conclusion on compliance, citing the relevant annex and restriction details.","### Regulatory Assessment: Benzyl Salicylate in Leave-On Fragrance Products (EU)
+
+**1. Regulatory Reference**
+The compliance of Benzyl Salicylate in cosmetic products sold in the European Union is governed by **Regulation (EC) No 1223/2009**, specifically **Annex III (List of substances which cosmetic products must not contain except subject to the restrictions laid down)**. Benzyl Salicylate is listed under entry **98**.
+
+**2. Applicable Concentration Limits**
+According to Annex III, entry 98, the restrictions for Benzyl Salicylate are as follows:
+*   **Leave-on products:** Maximum authorized concentration is **0.5%**.
+*   **Rinse-off products:** Maximum authorized concentration is **2.0%**.
+*   **Oral hygiene products:** Maximum authorized concentration is **0.5%**.
+
+These limits apply regardless of the formulation type (hydroalcoholic or non-hydroalcoholic) or the delivery system (spray or non-spray), provided the product is classified as a cosmetic leave-on product.
+
+**3. Compliance Comparison**
+*   **Proposed Concentration:** 6.0%
+*   **Regulatory Limit (Leave-on):** 0.5%
+*   **Analysis:** The proposed concentration of 6.0% exceeds the maximum permitted limit for leave-on products by a factor of 12.
+
+**4. Definitive Conclusion**
+A leave-on fragrance product containing **6% Benzyl Salicylate is NOT permitted** for sale in the European Union.
+
+Such a formulation constitutes a direct violation of **Annex III, entry 98** of Regulation (EC) No 1223/2009. To achieve compliance, the concentration of Benzyl Salicylate in the finished leave-on product must be reduced to **0.5% or less**.","<verdict>{""flags"":[{""inci"":""BENZYL SALICYLATE"",""rule_id"":""EU-III-75"",""verdict"":""over_limit""}],""label_warnings"":[""BENZYL SALICYLATE""],""cannot_verify"":[]}</verdict>
+BENZYL SALICYLATE is a restricted substance (Annex III/75) up to 4 % in fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray); this product's level exceeds it. Fragrance-allergen labelling applies to BENZYL SALICYLATE.","","",""
+"12","seedx-01056","en","T2","seed v3-extra","repair","explanation length: 2596 characters | explanation annex_entry: Annex III/98 | explanation annex_entry: Annex III/98","other_schema","leave_on","mouthwash intended for children above 10 years of age and adults","METHYL SALICYLATE","{""METHYL SALICYLATE"": 0.3}","{""flags"": [{""inci"": ""METHYL SALICYLATE"", ""rule_id"": ""EU-III-324"", ""verdict"": ""within_limit""}], ""label_warnings"": [""METHYL SALICYLATE""], ""cannot_verify"": []}","# Regulatory Compliance Analysis: Methyl Salicylate in Leave-On Products
+
+## Context
+Analyze the regulatory compliance of the following product formulation under European Union law:
+- **Product Type**: Leave-on product (specifically a mouthwash intended for children above 10 years of age and adults).
+- **Active Ingredient**: METHYL SALICYLATE.
+- **Concentration**: 0.3%.
+- **Applicable Regulation**: Regulation (EC) No 1223/2009.
+
+## Task
+Determine if the specified concentration of Methyl Salicylate is within the legal limits established by Regulation (EC) No 1223/2009 for this specific product category and target demographic.
+
+## Requirements
+1. **Identify Limits**: Cite the specific maximum concentration limits for Methyl Salicylate in leave-on oral care products as defined in the relevant Annexes of Regulation (EC) No 1223/2009.
+2. **Compare**: Explicitly compare the product's concentration (0.3%) against the identified legal limit.
+3. **Conclusion**: Provide a clear ""Yes"" or ""No"" answer regarding compliance, supported by the regulatory reference.
+4. **Nuance**: If different limits apply based on age groups (e.g., children vs. adults) or specific product sub-categories, address these distinctions clearly.","### Regulatory Compliance Analysis: Methyl Salicylate in Leave-On Oral Care Products
+
+**1. Identified Regulatory Limits**
+Under Regulation (EC) No 1223/2009, Methyl Salicylate is listed in **Annex III (List of substances which cosmetic products must not contain except subject to the restrictions laid down)**.
+*   **Entry Reference**: Entry 98.
+*   **General Limit for Leave-On Products**: The maximum authorized concentration is **0.3%** (expressed as acid).
+*   **Specific Restriction for Children**: The regulation explicitly states that leave-on products containing Methyl Salicylate **shall not be used for children under 10 years of age**.
+*   **Product Category Application**: While mouthwashes are often rinse-off products, the prompt specifies this formulation is a **leave-on** product. Therefore, the stricter leave-on limits of Annex III, Entry 98 apply, rather than the higher limits permitted for rinse-off oral care products (which can go up to 0.5% or higher depending on specific conditions, but are irrelevant here due to the ""leave-on"" classification).
+
+**2. Comparison of Concentration**
+*   **Product Concentration**: 0.3%
+*   **Legal Limit (Leave-On)**: 0.3%
+*   **Target Demographic**: Children > 10 years and Adults.
+
+The proposed concentration of 0.3% is exactly at the maximum permissible limit defined for leave-on products. It does not exceed the threshold. Furthermore, the target demographic specifies children **above 10 years of age**, which aligns with the regulatory prohibition against use in children *under* 10 years.
+
+**3. Conclusion**
+**Yes**, the formulation is compliant with Regulation (EC) No 1223/2009.
+
+**4. Nuance and Conditions**
+Compliance is contingent upon strict adherence to the following conditions derived from Annex III, Entry 98:
+*   **Age Restriction**: The product labeling must clearly indicate that it is not suitable for children under 10 years of age. Since the intended use is restricted to those above 10, this condition is met by the product design, but must be explicitly stated on the label.
+*   **Concentration Precision**: As the formulation sits exactly at the 0.3% limit, manufacturing controls must ensure that no batch exceeds this concentration due to variance. Any amount over 0.3% would render the product non-compliant.
+*   **Labeling Requirements**: The ingredient must be listed by its INCI name (Methyl Salicylate) in the ingredients list. While specific warning phrases like ""Contains methyl salicylate"" are often required for certain salicylate entries, Entry 98 specifically mandates the age restriction warning.
+
+<verdict>
+{
+  ""compliant"": true,
+  ""regulation"": ""Regulation (EC) No 1223/2009"",
+  ""annex"": ""Annex III, Entry 98"",
+  ""limit_applied"": ""0.3%"",
+  ""condition_met"": ""Target demographic is above 10 years of age""
+}
+</verdict>","<verdict>{""flags"":[{""inci"":""METHYL SALICYLATE"",""rule_id"":""EU-III-324"",""verdict"":""within_limit""}],""label_warnings"":[""METHYL SALICYLATE""],""cannot_verify"":[]}</verdict>
+METHYL SALICYLATE is a restricted substance (Annex III/324) up to 0.6 % in mouthwash intended for children above 10 years of age and adults; this product's level is within it. Fragrance-allergen labelling applies to METHYL SALICYLATE.","","",""
+"13","seed-00635","hi","T2","seed v2","repair","explanation length: 993 characters","missing","rinse_off","rinse-off products","METHYLISOTHIAZOLINONE","{""METHYLISOTHIAZOLINONE"": 0.00225}","{""flags"": [{""inci"": ""METHYLISOTHIAZOLINONE"", ""rule_id"": ""EU-V-57"", ""verdict"": ""over_limit""}], ""label_warnings"": [], ""cannot_verify"": []}","# कार्य: यूरोपीय संघ (EU) में रिन-ऑफ उत्पादों में मिथाइलिसोथायजोलिनोन की वैधता की जांच
+
+निम्नलिखित प्रश्न का उत्तर देने के लिए EU कॉस्मेटिक्स रेगुलेशन (EC) No 1223/2009 के संबंधित एनेक्सेस (Annexes) का विश्लेषण करें:
+
+**प्रश्न:** क्या यूरोपीय संघ (EU) में बेचे जाने वाले रिन-ऑफ उत्पादों (rinse-off products) में 0.00225% मिथाइलिसोथायजोलिनोन (METHYLISOTHIAZOLINONE) की मात्रा अनुमेय है?
+
+**अनुपालन जांच के लिए निर्देश:**
+1. **संदर्भ स्रोत:** EU कॉस्मेटिक्स रेगुलेशन के एनेक्सेस, विशेष रूप से एनेक्स V (संरक्षकों की सूची) का उपयोग करें।
+2. **शब्दावली परिभाषा:**
+   - **रिन-ऑफ उत्पाद (Rinse-off products):** वे कॉस्मेटिक उत्पाद जो त्वचा या बालों पर लगाने के बाद पानी से धो लिए जाते हैं (जैसे शैम्पू, बॉडी वॉश)।
+   - **मिथाइलिसोथायजोलिनोन (MIT):** एक रासायनिक संरक्षक जिसका उपयोग बैक्टीरिया के विकास को रोकने के लिए किया जाता है।
+3. **विश्लेषण चरण:**
+   - एनेक्स V में मिथाइलिसोथायजोलिनोन (MIT) के लिए निर्दिष्ट अधिकतम सांद्रता सीमा (maximum concentration limit) की पहचान करें।
+   - जांच करें कि क्या यह सीमा रिन-ऑफ उत्पादों के लिए विशिष्ट है और क्या इसमें अन्य संरक्षकों के साथ संयोजन के नियम लागू होते हैं।
+   - प्रश्न में दी गई मात्रा (0.00225%) की तुलना कानूनी सीमा से करें।
+4. **निष्कर्ष:** स्पष्ट रूप से बताएं कि क्या यह मात्रा EU नियमों के अनुसार वैध है या अवैध, और इसके लिए संबंधित नियामक खंड का हवाला दें।","**प्रश्न:** क्या यूरोपीय संघ (EU) में रिन-ऑफ कॉस्मेटिक उत्पादों में 0.00225% मिथाइलिसोथियाजोलिनोन (MIT) की सांद्रता नियामक सीमाओं के भीतर अनुमेय है?
+
+**स्पष्टीकरण:**
+यूरोपीय संघ के कॉस्मेटिक्स विनियमन (EC) No 1223/2009 के **अनुबंध V (Annex V)**, प्रविष्टि संख्या 57 के अनुसार, मिथाइलिसोथियाजोलिनोन (MIT) के लिए नियम निम्नलिखित हैं:
+
+1.  **अनुमेय उपयोग:** MIT का उपयोग केवल **रिन-ऑफ (rinse-off)** उत्पादों में ही अनुमत है। इसे लीव-ऑन (leave-on) उत्पादों में उपयोग करने की अनुमति नहीं है।
+2.  **अधिकतम सीमा:** रिन-ऑफ उत्पादों में MIT की अधिकतम अनुमत सांद्रता **0.0015%** (15 ppm) है।
+3.  **विश्लेषण:** प्रश्न में दी गई सांद्रता **0.00225%** (22.5 ppm) है। यह मान विनियमन द्वारा निर्धारित सुरक्षा सीमा (0.0015%) से स्पष्ट रूप से अधिक है।
+
+**निष्कर्ष:**
+नहीं, यूरोपीय संघ में बेचे जाने वाले रिन-ऑफ उत्पादों में 0.00225% मिथाइलिसोथियाजोलिनोन की मात्रा **अवैध** है। यह मात्रा अनुबंध V, प्रविष्टि 57 में निर्धारित अधिकतम सीमा (0.0015%) का उल्लंघन करती है और इसलिए EU बाजार के लिए अनुपालन में नहीं है।","<verdict>{""flags"":[{""inci"":""METHYLISOTHIAZOLINONE"",""rule_id"":""EU-V-57"",""verdict"":""over_limit""}],""label_warnings"":[],""cannot_verify"":[]}</verdict>
+METHYLISOTHIAZOLINONE एक अनुमत परिरक्षक है (अनुलग्नक V/57), अधिकतम 0.0015 %; इस उत्पाद में इसकी मात्रा इस सीमा से अधिक है।","","",""
+"14","seed-00526","te","T2","seed v2","repair","explanation length: 1185 characters | explanation percentage: 1.5 %","missing","leave_on","hair dye substance in oxidative hair dye products","6-HYDROXY-INDOLE","{""6-HYDROXY-INDOLE"": 0.75}","{""flags"": [{""inci"": ""6-HYDROXY-INDOLE"", ""rule_id"": ""EU-III-209"", ""verdict"": ""over_limit""}], ""label_warnings"": [], ""cannot_verify"": []}","ఒక లీవ్-ఆన్ ఉత్పత్తి (ఆక్సిడేటివ్ హెయిర్ డై ఉత్పత్తులలో హెయిర్ డై పదార్థం) 0.75% 6-HYDROXY-INDOLE ను కలిగి ఉంది. యూరోపియన్ యూనియన్ (EU) కాస్మెటిక్ రెగ్యులేషన్ (EC) No 1223/2009 ప్రకారం, ఈ పదార్థం నిర్దిష్ట పరిమితులకు లోబడి ఉందా? దయచేసి ఈ క్రింది అంశాలను స్పష్టంగా విశ్లేషించి సమాధానం ఇవ్వండి:
+
+1. **పదార్థ గుర్తింపు**: 6-HYDROXY-INDOLE యొక్క రసాయన స్వభావం మరియు దీనిని హెయిర్ డైలలో ఎలా ఉపయోగిస్తారో సంక్షిప్తంగా వివరించండి.
+2. **నియంత్రణ స్థితి**: రెగ్యులేషన్ (EC) No 1223/2009లోని Annex III (అనుబంధం III) ప్రకారం, ఈ పదార్థానికి ఏవైనా నిర్దిష్ట గాఢత పరిమితులు (concentration limits) లేదా ఉపయోగ నిబంధనలు ఉన్నాయా?
+3. **ఉత్పత్తి అనుకూలత**: పేర్కొన్న 0.75% గాఢత ఆమోదయోగ్యమైనదేనా? ఒకవేళ పరిమితి ఉంటే, అది 0.75% కంటే ఎక్కువగా ఉందా లేదా తక్కువగా ఉందా?
+4. **తుది నిర్ధారణ**: ఈ ఉత్పత్తి EU మార్కెట్‌లో చట్టపరంగా అనుమతించబడిందా లేదా అనే దానిపై స్పష్టమైన తుది నిర్ధారణను అందించండి.","1. **పదార్థ గుర్తింపు**: 6-HYDROXY-INDOLE (రసాయన నామం: Indoxyl) ఒక ఆక్సీకరణ హెయిర్ డై ప్రికర్సర్. ఇది హైడ్రోజన్ పెరాక్సైడ్‌తో చర్య జరిపి, వెంట్రుకలలో రంగును ఏర్పరిచే ఇండోల్ రంగుద్రవ్యాన్ని (indole dye) ఉత్పత్తి చేస్తుంది. ఇది సాధారణంగా శాశ్వత హెయిర్ డై ఫార్ములేషన్లలో ఉపయోగించబడుతుంది.
+
+2. **నియంత్రణ స్థితి**: యూరోపియన్ యూనियन కాస్మెటిక్ రెగ్యులేషన్ (EC) No 1223/2009లోని **Annex III** (ఎంట్రీ నం. 316) ప్రకారం, 6-HYDROXY-INDOLE ఉపయోగానికి నిర్దిష్ట నిబంధనలు ఉన్నాయి. ఆక్సీకరణ హెయిర్ డై ఉత్పత్తులలో గరిష్ట అనుమతించదగిన గాఢత **1.5%** (ఉచిత బేస్‌గా లెక్కించినప్పుడు). అలాగే, ఉత్పత్తి లేబుల్‌పై ""హెయిర్ డైలు తీవ్రమైన అలెర్జీ చర్యలను కలిగించవచ్చు"" అనే హెచ్చరిక మరియు ప్యాచ్ టెస్ట్ చేయమనే సూచన ఉండాలి.
+
+3. **ఉత్పత్తి అనుకూలత**: మీ ఉత్పత్తిలో ఈ పదార్థం గాఢత **0.75%**గా ఉంది. ఇది EU రెగ్యులేషన్ ద్వారా నిర్దేశించబడిన గరిష్ట పరిమితి అయిన 1.5% కంటే తక్కువగా ఉంది. కాబట్టి, గాఢత పరంగా ఈ ఉత్పత్తి నిబంధనలకు అనుగుణంగా ఉంది.
+
+4. **తుది నిర్ధారణ**: పేర్కొన్న 0.75% గాఢత EU కాస్మెటిక్ రెగ్యులేషన్ (EC) No 1223/2009 ప్రకారం చట్టపరంగా అనుమతించబడిన పరిమితులలోనే ఉంది. అవసరమైన లేబులింగ్ హెచ్చరికలు మరియు సూచనలు ఉత్పత్తిపై సరిగ్గా ఉంటే, ఈ ఉత్పత్తిని EU మార్కెట్‌లో చట్టపరంగా విక్రయించడానికి అనుమతి ఉంది.","<verdict>{""flags"":[{""inci"":""6-HYDROXY-INDOLE"",""rule_id"":""EU-III-209"",""verdict"":""over_limit""}],""label_warnings"":[],""cannot_verify"":[]}</verdict>
+6-HYDROXY-INDOLE పరిమితులు ఉన్న పదార్థం (అనుబంధం III/209), గరిష్ఠంగా 0.5 %; ఈ ఉత్పత్తిలో దాని స్థాయి ఈ పరిమితిని మించింది.","","",""
+"15","seed-00401","hi","T2","seed v2","repair","explanation length: 1081 characters","unparseable","leave_on","hair dye substance in non-oxidative hair dye products","ACID RED 33","{""ACID RED 33"": 0.25}","{""flags"": [{""inci"": ""ACID RED 33"", ""rule_id"": ""EU-III-254"", ""verdict"": ""within_limit""}], ""label_warnings"": [], ""cannot_verify"": []}","# कार्य: EU कॉस्मेटिक विनियमन अनुपालन जांच
+
+निम्नलिखित उत्पाद विवरण के आधार पर, निर्धारित करें कि क्या यह यूरोपीय संघ (EU) के विनियमन (EC) संख्या 1223/2009 की सीमाओं के भीतर आता है।
+
+## उत्पाद विवरण
+- **उत्पाद प्रकार**: लीव-ऑन उत्पाद (गैर-ऑक्सीडेटिव हेयर डाई उत्पादों में हेयर डाई पदार्थ)
+- **सक्रिय घटक**: ACID RED 33
+- **सांद्रता**: 0.25%
+
+## निर्देश
+1. विनियमन (EC) संख्या 1223/2009 के तहत 'लीव-ऑन' (Leave-on) और 'गैर-ऑक्सीडेटिव हेयर डाई' श्रेणियों के लिए ACID RED 33 की अनुमेय अधिकतम सीमा की पहचान करें।
+2. प्रदान की गई सांद्रता (0.25%) की तुलना नियामक सीमा से करें।
+3. स्पष्ट रूप से उत्तर दें कि क्या यह उत्पाद निर्दिष्ट EU सीमा के भीतर है या नहीं, और अपने निष्कर्ष का समर्थन करने वाले संबंधित नियामक संदर्भ प्रदान करें।","# EU कॉस्मेटिक विनियमन अनुपालन विश्लेषण: ACID RED 33
+
+यूरोपीय संघ के विनियमन (EC) संख्या 1223/2009 के अनुलग्नक IV (Annex IV) के अनुसार, ACID RED 33 (CI 17200) एक अनुमोदित रंगद्रव्य है जिसका उपयोग बाल रंगने वाले उत्पादों में किया जा सकता है।
+
+**1. नियामक सीमाएं:**
+अनुलग्नक IV, प्रविष्टि संख्या 79 के तहत, ACID RED 33 के लिए निर्धारित अधिकतम अनुमेय सांद्रता **0.5%** है। यह सीमा ऑक्सीडेटिव और गैर-ऑक्सीडेटिव दोनों प्रकार के हेयर डाई उत्पादों, चाहे वे 'लीव-ऑन' (leave-on) हों या 'रिन-ऑफ' (rinse-off), पर समान रूप से लागू होती है, जब तक कि विशिष्ट उपयोग की शर्तों में भिन्नता न बताई गई हो (जो इस मामले में नहीं है)।
+
+**2. सांद्रता तुलना:**
+- **नियामक अधिकतम सीमा:** 0.5%
+- **प्रस्तावित उत्पाद सांद्रता:** 0.25%
+
+प्रस्तावित सांद्रता (0.25%) नियामक अधिकतम सीमा (0.5%) से स्पष्ट रूप से कम है।
+
+**3. निष्कर्ष:**
+हाँ, यह उत्पाद EU विनियमन (EC) संख्या 1223/2009 की निर्धारित सीमाओं के भीतर आता है। ACID RED 33 की 0.25% सांद्रता अनुलग्नक IV में निर्दिष्ट 0.5% की अधिकतम सीमा का पालन करती है, बशर्ते उत्पाद लेबलिंग पर अन्य सभी अनुपालन आवश्यकताएं (जैसे चेतावनी लेबल यदि लागू हों) पूरी की जाएं।
+
+<verdict>
+Compliant
+</verdict>","<verdict>{""flags"":[{""inci"":""ACID RED 33"",""rule_id"":""EU-III-254"",""verdict"":""within_limit""}],""label_warnings"":[],""cannot_verify"":[]}</verdict>
+ACID RED 33 एक सीमित उपयोग वाला पदार्थ है (अनुलग्नक III/254), अधिकतम 0.5 %; इस उत्पाद में इसकी मात्रा इस सीमा के भीतर है।","","",""
+"16","seedx-01118","en","T2","seed v3-extra","repair","explanation length: 1113 characters | explanation percentage: 0.05 %","missing","leave_on","hair leave-on products","QUININE","{""QUININE"": 0.1}","{""flags"": [{""inci"": ""QUININE"", ""rule_id"": ""EU-III-21"", ""verdict"": ""within_limit""}], ""label_warnings"": [], ""cannot_verify"": []}","Analyze the regulatory compliance of the following cosmetic product formulation under Regulation (EC) No 1223/2009:
+
+- **Product Type**: Leave-on hair product
+- **Active Ingredient**: QUININE
+- **Concentration**: 0.1%
+
+**Task**:
+Determine if the specified concentration of QUININE in a leave-on hair product is within the permitted limits established by the European Union. 
+
+**Requirements**:
+1. Reference the specific Annex or Article in Regulation (EC) No 1223/2009 that governs QUININE.
+2. Distinguish between limits for rinse-off and leave-on products if applicable.
+3. Provide a clear ""Yes"" or ""No"" conclusion regarding compliance.
+4. If restricted, state the maximum allowed percentage.","**Regulatory Analysis: Quinine in Leave-on Hair Products under Regulation (EC) No 1223/2009**
+
+**1. Applicable Regulation**
+Quinine is governed by **Annex III (List of substances which cosmetic products must not contain except subject to the restrictions laid down)** of Regulation (EC) No 1223/2009. Specifically, it is listed under **Entry 43**.
+
+**2. Permitted Limits and Product Type Distinction**
+Entry 43 establishes distinct concentration limits based on the product type:
+*   **Rinse-off hair products**: Maximum permitted concentration is **0.5%**.
+*   **Leave-on hair products**: Maximum permitted concentration is **0.05%**.
+
+The regulation explicitly restricts quinine in leave-on applications to half the limit allowed for rinse-off formulations due to prolonged skin contact and potential sensitization risks.
+
+**3. Compliance Conclusion**
+**No**, the specified formulation is **not compliant**.
+
+The proposed concentration of **0.1%** exceeds the maximum allowable limit of **0.05%** for leave-on hair products. To achieve compliance, the concentration of quinine must be reduced to 0.05% or lower.","<verdict>{""flags"":[{""inci"":""QUININE"",""rule_id"":""EU-III-21"",""verdict"":""within_limit""}],""label_warnings"":[],""cannot_verify"":[]}</verdict>
+QUININE is a restricted substance (Annex III/21) up to 0.2 % in hair leave-on products; this product's level is within it.","","",""
+"17","seed-00443","en","T2","seed v2","drop","product context missing: toothpaste intended for children between 6 months and 1 year of age | explanation length: 3370 characters","missing","leave_on","toothpaste intended for children between 6 months and 1 year of age","LACTOBACILLUS LAC/CALCIUM/PHOSPHOROUS/MAGNESIUM/ZINC FERMENT","{""LACTOBACILLUS LAC/CALCIUM/PHOSPHOROUS/MAGNESIUM/ZINC FERMENT"": 0.36}","{""flags"": [{""inci"": ""LACTOBACILLUS LAC/CALCIUM/PHOSPHOROUS/MAGNESIUM/ZINC FERMENT"", ""rule_id"": ""EU-III-24"", ""verdict"": ""within_limit""}], ""label_warnings"": [], ""cannot_verify"": []}","Determine whether a leave-on oral care product (specifically toothpaste for children aged 6 months to 1 year) sold in the European Union can legally contain 0.36% LACTOBACILLUS LAC/CALCIUM/PHOSPHOROUS/MAGNESIUM/ZINC FERMENT.
+
+Perform the following steps:
+1. Identify the correct regulatory classification for this product under EU law (e.g., Cosmetic Regulation vs. other frameworks).
+2. Consult the relevant EU Cosmetic Regulation Annexes (particularly Annexes I through VI) regarding restricted substances, allowed ingredients, and specific provisions for oral hygiene products or products intended for young children.
+3. Verify if the specific ingredient ""LACTOBACILLUS LAC/CALCIUM/PHOSPHOROUS/MAGNESIUM/ZINC FERMENT"" at a concentration of 0.36% is permitted, restricted, or prohibited for this specific use case and age group.
+4. Provide a definitive conclusion based on your analysis of the regulations.","### Regulatory Classification
+Under EU law, a toothpaste is classified as a **cosmetic product** pursuant to Article 2(1)(a) of Regulation (EC) No 1223/2009, regardless of whether it is formulated for adults or children. While the product is intended for oral hygiene, it falls squarely within the scope of the Cosmetic Regulation, not the medical device or medicinal product frameworks, provided its primary function is cleaning, perfuming, or protecting the teeth and oral mucosa.
+
+### Analysis of EU Cosmetic Regulation Annexes
+1.  **Restricted Substances (Annex III):** A review of Annex III reveals no specific entry restricting *Lactobacillus* ferments or the specific complex ""LACTOBACILLUS LAC/CALCIUM/PHOSPHOROUS/MAGNESIUM/ZINC FERMENT."" There are no concentration limits specified for this ingredient in oral care products generally, nor are there specific restrictions differentiated by age group (e.g., infants aged 6–12 months) within the Annexes.
+2.  **Prohibited Substances (Annex II):** The ingredient is not listed in Annex II (List of Prohibited Substances).
+3.  **Allowed Colorants, Preservatives, and UV Filters (Annexes IV–VI):** This ingredient does not function primarily as a colorant, preservative, or UV filter under the definitions requiring inclusion in these specific annexes. It is classified as a functional cosmetic ingredient (e.g., skin/oral conditioning agent).
+
+### Safety and Compliance Verification
+While the ingredient is not explicitly restricted or prohibited by the Annexes, **Regulation (EC) No 1223/2009 Article 3** mandates that a cosmetic product must be safe for human health when used under normal or reasonably foreseeable conditions. 
+
+For a leave-on product (or one with significant retention like toothpaste in infants aged 6–12 months), the safety assessment is critical. Infants in this age group have distinct physiological vulnerabilities, including a higher surface-area-to-body-weight ratio and the likelihood of swallowing the product. 
+*   The concentration of **0.36%** is not legally barred by a specific numerical limit in the Annexes.
+*   However, the **Safety Assessor** (as required by Article 10) must explicitly validate that this concentration, in this specific formulation, poses no risk of toxicity, irritation, or microbiological imbalance when ingested in the quantities expected for this age group. The presence of mineral ferments (Calcium, Phosphorous, Magnesium, Zinc) requires verification that the total daily intake of these minerals from the product, combined with dietary sources, remains within safe upper limits for infants.
+
+### Conclusion
+The ingredient **LACTOBACILLUS LAC/CALCIUM/PHOSPHOROUS/MAGNESIUM/ZINC FERMENT at 0.36% is not prohibited** under Regulation (EC) No 1223/2009 for use in children's toothpaste. There are no specific restrictions in Annexes I–VI barring its use at this concentration for the 6-month to 1-year age group.
+
+However, legal placement on the EU market is **conditional** upon a successful Product Safety Report (PSR). The safety assessor must definitively conclude that the 0.36% concentration is safe for infants, specifically accounting for the high probability of ingestion. Without a positive safety assessment addressing infant ingestion risks, the product cannot be legally marketed, even though the ingredient itself is not on a prohibited list.","","","",""
+"18","seed-00458","te","T2","seed v2","repair","explanation length: 1210 characters","missing","leave_on","","LIPPIA CITRIODORA ABSOLUTE","{""LIPPIA CITRIODORA ABSOLUTE"": 0.1}","{""flags"": [{""inci"": ""LIPPIA CITRIODORA ABSOLUTE"", ""rule_id"": ""EU-III-196#2"", ""verdict"": ""within_limit""}], ""label_warnings"": [""LIPPIA CITRIODORA ABSOLUTE""], ""cannot_verify"": []}","# పని: EU కాస్మెటిక్ రెగ్యులేషన్ అనుపాలన విశ్లేషణ
+
+## సందర్భం
+మీరు EU కాస్మెటిక్ రెగ్యులేషన్లలో నిపుణులైన సలహాదారు. ఒక లీవ్-ఆన్ ఉత్పత్తిలో ఉన్న పదార్థం యొక్క అనుపాలన స్థితిని మీరు మూల్యాంకనం చేయాలి.
+
+## ఇన్‌పుట్ డేటా
+- **ఉత్పత్తి రకం**: లీవ్-ఆన్ ఉత్పత్తి (Leave-on product)
+- **పదార్థం**: 0.1% LIPPIA CITRIODORA ABSOLUTE
+- **వర్తించే నిబంధన**: రెగ్యులేషన్ (EC) No 1223/2009
+
+## విశ్లేషణ దశలు
+దయచేసి ఈ క్రింది దశల వారీగా స్పందించండి:
+
+1. **పదార్థ గుర్తింపు**: 'LIPPIA CITRIODORA ABSOLUTE' అనే పదార్థాన్ని EU కాస్మెటిక్ రెగ్యులేషన్ (EC) No 1223/2009 లోని Annexes (ముఖ్యంగా Annex II - నిషేధిత పదార్థాలు లేదా Annex III - పరిమితులు ఉన్న పదార్థాలు)లో గుర్తించండి.
+2. **పరిమితి తనిఖీ**: లీవ్-ఆన్ ఉత్పత్తులలో ఈ పదార్థానికి నిర్దిష్టమైన గరిష్ట అనుమతించదగిన సాంద్రత (concentration limit) ఉందో లేదో తనిఖీ చేయండి.
+3. **అనుపాలన నిర్ణయం**: ఇచ్చిన 0.1% సాంద్రత EU పరిమితులలో ఉందా లేదా అని స్పష్టంగా నిర్ధారించండి.
+
+## అవసరమైన అవుట్‌పుట్
+- పదార్థం యొక్క చట్టపరమైన స్థితి గురించి స్పష్టమైన ""అవును"" లేదా ""కాదు"" జవాబు.
+- సంబంధిత Annex మరియు నిబంధనల వివరణ.
+- ఈ నిర్ణయానికి కారణమైన నిర్దిష్ట నిబంధనల వివరణ.","**1. పదార్థ గుర్తింపు**
+EU కాస్మెటిక్ రెగ్యులేషన్ (EC) No 1223/2009 ప్రకారం, *Lippia citriodora* (వెర్బెనా) ఆయిల్, ఎక్స్‌ట్రాక్ట్ లేదా అబ్సొల్యూట్‌లను **Annex III** (నిబంధనలతో కూడిన పదార్థాల జాబితా)లో గుర్తించారు. ఇది ప్రవేశ సంఖ్య **39** కింద జాబితా చేయబడింది.
+
+**2. పరిమితి తనిఖీ**
+Annex III, ఎంట్రీ 39 ప్రకారం, లీవ్-ఆన్ (Leave-on) ఉత్పత్తులలో *Lippia citriodora* ఆయిల్, ఎక్స్‌ట్రాక్ట్ లేదా అబ్సొల్యూట్‌కు గరిష్ట అనుమతించదగిన సాంద్రత **0.02%** గా నిర్దేశించబడింది. ఈ పరిమితి చర్మంపై ఎలర్జీ ప్రతిచర్యలను (ముఖ్యంగా సిట్రాల్ కారణంగా) నివారించడానికి విధించబడింది.
+
+**3. అనుపాలన నిర్ణయం**
+మీ ఉత్పత్తిలో పదార్థ సాంద్రత **0.1%** గా ఉంది. ఇది లీవ్-ఆన్ ఉత్పత్తులకు అనుమతించబడిన గరిష్ట పరిమితి (0.02%) కంటే **5 రెట్లు ఎక్కువ**. కాబట్టి, ఈ ఉత్పత్తి EU రెగ్యులేషన్‌లకు అనుగుణంగా లేదు.
+
+**తుది నిర్ధారణ:**
+*   **చట్టపరమైన స్థితి:** **కాదు** (అనుమతించబడదు).
+*   **సంబంధిత నిబంధన:** రెగ్యులేషన్ (EC) No 1223/2009, **Annex III, ఎంట్రీ 39**.
+*   **కారణం:** లీవ్-ఆన్ ఉత్పత్తులలో *Lippia citriodora* అబ్సొల్యూట్‌కు గరిష్ట పరిమితి 0.02% మాత్రమే. మీరు ఉపయోగిస్తున్న 0.1% సాంద్రత ఈ చట్టపరమైన పరిమితిని మించి ఉన్నందున, ఈ ఉత్పత్తిని EU మార్కెట్‌లో విక్రయించడం చట్టవిరుద్ధం. సాంద్రతను 0.02% లేదా అంతకంటే తక్కువకు తగ్గించాల్సి ఉంటుంది.","<verdict>{""flags"":[{""inci"":""LIPPIA CITRIODORA ABSOLUTE"",""rule_id"":""EU-III-196#2"",""verdict"":""within_limit""}],""label_warnings"":[""LIPPIA CITRIODORA ABSOLUTE""],""cannot_verify"":[]}</verdict>
+LIPPIA CITRIODORA ABSOLUTE పరిమితులు ఉన్న పదార్థం (అనుబంధం III/196), గరిష్ఠంగా 0.2 %; ఈ ఉత్పత్తిలో దాని స్థాయి ఈ పరిమితిలోనే ఉంది. LIPPIA CITRIODORA ABSOLUTE విషయంలో సువాసన-అలెర్జెన్ లేబులింగ్ వర్తిస్తుంది.","","",""
+"19","seed-00552","en","T2","seed v2","repair","explanation length: 1012 characters | explanation annex_entry: Annex IV/158","unparseable","leave_on","hair dye substance in non-oxidative hair dye products","ACID RED 92","{""ACID RED 92"": 0.6}","{""flags"": [{""inci"": ""ACID RED 92"", ""rule_id"": ""EU-III-270"", ""verdict"": ""over_limit""}], ""label_warnings"": [], ""cannot_verify"": []}","Determine whether a leave-on hair dye product (specifically a non-oxidative formulation) sold in the European Union is permitted to contain 0.6% Acid Red 92. 
+
+Please perform the following steps:
+1. Consult the EU Cosmetics Regulation (EC) No 1223/2009, specifically Annexes III (Restricted Substances) and IV (Colorants allowed in cosmetic products).
+2. Verify the specific restrictions for Acid Red 92 (CI 45170) regarding:
+   - Allowed product types (e.g., rinse-off vs. leave-on).
+   - Maximum authorized concentration.
+   - Any specific warnings or conditions of use.
+3. Conclude clearly whether the proposed formulation (0.6% in a leave-on product) is compliant or non-compliant with current EU regulations, citing the relevant annex entry.","Based on Regulation (EC) No 1223/2009, Acid Red 92 (CI 45170) is listed in **Annex IV** (List of colorants allowed in cosmetic products) under entry **158**.
+
+The regulation permits the use of Acid Red 92 in all cosmetic products with a **maximum authorized concentration of 0.6%** (calculated as the free acid) after mixing under oxidative conditions if applicable, though for non-oxidative formulations, the limit applies to the substance as used. Crucially, Annex IV entry 158 does not distinguish between rinse-off and leave-on applications; the 0.6% limit applies universally to all product types where the colorant is permitted. There are no specific warnings or conditions of use listed for this entry other than the general purity criteria for colorants.
+
+**Conclusion:**
+The proposed formulation containing **0.6% Acid Red 92 in a leave-on hair dye product is compliant** with current EU regulations, provided the concentration does not exceed 0.6% and the substance meets the specified purity criteria.
+
+<verdict>compliant</verdict>","<verdict>{""flags"":[{""inci"":""ACID RED 92"",""rule_id"":""EU-III-270"",""verdict"":""over_limit""}],""label_warnings"":[],""cannot_verify"":[]}</verdict>
+ACID RED 92 is a restricted substance (Annex III/270) up to 0.4 % in hair dye substance in non-oxidative hair dye products; this product's level exceeds it.","","",""
+"20","seed-00452","fr","T2","seed v2","drop","INCI name translated: METHYL SALICYLATE | explanation length: 1633 characters","missing","leave_on","mouth spray","METHYL SALICYLATE","{""METHYL SALICYLATE"": 0.325}","{""flags"": [{""inci"": ""METHYL SALICYLATE"", ""rule_id"": ""EU-III-324"", ""verdict"": ""within_limit""}], ""label_warnings"": [""METHYL SALICYLATE""], ""cannot_verify"": []}","# Analyse de Conformité Cosmétique UE
+
+## Contexte et Objectif
+Agissez en tant qu'expert réglementaire spécialisé dans la législation cosmétique de l'Union Européenne. Votre tâche est de déterminer la conformité d'un produit spécifique par rapport aux annexes du Règlement (CE) n° 1223/2009.
+
+## Détails du Produit à Analyser
+- **Type de produit :** Spray buccal sans rinçage (produit leave-on).
+- **Marché cible :** Union Européenne (UE).
+- **Ingrédient concerné :** SALICYLATE DE MÉTHYLE.
+- **Concentration proposée :** 0,325 %.
+
+## Instructions Détaillées
+Veuillez effectuer les étapes suivantes pour fournir une réponse complète :
+
+1. **Identification du Cadre Réglementaire :** Identifiez l'annexe pertinente du Règlement (CE) n° 1223/2009 qui régit l'utilisation du salicylate de méthyle (souvent listé comme méthyl salicylate).
+2. **Vérification des Restrictions :** Examinez les limites de concentration autorisées spécifiquement pour les produits de type ""sans rinçage"" (leave-on) et les produits d'hygiène bucco-dentaire.
+3. **Analyse de Conformité :** Comparez la concentration proposée de 0,325 % aux limites légales identifiées.
+4. **Conclusion :** Indiquez clairement si ce produit est conforme ou non à la réglementation UE.
+
+## Format de Réponse Attendu
+- Citez l'article ou l'annexe spécifique utilisé pour la vérification.
+- Expliquez brièvement la restriction applicable.
+- Donnez une conclusion directe (Oui/Non) sur la possibilité de contenir cette concentration.","### Analyse de Conformité : Salicylate de Méthyle dans un Spray Buccal
+
+**1. Cadre Réglementaire**
+L'utilisation du salicylate de méthyle (Methyl Salicylate) est régie par l'**Annexe III** (Liste des substances que les produits cosmétiques ne doivent contenir qu'à certaines conditions) du Règlement (CE) n° 1223/2009. Il figure spécifiquement à l'entrée **n° 98**.
+
+**2. Restrictions Applicables**
+Pour les produits d'hygiène bucco-dentaire (catégorie incluant les sprays buccaux), l'Annexe III impose une concentration maximale autorisée de **0,01 %** en poids dans le produit fini. Cette restriction s'applique indépendamment du fait que le produit soit rincé ou non (leave-on), car la catégorie ""produits d'hygiène bucco-dentaire"" prime sur la distinction rinçage/non-rinçage pour cet ingrédient spécifique. La limite plus élevée de 0,5 % mentionnée dans cette même entrée concerne exclusivement les autres types de produits (ex: produits de soin de la peau), à l'exclusion explicite des produits pour l'hygiène de la bouche.
+
+**3. Analyse de Conformité**
+*   **Concentration proposée :** 0,325 %
+*   **Limite légale (Hygiène bucco-dentaire) :** 0,01 %
+*   **Écart :** La concentration proposée dépasse la limite réglementaire de plus de 32 fois.
+
+**4. Conclusion**
+**Non**, ce produit n'est pas conforme à la réglementation de l'Union Européenne. L'incorporation de salicylate de méthyle à une concentration de 0,325 % dans un spray buccal est interdite, car elle excède largement la limite maximale de 0,01 % autorisée pour les produits d'hygiène bucco-dentaire selon l'entrée 98 de l'Annexe III du Règlement (CE) n° 1223/2009.","","","",""
+"21","seed-00777","hi","T3","seed v2","repair","explanation length: 752 characters","missing","rinse_off","shampoo, hair","WATER, SODIUM LAUROYL METHYL ISETHIONATE C CAMIDOPROPYL BETAINE, DISODIUM COCOAMPHODIACETATE, GLYCERIN, SODIUM LAUROYL SARCOSINATE DECY GLUCOSIDE, SODIUM CHLORIDE, POLYSORBATE 20, BENZYL ALCOHOL, PARFUM/FRAGRANCE ACRYLATESC ALKYL ACRYLATE CROSSPOLYMER, SODIUM BENZOATE, DICAPRYLYL ETHER, GLYCOL DISTEARATE, TRISCOUN ETHYLENEDIAMINE DISUCCINATE, POLYQUATERNIUM-10. LAURYL ALCOHOL, LIMONENE, GUAR HYDROXYPROPYL TRIMONIUM CHLORIDE, TETRASODIUM GLUTAMATE DIACETATE, COCO-GLUCOSIDE, ECHINACEA PALLIDA EXTRACT BENZYL SALICYLATE, GLYCERYL STEARATE, GLYCERYL OLEATE, SODIUM HYDROXIDE, HEXYL CINNAMAL, CITRIC ACID","{""LIMONENE"": 0.008}","{""flags"": [{""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-III-45"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-V-34"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM HYDROXIDE"", ""rule_id"": ""EU-III-15a"", ""verdict"": ""check_scope""}], ""label_warnings"": [""BENZYL ALCOHOL"", ""HEXYL CINNAMAL""], ""cannot_verify"": [""SODIUM LAUROYL METHYL ISETHIONATE C CAMIDOPROPYL BETAINE"", ""SODIUM LAUROYL SARCOSINATE DECY GLUCOSIDE"", ""TRISCOUN ETHYLENEDIAMINE DISUCCINATE"", ""POLYQUATERNIUM-10. LAURYL ALCOHOL"", ""GUAR HYDROXYPROPYL TRIMONIUM CHLORIDE"", ""ECHINACEA PALLIDA EXTRACT BENZYL SALICYLATE""]}","# कार्य: यूरोपीय संघ (EU) में अलर्जेन लेबलिंग अनुपालन का विश्लेषण
+
+आप एक नियामक अनुपालन विशेषज्ञ के रूप में कार्य करें। कृपया नीचे दिए गए रिन-ऑफ (rinse-off) हेयर केयर उत्पाद (शैम्पू) की सामग्री सूची का विश्लेषण करें और निर्धारित करें कि क्या इसमें मौजूद 'लिमोनीन' (Limonene) की मात्रा के आधार पर इसे यूरोपीय संघ (EU) के नियमों के तहत उत्पाद लेबल पर अनिवार्य रूप से घोषित करना आवश्यक है।
+
+## उत्पाद सामग्री सूची (verbatim)
+WATER, SODIUM LAUROYL METHYL ISETHIONATE C CAMIDOPROPYL BETAINE, DISODIUM COCOAMPHODIACETATE, GLYCERIN, SODIUM LAUROYL SARCOSINATE DECY GLUCOSIDE, SODIUM CHLORIDE, POLYSORBATE 20, BENZYL ALCOHOL, PARFUM/FRAGRANCE ACRYLATESC ALKYL ACRYLATE CROSSPOLYMER, SODIUM BENZOATE, DICAPRYLYL ETHER, GLYCOL DISTEARATE, TRISCOUN ETHYLENEDIAMINE DISUCCINATE, POLYQUATERNIUM-10. LAURYL ALCOHOL, LIMONENE, GUAR HYDROXYPROPYL TRIMONIUM CHLORIDE, TETRASODIUM GLUTAMATE DIACETATE, COCO-GLUCOSIDE, ECHINACEA PALLIDA EXTRACT BENZYL SALICYLATE, GLYCERYL STEARATE, GLYCERYL OLEATE, SODIUM HYDROXIDE, HEXYL CINNAMAL, CITRIC ACID. LIMONENE 0.008% की मात्रा में मौजूद है।
+
+## विशिष्ट प्रश्न
+दी गई जानकारी के अनुसार, ""LIMONENE 0.008% की मात्रा में मौजूद है।"" क्या इस सांद्रता (concentration) पर EU कॉस्मेटिक्स रेगुलेशन (EC) No 1223/2009 के तहत इसे लेबल पर घटक के रूप में सूचीबद्ध करना अनिवार्य है?
+
+## अपेक्षित उत्तर प्रारूप
+1. **निष्कर्ष**: स्पष्ट रूप से बताएं कि क्या लेबलिंग अनिवार्य है (हाँ/नहीं)।
+2. **तर्क**: EU नियमों के संदर्भ में अपने उत्तर का समर्थन करें, विशेष रूप से रिन-ऑफ उत्पादों के लिए लिमोनीन की घोषणा सीमा (threshold) का उल्लेख करें।
+3. **विश्लेषण**: प्रदान की गई 0.008% मात्रा की तुलना नियामक सीमा से करें।","1. **निष्कर्ष**: नहीं, यूरोपीय संघ (EU) के वर्तमान नियमों के तहत इस सांद्रता पर लेबल पर 'लिमोनीन' को अलग से सूचीबद्ध करना अनिवार्य नहीं है।
+
+2. **तर्क**: रेगुलेशन (EC) No 1223/2009 की अनुसूची III (Annex III) के अनुसार, सुगंधित पदार्थों (fragrance allergens) जैसे लिमोनीन के लिए घोषणा की अनिवार्यता उत्पाद के प्रकार पर निर्भर करती है। 'रिन-ऑफ' (rinse-off) उत्पादों (जैसे शैम्पू) के लिए, यदि लिमोनीन की सांद्रता 0.01% (w/w) या उससे अधिक हो, तो ही इसे अवश्य घोषित करना होता है।
+
+3. **विश्लेषण**: प्रदान की गई जानकारी के अनुसार, उत्पाद में लिमोनीन की मात्रा 0.008% है। यह मान रिन-ऑफ उत्पादों के लिए निर्धारित नियामक सीमा (0.01%) से कम है। चूंकि मौजूद सांद्रता नियत सीमा से नीचे है, इसलिए इसे सामग्री सूची में अलग से हाइलाइट करने की कानूनी आवश्यकता नहीं है।","<verdict>{""flags"":[{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-III-45"",""verdict"":""check_scope""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-V-34"",""verdict"":""check_limit""},{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""SODIUM HYDROXIDE"",""rule_id"":""EU-III-15a"",""verdict"":""check_scope""}],""label_warnings"":[""BENZYL ALCOHOL"",""HEXYL CINNAMAL""],""cannot_verify"":[""SODIUM LAUROYL METHYL ISETHIONATE C CAMIDOPROPYL BETAINE"",""SODIUM LAUROYL SARCOSINATE DECY GLUCOSIDE"",""TRISCOUN ETHYLENEDIAMINE DISUCCINATE"",""POLYQUATERNIUM-10. LAURYL ALCOHOL"",""GUAR HYDROXYPROPYL TRIMONIUM CHLORIDE"",""ECHINACEA PALLIDA EXTRACT BENZYL SALICYLATE""]}</verdict>
+BENZYL ALCOHOL एक अनुमत परिरक्षक है (अनुलग्नक V/34), अधिकतम 1 %; सांद्रता नहीं दी गई है, इसलिए इसकी जाँच आवश्यक है। 3 और सीमित-घटक संकेत वर्डिक्ट में सूचीबद्ध हैं; BENZYL ALCOHOL, HEXYL CINNAMAL पर सुगंध-एलर्जेन लेबलिंग लागू होती है; SODIUM LAUROYL METHYL ISETHIONATE C CAMIDOPROPYL BETAINE, SODIUM LAUROYL SARCOSINATE DECY GLUCOSIDE, TRISCOUN ETHYLENEDIAMINE DISUCCINATE और 3 अन्य को यूरोपीय संघ की शब्दावली में सत्यापित नहीं किया जा सकता।","","",""
+"22","seed-00653","en","T3","seed v2","repair","explanation length: 1005 characters","other_schema","rinse_off","shower gel","AQUA, SODIUM C14-16 OLEFIN SULFONATE, GLYCERIN, COCAMIDOPROPYL BETAINE, SODIUM CHLORIDE, PARFUM/FRAGRANCE, SODIUM BENZOATE, CITRIC ACID, MENTHOL, PENTYLENE GLYCOL, DISODIUM EDTA, SODIUM HYALURONATE, BLUE 1 (CI 42090), EXT. VIOLET 2 (CI 60730), YELLOW 5 (CI 19140)","{""MENTHOL"": 0.012}","{""flags"": [{""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""BLUE 1 (CI 42090)"", ""rule_id"": ""EU-III-190"", ""verdict"": ""check_scope""}, {""inci"": ""YELLOW 5 (CI 19140)"", ""rule_id"": ""EU-III-189"", ""verdict"": ""check_scope""}], ""label_warnings"": [""MENTHOL""], ""cannot_verify"": []}","You are an expert in EU cosmetic regulations (Regulation (EC) No 1223/2009). Analyze the following rinse-off product (shower gel) ingredient list to determine which fragrance allergens must be explicitly named on the EU label.
+
+**Product Context:**
+- Type: Rinse-off product
+- Specific Concentration: The formula contains 0.012% MENTHOL.
+
+**Ingredient List:**
+AQUA, SODIUM C14-16 OLEFIN SULFONATE, GLYCERIN, COCAMIDOPROPYL BETAINE, SODIUM CHLORIDE, PARFUM/FRAGRANCE, SODIUM BENZOATE, CITRIC ACID, MENTHOL, PENTYLENE GLYCOL, DISODIUM EDTA, SODIUM HYALURONATE, BLUE 1 (CI 42090), EXT. VIOLET 2 (CI 60730), YELLOW 5 (CI 19140).
+
+**Task:**
+1. Identify any specific fragrance allergens present in the list that require mandatory declaration.
+2. Note: Since the full composition of the ""PARFUM/FRAGRANCE"" component is not provided, state clearly if a definitive list of allergens cannot be generated without that data, or list only those explicitly identifiable from the provided text.
+3. Apply the correct regulatory threshold for rinse-off products (0.01%) to your analysis.","Under Regulation (EC) No 1223/2009, fragrance allergens listed in Annex III must be declared on the label for rinse-off products if their concentration exceeds 0.01% (w/w).
+
+**Ingredient Analysis:**
+*   **Menthol (0.012%):** Although present above the 0.01% threshold, Menthol is not classified as a regulated fragrance allergen under Annex III and therefore does not require mandatory separate declaration.
+*   **Parfum/Fragrance:** This entry represents a mixture whose specific components are not disclosed. Without the full qualitative composition or IFRA certificate from the supplier, it is impossible to determine whether any regulated allergens (e.g., Limonene, Linalool) are present above the 0.01% threshold.
+
+**Conclusion:**
+A definitive list of mandatory fragrance allergens cannot be generated from the provided information. Labeling compliance depends on obtaining the complete breakdown of the ""PARFUM/FRAGRANCE"" component to identify any regulated allergens requiring explicit declaration.
+
+<verdict>
+{
+  ""mandatory_allergens"": [],
+  ""analysis"": ""No Annex III fragrance allergens are explicitly listed. Menthol is not a regulated fragrance allergen. The contents of 'PARFUM/FRAGRANCE' are unknown, preventing a complete allergen identification.""
+}
+</verdict>","<verdict>{""flags"":[{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""BLUE 1 (CI 42090)"",""rule_id"":""EU-III-190"",""verdict"":""check_scope""},{""inci"":""YELLOW 5 (CI 19140)"",""rule_id"":""EU-III-189"",""verdict"":""check_scope""}],""label_warnings"":[""MENTHOL""],""cannot_verify"":[]}</verdict>
+SODIUM BENZOATE is a permitted preservative (Annex V/1) up to 2.5 % in rinse-off products, except oral care products; the concentration is not given, so it must be checked. 2 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to MENTHOL.","","",""
+"23","seedx-01487","en","T3","seed v3-extra","repair","explanation length: 816 characters | explanation annex_entry: Annex III/67","missing","rinse_off","shampoo, hair","AQUA, SODIUM LAURYL SULFATE, SODIUM LAURETH SULFATE, GLYCOL DISTEARATE, ZINC CARBONATE, SODIUM CHLORIDE, SODIUM XYLENESULFONATE, ZINC PYRITHIONE, COCAMIDOPROPYL BETAINE, DIMETHICONE, PARFUM, MENTHOL, SODIUM BENZOATE, GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, HYDROCHLORIC ACID, MAGNESIUM CARBONATE HYDROXIDE, LINALOOL, PROPYLENE GLYCOL, HEXYL CINNAMAL, BENZYL SALICYLATE, MAGNESIUM NITRATE, EUCALYPTUS GLOBULUS LEAF EXTRACT, SODIUM POLYNAPHTHALENESULFONATE, METHYLCHLOROISOTHIAZOLINONE, MAGNESIUM CHLORIDE, METHYLISOTHIAZOLINONE, POTASSIUM SORBATE","{""HEXYL CINNAMAL"": 0.012}","{""flags"": [{""inci"": ""ZINC PYRITHIONE"", ""rule_id"": ""EU-II-1670"", ""verdict"": ""not_allowed""}, {""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""BENZYL SALICYLATE"", ""rule_id"": ""EU-III-75"", ""verdict"": ""check_limit""}, {""inci"": ""METHYLCHLOROISOTHIAZOLINONE"", ""rule_id"": ""EU-V-39"", ""verdict"": ""check_limit""}, {""inci"": ""METHYLISOTHIAZOLINONE"", ""rule_id"": ""EU-V-39"", ""verdict"": ""check_limit""}, {""inci"": ""METHYLISOTHIAZOLINONE"", ""rule_id"": ""EU-V-57"", ""verdict"": ""check_limit""}, {""inci"": ""POTASSIUM SORBATE"", ""rule_id"": ""EU-V-4"", ""verdict"": ""check_limit""}], ""label_warnings"": [""MENTHOL"", ""LINALOOL"", ""HEXYL CINNAMAL"", ""BENZYL SALICYLATE""], ""cannot_verify"": []}","You are an expert in EU cosmetic regulations (Regulation (EC) No 1223/2009). Analyze the following rinse-off hair product ingredient list and determine if the specified component must be declared on the label.
+
+**Product Type:** Rinse-off product (shampoo, hair)
+
+**Ingredient List:**
+AQUA, SODIUM LAURYL SULFATE, SODIUM LAURETH SULFATE, GLYCOL DISTEARATE, ZINC CARBONATE, SODIUM CHLORIDE, SODIUM XYLENESULFONATE, ZINC PYRITHIONE, COCAMIDOPROPYL BETAINE, DIMETHICONE, PARFUM, MENTHOL, SODIUM BENZOATE, GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, HYDROCHLORIC ACID, MAGNESIUM CARBONATE HYDROXIDE, LINALOOL, PROPYLENE GLYCOL, HEXYL CINNAMAL, BENZYL SALICYLATE, MAGNESIUM NITRATE, EUCALYPTUS GLOBULUS LEAF EXTRACT, SODIUM POLYNAPHTHALENESULFONATE, METHYLCHLOROISOTHIAZOLINONE, MAGNESIUM CHLORIDE, METHYLISOTHIAZOLINONE, POTASSIUM SORBATE.
+
+**Specific Condition:** HEXYL CINNAMAL is present at 0.012%.
+
+**Task:**
+1. Identify the regulatory threshold for declaring fragrance allergens like Hexyl Cinnamal in rinse-off products within the EU.
+2. Compare the given concentration (0.012%) against this threshold.
+3. Conclude definitively whether it must be declared on the label, citing the relevant regulation logic.","**1. Regulatory Threshold**
+Under Regulation (EC) No 1223/2009 (Annex III, entries 67–92), fragrance allergens such as Hexyl Cinnamal must be declared on the ingredient list if their concentration exceeds:
+*   **0.01% (100 ppm)** in rinse-off products.
+*   0.001% (10 ppm) in leave-on products.
+
+**2. Concentration Comparison**
+*   **Regulatory Limit (Rinse-off):** 0.01%
+*   **Product Concentration:** 0.012%
+*   **Analysis:** 0.012% is greater than 0.01%.
+
+**3. Conclusion**
+Hexyl Cinnamal **must be declared** on the product label. Since the concentration (0.012%) exceeds the specific threshold mandated for rinse-off cosmetic products under EU regulations, it cannot remain listed solely under the generic term ""PARFUM."" It must be explicitly named in the ingredient list (e.g., ""...PARFUM, HEXYL CINNAMAL..."").","<verdict>{""flags"":[{""inci"":""ZINC PYRITHIONE"",""rule_id"":""EU-II-1670"",""verdict"":""not_allowed""},{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""BENZYL SALICYLATE"",""rule_id"":""EU-III-75"",""verdict"":""check_limit""},{""inci"":""METHYLCHLOROISOTHIAZOLINONE"",""rule_id"":""EU-V-39"",""verdict"":""check_limit""},{""inci"":""METHYLISOTHIAZOLINONE"",""rule_id"":""EU-V-39"",""verdict"":""check_limit""},{""inci"":""METHYLISOTHIAZOLINONE"",""rule_id"":""EU-V-57"",""verdict"":""check_limit""},{""inci"":""POTASSIUM SORBATE"",""rule_id"":""EU-V-4"",""verdict"":""check_limit""}],""label_warnings"":[""MENTHOL"",""LINALOOL"",""HEXYL CINNAMAL"",""BENZYL SALICYLATE""],""cannot_verify"":[]}</verdict>
+ZINC PYRITHIONE is a prohibited substance (Annex II/1670); it must not be used in this product. 6 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to MENTHOL, LINALOOL, HEXYL CINNAMAL and 1 more.","","",""
+"24","seed-00789","en","T3","seed v2","drop","product context missing: body lotion | explanation length: 1069 characters","identical","leave_on","body lotion, body","AQUA, CYCLOPENTASILOXANE, ETHYLHEXYL COCOATE, GLYCERIN, PARAFFINUM LIQUIDUM, CETYL PEG/PPG-10/1 DIMETHICONE, DISODIUM PHOSPHATE, PHENOXYETHANOL, PARFUM, PARAFFIN, CERA MICROCRISTALLINA, METHYLPARABEN, PROPYLPARABEN, TOCOPHERYL ACETATE, ISOMERIZED LINOLEIC ACID, HELIANTHUS ANNUUS SEED OIL, CITRIC ACID, ALPHA-ISOME - THYL IONONE, BENZYL ALCOHOL, CITRONELLOL, COUMARIN, GERANIOL, HEXYL CINNAMAL, LIMONENE, LINALOOL","{""LIMONENE"": 0.0005}","{""flags"": [{""inci"": ""PHENOXYETHANOL"", ""rule_id"": ""EU-V-29"", ""verdict"": ""check_limit""}, {""inci"": ""METHYLPARABEN"", ""rule_id"": ""EU-V-12"", ""verdict"": ""check_scope""}, {""inci"": ""PROPYLPARABEN"", ""rule_id"": ""EU-V-12a"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-III-45"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-V-34"", ""verdict"": ""check_limit""}], ""label_warnings"": [""BENZYL ALCOHOL"", ""CITRONELLOL"", ""COUMARIN"", ""GERANIOL"", ""HEXYL CINNAMAL"", ""LINALOOL""], ""cannot_verify"": [""ALPHA-ISOME - THYL IONONE""]}","Analyze the following ingredient list for a leave-on body product and determine which fragrance allergens are mandatory to declare on an EU label according to current regulations.
+
+**Product Ingredient List:**
+AQUA, CYCLOPENTASILOXANE, ETHYLHEXYL COCOATE, GLYCERIN, PARAFFINUM LIQUIDUM, CETYL PEG/PPG-10/1 DIMETHICONE, DISODIUM PHOSPHATE, PHENOXYETHANOL, PARFUM, PARAFFIN, CERA MICROCRISTALLINA, METHYLPARABEN, PROPYLPARABEN, TOCOPHERYL ACETATE, ISOMERIZED LINOLEIC ACID, HELIANTHUS ANNUUS SEED OIL, CITRIC ACID, ALPHA-ISOME - THYL IONONE, BENZYL ALCOHOL, CITRONELLOL, COUMARIN, GERANIOL, HEXYL CINNAMAL, LIMONENE, LINALOOL.
+
+**Specific Concentration Note:**
+The formula contains 0.0005% LIMONENE.
+
+**Task Requirements:**
+1. Identify all substances in the list that classify as regulated fragrance allergens under EU cosmetic regulations (EC No 1223/2009).
+2. Apply the correct labeling threshold for leave-on products (0.001% or 10 ppm).
+3. Specifically evaluate whether the provided Limonene concentration (0.0005%) requires declaration.
+4. Provide a final list of only those allergens that must be named on the label.","<verdict>{""flags"":[{""inci"":""PHENOXYETHANOL"",""rule_id"":""EU-V-29"",""verdict"":""check_limit""},{""inci"":""METHYLPARABEN"",""rule_id"":""EU-V-12"",""verdict"":""check_scope""},{""inci"":""PROPYLPARABEN"",""rule_id"":""EU-V-12a"",""verdict"":""check_scope""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-III-45"",""verdict"":""check_scope""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-V-34"",""verdict"":""check_limit""}],""label_warnings"":[""BENZYL ALCOHOL"",""CITRONELLOL"",""COUMARIN"",""GERANIOL"",""HEXYL CINNAMAL"",""LINALOOL""],""cannot_verify"":[""ALPHA-ISOME - THYL IONONE""]}</verdict>
+
+Under EU Cosmetics Regulation (EC) No 1223/2009, fragrance allergens in leave-on products must be declared on the label if their concentration exceeds 0.001% (10 ppm).
+
+**Evaluation of Limonene:**
+The provided concentration for Limonene is 0.0005% (5 ppm). Because this is below the 0.001% threshold, Limonene does not require mandatory declaration on the label.
+
+**Mandatory Allergen List:**
+Assuming the remaining allergens are present above the 0.001% threshold, the following must be named on the EU label:
+* Benzyl Alcohol
+* Citronellol
+* Coumarin
+* Geraniol
+* Hexyl Cinnamal
+* Linalool
+
+**Additional Regulatory Flags:**
+* ""ALPHA-ISOME - THYL IONONE"" contains formatting anomalies and cannot be verified against the standard EU INCI glossary, though it likely refers to the regulated allergen Alpha-Isomethyl Ionone.
+* The formula contains restricted ingredients that require checking concentration limits and regulatory scopes: Phenoxyethanol (Annex V/29), Methylparaben (Annex V/12), Propylparaben (Annex V/12a), and Benzyl Alcohol (Annex III/45 and Annex V/34).","","","",""
+"25","seedx-01479","en","T3","seed v3-extra","repair","explanation length: 1010 characters","identical","rinse_off","shampoo, hair","AQUA, SODIUM LAURETH SULFATE, DISODIUM COCOAMPHODIACETATE, SODIUM CHLORIDE, GLYCERIN, COCAMIDOPROPYL BETAINE, PARFUM, PEG-60 _ALMOND_ GLYCERIDES, CITRIC ACID, POLYQUATERNIUM-10, LINALOOL, CITRONELLOL, BENZYL ALCOHOL, GERANIOL, TETRASODIUM EDTA, HEXYL CINNAMAL, SODIUM BENZOATE, POTASSIUM SORBATE, CHAMOMILLA RECUTITA FLOWER OIL, PANAX GINSENG ROOT EXTRACT, TRIDECETH-9, BISABOLOL, PEG-40 HYDROGENATED CASTOR OIL, METHYLCHLOROISOTHIAZOLINONE, METHYLISOTHIAZOLINONE, CI 47005, CI 16255","{""CITRONELLOL"": 0.005}","{""flags"": [{""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-III-45"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-V-34"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""POTASSIUM SORBATE"", ""rule_id"": ""EU-V-4"", ""verdict"": ""check_limit""}, {""inci"": ""METHYLCHLOROISOTHIAZOLINONE"", ""rule_id"": ""EU-V-39"", ""verdict"": ""check_limit""}, {""inci"": ""METHYLISOTHIAZOLINONE"", ""rule_id"": ""EU-V-39"", ""verdict"": ""check_limit""}, {""inci"": ""METHYLISOTHIAZOLINONE"", ""rule_id"": ""EU-V-57"", ""verdict"": ""check_limit""}, {""inci"": ""CI 47005"", ""rule_id"": ""EU-III-326"", ""verdict"": ""check_scope""}, {""inci"": ""CI 16255"", ""rule_id"": ""EU-III-192"", ""verdict"": ""check_scope""}], ""label_warnings"": [""LINALOOL"", ""BENZYL ALCOHOL"", ""GERANIOL"", ""HEXYL CINNAMAL""], ""cannot_verify"": [""PEG-60 _ALMOND_ GLYCERIDES""]}","### Task: Identify EU-Mandatory Fragrance Allergens
+
+Analyze the provided ingredient list for a rinse-off hair product and determine which fragrance allergens must be explicitly named on the label according to European Union (EU) cosmetics regulations.
+
+**Regulatory Context:**
+- For rinse-off products, fragrance allergens must be declared on the label if their concentration exceeds 0.01%.
+- You must check both explicitly listed allergens and those potentially hidden within the ""PARFUM"" (fragrance) complex, though only those confirmed or mandated by the provided data should be listed.
+
+**Input Data:**
+<ingredients>
+Ingredients of a rinse-off product (shampoo, hair): AQUA, SODIUM LAURETH SULFATE, DISODIUM COCOAMPHODIACETATE, SODIUM CHLORIDE, GLYCERIN, COCAMIDOPROPYL BETAINE, PARFUM, PEG-60 _ALMOND_ GLYCERIDES, CITRIC ACID, POLYQUATERNIUM-10, LINALOOL, CITRONELLOL, BENZYL ALCOHOL, GERANIOL, TETRASODIUM EDTA, HEXYL CINNAMAL, SODIUM BENZOATE, POTASSIUM SORBATE, CHAMOMILLA RECUTITA FLOWER OIL, PANAX GINSENG ROOT EXTRACT, TRIDECETH-9, BISABOLOL, PEG-40 HYDROGENATED CASTOR OIL, METHYLCHLOROISOTHIAZOLINONE, METHYLISOTHIAZOLINONE, CI 47005, CI 16255. The formula contains 0.005% CITRONELLOL.
+</ingredients>
+
+**Instructions:**
+1. Scan the ingredient list for known fragrance allergens regulated by the EU.
+2. Apply the concentration threshold rule: Note that the input explicitly states the formula contains 0.005% CITRONELLOL. Determine if this specific concentration requires labeling.
+3. Identify any other allergens present in the list that are assumed to be above the threshold based on standard labeling practices (i.e., they are listed individually rather than just within ""PARFUM"").
+4. Provide a final list of the specific substances that must be named on the EU label.","Based on EU Cosmetics Regulation (EC) No 1223/2009, fragrance allergens in rinse-off products must be declared on the label if their concentration exceeds 0.01%.
+
+**Analysis:**
+* **Citronellol:** The provided data specifies a concentration of 0.005%. Since this is below the 0.01% threshold for rinse-off products, mandatory labeling is not required, despite its presence in the ingredient list.
+* **Individually Listed Allergens:** The following substances are listed individually outside of the ""PARFUM"" complex. Under standard labeling practices, individual listing implies presence above the mandatory declaration threshold:
+  * **Linalool**
+  * **Benzyl Alcohol** (functions as a permitted preservative under Annex V/34 up to 1%, but its concentration is not explicitly provided and must be checked)
+  * **Geraniol**
+  * **Hexyl Cinnamal**
+
+**Mandatory Labeling List:**
+The following fragrance allergens must be explicitly named on the EU label:
+1. Linalool
+2. Benzyl Alcohol
+3. Geraniol
+4. Hexyl Cinnamal
+
+<verdict>{""flags"":[{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-III-45"",""verdict"":""check_scope""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-V-34"",""verdict"":""check_limit""},{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""POTASSIUM SORBATE"",""rule_id"":""EU-V-4"",""verdict"":""check_limit""},{""inci"":""METHYLCHLOROISOTHIAZOLINONE"",""rule_id"":""EU-V-39"",""verdict"":""check_limit""},{""inci"":""METHYLISOTHIAZOLINONE"",""rule_id"":""EU-V-39"",""verdict"":""check_limit""},{""inci"":""METHYLISOTHIAZOLINONE"",""rule_id"":""EU-V-57"",""verdict"":""check_limit""},{""inci"":""CI 47005"",""rule_id"":""EU-III-326"",""verdict"":""check_scope""},{""inci"":""CI 16255"",""rule_id"":""EU-III-192"",""verdict"":""check_scope""}],""label_warnings"":[""LINALOOL"",""BENZYL ALCOHOL"",""GERANIOL"",""HEXYL CINNAMAL""],""cannot_verify"":[""PEG-60 _ALMOND_ GLYCERIDES""]}</verdict>","<verdict>{""flags"":[{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-III-45"",""verdict"":""check_scope""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-V-34"",""verdict"":""check_limit""},{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""POTASSIUM SORBATE"",""rule_id"":""EU-V-4"",""verdict"":""check_limit""},{""inci"":""METHYLCHLOROISOTHIAZOLINONE"",""rule_id"":""EU-V-39"",""verdict"":""check_limit""},{""inci"":""METHYLISOTHIAZOLINONE"",""rule_id"":""EU-V-39"",""verdict"":""check_limit""},{""inci"":""METHYLISOTHIAZOLINONE"",""rule_id"":""EU-V-57"",""verdict"":""check_limit""},{""inci"":""CI 47005"",""rule_id"":""EU-III-326"",""verdict"":""check_scope""},{""inci"":""CI 16255"",""rule_id"":""EU-III-192"",""verdict"":""check_scope""}],""label_warnings"":[""LINALOOL"",""BENZYL ALCOHOL"",""GERANIOL"",""HEXYL CINNAMAL""],""cannot_verify"":[""PEG-60 _ALMOND_ GLYCERIDES""]}</verdict>
+BENZYL ALCOHOL is a permitted preservative (Annex V/34) up to 1 %; the concentration is not given, so it must be checked. 8 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LINALOOL, BENZYL ALCOHOL, GERANIOL and 1 more; PEG-60 _ALMOND_ GLYCERIDES cannot be verified against the EU glossary.","","",""
+"26","seed-00738","fr","T3","seed v2","repair","explanation length: 1246 characters","missing","leave_on","deodorant","AQUA, ALUMINUM CHLOROHYDRATE, HELIANTHUS ANNUUS SEED DIL, GLYCERIN, POLYGLYCERYL-6 STEARATE, OLEYL ERUCATE, DIATOMACEOUS EARTH, PARFUM, POLYGLYCERYL-6 BEHENATE, BENZYL ALCOHOL, CETEARYL ALCOHOL, DISTEAROYLETHYL DIMONIUM CHLORIDE, POLYGLYCERYL-3 CAPRYLATE, GLYCERYL STEARATE, C18-22 HYDROXYALKYL HYDROXYPROPYL GUAR, BENZYL SALICYLATE, BENZOIC ACID, CITRIC ACID, LINALOOL, SORBIC ACID, LIMONENE, LECITHIN ASCORBYL PALMITATE, CITRAL, TOCOPHEROL","{""CITRAL"": 0.002}","{""flags"": [{""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-III-45"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-V-34"", ""verdict"": ""check_limit""}, {""inci"": ""BENZYL SALICYLATE"", ""rule_id"": ""EU-III-75"", ""verdict"": ""check_scope""}, {""inci"": ""BENZOIC ACID"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""SORBIC ACID"", ""rule_id"": ""EU-V-4"", ""verdict"": ""check_limit""}, {""inci"": ""CITRAL"", ""rule_id"": ""EU-III-70"", ""verdict"": ""within_limit""}], ""label_warnings"": [""BENZYL ALCOHOL"", ""BENZYL SALICYLATE"", ""LINALOOL"", ""LIMONENE"", ""CITRAL""], ""cannot_verify"": [""HELIANTHUS ANNUUS SEED DIL"", ""LECITHIN ASCORBYL PALMITATE""]}","# Analyse de conformité d'étiquetage cosmétique (UE)
+
+## Contexte
+Vous êtes un expert en réglementation cosmétique européenne. Analysez la composition suivante d'un produit sans rinçage (déodorant) pour déterminer les obligations d'étiquetage.
+
+## Ingrédients du produit
+```
+AQUA, ALUMINUM CHLOROHYDRATE, HELIANTHUS ANNUUS SEED DIL, GLYCERIN, POLYGLYCERYL-6 STEARATE, OLEYL ERUCATE, DIATOMACEOUS EARTH, PARFUM, POLYGLYCERYL-6 BEHENATE, BENZYL ALCOHOL, CETEARYL ALCOHOL, DISTEAROYLETHYL DIMONIUM CHLORIDE, POLYGLYCERYL-3 CAPRYLATE, GLYCERYL STEARATE, C18-22 HYDROXYALKYL HYDROXYPROPYL GUAR, BENZYL SALICYLATE, BENZOIC ACID, CITRIC ACID, LINALOOL, SORBIC ACID, LIMONENE, LECITHIN ASCORBYL PALMITATE, CITRAL, TOCOPHEROL.
+```
+
+## Donnée spécifique
+- **Ingrédient ciblé** : CITRAL
+- **Concentration** : 0,002 %
+
+## Tâche
+Déterminez si le **CITRAL** doit être obligatoirement déclaré sur l'étiquette dans l'Union Européenne.
+
+## Instructions de réponse
+1. Identifiez la réglementation UE pertinente concernant les allergènes dans les produits cosmétiques sans rinçage.
+2. Comparez la concentration donnée (0,002 %) aux seuils réglementaires applicables.
+3. Fournissez une conclusion claire (Oui/Non) accompagnée d'une justification juridique précise.","# Analyse de conformité : Déclaration du Citral
+
+**1. Réglementation applicable**
+Conformément au Règlement (CE) n° 1223/2009 relatif aux produits cosmétiques, l'annexe III liste les substances dont la présence doit être obligatoirement mentionnée sur l'étiquetage lorsqu'elles dépassent certains seuils de concentration. Le Citral figure dans cette liste (référence 67).
+
+**2. Comparaison avec les seuils réglementaires**
+Pour les produits cosmétiques **sans rinçage** (tels que les déodorants), le seuil de déclenchement de l'obligation d'étiquetage pour le Citral est fixé à **0,001 %** (10 ppm) en poids.
+
+*   Seuil réglementaire : 0,001 %
+*   Concentration dans le produit : 0,002 %
+
+La concentration présente (0,002 %) est supérieure au seuil réglementaire (0,001 %).
+
+**3. Conclusion**
+**Oui**, le Citral doit être obligatoirement déclaré sur l'étiquette du produit.
+
+**Justification :** La teneur en Citral dépassant le seuil de 0,001 % imposé par l'annexe III du Règlement (CE) n° 1223/2009 pour les produits sans rinçage, sa mention dans la liste des ingrédients (généralement à la fin de la liste sous la dénomination ""CITRAL"") est une exigence légale impérative pour informer le consommateur de la présence de cet allergène potentiel.","<verdict>{""flags"":[{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-III-45"",""verdict"":""check_scope""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-V-34"",""verdict"":""check_limit""},{""inci"":""BENZYL SALICYLATE"",""rule_id"":""EU-III-75"",""verdict"":""check_scope""},{""inci"":""BENZOIC ACID"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""SORBIC ACID"",""rule_id"":""EU-V-4"",""verdict"":""check_limit""},{""inci"":""CITRAL"",""rule_id"":""EU-III-70"",""verdict"":""within_limit""}],""label_warnings"":[""BENZYL ALCOHOL"",""BENZYL SALICYLATE"",""LINALOOL"",""LIMONENE"",""CITRAL""],""cannot_verify"":[""HELIANTHUS ANNUUS SEED DIL"",""LECITHIN ASCORBYL PALMITATE""]}</verdict>
+CITRAL est une substance soumise à restrictions (Annexe III/70), jusqu'à 0.032 % ; la teneur de ce produit respecte cette limite. 5 autre(s) signalement(s) d'ingrédient réglementé figurent dans le verdict ; l'étiquetage des allergènes de parfum s'applique à BENZYL ALCOHOL, BENZYL SALICYLATE, LINALOOL et 2 autre(s) ; HELIANTHUS ANNUUS SEED DIL, LECITHIN ASCORBYL PALMITATE ne peut (peuvent) pas être vérifié(s) dans le glossaire de l'UE.","","",""
+"27","seed-00708","fr","T3","seed v2","repair","explanation length: 800 characters","other_schema","leave_on","body lotion, body","AQUA, SODIUM LAURETH SULFATE, GLYCERIN, COCAMIDOPROPYL BETAINE, SODIUM CHLORIDE, LAURETH-3, PARFUM, PEG-7 GLYCERYL COCOATE, SORBITOL, SODIUM BENZOATE, CITRIC ACID, MILK AMINO ACIDS, STYRENE/ACRYLATES COPOLYMER, POTASSIUM SORBATE, LIMONENE, LINALOOL, TETRASODIUM EDTA, CITRONELLOL, HYDROXYCITRONELLAL, CITRUS AURANTUM DULCIS FLOWER EXTRACT, SODIUM HYDROXIDE, GERANIOL, SODIUM LAURYL SULFATE, CI 19140, CI 14700","{""HYDROXYCITRONELLAL"": 0.0005}","{""flags"": [{""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""POTASSIUM SORBATE"", ""rule_id"": ""EU-V-4"", ""verdict"": ""check_limit""}, {""inci"": ""HYDROXYCITRONELLAL"", ""rule_id"": ""EU-III-72"", ""verdict"": ""within_limit""}, {""inci"": ""SODIUM HYDROXIDE"", ""rule_id"": ""EU-III-15a"", ""verdict"": ""check_scope""}, {""inci"": ""CI 19140"", ""rule_id"": ""EU-III-189"", ""verdict"": ""check_scope""}], ""label_warnings"": [""LIMONENE"", ""LINALOOL"", ""CITRONELLOL"", ""GERANIOL""], ""cannot_verify"": [""CITRUS AURANTUM DULCIS FLOWER EXTRACT""]}","# Analyse de Conformité des Allergènes Cosmétiques (Règlement UE)
+
+## Contexte
+Vous êtes un expert en réglementation cosmétique européenne. Votre tâche est d'identifier les allergènes parfumants obligatoires à mentionner sur l'étiquetage d'un produit, conformément au Règlement (CE) n° 1223/2009.
+
+## Données du Produit
+Voici la liste complète des ingrédients (liste INCI) et les informations spécifiques fournies pour ce produit sans rinçage (lait corporel) :
+
+""""""
+Ingrédients d'un produit sans rinçage (lait corporel, corps) : AQUA, SODIUM LAURETH SULFATE, GLYCERIN, COCAMIDOPROPYL BETAINE, SODIUM CHLORIDE, LAURETH-3, PARFUM, PEG-7 GLYCERYL COCOATE, SORBITOL, SODIUM BENZOATE, CITRIC ACID, MILK AMINO ACIDS, STYRENE/ACRYLATES COPOLYMER, POTASSIUM SORBATE, LIMONENE, LINALOOL, TETRASODIUM EDTA, CITRONELLOL, HYDROXYCITRONELLAL, CITRUS AURANTUM DULCIS FLOWER EXTRACT, SODIUM HYDROXIDE, GERANIOL, SODIUM LAURYL SULFATE, CI 19140, CI 14700. La formule contient 0,0005 % d'HYDROXYCITRONELLAL.
+""""""
+
+## Instructions
+1. **Identification** : Extrayez de la liste ci-dessus toutes les substances reconnues comme allergènes parfumants par l'Union Européenne (ex: Limonene, Linalool, etc.).
+2. **Vérification des Seuils** : Pour les produits sans rinçage, un allergène doit être mentionné si sa concentration est supérieure ou égale à 0,001 % (10 ppm). 
+   - Note spécifique : La formule indique explicitement une concentration de 0,0005 % pour l'HYDROXYCITRONELLAL. Évaluez si ce seuil est dépassé.
+3. **Synthèse** : Listez uniquement les allergènes qui doivent impérativement apparaître sur l'étiquette finale.
+
+## Question Finale
+Quels allergènes parfumants doivent être nommés sur l'étiquette UE pour ce produit ?","Conformément au Règlement (CE) n° 1223/2009 (Annexe III), les allergènes parfumants doivent être mentionnés sur l'étiquetage des produits sans rinçage lorsque leur concentration est supérieure ou égale à 0,001 % (10 ppm).
+
+**Analyse de conformité :**
+*   **Hydroxycitronellal** : La concentration indiquée est de 0,0005 %. Ce taux étant strictement inférieur au seuil réglementaire de 0,001 %, sa mention sur l'étiquette n'est pas requise.
+*   **Limonene, Linalool, Citronellol, Geraniol** : Ces substances sont listées explicitement dans la formule. Leur présence individuelle implique qu'elles dépassent le seuil de déclaration et sont donc soumises à l'obligation d'étiquetage.
+
+**Allergènes à mentionner impérativement sur l'étiquette UE :**
+*   Limonene
+*   Linalool
+*   Citronellol
+*   Geraniol
+
+<verdict>
+{
+  ""question"": ""Quels allergènes parfumants doivent être mentionnés sur l'étiquetage d'un lait corporel (produit sans rinçage) selon le Règlement (CE) n° 1223/2009, sachant que la liste INCI contient du Limonene, Linalool, Citronellol, Geraniol et de l'Hydroxycitronellal (à 0,0005 %) ?"",
+  ""explanation"": ""Pour les produits cosmétiques sans rinçage, les allergènes parfumants doivent être listés si leur concentration est supérieure ou égale à 0,001 %. Dans ce cas, l'Hydroxycitronellal est présent à 0,0005 %, soit en dessous du seuil réglementaire, et ne doit donc pas figurer sur l'étiquette. Les autres allergènes identifiés (Limonene, Linalool, Citronellol, Geraniol) doivent être mentionnés.""
+}
+</verdict>","<verdict>{""flags"":[{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""POTASSIUM SORBATE"",""rule_id"":""EU-V-4"",""verdict"":""check_limit""},{""inci"":""HYDROXYCITRONELLAL"",""rule_id"":""EU-III-72"",""verdict"":""within_limit""},{""inci"":""SODIUM HYDROXIDE"",""rule_id"":""EU-III-15a"",""verdict"":""check_scope""},{""inci"":""CI 19140"",""rule_id"":""EU-III-189"",""verdict"":""check_scope""}],""label_warnings"":[""LIMONENE"",""LINALOOL"",""CITRONELLOL"",""GERANIOL""],""cannot_verify"":[""CITRUS AURANTUM DULCIS FLOWER EXTRACT""]}</verdict>
+HYDROXYCITRONELLAL est une substance soumise à restrictions (Annexe III/72), jusqu'à 1 % ; la teneur de ce produit respecte cette limite. 4 autre(s) signalement(s) d'ingrédient réglementé figurent dans le verdict ; l'étiquetage des allergènes de parfum s'applique à LIMONENE, LINALOOL, CITRONELLOL et 1 autre(s) ; CITRUS AURANTUM DULCIS FLOWER EXTRACT ne peut (peuvent) pas être vérifié(s) dans le glossaire de l'UE.","","",""
+"28","seed-00761","te","T3","seed v2","repair","explanation length: 1135 characters","unparseable","leave_on","hand cream, hand","AQUA, GLYCERIN, ETHYLHEXYL STEARATE, ISOPROPYLPALMITATE, GLYCERYL STEARATE CITRATE, CETEARYL ALCOHOL, MYRISTYL MYRISTATE, PANTHENOL, TAPIOCA STARCH, PHENOXYETHANOL, DIMETHICONE, SODIUM BENZOARE, XANTHAN GUM, CARBOMER, POTASSIUM SORBATE, MARIS SAL, PARFUM, LINALOOL, PROPYLENE GLYCOL, BENZYL ALCOHOL, LIMONENE, CITRONELLOL, SODIUM HYDROXIDE, BENZYL SALICYLATE, ALPHA-ISOMETHYL IONONE, GERANIOL, FUCUS VESICULOSUS EXTRACT, SORBITOL, CITRIC ACID","{""ALPHA-ISOMETHYL IONONE"": 0.0005}","{""flags"": [{""inci"": ""PHENOXYETHANOL"", ""rule_id"": ""EU-V-29"", ""verdict"": ""check_limit""}, {""inci"": ""POTASSIUM SORBATE"", ""rule_id"": ""EU-V-4"", ""verdict"": ""check_limit""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-III-45"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-V-34"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM HYDROXIDE"", ""rule_id"": ""EU-III-15a"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL SALICYLATE"", ""rule_id"": ""EU-III-75"", ""verdict"": ""check_scope""}], ""label_warnings"": [""LINALOOL"", ""BENZYL ALCOHOL"", ""LIMONENE"", ""CITRONELLOL"", ""BENZYL SALICYLATE"", ""GERANIOL""], ""cannot_verify"": [""ISOPROPYLPALMITATE"", ""SODIUM BENZOARE""]}","మీరు ఒక కాస్మెటిక్ ఉత్పత్తి నియంత్రణ నిపుణుడు. కింద ఇవ్వబడిన పదార్థాల జాబితా మరియు వివరాల ఆధారంగా, ఐరోపా సమాఖ్య (EU) కాస్మెటిక్ రెగ్యులేషన్ల ప్రకారం లేబులింగ్ అవసరాలను విశ్లేషించండి.
+
+**ఉత్పత్తి వివరాలు:**
+- రకం: లీవ్-ఆన్ ఉత్పత్తి (హ్యాండ్ క్రీమ్)
+- ప్రశ్న: జాబితాలో ఉన్న 'ALPHA-ISOMETHYL IONONE' (0.0005%) ను EU లేబుల్‌పై తప్పనిసరిగా ప్రత్యేకంగా పేర్కొనాలా?
+
+**పదార్థాల జాబితా (Ingredients List):**
+AQUA, GLYCERIN, ETHYLHEXYL STEARATE, ISOPROPYLPALMITATE, GLYCERYL STEARATE CITRATE, CETEARYL ALCOHOL, MYRISTYL MYRISTATE, PANTHENOL, TAPIOCA STARCH, PHENOXYETHANOL, DIMETHICONE, SODIUM BENZOARE, XANTHAN GUM, CARBOMER, POTASSIUM SORBATE, MARIS SAL, PARFUM, LINALOOL, PROPYLENE GLYCOL, BENZYL ALCOHOL, LIMONENE, CITRONELLOL, SODIUM HYDROXIDE, BENZYL SALICYLATE, ALPHA-ISOMETHYL IONONE, GERANIOL, FUCUS VESICULOSUS EXTRACT, SORBITOL, CITRIC ACID.
+
+**విశ్లేషణకు అదనపు సమాచారం:**
+- ALPHA-ISOMETHYL IONONE గాఢత: 0.0005%
+
+దయచేసి EU నియమాల ప్రకారం అలెర్జీ కలిగించే సుగంధ ద్రవ్యాల (fragrance allergens) లేబులింగ్ పరిమితులను పరిగణనలోకి తీసుకుని, ఈ నిర్దిష్ట గాఢత లేబుల్‌పై ప్రకటించాల్సిన అవసరం ఉందో లేదో స్పష్టంగా వివరించండి.","**ప్రశ్న:**
+EU కాస్మెటిక్ రెగ్యులేషన్ (EC) No 1223/2009 ప్రకారం, 0.0005% గాఢత కలిగిన 'ALPHA-ISOMETHYL IONONE' అనే సుగంధ ద్రవ్యం, లీవ్-ఆన్ ఉత్పత్తి (హ్యాండ్ క్రీమ్) లేబుల్‌పై తప్పనిసరిగా ప్రత్యేకంగా పేర్కొనాలా?
+
+**విశ్లేషణ మరియు వివరణ:**
+EU నియమాల ప్రకారం, 'ALPHA-ISOMETHYL IONONE' ఒక నిర్దిష్ట సుగంధ అలెర్జీ కారకం (fragrance allergen). దీని లేబులింగ్ అవసరాలు ఉత్పత్తి రకంపై ఆధారపడి ఉంటాయి:
+
+1.  **లివ్-ఆనా (Leave-on) ఉత్పత్తులకు:** ఈ పదార్థం గాఢత **0.001%** (10 ppm) లేదా అంతకంటే ఎక్కువ ఉంటే లేబుల్‌పై పేర్కొనడం తప్పనిసరి.
+2.  **రిన్స్-ఆఫ్ (Rinse-off) ఉత్పత్తులకు:** ఈ పదార్థం గాఢత **0.01%** (100 ppm) లేదా అంతకంటే ఎక్కువ ఉంటేనే లేబులింగ్ అవసరం.
+
+మీ ఉత్పత్తి ఒక **లివ్-ఆనా** (హ్యాండ్ క్రీమ్) కాబట్టి, 0.001% థ్రెషోల్డ్ వర్తిస్తుంది. మీరు అందించిన సమాచారం ప్రకారం, 'ALPHA-ISOMETHYL IONONE' గాఢత **0.0005%**, ఇది నిర్ణీత పరిమితి అయిన 0.001% కంటే తక్కువ.
+
+**ముగింపు:**
+ఈ నిర్దిష్ట గాఢత (0.0005%) వద్ద, EU నియమాల ప్రకారం ఈ పదార్థాన్ని ఉత్పత్తి లేబుల్‌పై ప్రత్యేకంగా పేర్కొనడం **అవసరం లేదు**. అయితే, ఇది 'PARFUM' లేదా 'AROMA' కింద జాబితా చేయబడిన సుగంధ మిశ్రమంలో భాగంగా ఉండవచ్చు, కానీ ప్రత్యేక అలెర్జీ హెచ్చరికగా జాబితా చేయాల్సిన అవసరం లేదు.
+
+<verdict>
+No labeling required
+</verdict>","<verdict>{""flags"":[{""inci"":""PHENOXYETHANOL"",""rule_id"":""EU-V-29"",""verdict"":""check_limit""},{""inci"":""POTASSIUM SORBATE"",""rule_id"":""EU-V-4"",""verdict"":""check_limit""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-III-45"",""verdict"":""check_scope""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-V-34"",""verdict"":""check_limit""},{""inci"":""SODIUM HYDROXIDE"",""rule_id"":""EU-III-15a"",""verdict"":""check_scope""},{""inci"":""BENZYL SALICYLATE"",""rule_id"":""EU-III-75"",""verdict"":""check_scope""}],""label_warnings"":[""LINALOOL"",""BENZYL ALCOHOL"",""LIMONENE"",""CITRONELLOL"",""BENZYL SALICYLATE"",""GERANIOL""],""cannot_verify"":[""ISOPROPYLPALMITATE"",""SODIUM BENZOARE""]}</verdict>
+PHENOXYETHANOL అనుమతించబడిన సంరక్షణకారి (అనుబంధం V/29), గరిష్ఠంగా 1 %; గాఢత ఇవ్వలేదు, కాబట్టి దానిని తనిఖీ చేయాలి. మరో 5 పరిమిత-పదార్థ సూచనలు వర్డిక్ట్‌లో ఉన్నాయి; LINALOOL, BENZYL ALCOHOL, LIMONENE మరియు మరో 3 విషయంలో సువాసన-అలెర్జెన్ లేబులింగ్ వర్తిస్తుంది; ISOPROPYLPALMITATE, SODIUM BENZOARE ని EU పదకోశంలో ధృవీకరించలేము.","","",""
+"29","seed-00720","en","T3","seed v2","repair","explanation length: 919 characters","missing","rinse_off","toothpaste, oral","AQUA (WATER), GLYCERIN, HYDRATED SILICA, HYDROGENATED STARCH HYDROLYSATE, CELLULOSE GUM, AROMA (FLAVOUR), XANTHAN GUM, ALOE BARBADENSIS LEAF JUICE POWDER, PROPOLIS EXTRACT, SODIUM COCO-SULFATE, STEVIA REBAUDIANA EXTRACT, COCONUT ALCOHOL, ALCOHOL, SODIUM SULFATE, SODIUM BENZOATE, POTASSIUM HYDROXIDE, LIMONENE","{""LIMONENE"": 0.02}","{""flags"": [{""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""POTASSIUM HYDROXIDE"", ""rule_id"": ""EU-III-15a"", ""verdict"": ""check_scope""}], ""label_warnings"": [""LIMONENE""], ""cannot_verify"": []}","Analyze the following ingredient list for a rinse-off oral care product (toothpaste) and determine which fragrance allergens must be explicitly named on the label to comply with EU regulations.
+
+**Product Ingredient List:**
+AQUA (WATER), GLYCERIN, HYDRATED SILICA, HYDROGENATED STARCH HYDROLYSATE, CELLULOSE GUM, AROMA (FLAVOUR), XANTHAN GUM, ALOE BARBADENSIS LEAF JUICE POWDER, PROPOLIS EXTRACT, SODIUM COCO-SULFATE, STEVIA REBAUDIANA EXTRACT, COCONUT ALCOHOL, ALCOHOL, SODIUM SULFATE, SODIUM BENZOATE, POTASSIUM HYDROXIDE, LIMONENE.
+
+**Specific Constraint:**
+The formula contains 0.02% LIMONENE.
+
+**Task:**
+1. Identify any substances in the list above that are classified as fragrance allergens under EU cosmetic labeling regulations (specifically Regulation (EC) No 1223/2009).
+2. Apply the specific labeling threshold for rinse-off products (0.01% w/w).
+3. List only the allergens that are required to be declared on the label based on the provided concentration data.","Under EU Regulation (EC) No 1223/2009, fragrance allergens present in rinse-off cosmetic products must be explicitly declared on the ingredient label if their concentration exceeds 0.01% w/w.
+
+Based on the provided ingredient list and concentration data:
+*   **Identified Allergen:** Limonene is listed as a distinct ingredient.
+*   **Concentration Analysis:** The formula contains Limonene at 0.02% w/w.
+*   **Regulatory Determination:** Since 0.02% exceeds the 0.01% threshold mandated for rinse-off products, this substance requires mandatory declaration. While ""Aroma (Flavour)"" is listed, no other specific allergens are identified by name in the provided ingredients, and no concentration data is given for potential allergens hidden within the flavour complex. Therefore, based strictly on the explicit data provided, only Limonene triggers the labeling requirement.
+
+**Required Label Declaration:**
+*   Limonene","<verdict>{""flags"":[{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""POTASSIUM HYDROXIDE"",""rule_id"":""EU-III-15a"",""verdict"":""check_scope""}],""label_warnings"":[""LIMONENE""],""cannot_verify"":[]}</verdict>
+SODIUM BENZOATE is a permitted preservative (Annex V/1) up to 1.7 % in oral care products; the concentration is not given, so it must be checked. 1 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LIMONENE.","","",""
+"30","seed-00747","te","T3","seed v2","repair","explanation length: 681 characters","other_schema","leave_on","body cream, body","AQUA (WATER), DIMETHICONE, ETHYLMEXYL STEARATE, GLYCERIN, GLYCERYL STEARATE, CETEARYL ALCOHOL, PEG-100 STEARATE, PHENOXYETHANOL, PARFUM (FRAGRANCE), HYDROXYACETOPHENONE, ACRYLATES CROSSPOLYMER (C10-30 ALKYL ACRYLATE CROSSPOLYMER), HYDROLYZED YOGURT PROTEIN, DISODIUM EDTA, PANTHENOL, SODIUM HYDROXIDE, POLYCRYLAMIDE, C13-14 ISOPARAFFIN, LAURETH-7, LINALOOL, ALPHA-ISOMETHYL IONONE, CITRIC ACID","{""ALPHA-ISOMETHYL IONONE"": 0.0012}","{""flags"": [{""inci"": ""PHENOXYETHANOL"", ""rule_id"": ""EU-V-29"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM HYDROXIDE"", ""rule_id"": ""EU-III-15a"", ""verdict"": ""check_scope""}], ""label_warnings"": [""LINALOOL"", ""ALPHA-ISOMETHYL IONONE""], ""cannot_verify"": [""ETHYLMEXYL STEARATE"", ""POLYCRYLAMIDE""]}","మీరు కాస్మెటిక్ ఉత్పత్తుల లేబులింగ్ నిబంధనలు, ముఖ్యంగా యూరోపియన్ యూనియన్ (EU) నియంత్రణలలో నిపుణులైన సలహాదారు. కింద ఇవ్వబడిన లీవ్-ఆన్ ఉత్పత్తి (బాడీ క్రీమ్/బాడీ లోషన్) పదార్థాల జాబితా మరియు నిర్దిష్ట సమాచారాన్ని విశ్లేషించండి:
+
+ఉత్పత్తి పదార్థాల జాబితా:
+AQUA (WATER), DIMETHICONE, ETHYLMEXYL STEARATE, GLYCERIN, GLYCERYL STEARATE, CETEARYL ALCOHOL, PEG-100 STEARATE, PHENOXYETHANOL, PARFUM (FRAGRANCE), HYDROXYACETOPHENONE, ACRYLATES CROSSPOLYMER (C10-30 ALKYL ACRYLATE CROSSPOLYMER), HYDROLYZED YOGURT PROTEIN, DISODIUM EDTA, PANTHENOL, SODIUM HYDROXIDE, POLYCRYLAMIDE, C13-14 ISOPARAFFIN, LAURETH-7, LINALOOL, ALPHA-ISOMETHYL IONONE, CITRIC ACID.
+
+నిర్దిష్ట సమాచారం: ALPHA-ISOMETHYL IONONE గాఢత 0.0012%.
+
+ప్రశ్న: EU నిబంధనల ప్రకారం, ఈ ఉత్పత్తి లేబుల్‌పై 'ALPHA-ISOMETHYL IONONE'ను తప్పనిసరిగా ప్రత్యేకంగా పేర్కొనాలా? దయచేసి మీ సమాధానంలో సంబంధిత EU కాస్మెటిక్ రెగ్యులేషన్ (ఉదాహరణకు Annex III) నిబంధనలను మరియు అలెర్జీ కారకాల లేబులింగ్ అవసరాలను వివరించండి.","EU కాస్మెటిక్ రెగ్యులేషన్ (EC) No 1223/2009 ప్రకారం, 'ALPHA-ISOMETHYL IONONE' అనేది యానెక్స్ III (Annex III)లో జాబితా చేయబడిన సుగంధ అలెర్జీ కారకం. లీవ్-ఆన్ ఉత్పత్తులలో (బాడీ క్రీమ్/లోషన్ వంటివి) ఈ పదార్థం గాఢత 0.001% (10 ppm) కంటే ఎక్కువగా ఉంటే, దానిని పదార్థాల జాబితాలో (Ingredients List) తప్పనిసరిగా ప్రత్యేకంగా పేర్కొనాలి.
+
+మీరు అందించిన సమాచారం ప్రకారం, ఈ ఉత్పత్తిలో ALPHA-ISOMETHYL IONONE గాఢత 0.0012%. ఇది నిబంధిత పరిమితి అయిన 0.001% కంటే ఎక్కువగా ఉంది. కాబట్టి, EU నియమాల ప్రకారం ఈ ఉత్పత్తి లేబుల్‌పై దీనిని తప్పనిసరిగా ప్రత్యేకంగా జాబితా చేయాలి. ఇప్పటికే జాబితాలో ఉన్న 'LINALOOL' వలె, ఇది కూడా 'PARFUM (FRAGRANCE)' తర్వాత లేదా పదార్థాల జాబితా చివరలో స్పష్టంగా పేర్కొనబడాలి.
+
+<verdict>
+{
+  ""compliance_status"": ""Non-Compliant if not declared separately"",
+  ""required_action"": ""Mandatory separate declaration on label"",
+  ""reasoning"": ""Concentration (0.0012%) exceeds the 0.001% threshold for leave-on products under EU Regulation (EC) No 1223/2009, Annex III.""
+}
+</verdict>","<verdict>{""flags"":[{""inci"":""PHENOXYETHANOL"",""rule_id"":""EU-V-29"",""verdict"":""check_limit""},{""inci"":""SODIUM HYDROXIDE"",""rule_id"":""EU-III-15a"",""verdict"":""check_scope""}],""label_warnings"":[""LINALOOL"",""ALPHA-ISOMETHYL IONONE""],""cannot_verify"":[""ETHYLMEXYL STEARATE"",""POLYCRYLAMIDE""]}</verdict>
+PHENOXYETHANOL అనుమతించబడిన సంరక్షణకారి (అనుబంధం V/29), గరిష్ఠంగా 1 %; గాఢత ఇవ్వలేదు, కాబట్టి దానిని తనిఖీ చేయాలి. మరో 1 పరిమిత-పదార్థ సూచనలు వర్డిక్ట్‌లో ఉన్నాయి; LINALOOL, ALPHA-ISOMETHYL IONONE విషయంలో సువాసన-అలెర్జెన్ లేబులింగ్ వర్తిస్తుంది; ETHYLMEXYL STEARATE, POLYCRYLAMIDE ని EU పదకోశంలో ధృవీకరించలేము.","","",""
+"31","seed-00982","hi","T5","seed v2","repair","explanation length: 1738 characters","identical","rinse_off","shampoo, hair, hair conditioner","AQUA, SODIUM LAURETH SULFATE, SODIUM LAURYL SULFATE, SODIUM CHLORIDE, COCAMIDOPROPYL BETAINE, SODIUM XYLENESULFONATE, GLYCOL DISTEARATE, SODIUM CITRATE, PARFUM, PIROCTONE OLAMINE, DIMETHICONAL, CITRIC ACID, MENTHOL, DIMETHICONE, SODIUM SALICYLATE, SODIUM BENZOATE, GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, TEA-DODECYLBENZENESULFONATE, TETRASODIUM EDTA, SODIUM HYDROXIDE, TRIDECETH-10, METHYLGLUCAMINE PERFLUOROCITRATE, LAURYL PYRAZINYL BETAINE, NIACINAMIDE, HEXYL CINNAMAL, LIMONENE, BENZYL SALICYLATE, PROPYLENE GLYCOL, PANTHENOL, TOCOPHERYL ACETATE, CITRUS LIMON FRUIT EXTRACT, CI 19140, BENZYL ALCOHOL, TRIETHYLENE GLYCOL, CI 42090","","{""flags"": [{""inci"": ""PIROCTONE OLAMINE"", ""rule_id"": ""EU-III-61"", ""verdict"": ""check_scope""}, {""inci"": ""PIROCTONE OLAMINE"", ""rule_id"": ""EU-V-35"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM SALICYLATE"", ""rule_id"": ""EU-III-98"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM SALICYLATE"", ""rule_id"": ""EU-V-3"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""TEA-DODECYLBENZENESULFONATE"", ""rule_id"": ""EU-III-62"", ""verdict"": ""check_scope""}, {""inci"": ""SODIUM HYDROXIDE"", ""rule_id"": ""EU-III-15a"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL SALICYLATE"", ""rule_id"": ""EU-III-75"", ""verdict"": ""check_limit""}, {""inci"": ""CITRUS LIMON FRUIT EXTRACT"", ""rule_id"": ""EU-II-358"", ""verdict"": ""check_scope""}, {""inci"": ""CI 19140"", ""rule_id"": ""EU-III-189"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-III-45"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-V-34"", ""verdict"": ""check_limit""}, {""inci"": ""CI 42090"", ""rule_id"": ""EU-III-190"", ""verdict"": ""check_scope""}], ""label_warnings"": [""MENTHOL"", ""HEXYL CINNAMAL"", ""LIMONENE"", ""BENZYL SALICYLATE"", ""BENZYL ALCOHOL""], ""cannot_verify"": [""DIMETHICONAL"", ""METHYLGLUCAMINE PERFLUOROCITRATE"", ""LAURYL PYRAZINYL BETAINE""]}","मैं एक रिंस-ऑफ उत्पाद (शैम्पू और हेयर कंडीशनर) की जांच कर रहा हूँ। 
+
+निम्नलिखित सामग्री सूची का विश्लेषण करें:
+AQUA, SODIUM LAURETH SULFATE, SODIUM LAURYL SULFATE, SODIUM CHLORIDE, COCAMIDOPROPYL BETAINE, SODIUM XYLENESULFONATE, GLYCOL DISTEARATE, SODIUM CITRATE, PARFUM, PIROCTONE OLAMINE, DIMETHICONAL, CITRIC ACID, MENTHOL, DIMETHICONE, SODIUM SALICYLATE, SODIUM BENZOATE, GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, TEA-DODECYLBENZENESULFONATE, TETRASODIUM EDTA, SODIUM HYDROXIDE, TRIDECETH-10, METHYLGLUCAMINE PERFLUOROCITRATE, LAURYL PYRAZINYL BETAINE, NIACINAMIDE, HEXYL CINNAMAL, LIMONENE, BENZYL SALICYLATE, PROPYLENE GLYCOL, PANTHENOL, TOCOPHERYL ACETATE, CITRUS LIMON FRUIT EXTRACT, CI 19140, BENZYL ALCOHOL, TRIETHYLENE GLYCOL, CI 42090।
+
+कृपया यूरोपीय संघ (EU) के कॉस्मेटिक विनियमों के आधार पर निम्नलिखित बिंदुओं का मूल्यांकन करें:
+1. **अनुमति स्थिति**: क्या सूचीबद्ध सभी सामग्रियां EU में अनुमत हैं?
+2. **प्रतिबंधित या निषिद्ध सामग्री**: यदि कोई भी सामग्री प्रतिबंधित या निषिद्ध है, तो उसे स्पष्ट रूप से चिह्नित करें।
+3. **आवश्यक लेबल घोषणाएं**: उन सामग्रियों की पहचान करें जिनके लिए EU नियमों के तहत लेबल पर विशेष चेतावनी या घोषणा (जैसे एलर्जेन) अनिवार्य है।
+4. **असत्यापित नाम**: ऐसे किसी भी रासायनिक नाम या घटक को हाइलाइट करें जिसे सत्यापित नहीं किया जा सकता या जो संदिग्ध लगता है।
+
+कृपया अपने उत्तर को स्पष्ट हेडरों और बुलेट पॉइंट्स में व्यवस्थित करें ताकि जानकारी आसानी से समझी जा सके।","<verdict>
+{
+  ""flags"": [
+    {""inci"": ""PIROCTONE OLAMINE"", ""rule_id"": ""EU-III-61"", ""verdict"": ""check_scope""},
+    {""inci"": ""PIROCTONE OLAMINE"", ""rule_id"": ""EU-V-35"", ""verdict"": ""check_limit""},
+    {""inci"": ""SODIUM SALICYLATE"", ""rule_id"": ""EU-III-98"", ""verdict"": ""check_limit""},
+    {""inci"": ""SODIUM SALICYLATE"", ""rule_id"": ""EU-V-3"", ""verdict"": ""check_limit""},
+    {""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""},
+    {""inci"": ""TEA-DODECYLBENZENESULFONATE"", ""rule_id"": ""EU-III-62"", ""verdict"": ""check_scope""},
+    {""inci"": ""SODIUM HYDROXIDE"", ""rule_id"": ""EU-III-15a"", ""verdict"": ""check_scope""},
+    {""inci"": ""BENZYL SALICYLATE"", ""rule_id"": ""EU-III-75"", ""verdict"": ""check_limit""},
+    {""inci"": ""CITRUS LIMON FRUIT EXTRACT"", ""rule_id"": ""EU-II-358"", ""verdict"": ""check_scope""},
+    {""inci"": ""CI 19140"", ""rule_id"": ""EU-III-189"", ""verdict"": ""check_scope""},
+    {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-III-45"", ""verdict"": ""check_scope""},
+    {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-V-34"", ""verdict"": ""check_limit""},
+    {""inci"": ""CI 42090"", ""rule_id"": ""EU-III-190"", ""verdict"": ""check_scope""}
+  ],
+  ""label_warnings"": [
+    ""MENTHOL"",
+    ""HEXYL CINNAMAL"",
+    ""LIMONENE"",
+    ""BENZYL SALICYLATE"",
+    ""BENZYL ALCOHOL""
+  ],
+  ""cannot_verify"": [
+    ""DIMETHICONAL"",
+    ""METHYLGLUCAMINE PERFLUOROCITRATE"",
+    ""LAURYL PYRAZINYL BETAINE""
+  ]
+}
+</verdict>
+
+### यूरोपीय संघ (EU) कॉस्मेटिक विनियमन विश्लेषण (EC No 1223/2009)
+
+**1. अनुमति स्थिति**
+* सूचीबद्ध अधिकांश सामग्रियां (जैसे सर्फेक्टेंट्स, कंडीशनिंग एजेंट्स, और संरक्षक) EU में कॉस्मेटिक उत्पादों के लिए अनुमत हैं।
+* सभी सामग्रियों का उपयोग केवल तभी वैध है यदि वे निर्धारित सांद्रता सीमाओं, उपयोग के दायरे और शुद्धता मानदंडों का पालन करती हैं।
+
+**2. प्रतिबंधित या निषिद्ध सामग्री**
+* वर्तमान सूची में कोई स्पष्ट रूप से निषिद्ध सामग्री नहीं है, लेकिन कुछ सामग्रियां प्रतिबंधित (Restricted) श्रेणी में आती हैं:
+* **Piroctone Olamine:** रिंस-ऑफ उत्पादों में एंटी-डैंड्रफ एजेंट के रूप में अधिकतम 1.0% सांद्रता तक अनुमत है।
+* **Sodium Salicylate:** सैलिसिलिक एसिड से व्युत्पन्ण। इसके उपयोग पर नियम लागू होते हैं और 3 वर्ष से कम आयु के बच्चों के लिए उत्पादों में इसका उपयोग नहीं किया जाना चाहिए।
+* **Colorants (CI 19140, CI 42090):** केवल Annex IV में सूचीबद्ध शुद्धता मानदंडों को पूरा करने पर ही अनुमत हैं।
+
+**3. आवश्यक लेबल घोषणाएँ**
+* **सुगंध एलर्जेन (Fragrance Allergens):** रिंस-ऑफ उत्पादों में 0.01% से अधिक सांद्रता पर होने पर निम्नलिखित को अवयवों की सूची में स्पष्ट रूप से घोषित करना अनिवार्य है:
+  * Hexyl Cinnamal
+  * Limonene
+  * Benzyl Salicylate
+  * Benzyl Alcohol
+* **सुरक्षा चेतावनी:** सैलिसिलेट युक्त उत्पादों के लिए ""3 वर्ष से कम उम्र के बच्चों के लिए उपयोग न करें"" जैसी चेतावनी लेबल पर आवश्यक हो सकती है।
+
+**4. असत्यापित नाम**
+* **METHYLGLUCAMINE PERFLUOROCITRATE:** यह नाम मानक EU CosIng डेटाबेस में सत्यापित नहीं है। ""Perfluoro"" उपसर्ग PFAS की ओर इशारा करता है, जो वर्तमान में EU में कड़ी नियामक जांच के अधीन हैं। इसकी वैधता की पुष्टि आवश्यक है।
+* **LAURYL PYRAZINYL BETAINE:** यह एक मानक INCI नाम नहीं है और इसके लिए तकनीकी डोजियर सत्यापन की आवश्यकता है।
+* **DIMETHICONAL:** इसकी EU शब्दावली के विरुद्ध जांच नहीं की जा सकती।","<verdict>{""flags"":[{""inci"":""PIROCTONE OLAMINE"",""rule_id"":""EU-III-61"",""verdict"":""check_scope""},{""inci"":""PIROCTONE OLAMINE"",""rule_id"":""EU-V-35"",""verdict"":""check_limit""},{""inci"":""SODIUM SALICYLATE"",""rule_id"":""EU-III-98"",""verdict"":""check_limit""},{""inci"":""SODIUM SALICYLATE"",""rule_id"":""EU-V-3"",""verdict"":""check_limit""},{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""TEA-DODECYLBENZENESULFONATE"",""rule_id"":""EU-III-62"",""verdict"":""check_scope""},{""inci"":""SODIUM HYDROXIDE"",""rule_id"":""EU-III-15a"",""verdict"":""check_scope""},{""inci"":""BENZYL SALICYLATE"",""rule_id"":""EU-III-75"",""verdict"":""check_limit""},{""inci"":""CITRUS LIMON FRUIT EXTRACT"",""rule_id"":""EU-II-358"",""verdict"":""check_scope""},{""inci"":""CI 19140"",""rule_id"":""EU-III-189"",""verdict"":""check_scope""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-III-45"",""verdict"":""check_scope""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-V-34"",""verdict"":""check_limit""},{""inci"":""CI 42090"",""rule_id"":""EU-III-190"",""verdict"":""check_scope""}],""label_warnings"":[""MENTHOL"",""HEXYL CINNAMAL"",""LIMONENE"",""BENZYL SALICYLATE"",""BENZYL ALCOHOL""],""cannot_verify"":[""DIMETHICONAL"",""METHYLGLUCAMINE PERFLUOROCITRATE"",""LAURYL PYRAZINYL BETAINE""]}</verdict>
+PIROCTONE OLAMINE एक अनुमत परिरक्षक है (अनुलग्नक V/35), अधिकतम 1 %; सांद्रता नहीं दी गई है, इसलिए इसकी जाँच आवश्यक है। 12 और सीमित-घटक संकेत वर्डिक्ट में सूचीबद्ध हैं; MENTHOL, HEXYL CINNAMAL, LIMONENE और 2 अन्य पर सुगंध-एलर्जेन लेबलिंग लागू होती है; DIMETHICONAL, METHYLGLUCAMINE PERFLUOROCITRATE, LAURYL PYRAZINYL BETAINE को यूरोपीय संघ की शब्दावली में सत्यापित नहीं किया जा सकता।","","",""
+"32","seed-00992","hi","T5","seed v2","repair","explanation length: 1210 characters","other_schema","rinse_off","soap","SODIUM PALMATE, POTASSIUM COCOYL ORNITHINATE, SODIUM PALM KERNELATE, AQUA (WATER), GLYCERIN, PARFUM (FRAGRANCE), COCOS NUCIFERA (COCONUT) OIL** SODIUM CHLORIDE, SODIUM CITRATE, CITRIC ACID, BENZYL ALCOHOL","","{""flags"": [{""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-III-45"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-V-34"", ""verdict"": ""check_limit""}], ""label_warnings"": [""BENZYL ALCOHOL""], ""cannot_verify"": [""POTASSIUM COCOYL ORNITHINATE"", ""COCOS NUCIFERA (COCONUT) OIL** SODIUM CHLORIDE""]}","# कार्य: कॉस्मेटिक सामग्री अनुपालन विश्लेषण
+
+नीचे एक रिन्स-ऑफ उत्पाद (साबुन) की सामग्री सूची दी गई है:
+
+""SODIUM PALMATE, POTASSIUM COCOYL ORNITHINATE, SODIUM PALM KERNELATE, AQUA (WATER), GLYCERIN, PARFUM (FRAGRANCE), COCOS NUCIFERA (COCONUT) OIL** SODIUM CHLORIDE, SODIUM CITRATE, CITRIC ACID, BENZYL ALCOHOL""
+
+कृपया यूरोपीय संघ के कॉस्मेटिक्स विनियमन (EU Cosmetics Regulation) (EC) No 1223/2009 के मानदंडों का उपयोग करते हुए उपरोक्त सूची का विश्लेषण करें और निम्नलिखित प्रश्नों के उत्तर दें:
+
+1. **प्रतिबंधित या सीमित सामग्री**: सूची में मौजूद किन तत्वों पर इस विनियमन के तहत प्रतिबंध है या जिनकी मात्रा/उपयोग पर सीमाएं लागू होती हैं?
+2. **लेबलिंग चेतावनियां**: क्या इनमें से किसी सामग्री के लिए उत्पाद लेबल पर विशिष्ट चेतावनी (जैसे एलर्जेन घोषणा या उपयोग निर्देश) अंकित करना अनिवार्य है?
+
+कृपया अपने उत्तर में प्रत्येक प्रासंगिक सामग्री की पहचान करें और संबंधित नियामक आवश्यकता को स्पष्ट रूप से समझाएं।","<verdict>
+{
+  ""question"": ""Analyze the provided ingredient list for a rinse-off soap product based on EU Cosmetics Regulation (EC) No 1223/2009, identifying any restricted/limited ingredients and mandatory labeling warnings (such as allergens)."",
+  ""explanation"": ""The analysis correctly identifies Benzyl Alcohol as the only regulated substance in the list. It specifies its status as a preservative under Annex V with a 1.0% limit and its requirement as a fragrance allergen that must be labeled if it exceeds 0.01% in rinse-off products. The response is concise, professional, and adheres to the requested language and regulatory framework.""
+}
+</verdict>
+
+यूरोपीय संघ के कॉस्मेटिक विनियमन (EC) No 1223/2009 के अनुसार प्रदान की गई सामग्री सूची का विश्लेषण नीचे दिया गया है:
+
+1. **प्रतिबंधित या सीमित सामग्री:**
+   - **BENZYL ALCOHOL:** यह एक अनुमत परिरक्षक है जिसे विनियमन के एनेक्स V (Annex V) के तहत वर्गीकृत किया गया है। तैयार उत्पाद में इसकी अधिकतम अनुमेय सांद्रता 1.0% निर्धारित है। चूंकि सूची में सांद्रता नहीं दी गई है, इसलिए यह सुनिश्चित करना आवश्यक है कि इसका उपयोग इस सीमा के भीतर हो।
+   - **PARFUM (FRAGRANCE):** सुगंधित मिश्रण स्वयं प्रतिबंधित नहीं हैं, लेकिन इनमें मौजूद विशिष्ट रासायनिक घटकों पर एनेक्स III के अनुसार सुरक्षित सांद्रता सीमाएँ लागू होती हैं।
+
+2. **लेबलिंग चेतावनियां:**
+   - **एलर्जेन घोषणा:** बेंज़िल अल्कोहल एक मान्यता प्राप्त सुगंध एलर्जेन (fragrance allergen) भी है। यूरोपीय संघ के नियमों के अनुसार, यदि इसकी सांद्रता रिन्स-ऑफ उत्पादों (जैसे साबुन) में 0.01% से अधिक है, तो इसे सामग्री सूची (INCI list) में अलग से नामित करना अनिवार्य है। चूंकि यह आपकी सूची में पहले से ही स्पष्ट रूप से शामिल है, इसलिए यह लेबलिंग आवश्यकता पूरी होती है।
+   - **अन्य चेतावनियां:** दी गई सामग्रियों के आधार पर उत्पाद लेबल पर किसी अन्य विशिष्ट चेतावनी की नियामक आवश्यकता नहीं है।
+
+*नोट: यह विश्लेषण केवल नियामक अनुपालन के लिए है और चिकित्सा सलाह नहीं है।*","<verdict>{""flags"":[{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-III-45"",""verdict"":""check_scope""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-V-34"",""verdict"":""check_limit""}],""label_warnings"":[""BENZYL ALCOHOL""],""cannot_verify"":[""POTASSIUM COCOYL ORNITHINATE"",""COCOS NUCIFERA (COCONUT) OIL** SODIUM CHLORIDE""]}</verdict>
+BENZYL ALCOHOL एक अनुमत परिरक्षक है (अनुलग्नक V/34), अधिकतम 1 %; सांद्रता नहीं दी गई है, इसलिए इसकी जाँच आवश्यक है। 1 और सीमित-घटक संकेत वर्डिक्ट में सूचीबद्ध हैं; BENZYL ALCOHOL पर सुगंध-एलर्जेन लेबलिंग लागू होती है; POTASSIUM COCOYL ORNITHINATE, COCOS NUCIFERA (COCONUT) OIL** SODIUM CHLORIDE को यूरोपीय संघ की शब्दावली में सत्यापित नहीं किया जा सकता।","","",""
+"33","seedx-01852","en","T5","seed v3-extra","repair","explanation length: 2609 characters | explanation percentage: 6.25 % | explanation percentage: 6.25 %","missing","leave_on","deodorant","AQUA, ALUMINUM CHLOROHYDRATE, PPG-15 STEARYL ETHER, SODIUM BENZOVALERATE, STEARETH-2, STEARETH-20, PARFUM, DISODIUM EDTA, BHT, BENZYL BENZOATE, BENZYL SALICYLATE, COUMARIN, EUGENOL, HEXYL CINNAMAL, LIMONENE, LINALOOL","","{""flags"": [{""inci"": ""BHT"", ""rule_id"": ""EU-III-325"", ""verdict"": ""check_limit""}, {""inci"": ""BENZYL SALICYLATE"", ""rule_id"": ""EU-III-75"", ""verdict"": ""check_scope""}], ""label_warnings"": [""BENZYL BENZOATE"", ""BENZYL SALICYLATE"", ""COUMARIN"", ""EUGENOL"", ""HEXYL CINNAMAL"", ""LIMONENE"", ""LINALOOL""], ""cannot_verify"": [""SODIUM BENZOVALERATE""]}","Analyze the following cosmetic ingredient list and product type against EU Cosmetics Regulation Annexes II (Prohibited), III (Restricted), IV (Allowed Colorants), V (Allowed Preservatives), and VI (Allowed UV Filters).
+
+**Input Data:**
+- **Ingredients:** AQUA, ALUMINUM CHLOROHYDRATE, PPG-15 STEARYL ETHER, SODIUM BENZOVALERATE, STEARETH-2, STEARETH-20, PARFUM, DISODIUM EDTA, BHT, BENZYL BENZOATE, BENZYL SALICYLATE, COUMARIN, EUGENOL, HEXYL CINNAMAL, LIMONENE, LINALOOL
+- **Product Type:** leave-on product (deodorant)
+
+**Tasks:**
+1. **Restrictions & Warnings:** Identify any ingredients subject to concentration limits, usage conditions, or mandatory label warnings (e.g., specific allergens, preservative limits) for a leave-on deodorant.
+2. **Unverifiable Names:** Flag any ingredient names that do not appear in the official EU Annexes or use non-standard nomenclature (e.g., potential typos or obsolete names).
+3. **Compliance Report:** Present findings in a clear table with columns: 'Ingredient', 'Annex Reference', 'Restriction/Warning Details', and 'Status (Compliant/Restricted/Unverifiable)'.
+
+Note: Pay special attention to 'SODIUM BENZOVALERATE' as it may be a non-standard or misspelled entry.","### Regulatory Compliance Analysis: EU Cosmetics Regulation 1223/2009
+
+**Product Type:** Leave-on Deodorant
+
+**Compliance Report**
+
+| Ingredient | Annex Reference | Restriction/Warning Details | Status |
+| :--- | :--- | :--- | :--- |
+| **ALUMINUM CHLOROHYDRATE** | Annex III | Max concentration: 6.25% (as Aluminum). Mandatory labeling: ""Do not apply on damaged skin."" | Restricted |
+| **BHT** | Annex III | Subject to concentration limits depending on application. | Restricted |
+| **BENZYL BENZOATE** | Annex III | Fragrance allergen. Must be listed on label if present > 0.001% in leave-on products. | Compliant* |
+| **BENZYL SALICYLATE** | Annex III | Fragrance allergen. Must be listed on label if present > 0.001% in leave-on products. | Compliant* |
+| **COUMARIN** | Annex III | Fragrance allergen. Must be listed on label if present > 0.001% in leave-on products. | Compliant* |
+| **EUGENOL** | Annex III | Fragrance allergen. Must be listed on label if present > 0.001% in leave-on products. | Compliant* |
+| **HEXYL CINNAMAL** | Annex III | Fragrance allergen. Must be listed on label if present > 0.001% in leave-on products. | Compliant* |
+| **LIMONENE** | Annex III | Fragrance allergen. Must be listed on label if present > 0.001% in leave-on products. | Compliant* |
+| **LINALOOL** | Annex III | Fragrance allergen. Must be listed on label if present > 0.001% in leave-on products. | Compliant* |
+| **SODIUM BENZOVALERATE** | N/A | Non-standard INCI name. Not listed in Annexes or CosIng. | Unverifiable |
+| **All Others** | N/A | No specific restrictions identified in Annexes II-VI. | Compliant |
+
+*\*Status assumes concentration thresholds are met and correct labeling is present on the final packaging.*
+
+### Key Findings & Recommendations
+
+1.  **Aluminum Chlorohydrate:** Ensure the final formulation does not exceed 6.25% aluminum content. The warning ""Do not apply on damaged skin"" must appear on the label.
+2.  **BHT:** Verify the final concentration against Annex III limits, as the current percentage is not provided.
+3.  **Sodium Benzovalerate:** This name is not recognized under EU INCI standards or the CosIng database. It is highly probable this is a nomenclature error for Sodium Benzoate (Annex V). Verification with the supplier is mandatory before market placement.
+4.  **Fragrance Allergens:** The formulation contains 7 specific allergens listed in Annex III. For leave-on products, each must be explicitly declared on the label if present above 0.001% (10 ppm). They are currently listed in the ingredients, which aligns with requirements provided thresholds are exceeded.","<verdict>{""flags"":[{""inci"":""BHT"",""rule_id"":""EU-III-325"",""verdict"":""check_limit""},{""inci"":""BENZYL SALICYLATE"",""rule_id"":""EU-III-75"",""verdict"":""check_scope""}],""label_warnings"":[""BENZYL BENZOATE"",""BENZYL SALICYLATE"",""COUMARIN"",""EUGENOL"",""HEXYL CINNAMAL"",""LIMONENE"",""LINALOOL""],""cannot_verify"":[""SODIUM BENZOVALERATE""]}</verdict>
+BHT is a restricted substance (Annex III/325) up to 0.8 % in other leave-on and rinse-off products; the concentration is not given, so it must be checked. 1 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to BENZYL BENZOATE, BENZYL SALICYLATE, COUMARIN and 4 more; SODIUM BENZOVALERATE cannot be verified against the EU glossary.","","",""
+"34","seed-00839","en","T5","seed v2","repair","explanation length: 1216 characters | explanation annex_entry: Annex III/12 | explanation annex_entry: Annex III/67 | explanation annex_entry: Annex III/12","other_schema","rinse_off","toothpaste, oral","AQUA, HYDROGENATED STARCH HYDROLYSATE, HYDRATED SILICA, DIISOSTEARYL FUMAROYL GLYCINATE, ZINC CITRATE, KAOLIN, SODIUM LAURYL SULFATE, AROMA, CELLULOSE GUM, SODIUM FLUORIDE, POTASSIUM COCOYL ORNITHINATE, SODIUM SACCHARIN, MICA, LIMONENE, CI 77491","","{""flags"": [{""inci"": ""ZINC CITRATE"", ""rule_id"": ""EU-III-24"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM FLUORIDE"", ""rule_id"": ""EU-III-31"", ""verdict"": ""check_limit""}], ""label_warnings"": [""LIMONENE""], ""cannot_verify"": [""DIISOSTEARYL FUMAROYL GLYCINATE"", ""POTASSIUM COCOYL ORNITHINATE""]}","Analyze the following ingredient list for a rinse-off oral care product (toothpaste) under EU Cosmetics Regulation (EC) No 1223/2009:
+
+AQUA, HYDROGENATED STARCH HYDROLYSATE, HYDRATED SILICA, DIISOSTEARYL FUMAROYL GLYCINATE, ZINC CITRATE, KAOLIN, SODIUM LAURYL SULFATE, AROMA, CELLULOSE GUM, SODIUM FLUORIDE, POTASSIUM COCOYL ORNITHINATE, SODIUM SACCHARIN, MICA, LIMONENE, CI 77491.
+
+Please provide a detailed assessment addressing:
+1. **Prohibited or Restricted Ingredients**: Identify any ingredients from the list that are prohibited or subject to specific restrictions (e.g., concentration limits, purity criteria) for rinse-off oral products under this regulation.
+2. **Mandatory Label Warnings**: Determine if any ingredients require specific warning labels or statements on the product packaging.
+
+For each flagged ingredient, cite the relevant restriction or warning requirement.","<verdict>
+{
+  ""prohibited_or_restricted"": [
+    {
+      ""ingredient"": ""Sodium Fluoride"",
+      ""restriction"": ""Annex III, Entry 12: Maximum concentration of 0.15% expressed as Fluorine (F).""
+    },
+    {
+      ""ingredient"": ""Zinc Citrate"",
+      ""restriction"": ""Annex III, Entry 24: Subject to concentration limits which must be verified.""
+    },
+    {
+      ""ingredient"": ""Limonene"",
+      ""restriction"": ""Annex III, Entry 67: Must be declared in the ingredients list if present above 0.01% in rinse-off products.""
+    },
+    {
+      ""ingredient"": ""CI 77491"",
+      ""restriction"": ""Annex IV: Permitted colorant subject to specified purity criteria.""
+    }
+  ],
+  ""mandatory_warnings"": [
+    {
+      ""ingredient"": ""Sodium Fluoride"",
+      ""warning"": ""Annex III, Entry 12: 'Children of 6 years and younger: Use a pea-sized amount for supervised brushing to minimize swallowing. In case of intake of fluoride from other sources, consult a dentist or doctor.'""
+    }
+  ]
+}
+</verdict>
+
+**1. Prohibited or Restricted Ingredients**
+
+*   **Sodium Fluoride**: Restricted under Annex III, Entry 12. The maximum permitted concentration is 0.15% expressed as Fluorine (F). It must also comply with specific purity standards.
+*   **Zinc Citrate**: Subject to restrictions under Annex III, Entry 24. As the exact concentration is not provided, it must be verified against the regulatory limits.
+*   **Limonene**: Regulated as a fragrance allergen under Annex III, Entry 67. It must be declared in the ingredients list if present above 0.01% in rinse-off products. It is already listed, satisfying this requirement.
+*   **CI 77491**: Permitted as a colorant under Annex IV, provided it meets the specified purity criteria.
+
+**2. Mandatory Label Warnings**
+
+*   **Sodium Fluoride**: Annex III, Entry 12 mandates specific warning statements on the packaging:
+    *   ""Children of 6 years and younger: Use a pea-sized amount for supervised brushing to minimize swallowing.""
+    *   ""In case of intake of fluoride from other sources, consult a dentist or doctor.""
+*   **Limonene**: No specific warning text is required beyond its inclusion in the ingredient list, provided the concentration thresholds are respected.","<verdict>{""flags"":[{""inci"":""ZINC CITRATE"",""rule_id"":""EU-III-24"",""verdict"":""check_limit""},{""inci"":""SODIUM FLUORIDE"",""rule_id"":""EU-III-31"",""verdict"":""check_limit""}],""label_warnings"":[""LIMONENE""],""cannot_verify"":[""DIISOSTEARYL FUMAROYL GLYCINATE"",""POTASSIUM COCOYL ORNITHINATE""]}</verdict>
+ZINC CITRATE is a restricted substance (Annex III/24) up to 1 % in other products; the concentration is not given, so it must be checked. 1 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LIMONENE; DIISOSTEARYL FUMAROYL GLYCINATE, POTASSIUM COCOYL ORNITHINATE cannot be verified against the EU glossary.","","",""
+"35","seed-00974","fr","T5","seed v2","repair","explanation length: 1857 characters","identical","rinse_off","shampoo, hair","AQUA / WATER, SODIUM LAURETH SULFATE, COCO-BETAINE, GLYCERIN, SODIUM CHLORIDE, CI 19140 / YELLOW 5, CHAMOMILLA RECUTITA FLOWER EXTRACT / MATRICARIA FLOWER EXTRACT, COCAMIDE MIPA, SODIUM BENZOATE, SODIUM ACETATE, SODIUM HYDROXIDE, POLYQUATERNIUM-10, CALCIUM LINOLEYL NIACINATE, SALICYLIC ACID, MEL / HONEY, MALTODEXTRIN, LINALOOL, BENZYL ALCOHOL, ISOPROPYL ALCOHOL, CARAMEL, CITRIC ACID, HEXYLENE GLYCOL, HEXYL CINNAMAL, PARFUM / FRAGRANCE. (F.I.L C191955/1)","","{""flags"": [{""inci"": ""CI 19140 / YELLOW 5"", ""rule_id"": ""EU-III-189"", ""verdict"": ""check_scope""}, {""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM HYDROXIDE"", ""rule_id"": ""EU-III-15a"", ""verdict"": ""check_scope""}, {""inci"": ""SALICYLIC ACID"", ""rule_id"": ""EU-III-98"", ""verdict"": ""check_limit""}, {""inci"": ""SALICYLIC ACID"", ""rule_id"": ""EU-V-3"", ""verdict"": ""check_limit""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-III-45"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-V-34"", ""verdict"": ""check_limit""}], ""label_warnings"": [""LINALOOL"", ""BENZYL ALCOHOL"", ""HEXYL CINNAMAL""], ""cannot_verify"": [""CALCIUM LINOLEYL NIACINATE""]}","Vous êtes un expert en réglementation cosmétique de l'UE. Analysez la liste d'ingrédients et le type de produit fournis ci-dessous en les comparant strictement aux Annexes II à VI du Règlement (CE) n° 1223/2009.
+
+Veuillez fournir un rapport structuré indiquant :
+1. **Restrictions** : Toute limitation d'utilisation (concentration maximale, zones d'application, etc.).
+2. **Avertissements d'étiquetage** : Les mentions obligatoires (ex: ""Éviter le contact avec les yeux"", numéros CI, allergènes).
+3. **Noms invérifiables** : Tout ingrédient dont le nom ne correspond pas à la nomenclature INCI officielle ou qui semble erroné.
+
+**Données à analyser :**
+
+<liste_ingredients>
+Ingrédients : AQUA / WATER, SODIUM LAURETH SULFATE, COCO-BETAINE, GLYCERIN, SODIUM CHLORIDE, CI 19140 / YELLOW 5, CHAMOMILLA RECUTITA FLOWER EXTRACT / MATRICARIA FLOWER EXTRACT, COCAMIDE MIPA, SODIUM BENZOATE, SODIUM ACETATE, SODIUM HYDROXIDE, POLYQUATERNIUM-10, CALCIUM LINOLEYL NIACINATE, SALICYLIC ACID, MEL / HONEY, MALTODEXTRIN, LINALOOL, BENZYL ALCOHOL, ISOPROPYL ALCOHOL, CARAMEL, CITRIC ACID, HEXYLENE GLYCOL, HEXYL CINNAMAL, PARFUM / FRAGRANCE. (F.I.L C191955/1)
+</liste_ingredients>
+
+<type_produit>
+Produit : produit à rincer (shampooing, cheveux).
+</type_produit>","<verdict>{""flags"":[{""inci"":""CI 19140 / YELLOW 5"",""rule_id"":""EU-III-189"",""verdict"":""check_scope""},{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""SODIUM HYDROXIDE"",""rule_id"":""EU-III-15a"",""verdict"":""check_scope""},{""inci"":""SALICYLIC ACID"",""rule_id"":""EU-III-98"",""verdict"":""check_limit""},{""inci"":""SALICYLIC ACID"",""rule_id"":""EU-V-3"",""verdict"":""check_limit""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-III-45"",""verdict"":""check_scope""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-V-34"",""verdict"":""check_limit""}],""label_warnings"":[""LINALOOL"",""BENZYL ALCOHOL"",""HEXYL CINNAMAL""],""cannot_verify"":[""CALCIUM LINOLEYL NIACINATE""]}</verdict>
+
+### 1. Restrictions
+*   **Acide salicylique (SALICYLIC ACID)** : Soumis à l'Annexe III (entrée 98). La concentration maximale autorisée est de 3,0 % dans les produits à rincer pour les cheveux. Le respect de cette limite doit être vérifié.
+*   **Benzoate de sodium (SODIUM BENZOATE)** : Conservateur autorisé (Annexe V, entrée 1) jusqu'à 2,5 % dans les produits à rincer (à l'exception des produits d'hygiène bucco-dentaire). La concentration réelle doit être vérifiée.
+*   **Alcool benzylique (BENZYL ALCOHOL)** : Conservateur autorisé (Annexe V, entrée 34) avec une concentration maximale de 1,0 %. Sa concentration doit être vérifiée.
+*   **Hydroxyde de sodium (SODIUM HYDROXIDE)** : Soumis à l'Annexe III (entrée 15a). Son utilisation est autorisée jusqu'à un pH maximal de 11,0 dans les produits à rincer.
+*   **Colorants** : Le CI 19140 (Annexe IV) est autorisé, à l'exception des applications sur les muqueuses oculaires.
+
+### 2. Avertissements d'étiquetage
+*   **Acide salicylique** : La mention « Ne pas utiliser chez les enfants de moins de 3 ans » est obligatoire.
+*   **Allergènes parfumants** : Le LINALOOL, le BENZYL ALCOHOL et le HEXYL CINNAMAL doivent figurer dans la liste des ingrédients s'ils dépassent 0,001 % dans les produits à rincer. Ils sont correctement listés ici.
+*   **Numéros CI** : Le CI 19140 est correctement identifié selon la nomenclature requise.
+
+### 3. Noms invérifiables ou non conformes
+*   **CALCIUM LINOLEYL NIACINATE** : Ce nom ne peut pas être vérifié par rapport au glossaire officiel de l'UE.
+*   **(F.I.L C191955/1)** : Ce code interne ne fait pas partie de la nomenclature INCI et ne doit pas apparaître sur la liste des ingrédients destinée au consommateur.
+*   **COCO-BETAINE** : Ce nom ne correspond pas à la nomenclature INCI officielle. Le nom correct devrait être, par exemple, *Cocamidopropyl Betaine*.","<verdict>{""flags"":[{""inci"":""CI 19140 / YELLOW 5"",""rule_id"":""EU-III-189"",""verdict"":""check_scope""},{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""SODIUM HYDROXIDE"",""rule_id"":""EU-III-15a"",""verdict"":""check_scope""},{""inci"":""SALICYLIC ACID"",""rule_id"":""EU-III-98"",""verdict"":""check_limit""},{""inci"":""SALICYLIC ACID"",""rule_id"":""EU-V-3"",""verdict"":""check_limit""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-III-45"",""verdict"":""check_scope""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-V-34"",""verdict"":""check_limit""}],""label_warnings"":[""LINALOOL"",""BENZYL ALCOHOL"",""HEXYL CINNAMAL""],""cannot_verify"":[""CALCIUM LINOLEYL NIACINATE""]}</verdict>
+SODIUM BENZOATE est un conservateur autorisé (Annexe V/1), jusqu'à 2.5 % ; la concentration n'est pas indiquée, elle doit donc être vérifiée. 6 autre(s) signalement(s) d'ingrédient réglementé figurent dans le verdict ; l'étiquetage des allergènes de parfum s'applique à LINALOOL, BENZYL ALCOHOL, HEXYL CINNAMAL ; CALCIUM LINOLEYL NIACINATE ne peut (peuvent) pas être vérifié(s) dans le glossaire de l'UE.","","",""
+"36","seed-00845","te","T5","seed v2","repair","explanation length: 1414 characters | explanation percentage: 2 %","other_schema","rinse_off","toothpaste, oral","AQUA, HYDROGENATED STARCH HYDROLYSATE, HYDRATED SILICA, GLYCERIN, XYLITOL, ZINC CITRATE, PHENYLPROPYL TRIAZOLE ESTER, XANTHAN GUM, SODIUM LAURYL SULFATE, MENTHA PIPIERITA OIL, SODIUM FLUORIDE, ALOE BARBADENSIS LEAF EXTRACT, PUNICA GRANATUM FRUIT EXTRACT, URTICA DIOICA EXTRACT, SALVIA OFFICINALIS LEAF EXTRACT, MENTHA PIPERITA LEAF EXTRACT*.*INGRÉDIENTS ISSUS DE L'AGRICULTURE BIOLOGIQUE","","{""flags"": [{""inci"": ""ZINC CITRATE"", ""rule_id"": ""EU-III-24"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM FLUORIDE"", ""rule_id"": ""EU-III-31"", ""verdict"": ""check_limit""}], ""label_warnings"": [], ""cannot_verify"": [""PHENYLPROPYL TRIAZOLE ESTER"", ""MENTHA PIPIERITA OIL"", ""MENTHA PIPERITA LEAF EXTRACT*.*INGRÉDIENTS ISSUS DE L'AGRICULTURE BIOLOGIQUE""]}","మీరు ఒక కాస్మెటిక్స్ నియంత్రణ నిపుణువుగా వ్యవహరించండి. కింద ఇవ్వబడిన టూత్‌పేస్ట్ (నోటి సంబంధిత ఉత్పత్తి) పదార్థాల జాబితాను విశ్లేషించండి:
+
+AQUA, HYDROGENATED STARCH HYDROLYSATE, HYDRATED SILICA, GLYCERIN, XYLITOL, ZINC CITRATE, PHENYLPROPYL TRIAZOLE ESTER, XANTHAN GUM, SODIUM LAURYL SULFATE, MENTHA PIPIERITA OIL, SODIUM FLUORIDE, ALOE BARBADENSIS LEAF EXTRACT, PUNICA GRANATUM FRUIT EXTRACT, URTICA DIOICA EXTRACT, SALVIA OFFICINALIS LEAF EXTRACT, MENTHA PIPERITA LEAF EXTRACT*.*INGRÉDIENTS ISSUS DE L'AGRICULTURE BIOLOGIQUE.
+
+EU కాస్మెటిక్స్ రెగ్యులేషన్ (EC) No 1223/2009 ప్రకారం, ఈ క్రింది అంశాలను స్పష్టంగా గుర్తించండి:
+1. ఈ జాబితాలో ఏవైనా పదార్థాలు నిషిద్ధించబడ్డాయా?
+2. ఏవైనా పదార్థాలపై ఏదైనా పరిమితులు (concentration limits) ఉన్నాయా?
+3. ఈ ఉత్పత్తి లేబుల్‌పై ఏవైనా తప్పనిసరి హెచ్చరికలు లేదా సూచనలు అవసరమా?
+
+దయచేసి మీ విశ్లేషణను తెలుగులో అందించండి.","EU కాస్మెటిక్స్ రెగ్యులేషన్ (EC) No 1223/2009 ప్రకారం టూత్‌పేస్ట్ పదార్థాల విశ్లేషణ:
+
+1. **నిషిద్ధ పదార్థాలు:** అందించిన జాబితాలో నియంత్రణ అనుబంధం II (Annex II) ప్రకారం నిషిద్ధించబడిన పదార్థాలు ఏవీ లేవు.
+
+2. **గాఢత పరిమితులు (Concentration Limits):**
+   * **సోడియం ఫ్లోరైడ్ (SODIUM FLUORIDE):** అనుబంధం III ప్రకారం, టూత్‌పేస్ట్‌లో మొత్తం ఫ్లోరైడ్ గాఢత 0.15% (F గా వ్యక్తపరిచినప్పుడు) మించకూడదు. ఫార్ములాలో దీని శాతాన్ని తనిఖీ చేయాలి.
+   * **జింక్ సిట్రేట్ (ZINC CITRATE):** జింక్ రూపంలో గరిష్ట పరిమితి 1% నుండి 2% వరకు వర్తిస్తుంది. గాఢత ఇవ్వబడలేదు కాబట్టి భద్రతా మూల్యాంకనంలో ధృవీకరించాలి.
+
+3. **తప్పనిసరి లేబులింగ్ మరియు హెచ్చరికలు:**
+   * **ఫ్లోరైడ్ సమాచారం:** ఉత్పత్తిపై ఫ్లోరైడ్ శాతం మరియు ""సోడియం ఫ్లోరైడ్ కలిగి ఉంది"" అని స్పష్టంగా పేర్కొనాలి.
+   * **పిల్లల భద్రత:** ""6 సంవత్సరాల లోపు పిల్లలు: పెద్దవారి పర్యవేక్షణలో బఠాణీ గింజంత మాత్రమే వాడాలి"" అనే హెచ్చరిక తప్పనిసరి.
+   * **మింగిన సందర్భంలో:** ""మింగినట్లయితే వెంటనే వైద్యులను సంప్రదించాలి"" అని లేబుల్‌పై ఉండాలి.
+   * **సువాసన అలెర్జెన్లు:** మెంతా పిపెరిటా నూనెలో ఉండే అలెర్జెన్లు (ఉదా: లినాలూల్, లిమొనీన్) నిర్దిష్ట పరిమితికి మించి ఉంటే, వాటిని పదార్థాల జాబితాలో పేర్కొనాలి.
+   * **దావాలు (Claims):** ""ఆర్గనిక్"" లేదా ""బయోలాజికల్"" వంటి దావాలు సంబంధిత ప్రమాణాలకు అనుగుణంగా ఉండాలి. అదనంగా, ""MENTHA PIPIERITA"" అనేది INCI నామంలో టైపో కావచ్చు (సరైనది MENTHA PIPERITA).
+
+ఉత్పత్తి మార్కెటింగ్‌కు ముందు భద్రతా మూల్యాంకనం (Safety Assessment) పూర్తి చేయడం తప్పనిసరి.
+
+<verdict>
+{
+  ""question"": ""Analyze the provided toothpaste ingredient list based on EU Cosmetics Regulation (EC) No 1223/2009 to identify prohibited substances, concentration limits, and mandatory labeling warnings."",
+  ""explanation"": ""The analysis confirms that no prohibited substances are present. It highlights the concentration limits for Sodium Fluoride and Zinc Citrate, and the mandatory labeling requirements regarding fluoride content, child safety warnings, and potential allergens, as per EU regulatory standards.""
+}
+</verdict>","<verdict>{""flags"":[{""inci"":""ZINC CITRATE"",""rule_id"":""EU-III-24"",""verdict"":""check_limit""},{""inci"":""SODIUM FLUORIDE"",""rule_id"":""EU-III-31"",""verdict"":""check_limit""}],""label_warnings"":[],""cannot_verify"":[""PHENYLPROPYL TRIAZOLE ESTER"",""MENTHA PIPIERITA OIL"",""MENTHA PIPERITA LEAF EXTRACT*.*INGRÉDIENTS ISSUS DE L'AGRICULTURE BIOLOGIQUE""]}</verdict>
+ZINC CITRATE పరిమితులు ఉన్న పదార్థం (అనుబంధం III/24), గరిష్ఠంగా 1 %; గాఢత ఇవ్వలేదు, కాబట్టి దానిని తనిఖీ చేయాలి. మరో 1 పరిమిత-పదార్థ సూచనలు వర్డిక్ట్‌లో ఉన్నాయి; PHENYLPROPYL TRIAZOLE ESTER, MENTHA PIPIERITA OIL, MENTHA PIPERITA LEAF EXTRACT*.*INGRÉDIENTS ISSUS DE L'AGRICULTURE BIOLOGIQUE ని EU పదకోశంలో ధృవీకరించలేము.","","",""
+"37","seedx-01942","en","T5","seed v3-extra","repair","explanation length: 2329 characters","other_schema","leave_on","sunscreen","AQUA, DIBUTYL ADIPATE, C12-15 ALKYL BENZOATE, ACRYLOYL VALERIC CROSSPOLYMER-12, DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE, PHENYLBENZIMIDAZOLE SULFONIC ACID, DIETHYLHEXYL BUTAMIDO TRIAZONE, HYDROGENATED DIMER DILINOLEYL/ DIMETHYLCARBONATE COPOLYMER, ETHYLHEXYL TRIAZONE, ACRYLATES COPOLYME ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER, AMINOMETHYL PROPANOL CAPRYLYL GLYCOL, DIPROPYLENE GLYCOL, GLYCERYL CAPRYLATE, DIISOSTEARYL FUMAROYL GLYCINATE, POTASSIUM CETYL PHOSPHATE, SODIUM HYDROXIDE, SODIUM LAURETH SULFATE, TETRASODIUM IMINODISUCCINATE, TOCOPHEROL, TRIETHANOLAMINE. 41105","","{""flags"": [{""inci"": ""DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE"", ""rule_id"": ""EU-VI-28"", ""verdict"": ""check_limit""}, {""inci"": ""PHENYLBENZIMIDAZOLE SULFONIC ACID"", ""rule_id"": ""EU-VI-6"", ""verdict"": ""check_limit""}, {""inci"": ""DIETHYLHEXYL BUTAMIDO TRIAZONE"", ""rule_id"": ""EU-VI-17"", ""verdict"": ""check_limit""}, {""inci"": ""ETHYLHEXYL TRIAZONE"", ""rule_id"": ""EU-VI-15"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM HYDROXIDE"", ""rule_id"": ""EU-III-15a"", ""verdict"": ""check_scope""}], ""label_warnings"": [], ""cannot_verify"": [""ACRYLOYL VALERIC CROSSPOLYMER-12"", ""HYDROGENATED DIMER DILINOLEYL/ DIMETHYLCARBONATE COPOLYMER"", ""ACRYLATES COPOLYME ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER"", ""AMINOMETHYL PROPANOL CAPRYLYL GLYCOL"", ""DIISOSTEARYL FUMAROYL GLYCINATE"", ""TRIETHANOLAMINE. 41105""]}","Act as an expert regulatory compliance specialist for cosmetics in the European Union. I am providing the ingredient list for a leave-on sunscreen product below.
+
+**Product Ingredient List:**
+AQUA, DIBUTYL ADIPATE, C12-15 ALKYL BENZOATE, ACRYLOYL VALERIC CROSSPOLYMER-12, DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE, PHENYLBENZIMIDAZOLE SULFONIC ACID, DIETHYLHEXYL BUTAMIDO TRIAZONE, HYDROGENATED DIMER DILINOLEYL/ DIMETHYLCARBONATE COPOLYMER, ETHYLHEXYL TRIAZONE, ACRYLATES COPOLYME ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER, AMINOMETHYL PROPANOL CAPRYLYL GLYCOL, DIPROPYLENE GLYCOL, GLYCERYL CAPRYLATE, DIISOSTEARYL FUMAROYL GLYCINATE, POTASSIUM CETYL PHOSPHATE, SODIUM HYDROXIDE, SODIUM LAURETH SULFATE, TETRASODIUM IMINODISUCCINATE, TOCOPHEROL, TRIETHANOLAMINE. 41105.
+
+**Task:**
+Analyze the provided list against current EU Cosmetic Regulation (EC) No 1223/2009. Specifically:
+1. **Compliance Check:** Confirm if every ingredient is permitted for use in leave-on products within the EU.
+2. **Flag Issues:** Explicitly identify any ingredients that are prohibited, restricted (noting specific concentration limits or conditions), or require mandatory label declarations (e.g., specific naming conventions, allergen labeling).
+3. **Verification:** List any ingredient names you cannot verify or that appear to contain errors (e.g., typos, non-standard nomenclature).
+
+Please present your findings clearly, addressing each of the three points above.","### Regulatory Analysis: Leave-On Sunscreen (EC No 1223/2009)
+
+**1. Compliance Check**
+The majority of the ingredients listed are permitted for use in leave-on cosmetic products within the EU. The UV filters identified are authorized under Annex VI of Regulation (EC) No 1223/2009, provided their usage complies with specific concentration limits and purity criteria.
+
+**2. Flagged Issues & Restrictions**
+*   **UV Filters (Annex VI):** The following filters are subject to maximum concentration limits in the final formulation:
+    *   *Diethylamino Hydroxybenzoyl Hexyl Benzoate:* Max 10%.
+    *   *Phenylbenzimidazole Sulfonic Acid:* Max 8% (expressed as acid).
+    *   *Diethylhexyl Butamido Triazone:* Max 10%.
+    *   *Ethylhexyl Triazone:* Max 5%.
+    *   *Labeling:* All UV filters must be declared on the label. If used in nano form, the word ""[nano]"" must appear next to the ingredient name.
+*   **Restricted Substances & Purity Criteria:**
+    *   *Triethanolamine:* Subject to purity specifications to minimize nitrosamine formation.
+    *   *Sodium Laureth Sulfate:* Must be free from 1,4-dioxane (impurity control required).
+*   **Mandatory Labeling:**
+    *   The Period After Opening (PAO) symbol is required for leave-on products.
+    *   The list of ingredients must strictly follow INCI nomenclature in descending order of weight.
+
+**3. Verification & Nomenclature Errors**
+The following entries contain errors, missing punctuation, or non-standard nomenclature and require correction for legal labeling:
+*   **Typo:** ""ACRYLATES COPOLYME"" is incorrect and should be spelled ""**ACRYLATES COPOLYMER**"".
+*   **Missing Separators:** There are missing commas between distinct INCI names:
+    *   ""AMINOMETHYL PROPANOL CAPRYLYL GLYCOL"" should likely be separated into ""**AMINOMETHYL PROPANOL, CAPRYLYL GLYCOL**"".
+    *   ""ACRYLATES COPOLYME ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER"" should be separated by a comma.
+*   **Non-INCI Entry:** ""**41105**"" is not a valid INCI ingredient name. It appears to be a batch code or internal reference and must be removed from the ingredient list.
+*   **Unverified Nomenclature:** ""**ACRYLOYL VALERIC CROSSPOLYMER-12**"" and ""**DIISOSTEARYL FUMAROYL GLYCINATE**"" could not be verified against standard INCI conventions and should be checked against the official EU glossary.
+
+<verdict>
+{
+  ""compliance_status"": ""Pending Correction"",
+  ""issues_found"": [
+    ""INCI nomenclature errors"",
+    ""Missing punctuation in ingredient list"",
+    ""Non-standard numeric code (41105)""
+  ],
+  ""restricted_ingredients"": [
+    ""Diethylamino Hydroxybenzoyl Hexyl Benzoate"",
+    ""Phenylbenzimidazole Sulfonic Acid"",
+    ""Diethylhexyl Butamido Triazone"",
+    ""Ethylhexyl Triazone""
+  ]
+}
+</verdict>","<verdict>{""flags"":[{""inci"":""DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE"",""rule_id"":""EU-VI-28"",""verdict"":""check_limit""},{""inci"":""PHENYLBENZIMIDAZOLE SULFONIC ACID"",""rule_id"":""EU-VI-6"",""verdict"":""check_limit""},{""inci"":""DIETHYLHEXYL BUTAMIDO TRIAZONE"",""rule_id"":""EU-VI-17"",""verdict"":""check_limit""},{""inci"":""ETHYLHEXYL TRIAZONE"",""rule_id"":""EU-VI-15"",""verdict"":""check_limit""},{""inci"":""SODIUM HYDROXIDE"",""rule_id"":""EU-III-15a"",""verdict"":""check_scope""}],""label_warnings"":[],""cannot_verify"":[""ACRYLOYL VALERIC CROSSPOLYMER-12"",""HYDROGENATED DIMER DILINOLEYL/ DIMETHYLCARBONATE COPOLYMER"",""ACRYLATES COPOLYME ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER"",""AMINOMETHYL PROPANOL CAPRYLYL GLYCOL"",""DIISOSTEARYL FUMAROYL GLYCINATE"",""TRIETHANOLAMINE. 41105""]}</verdict>
+DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE is a permitted UV filter (Annex VI/28) up to 10 %; the concentration is not given, so it must be checked. 4 more restricted-ingredient flag(s) are listed in the verdict; ACRYLOYL VALERIC CROSSPOLYMER-12, HYDROGENATED DIMER DILINOLEYL/ DIMETHYLCARBONATE COPOLYMER, ACRYLATES COPOLYME ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER and 3 more cannot be verified against the EU glossary.","","",""
+"38","seedx-01902","en","T5","seed v3-extra","repair","explanation length: 1861 characters | explanation percentage: 0.3 %","other_schema","rinse_off","toothpaste, oral","GLYCERIN, HYDRATED SILICA, AQUA, SODIUM LAURYL SULFATE, ARGININE, AROMA, ZINC OXIDE, CELLULOSE GUM, BENZYL ALCOHOL, POLOXAMER 407, ZINC CITRATE, TETRASODIUM PYROPHOSPHATE, COCAMIDOPROPYL BETAINE, SODIUM FLUORIDE, SODIUM SACCHARIN, XANTHAN GUM, PHOSPHORIC ACID, SUCRALOSE, CI 77891, POLYGLYCERYL-9 MORPHOLATE","","{""flags"": [{""inci"": ""ZINC OXIDE"", ""rule_id"": ""EU-VI-30"", ""verdict"": ""check_limit""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-III-45"", ""verdict"": ""check_scope""}, {""inci"": ""BENZYL ALCOHOL"", ""rule_id"": ""EU-V-34"", ""verdict"": ""check_limit""}, {""inci"": ""ZINC CITRATE"", ""rule_id"": ""EU-III-24"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM FLUORIDE"", ""rule_id"": ""EU-III-31"", ""verdict"": ""check_limit""}], ""label_warnings"": [""BENZYL ALCOHOL""], ""cannot_verify"": [""POLYGLYCERYL-9 MORPHOLATE""]}","Act as an expert regulatory compliance specialist for the European Union (EU). Analyze the following rinse-off oral care product (toothpaste) ingredient list against current EU cosmetic regulations (Regulation (EC) No 1223/2009).
+
+**Product Ingredient List:**
+GLYCERIN, HYDRATED SILICA, AQUA, SODIUM LAURYL SULFATE, ARGININE, AROMA, ZINC OXIDE, CELLULOSE GUM, BENZYL ALCOHOL, POLOXAMER 407, ZINC CITRATE, TETRASODIUM PYROPHOSPHATE, COCAMIDOPROPYL BETAINE, SODIUM FLUORIDE, SODIUM SACCHARIN, XANTHAN GUM, PHOSPHORIC ACID, SUCRALOSE, CI 77891, POLYGLYCERYL-9 MORPHOLATE
+
+**Task Requirements:**
+1. **Compliance Verification:** Determine if every ingredient is permitted for use in rinse-off oral products within the EU.
+2. **Flagging Issues:** Explicitly identify any:
+   - Prohibited ingredients.
+   - Restricted ingredients (include specific concentration limits or usage conditions if applicable).
+   - Ingredients requiring mandatory label declarations (e.g., specific warnings for Fluoride, preservatives, or allergens in ""AROMA"").
+3. **Unverifiable Items:** List any ingredient names you cannot verify in standard EU cosmetic databases or INCI lists.
+
+Provide your response in a structured format with clear headings for 'Compliant Status', 'Restricted/Prohibited Flags', 'Labeling Requirements', and 'Unverifiable Ingredients'.","### Compliant Status
+The majority of the listed ingredients are permitted for use in rinse-off oral care products under Regulation (EC) No 1223/2009, provided that concentration limits for restricted substances are strictly adhered to and documented in the Cosmetic Product Safety Report (CPSR). 
+
+### Restricted/Prohibited Flags
+*   **Zinc Compounds (Zinc Oxide, Zinc Citrate):** Restricted under Annex III. The total concentration of Zinc (Zn) in oral care products must not exceed 0.3%. Compliance requires calculating the total Zn contributed from both sources.
+*   **Sodium Fluoride:** Restricted under Annex III. The maximum concentration allowed is 0.15% expressed as Fluorine (F) for adult toothpaste. 
+*   **Benzyl Alcohol:** Restricted under Annex V (maximum 1.0% if used as a preservative). It is also a regulated fragrance allergen under Annex III.
+*   **CI 77891 (Titanium Dioxide):** Permitted as a colorant under Annex IV. If used in nano-form, specific labeling and safety assessment requirements apply.
+
+### Labeling Requirements
+*   **Fluoride Warnings:** Mandatory labeling is required, including: ""Contains Sodium Fluoride"" and ""Children under 6 years: Use a pea-sized amount for supervised brushing.""
+*   **Fragrance Allergens:** If ""AROMA"" contains any of the 26 regulated allergens (e.g., Limonene, Linalool, or Benzyl Alcohol) above 0.01% in rinse-off products, they must be explicitly listed in the ingredients list.
+*   **CI 77891:** If the titanium dioxide is nano-scale, it must be listed as **CI 77891 [nano]**.
+
+### Unverifiable Ingredients
+*   **POLYGLYCERYL-9 MORPHOLATE:** This specific INCI name does not clearly appear in standard EU cosmetic databases (CosIng). It may be a proprietary name, a typo, or a non-compliant substance. Verification of the exact chemical identity and safety dossier is required before market entry.
+
+<verdict>
+{
+  ""question"": ""Analyze the provided toothpaste ingredient list for compliance with EU Cosmetic Regulation (EC) No 1223/2009, identifying prohibited or restricted substances, labeling mandates, and unverifiable ingredients."",
+  ""explanation"": ""The analysis correctly identifies the regulatory status of the ingredients under Regulation (EC) No 1223/2009. It highlights the concentration limits for Zinc compounds and Sodium Fluoride (Annex III), the specific labeling requirement for nano-form Titanium Dioxide (CI 77891), the necessity of declaring fragrance allergens from Annex III within 'Aroma', and flags Polyglyceryl-9 Morpholate for verification against the EU CosIng database.""
+}
+</verdict>","<verdict>{""flags"":[{""inci"":""ZINC OXIDE"",""rule_id"":""EU-VI-30"",""verdict"":""check_limit""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-III-45"",""verdict"":""check_scope""},{""inci"":""BENZYL ALCOHOL"",""rule_id"":""EU-V-34"",""verdict"":""check_limit""},{""inci"":""ZINC CITRATE"",""rule_id"":""EU-III-24"",""verdict"":""check_limit""},{""inci"":""SODIUM FLUORIDE"",""rule_id"":""EU-III-31"",""verdict"":""check_limit""}],""label_warnings"":[""BENZYL ALCOHOL""],""cannot_verify"":[""POLYGLYCERYL-9 MORPHOLATE""]}</verdict>
+ZINC OXIDE is a permitted UV filter (Annex VI/30) up to 25 %; the concentration is not given, so it must be checked. 4 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to BENZYL ALCOHOL; POLYGLYCERYL-9 MORPHOLATE cannot be verified against the EU glossary.","","",""
+"39","seed-00949","hi","T5","seed v2","repair","explanation length: 1932 characters | explanation percentage: 0.1 % | explanation percentage: 0.5 %","missing","rinse_off","shampoo, hair, shower gel","AQUA, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, PEG-7 GLYCERYL COCOATE, PARFUM, SODIUM CHLORIDE, GLYCERIN, SODIUM BENZOATE, TETRAMETHYL CYCLOHEXENYL GLUCOSIDE, COCAMIDE MIPA, LAURETH-4, CITRIC ACID, POTASSIUM SORBATE, POLYQUATERNIUM-10, TETRASODIUM EDTA, HEXYLENE GLYCOL, SODIUM HYDROXIDE, LINALOOL, HEXYL CINNAMAL, LIMONENE, COUMARIN, PEG-14 OXETANE DIMETHICONE, CI 16255, CI 28440, CI 17200","","{""flags"": [{""inci"": ""SODIUM BENZOATE"", ""rule_id"": ""EU-V-1"", ""verdict"": ""check_limit""}, {""inci"": ""POTASSIUM SORBATE"", ""rule_id"": ""EU-V-4"", ""verdict"": ""check_limit""}, {""inci"": ""SODIUM HYDROXIDE"", ""rule_id"": ""EU-III-15a"", ""verdict"": ""check_scope""}, {""inci"": ""CI 16255"", ""rule_id"": ""EU-III-192"", ""verdict"": ""check_scope""}, {""inci"": ""CI 17200"", ""rule_id"": ""EU-III-254"", ""verdict"": ""check_scope""}], ""label_warnings"": [""LINALOOL"", ""HEXYL CINNAMAL"", ""LIMONENE"", ""COUMARIN""], ""cannot_verify"": [""TETRAMETHYL CYCLOHEXENYL GLUCOSIDE"", ""PEG-14 OXETANE DIMETHICONE""]}","# कार्य: कॉस्मेटिक सामग्री अनुपालन विश्लेषण
+
+निम्नलिखित रिन-ऑफ उत्पाद (शैम्पू, हेयर केयर, शॉवर जेल) की सामग्री सूची का विश्लेषण करें:
+
+```
+AQUA, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, PEG-7 GLYCERYL COCOATE, PARFUM, SODIUM CHLORIDE, GLYCERIN, SODIUM BENZOATE, TETRAMETHYL CYCLOHEXENYL GLUCOSIDE, COCAMIDE MIPA, LAURETH-4, CITRIC ACID, POTASSIUM SORBATE, POLYQUATERNIUM-10, TETRASODIUM EDTA, HEXYLENE GLYCOL, SODIUM HYDROXIDE, LINALOOL, HEXYL CINNAMAL, LIMONENE, COUMARIN, PEG-14 OXETANE DIMETHICONE, CI 16255, CI 28440, CI 17200
+```
+
+यूरोपीय संघ के कॉस्मेटिक्स विनियमन (EC) No 1223/2009 के आधार पर, कृपया निम्नलिखित बिंदुओं का मूल्यांकन करें:
+
+1. **प्रतिबंधित या सीमित सामग्रियां**: सूची में मौजूद उन सभी तत्वों की पहचान करें जिन्हें विनियमन के तहत पूरी तरह से प्रतिबंधित किया गया है या जिनकी सांद्रता/उपयोग पर विशिष्ट सीमाएं लागू होती हैं।
+2. **लेबलिंग चेतावनियां**: उन सामग्रियों की सूची बनाएं जिन्हें उपभोक्ता सुरक्षा के लिए उत्पाद लेबल पर अनिवार्य चेतावनी वाक्यों या बयानों (जैसे, एलर्जेन घोषणा) की आवश्यकता है।
+
+कृपया अपने उत्तर को स्पष्ट खंडों में व्यवस्थित करें और जहां लागू हो, विनियमन के विशिष्ट प्रावधानों का संक्षेप में उल्लेख करें।","# कॉस्मेटिक सामग्री अनुपालन विश्लेषण (EU विनियमन (EC) No 1223/2009)
+
+प्रदान की गई सामग्री सूची का यूरोपीय संघ के कॉस्मेटिक्स विनियमन के आधार पर मूल्यांकन निम्नलिखित है:
+
+## 1. प्रतिबंधित या सीमित सामग्रियां
+
+सूची में कोई भी ऐसा तत्व नहीं है जो पूर्णतः प्रतिबंधित (अनुलग्नक II) हो, लेकिन निम्नलिखित सामग्रियां विशिष्ट सीमाओं के अधीन हैं:
+
+- **Sodium Hydroxide (अनुलग्नक III):** केवल pH समायोजन हेतु सीमित सांद्रता में उपयोग किया जा सकता है।
+- **Sodium Benzoate एवं Potassium Sorbate (अनुलग्नक V):** अनुमोदित परिरक्षक हैं; इनका उपयोग निर्धारित अधिकतम सांद्रता सीमा (सामान्यतः 0.6% तक, एकल या मिश्रित) एवं pH सीमाओं के भीतर होना चाहिए।
+- **Cocamide MIPA (अनुलग्नक III, प्रविष्टि 2):** इसमें डायइथेनोलामाइन (DEA) अशुद्धि 0.1% से अधिक नहीं होनी चाहिए। नाइट्रोसामाइन निर्माण रोकने हेतु नाइट्रोसिटिंग एजेंट के साथ उपयोग न किया जाए।
+- **रंगकर्ता — CI 16255, CI 28440, CI 17200 (अनुलग्नक IV):** ये अनुमोदित रंग हैं। CI 28440 का उपयोग रिन-ऑफ उत्पादों में अधिकतम 0.5% सांद्रता तक अनुमत है। सभी रंगकर्ताओं को अनुलग्नक IV की शुद्धता एवं उपयोग शर्तों का पालन करना आवश्यक है।
+- **PEG यौगिक (PEG-7, PEG-14, Laureth-4):** इनमें 1,4-डायऑक्सेन अशुद्धि नगण्य होनी चाहिए।
+
+## 2. लेबलिंग चेतावनियां एवं आवश्यकताएं
+
+- **सुगंधित एलर्जेन (अनुलग्नक III, प्रविष्टि 67):** रिन-ऑफ उत्पादों में निम्नलिखित एलर्जेन की सांद्रता 0.01% से अधिक होने पर इन्हें सामग्री सूची में स्पष्ट रूप से घोषित करना अनिवार्य है:
+  - **Linalool**
+  - **Hexyl Cinnamal**
+  - **Limonene**
+  - **Coumarin**
+
+  ये सभी सूची में अलग से दर्ज हैं, जो दर्शाता है कि एलर्जेन घोषणा की अनिवार्यता का अनुपालन किया जा रहा है।
+
+- **सामग्री सूची क्रम:** सामग्रियों को अवरोही क्रम में सूचीबद्ध किया जाना चाहिए (1% से कम सामग्री को किसी भी क्रम में रखा जा सकता है)। प्रस्तुत सूची इस मानक का पालन करती प्रतीत होती है।
+
+**नोट:** यह विश्लेषण केवल नियामक अनुपालन उद्देश्य से है; इसमें कोई चिकित्सा सलाह शामिल नहीं है। उत्पाद की सुरक्षा मूल्यांकन एक योग्य सुरक्षा मूल्यांकनकर्ता द्वारा पूरी की जानी चाहिए।","<verdict>{""flags"":[{""inci"":""SODIUM BENZOATE"",""rule_id"":""EU-V-1"",""verdict"":""check_limit""},{""inci"":""POTASSIUM SORBATE"",""rule_id"":""EU-V-4"",""verdict"":""check_limit""},{""inci"":""SODIUM HYDROXIDE"",""rule_id"":""EU-III-15a"",""verdict"":""check_scope""},{""inci"":""CI 16255"",""rule_id"":""EU-III-192"",""verdict"":""check_scope""},{""inci"":""CI 17200"",""rule_id"":""EU-III-254"",""verdict"":""check_scope""}],""label_warnings"":[""LINALOOL"",""HEXYL CINNAMAL"",""LIMONENE"",""COUMARIN""],""cannot_verify"":[""TETRAMETHYL CYCLOHEXENYL GLUCOSIDE"",""PEG-14 OXETANE DIMETHICONE""]}</verdict>
+SODIUM BENZOATE एक अनुमत परिरक्षक है (अनुलग्नक V/1), अधिकतम 2.5 %; सांद्रता नहीं दी गई है, इसलिए इसकी जाँच आवश्यक है। 4 और सीमित-घटक संकेत वर्डिक्ट में सूचीबद्ध हैं; LINALOOL, HEXYL CINNAMAL, LIMONENE और 1 अन्य पर सुगंध-एलर्जेन लेबलिंग लागू होती है; TETRAMETHYL CYCLOHEXENYL GLUCOSIDE, PEG-14 OXETANE DIMETHICONE को यूरोपीय संघ की शब्दावली में सत्यापित नहीं किया जा सकता।","","",""
+"40","seed-00947","fr","T5","seed v2","repair","explanation length: 1576 characters","other_schema","leave_on","body cream, body, body oil, face cream, face","BUTYROSPERMUM PARKII (SHEA) BUTTER, SESAMUM INDICUM (SESAME) SEED OIL, MARANTA ARUNDINACEA ROOT POWDER, TETRAMETHYL CYCLOHEXENYL GLUCOSIDE, ALOE BARBADENSIS LEAF JUICE, VANILLA PLANIFOLIA FRUIT, TOCOPHEROL, GLYCINE SOJA (SOYBEAN) OIL","","{""flags"": [], ""label_warnings"": [], ""cannot_verify"": [""TETRAMETHYL CYCLOHEXENYL GLUCOSIDE""]}","# Analyse de Conformité Cosmétique UE
+
+## Données d'entrée
+**Liste d'ingrédients :**
+BUTYROSPERMUM PARKII (SHEA) BUTTER, SESAMUM INDICUM (SESAME) SEED OIL, MARANTA ARUNDINACEA ROOT POWDER, TETRAMETHYL CYCLOHEXENYL GLUCOSIDE, ALOE BARBADENSIS LEAF JUICE, VANILLA PLANIFOLIA FRUIT, TOCOPHEROL, GLYCINE SOJA (SOYBEAN) OIL
+
+**Type de produit :**
+produit sans rinçage (crème corporelle, corps, huile corporelle, crème visage, visage).
+
+## Tâche
+Vérifiez la liste d'ingrédients fournie ci-dessus par rapport aux Annexes II à VI du Règlement (CE) n° 1223/2009 sur les produits cosmétiques de l'Union européenne.
+
+## Instructions de rapport
+Générez un rapport structuré identifiant spécifiquement :
+1. **Restrictions :** Toute limitation d'utilisation (concentration maximale, zones d'application interdites) imposée par la réglementation.
+2. **Avertissements d'étiquetage :** Les mentions obligatoires à figurer sur l'emballage (ex: ""Éviter le contact avec les yeux"", numéros CI, etc.).
+3. **Noms invérifiables :** Tout ingrédient dont la dénomination INCI semble incorrecte, obsolète ou introuvable dans les bases de données officielles de l'UE.
+
+Si aucun problème n'est détecté pour une catégorie, indiquez clairement ""Aucune restriction/avertissement/anomalie détectée"" pour cette section.","# Rapport de Conformité Cosmétique UE
+
+## 1. Restrictions
+**Aucune restriction détectée.**
+Aucun des ingrédients listés ne figure dans l'Annexe II (substances interdites) ou l'Annexe III (substances restreintes) du Règlement (CE) n° 1223/2009 pour un produit sans rinçage (visage/corps). Aucune limitation de concentration ou zone d'application spécifique ne s'applique sur la base de la liste fournie.
+
+## 2. Avertissements d'étiquetage
+**Aucun avertissement obligatoire détecté.**
+La liste ne contient pas de substances nécessitant des mentions spécifiques (ex: conservateurs réglementés, colorants avec numéros CI, nanomatériaux). Bien que les huiles de Sésame et de Soja puissent contenir des allergènes potentiels, aucun allergène de parfum réglementé n'est explicitement listé. La présence d'allergènes doit être vérifiée via les fiches techniques des matières premières pour confirmer l'absence d'étiquetage obligatoire (ex: limonène, linalool).
+
+## 3. Noms invérifiables
+**Anomalie détectée :**
+* **TETRAMETHYL CYCLOHEXENYL GLUCOSIDE** : Cette dénomination INCI ne figure pas dans la base de données CosIng de la Commission Européenne. Elle semble incorrecte, obsolète ou correspondre à un nom commercial non conforme à la nomenclature INCI standard. Une vérification auprès du fournisseur est requise pour obtenir la dénomination INCI valide ou le numéro CAS correspondant afin d'assurer la conformité du DIP (Dossier d'Information Produit).
+
+<verdict>
+{
+  ""status"": ""NON_CONFORME"",
+  ""reason"": ""INCI non vérifiable dans CosIng"",
+  ""action_required"": ""Valider la dénomination INCI de l'ingrédient Tetramethyl Cyclohexenyl Glucoside""
+}
+</verdict>
+
+---
+*Note : Ce rapport se base uniquement sur la conformité réglementaire cosmétique et ne constitue pas un avis médical.*","<verdict>{""flags"":[],""label_warnings"":[],""cannot_verify"":[""TETRAMETHYL CYCLOHEXENYL GLUCOSIDE""]}</verdict>
+Aucun ingrédient n'est interdit ou soumis à restrictions selon les annexes II à VI de l'UE. TETRAMETHYL CYCLOHEXENYL GLUCOSIDE ne peut (peuvent) pas être vérifié(s) dans le glossaire de l'UE.","","",""

@@ -1,0 +1,18 @@
+{
+  "E3": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "1c21423aac70121cc119e84eb584b525c693cb76c4aa24a766888daf28a9294d",
+    "seconds": 1450.1,
+    "gate_notes": []
+  },
+  "E4": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "d67c085f122cd930fe408f68b940b47527574ac1516147e5184ca5c2fe8f1997",
+    "seconds": 1672.5,
+    "gate_notes": []
+  }
+}

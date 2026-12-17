@@ -1,0 +1,2766 @@
+{
+ "written_by": "scripts/build_card_figures.py",
+ "sources": {
+  "test": {
+   "file": "results/fp32_checked/analysis_test.json",
+   "released_as": "results/analysis_test.json",
+   "sha256": "354de36bcd3af309ee975d9d2f976bf13cb9da3381e80f15a407b2ade4ee5d91"
+  },
+  "val_multi": {
+   "file": "results/fp32_checked/analysis_val_multi.json",
+   "released_as": "results/analysis_val_multi.json",
+   "sha256": "d4a333e5d3b98a4f79f57140083ae6462811b44f7d43aa69a2c6f057d7f640e5"
+  },
+  "paired_extra": {
+   "file": "results/posthoc/paired_extra.json",
+   "released_as": "results/posthoc/paired_extra.json",
+   "sha256": "72510ecce397730f8b04827beafaa9d4a0564d8f03283801b34bbcacd5e6cde1"
+  },
+  "runs": {
+   "file": "docs/ADAPTION_RUNS.json",
+   "released_as": "docs/ADAPTION_RUNS.md",
+   "sha256": "f53867c94e2ccd134f761bfab48173787f87a219b40f0dc0206ce7b1c8c1aeba"
+  },
+  "funnel": {
+   "file": "docs/certification_funnel.json",
+   "released_as": "results/certification_funnel.json",
+   "sha256": "2a5b6aed8f2e7bfa1174493bef6ef99516c3dd4e8b01d323dc432a8d066a5a06"
+  },
+  "try": {
+   "file": "results/try_run/try_results.json",
+   "released_as": "results/try_run/try_results.json",
+   "sha256": "dad1d8ba5fddec2f184fcfb0cf196bf1ce679a61d1bce4db576e7e94678dbc68"
+  },
+  "rules": {
+   "file": "data/interim/rules_eu_v1.csv",
+   "released_as": "data/interim/rules_eu_v1.csv",
+   "sha256": "4b7c7ea806a1564451ed49482320cc135fbe1e069232efda687ae1e839ce980a"
+  },
+  "val": {
+   "file": "results/fp32_checked/analysis_val.json",
+   "released_as": "results/analysis_val.json",
+   "sha256": "17aa928748bd63554902577e97e0cee00a74d37afc2b432bd508f071777a9b89"
+  },
+  "val_items": {
+   "file": "data/processed/val_v1.jsonl",
+   "released_as": "data/processed/val_v1.jsonl",
+   "sha256": "c73eb1fcc6fe96c3f8f15c4caeb55d6cd7c6e512a1d69d36e4b1a2d27f71e9d7"
+  },
+  "val_multi_items": {
+   "file": "data/processed/val_multi_v1.jsonl",
+   "released_as": "data/processed/val_multi_v1.jsonl",
+   "sha256": "dad564baf50b249a31ee7aa9de24be4731091b199d3b0f71a7af74a97f956a3f"
+  }
+ },
+ "figures": {
+  "banner": {
+   "title": "Pramaan",
+   "caption": "Adapter E5 on test_v1, n = 2,000. E5 reads the matching EU rule rows before each question. The last number is the share of ingredients named in the answers that are not in the input list. Source `results/analysis_test.json`.",
+   "alt": "Pramaan. Proof-backed EU cosmetic ingredient checks with a 4B model. On 2,000 test items adapter E5 gives 24.8% exact answers and 76.8% flag F1, and 0.6% of the ingredients it names are not in the list.",
+   "png": "banner.png",
+   "size": [
+    1600,
+    500
+   ],
+   "png_sha256": "4d535c41a621b52d01d3f71acb1c4f6faf1dd5c316a44a0c90cb0c2f23fe7d07",
+   "values": {
+    "n": {
+     "shown": "2,000",
+     "value": 2000,
+     "format": "int",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "summary",
+       "n"
+      ]
+     ]
+    },
+    "E5.exact_accuracy": {
+     "shown": "24.8%",
+     "value": 0.248,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E5.exact_accuracy.ci": {
+     "shown": "[22.9, 26.8]",
+     "value": [
+      0.248,
+      0.2295,
+      0.268
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E5.flag_f1": {
+     "shown": "76.8%",
+     "value": 0.7681340486514294,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "summary",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E5.flag_f1.ci": {
+     "shown": "[75.6, 78.1]",
+     "value": [
+      0.7681340486514294,
+      0.7555096926365445,
+      0.7810057513641055
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "bootstrap",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E5.hallucinated_rate": {
+     "shown": "0.6%",
+     "value": 0.006064065063851038,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "summary",
+       "hallucinated_rate"
+      ]
+     ]
+    },
+    "E5.hallucinated_rate.ci": {
+     "shown": "[0.5, 0.8]",
+     "value": [
+      0.006064065063851038,
+      0.004651828526443856,
+      0.0075741181562432374
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "bootstrap",
+       "hallucinated_rate"
+      ]
+     ]
+    }
+   }
+  },
+  "banner_dataset": {
+   "title": "Pramaan data",
+   "caption": "The rule table, the test set and the largest training set. Sources `data/interim/rules_eu_v1.csv`, `results/analysis_test.json` and `results/certification_funnel.json`.",
+   "alt": "Pramaan data. EU cosmetic rules, frozen test questions and certified training rows. 2,385 EU annex rules, 2,000 frozen test items, 4,804 certified training rows.",
+   "png": "banner_dataset.png",
+   "size": [
+    1600,
+    500
+   ],
+   "png_sha256": "718dbdcff5013fe57df6819a003648d902819ca9a0efd08ef67f08f146e4e8c9",
+   "values": {
+    "rules": {
+     "shown": "2,385",
+     "value": 2385,
+     "format": "int",
+     "source": "rules",
+     "paths": [
+      [
+       "count"
+      ]
+     ]
+    },
+    "n": {
+     "shown": "2,000",
+     "value": 2000,
+     "format": "int",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "summary",
+       "n"
+      ]
+     ]
+    },
+    "e4_rows": {
+     "shown": "4,804",
+     "value": 4804,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e4_train",
+       "rows"
+      ]
+     ]
+    }
+   }
+  },
+  "results_test": {
+   "title": "Trained with rule rows, E5 answers 24.8% of items exactly",
+   "caption": "All eight arms on test_v1 with 95% intervals, n = 2,000. The untrained model with the same rule rows (E1) reaches 11.3%, and the plain seed rows (S0) beat the certified rows (E3), 14.5% to 10.4%. Source `results/analysis_test.json`.",
+   "alt": "Bar chart of exact answers and flag F1 on test_v1. E0 3.2% and 4.3%; E0-3shot 11.2% and 40.3%; E1 11.3% and 22.3%; S0 14.5% and 57.3%; E2 0.5% and 11.3%; E3 10.4% and 55.2%; E4 15.5% and 63.3%; E5 24.8% and 76.8%.",
+   "png": "results_test.png",
+   "size": [
+    1600,
+    900
+   ],
+   "png_sha256": "ea505b6608537c243c7e97b635100128c9a289521b9c6f0ce9246cb7f375010d",
+   "values": {
+    "n": {
+     "shown": "2,000",
+     "value": 2000,
+     "format": "int",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "summary",
+       "n"
+      ]
+     ]
+    },
+    "E0.exact_accuracy": {
+     "shown": "3.2%",
+     "value": 0.0325,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E0",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E0.exact_accuracy.ci": {
+     "shown": "[2.5, 4.0]",
+     "value": [
+      0.0325,
+      0.0245,
+      0.0405
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E0",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E0.flag_f1": {
+     "shown": "4.3%",
+     "value": 0.043254713131478,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E0",
+       "summary",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E0.flag_f1.ci": {
+     "shown": "[3.8, 4.9]",
+     "value": [
+      0.043254713131478,
+      0.03752012882447665,
+      0.04900630537153803
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E0",
+       "bootstrap",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E0-3shot.exact_accuracy": {
+     "shown": "11.2%",
+     "value": 0.1125,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E0-3shot",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E0-3shot.exact_accuracy.ci": {
+     "shown": "[9.8, 12.8]",
+     "value": [
+      0.1125,
+      0.0985,
+      0.1275
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E0-3shot",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E0-3shot.flag_f1": {
+     "shown": "40.3%",
+     "value": 0.4034145669833402,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E0-3shot",
+       "summary",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E0-3shot.flag_f1.ci": {
+     "shown": "[39.0, 41.7]",
+     "value": [
+      0.4034145669833402,
+      0.38982468202131315,
+      0.4173190162798753
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E0-3shot",
+       "bootstrap",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E1.exact_accuracy": {
+     "shown": "11.3%",
+     "value": 0.1135,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E1",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E1.exact_accuracy.ci": {
+     "shown": "[10.0, 12.8]",
+     "value": [
+      0.1135,
+      0.0995,
+      0.1275
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E1",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E1.flag_f1": {
+     "shown": "22.3%",
+     "value": 0.22347406215178903,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E1",
+       "summary",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E1.flag_f1.ci": {
+     "shown": "[21.2, 23.4]",
+     "value": [
+      0.22347406215178903,
+      0.2122055277314042,
+      0.23378839590443687
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E1",
+       "bootstrap",
+       "flag_f1"
+      ]
+     ]
+    },
+    "S0.exact_accuracy": {
+     "shown": "14.5%",
+     "value": 0.145,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "S0",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "S0.exact_accuracy.ci": {
+     "shown": "[13.0, 16.2]",
+     "value": [
+      0.145,
+      0.13,
+      0.1615
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "S0",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "S0.flag_f1": {
+     "shown": "57.3%",
+     "value": 0.5732712874520369,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "S0",
+       "summary",
+       "flag_f1"
+      ]
+     ]
+    },
+    "S0.flag_f1.ci": {
+     "shown": "[55.9, 58.7]",
+     "value": [
+      0.5732712874520369,
+      0.5585526851927308,
+      0.5868244575936884
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "S0",
+       "bootstrap",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E2.exact_accuracy": {
+     "shown": "0.5%",
+     "value": 0.0055,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E2",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E2.exact_accuracy.ci": {
+     "shown": "[0.2, 0.9]",
+     "value": [
+      0.0055,
+      0.0025,
+      0.0085
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E2",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E2.flag_f1": {
+     "shown": "11.3%",
+     "value": 0.11322854360829045,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E2",
+       "summary",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E2.flag_f1.ci": {
+     "shown": "[9.6, 13.0]",
+     "value": [
+      0.11322854360829045,
+      0.09643310305935429,
+      0.13047711781888996
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E2",
+       "bootstrap",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E3.exact_accuracy": {
+     "shown": "10.4%",
+     "value": 0.104,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E3",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E3.exact_accuracy.ci": {
+     "shown": "[9.1, 11.9]",
+     "value": [
+      0.104,
+      0.091,
+      0.119
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E3",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E3.flag_f1": {
+     "shown": "55.2%",
+     "value": 0.5523465703971119,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E3",
+       "summary",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E3.flag_f1.ci": {
+     "shown": "[53.8, 56.5]",
+     "value": [
+      0.5523465703971119,
+      0.5381495944728146,
+      0.5649889591106373
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E3",
+       "bootstrap",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E4.exact_accuracy": {
+     "shown": "15.5%",
+     "value": 0.155,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E4.exact_accuracy.ci": {
+     "shown": "[13.9, 17.2]",
+     "value": [
+      0.155,
+      0.139,
+      0.1725
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E4.flag_f1": {
+     "shown": "63.3%",
+     "value": 0.632802025919857,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "summary",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E4.flag_f1.ci": {
+     "shown": "[61.9, 64.6]",
+     "value": [
+      0.632802025919857,
+      0.6192547484413513,
+      0.6457372850347604
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "bootstrap",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E5.exact_accuracy": {
+     "shown": "24.8%",
+     "value": 0.248,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E5.exact_accuracy.ci": {
+     "shown": "[22.9, 26.8]",
+     "value": [
+      0.248,
+      0.2295,
+      0.268
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E5.flag_f1": {
+     "shown": "76.8%",
+     "value": 0.7681340486514294,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "summary",
+       "flag_f1"
+      ]
+     ]
+    },
+    "E5.flag_f1.ci": {
+     "shown": "[75.6, 78.1]",
+     "value": [
+      0.7681340486514294,
+      0.7555096926365445,
+      0.7810057513641055
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "bootstrap",
+       "flag_f1"
+      ]
+     ]
+    }
+   }
+  },
+  "paired_test": {
+   "title": "E5 gains clearly, while E3 falls below the plain seed rows",
+   "caption": "Paired differences in exact answers with 95% intervals, n = 2,000. Four differences are clear gains, E4 minus S0 is not clear (+1.0 pp [-0.4, +2.3]), and E3 minus S0 is a clear loss (-4.1 pp [-5.5, -2.7]). Sources `results/analysis_test.json` and `results/posthoc/paired_extra.json`.",
+   "alt": "Forest plot of paired differences in exact answers. E5 minus E0-3shot +13.6 pp (+11.9 to +15.2), clear gain; E5 minus E1 +13.5 pp (+11.9 to +15.1), clear gain; E4 minus E0-3shot +4.2 pp (+2.4 to +5.9), clear gain; E4 minus S0 +1.0 pp (-0.4 to +2.3), no clear difference; E3 minus S0 -4.1 pp (-5.5 to -2.7), clear loss; E3 minus E2 +9.8 pp (+8.5 to +11.4), clear gain.",
+   "png": "paired_test.png",
+   "size": [
+    1600,
+    900
+   ],
+   "png_sha256": "5c39b379f440c547acde6b3aa8eec590e208442bce205377303f56f2f2ad9b28",
+   "values": {
+    "n": {
+     "shown": "2,000",
+     "value": 2000,
+     "format": "int",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "summary",
+       "n"
+      ]
+     ]
+    },
+    "E5-E0-3shot": {
+     "shown": "+13.6 pp",
+     "value": [
+      0.1355,
+      0.1195,
+      0.15200000000000002
+     ],
+     "format": "pp",
+     "source": "paired_extra",
+     "paths": [
+      [
+       "splits",
+       "test",
+       "pairs",
+       "E5-E0-3shot",
+       "metrics",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E5-E0-3shot.ci": {
+     "shown": "[+11.9, +15.2]",
+     "value": [
+      0.1355,
+      0.1195,
+      0.15200000000000002
+     ],
+     "format": "ppci",
+     "source": "paired_extra",
+     "paths": [
+      [
+       "splits",
+       "test",
+       "pairs",
+       "E5-E0-3shot",
+       "metrics",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E5-E1": {
+     "shown": "+13.5 pp",
+     "value": [
+      0.1345,
+      0.11900000000000001,
+      0.15100000000000002
+     ],
+     "format": "pp",
+     "source": "test",
+     "paths": [
+      [
+       "paired",
+       "E5-E1",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E5-E1.ci": {
+     "shown": "[+11.9, +15.1]",
+     "value": [
+      0.1345,
+      0.11900000000000001,
+      0.15100000000000002
+     ],
+     "format": "ppci",
+     "source": "test",
+     "paths": [
+      [
+       "paired",
+       "E5-E1",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E4-E0-3shot": {
+     "shown": "+4.2 pp",
+     "value": [
+      0.042499999999999996,
+      0.023999999999999994,
+      0.05949999999999998
+     ],
+     "format": "pp",
+     "source": "paired_extra",
+     "paths": [
+      [
+       "splits",
+       "test",
+       "pairs",
+       "E4-E0-3shot",
+       "metrics",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E4-E0-3shot.ci": {
+     "shown": "[+2.4, +5.9]",
+     "value": [
+      0.042499999999999996,
+      0.023999999999999994,
+      0.05949999999999998
+     ],
+     "format": "ppci",
+     "source": "paired_extra",
+     "paths": [
+      [
+       "splits",
+       "test",
+       "pairs",
+       "E4-E0-3shot",
+       "metrics",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E4-S0": {
+     "shown": "+1.0 pp",
+     "value": [
+      0.010000000000000009,
+      -0.0040000000000000036,
+      0.023499999999999993
+     ],
+     "format": "pp",
+     "source": "paired_extra",
+     "paths": [
+      [
+       "splits",
+       "test",
+       "pairs",
+       "E4-S0",
+       "metrics",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E4-S0.ci": {
+     "shown": "[-0.4, +2.3]",
+     "value": [
+      0.010000000000000009,
+      -0.0040000000000000036,
+      0.023499999999999993
+     ],
+     "format": "ppci",
+     "source": "paired_extra",
+     "paths": [
+      [
+       "splits",
+       "test",
+       "pairs",
+       "E4-S0",
+       "metrics",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E3-S0": {
+     "shown": "-4.1 pp",
+     "value": [
+      -0.040999999999999995,
+      -0.055499999999999994,
+      -0.02650000000000001
+     ],
+     "format": "pp",
+     "source": "test",
+     "paths": [
+      [
+       "paired",
+       "E3-S0",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E3-S0.ci": {
+     "shown": "[-5.5, -2.7]",
+     "value": [
+      -0.040999999999999995,
+      -0.055499999999999994,
+      -0.02650000000000001
+     ],
+     "format": "ppci",
+     "source": "test",
+     "paths": [
+      [
+       "paired",
+       "E3-S0",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E3-E2": {
+     "shown": "+9.8 pp",
+     "value": [
+      0.09849999999999999,
+      0.08549999999999999,
+      0.11399999999999999
+     ],
+     "format": "pp",
+     "source": "test",
+     "paths": [
+      [
+       "paired",
+       "E3-E2",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E3-E2.ci": {
+     "shown": "[+8.5, +11.4]",
+     "value": [
+      0.09849999999999999,
+      0.08549999999999999,
+      0.11399999999999999
+     ],
+     "format": "ppci",
+     "source": "test",
+     "paths": [
+      [
+       "paired",
+       "E3-E2",
+       "exact_accuracy"
+      ]
+     ]
+    }
+   }
+  },
+  "languages": {
+   "title": "E4 leads in all four languages, and E3 drops outside English",
+   "caption": "Exact answers on val_multi_v1, n = 753. E4's lead over E0-3shot is not a clear gain, +2.8 pp [-0.4, +6.0] over all items (post-hoc). Sources `results/analysis_val_multi.json` and `results/posthoc/paired_extra.json`.",
+   "alt": "Bar chart of exact answers by language. English E0-3shot 11.5%, E3 11.5%, E4 15.5%; French E0-3shot 12.4%, E3 4.7%, E4 15.3%; Hindi E0-3shot 10.9%, E3 6.2%, E4 14.5%; Telugu E0-3shot 12.1%, E3 1.6%, E4 12.6%.",
+   "png": "languages.png",
+   "size": [
+    1600,
+    900
+   ],
+   "png_sha256": "1b4438174e380d30233f2ead8c6923b5edd851a229b84cefb3134f6c40d0cc7f",
+   "values": {
+    "n.en": {
+     "shown": "200",
+     "value": 200,
+     "format": "int",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "lang",
+       "en",
+       "n"
+      ]
+     ]
+    },
+    "E0-3shot.en": {
+     "shown": "11.5%",
+     "value": 0.115,
+     "format": "pct",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E0-3shot",
+       "groups",
+       "lang",
+       "en",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E3.en": {
+     "shown": "11.5%",
+     "value": 0.115,
+     "format": "pct",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E3",
+       "groups",
+       "lang",
+       "en",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E4.en": {
+     "shown": "15.5%",
+     "value": 0.155,
+     "format": "pct",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "lang",
+       "en",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "n.fr": {
+     "shown": "170",
+     "value": 170,
+     "format": "int",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "lang",
+       "fr",
+       "n"
+      ]
+     ]
+    },
+    "E0-3shot.fr": {
+     "shown": "12.4%",
+     "value": 0.12352941176470589,
+     "format": "pct",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E0-3shot",
+       "groups",
+       "lang",
+       "fr",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E3.fr": {
+     "shown": "4.7%",
+     "value": 0.047058823529411764,
+     "format": "pct",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E3",
+       "groups",
+       "lang",
+       "fr",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E4.fr": {
+     "shown": "15.3%",
+     "value": 0.15294117647058825,
+     "format": "pct",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "lang",
+       "fr",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "n.hi": {
+     "shown": "193",
+     "value": 193,
+     "format": "int",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "lang",
+       "hi",
+       "n"
+      ]
+     ]
+    },
+    "E0-3shot.hi": {
+     "shown": "10.9%",
+     "value": 0.10880829015544041,
+     "format": "pct",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E0-3shot",
+       "groups",
+       "lang",
+       "hi",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E3.hi": {
+     "shown": "6.2%",
+     "value": 0.06217616580310881,
+     "format": "pct",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E3",
+       "groups",
+       "lang",
+       "hi",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E4.hi": {
+     "shown": "14.5%",
+     "value": 0.14507772020725387,
+     "format": "pct",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "lang",
+       "hi",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "n.te": {
+     "shown": "190",
+     "value": 190,
+     "format": "int",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "lang",
+       "te",
+       "n"
+      ]
+     ]
+    },
+    "E0-3shot.te": {
+     "shown": "12.1%",
+     "value": 0.12105263157894737,
+     "format": "pct",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E0-3shot",
+       "groups",
+       "lang",
+       "te",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E3.te": {
+     "shown": "1.6%",
+     "value": 0.015789473684210527,
+     "format": "pct",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E3",
+       "groups",
+       "lang",
+       "te",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E4.te": {
+     "shown": "12.6%",
+     "value": 0.12631578947368421,
+     "format": "pct",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "lang",
+       "te",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "n": {
+     "shown": "753",
+     "value": 753,
+     "format": "int",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "summary",
+       "n"
+      ]
+     ]
+    },
+    "E4-E0-3shot": {
+     "shown": "+2.8 pp",
+     "value": [
+      0.02788844621513946,
+      -0.003984063745019917,
+      0.05976095617529881
+     ],
+     "format": "pp",
+     "source": "paired_extra",
+     "paths": [
+      [
+       "splits",
+       "val_multi",
+       "pairs",
+       "E4-E0-3shot",
+       "metrics",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E4-E0-3shot.ci": {
+     "shown": "[-0.4, +6.0]",
+     "value": [
+      0.02788844621513946,
+      -0.003984063745019917,
+      0.05976095617529881
+     ],
+     "format": "ppci",
+     "source": "paired_extra",
+     "paths": [
+      [
+       "splits",
+       "val_multi",
+       "pairs",
+       "E4-E0-3shot",
+       "metrics",
+       "exact_accuracy"
+      ]
+     ]
+    }
+   }
+  },
+  "winrate_vs_accuracy": {
+   "title": "The adapter with the lowest win rate gives the most exact answers",
+   "caption": "Adaption's best win rate against exact answers on test_v1, n = 2,000. Spearman rank correlation -0.7 over five adapters, descriptive only. The win rate compares each adapter with the base model on evaluations derived from its training set, and its judge is not documented. Sources `docs/ADAPTION_RUNS.md` and `results/analysis_test.json`.",
+   "alt": "Scatter plot of Adaption best win rate against exact answers on test_v1. S0 0.5377 and 14.5%; E2 0.6711 and 0.5%; E3 0.2549 and 10.4%; E4 0.2831 and 15.5%; E5 0.0284 and 24.8%.",
+   "png": "winrate_vs_accuracy.png",
+   "size": [
+    1600,
+    900
+   ],
+   "png_sha256": "d75b83c86b613ffcd93915390717329811079fa1eed6892bcc38d046c262148f",
+   "values": {
+    "n": {
+     "shown": "2,000",
+     "value": 2000,
+     "format": "int",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "summary",
+       "n"
+      ]
+     ]
+    },
+    "S0.win": {
+     "shown": "0.5377",
+     "value": 0.5377,
+     "format": "rate4",
+     "source": "runs",
+     "paths": [
+      [
+       "runs",
+       3,
+       "best_win_rate"
+      ]
+     ]
+    },
+    "S0.exact": {
+     "shown": "14.5%",
+     "value": 0.145,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "S0",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "S0.exact.ci": {
+     "shown": "[13.0, 16.2]",
+     "value": [
+      0.145,
+      0.13,
+      0.1615
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "S0",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E2.win": {
+     "shown": "0.6711",
+     "value": 0.6711,
+     "format": "rate4",
+     "source": "runs",
+     "paths": [
+      [
+       "runs",
+       2,
+       "best_win_rate"
+      ]
+     ]
+    },
+    "E2.exact": {
+     "shown": "0.5%",
+     "value": 0.0055,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E2",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E2.exact.ci": {
+     "shown": "[0.2, 0.9]",
+     "value": [
+      0.0055,
+      0.0025,
+      0.0085
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E2",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E3.win": {
+     "shown": "0.2549",
+     "value": 0.2549,
+     "format": "rate4",
+     "source": "runs",
+     "paths": [
+      [
+       "runs",
+       4,
+       "best_win_rate"
+      ]
+     ]
+    },
+    "E3.exact": {
+     "shown": "10.4%",
+     "value": 0.104,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E3",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E3.exact.ci": {
+     "shown": "[9.1, 11.9]",
+     "value": [
+      0.104,
+      0.091,
+      0.119
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E3",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E4.win": {
+     "shown": "0.2831",
+     "value": 0.2831,
+     "format": "rate4",
+     "source": "runs",
+     "paths": [
+      [
+       "runs",
+       1,
+       "best_win_rate"
+      ]
+     ]
+    },
+    "E4.exact": {
+     "shown": "15.5%",
+     "value": 0.155,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E4.exact.ci": {
+     "shown": "[13.9, 17.2]",
+     "value": [
+      0.155,
+      0.139,
+      0.1725
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E5.win": {
+     "shown": "0.0284",
+     "value": 0.0284,
+     "format": "rate4",
+     "source": "runs",
+     "paths": [
+      [
+       "runs",
+       0,
+       "best_win_rate"
+      ]
+     ]
+    },
+    "E5.exact": {
+     "shown": "24.8%",
+     "value": 0.248,
+     "format": "pct",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "summary",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "E5.exact.ci": {
+     "shown": "[22.9, 26.8]",
+     "value": [
+      0.248,
+      0.2295,
+      0.268
+     ],
+     "format": "ci",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E5",
+       "bootstrap",
+       "exact_accuracy"
+      ]
+     ]
+    },
+    "rho": {
+     "shown": "-0.7",
+     "value": -0.7,
+     "format": "rho",
+     "derived": "Spearman rank correlation of <arm>.win and <arm>.exact"
+    }
+   }
+  },
+  "funnel": {
+   "title": "The verifier kept only 174 of 6,000 Adaption answers unchanged",
+   "caption": "What certification did to Adaption's output. Seed v2 kept 108, repaired 3,643 and dropped 249 of 4,000 rows. Of the 2,804 translated rows in E4, 73 kept Adaption's answer and 2,731 were repaired. Sources `results/certification_funnel.json` and `docs/ADAPTION_RUNS.md`.",
+   "alt": "Stacked bars of certification decisions. Seed v2, 108 kept, 3,643 repaired, 249 dropped; seed v3-extra, 66 kept, 1,809 repaired, 125 dropped; translated rows in E4, 73 kept, 2,731 repaired.",
+   "png": "funnel.png",
+   "size": [
+    1600,
+    900
+   ],
+   "png_sha256": "d954888c0b2b9fe6ad4d8b3dd991976060ce02962ceb6fecb6a7c7bc090eb658",
+   "values": {
+    "v2.rows": {
+     "shown": "4,000",
+     "value": 4000,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "en",
+       "adaption_rows"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "fr",
+       "adaption_rows"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "hi",
+       "adaption_rows"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "te",
+       "adaption_rows"
+      ]
+     ]
+    },
+    "v2.keep": {
+     "shown": "108",
+     "value": 108,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "en",
+       "decision",
+       "keep"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "fr",
+       "decision",
+       "keep"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "hi",
+       "decision",
+       "keep"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "te",
+       "decision",
+       "keep"
+      ]
+     ]
+    },
+    "v2.repair": {
+     "shown": "3,643",
+     "value": 3643,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "en",
+       "decision",
+       "repair"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "fr",
+       "decision",
+       "repair"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "hi",
+       "decision",
+       "repair"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "te",
+       "decision",
+       "repair"
+      ]
+     ]
+    },
+    "v2.drop": {
+     "shown": "249",
+     "value": 249,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "en",
+       "decision",
+       "drop"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "fr",
+       "decision",
+       "drop"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "hi",
+       "decision",
+       "drop"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "te",
+       "decision",
+       "drop"
+      ]
+     ]
+    },
+    "v3.rows": {
+     "shown": "2,000",
+     "value": 2000,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "batches",
+       "seed v3-extra",
+       "by_lang",
+       "en",
+       "adaption_rows"
+      ]
+     ]
+    },
+    "v3.keep": {
+     "shown": "66",
+     "value": 66,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "batches",
+       "seed v3-extra",
+       "by_lang",
+       "en",
+       "decision",
+       "keep"
+      ]
+     ]
+    },
+    "v3.repair": {
+     "shown": "1,809",
+     "value": 1809,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "batches",
+       "seed v3-extra",
+       "by_lang",
+       "en",
+       "decision",
+       "repair"
+      ]
+     ]
+    },
+    "v3.drop": {
+     "shown": "125",
+     "value": 125,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "batches",
+       "seed v3-extra",
+       "by_lang",
+       "en",
+       "decision",
+       "drop"
+      ]
+     ]
+    },
+    "e4.rows": {
+     "shown": "2,804",
+     "value": 2804,
+     "format": "int",
+     "source": "runs",
+     "paths": [
+      [
+       "e4_translation_evidence",
+       "e4_rows",
+       "fr",
+       "rows"
+      ],
+      [
+       "e4_translation_evidence",
+       "e4_rows",
+       "hi",
+       "rows"
+      ],
+      [
+       "e4_translation_evidence",
+       "e4_rows",
+       "te",
+       "rows"
+      ]
+     ]
+    },
+    "e4.keep": {
+     "shown": "73",
+     "value": 73,
+     "format": "int",
+     "source": "runs",
+     "paths": [
+      [
+       "e4_translation_evidence",
+       "e4_rows",
+       "fr",
+       "kept"
+      ],
+      [
+       "e4_translation_evidence",
+       "e4_rows",
+       "hi",
+       "kept"
+      ],
+      [
+       "e4_translation_evidence",
+       "e4_rows",
+       "te",
+       "kept"
+      ]
+     ]
+    },
+    "e4.repair": {
+     "shown": "2,731",
+     "value": 2731,
+     "format": "int",
+     "source": "runs",
+     "paths": [
+      [
+       "e4_translation_evidence",
+       "e4_rows",
+       "fr",
+       "repaired"
+      ],
+      [
+       "e4_translation_evidence",
+       "e4_rows",
+       "hi",
+       "repaired"
+      ],
+      [
+       "e4_translation_evidence",
+       "e4_rows",
+       "te",
+       "repaired"
+      ]
+     ]
+    },
+    "kept": {
+     "shown": "174",
+     "value": 174,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "en",
+       "decision",
+       "keep"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "fr",
+       "decision",
+       "keep"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "hi",
+       "decision",
+       "keep"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "te",
+       "decision",
+       "keep"
+      ],
+      [
+       "batches",
+       "seed v3-extra",
+       "by_lang",
+       "en",
+       "decision",
+       "keep"
+      ]
+     ]
+    },
+    "rows": {
+     "shown": "6,000",
+     "value": 6000,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "en",
+       "adaption_rows"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "fr",
+       "adaption_rows"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "hi",
+       "adaption_rows"
+      ],
+      [
+       "batches",
+       "seed v2",
+       "by_lang",
+       "te",
+       "adaption_rows"
+      ],
+      [
+       "batches",
+       "seed v3-extra",
+       "by_lang",
+       "en",
+       "adaption_rows"
+      ]
+     ]
+    }
+   }
+  },
+  "example": {
+   "title": "The verifier confirms two claims and asks a person about the third",
+   "caption": "One real answer from E5 on a Kaggle GPU, 17 Dec 2026, n = 1. E5 is right that hydroquinone is not allowed in a face cream. The verifier does not read the product context, so it cannot rule out the exception for nail systems and leaves the claim open. Source `results/try_run/try_results.json`.",
+   "alt": "Worked example, a leave-on face cream with hydroquinone. E5 says hydroquinone is not allowed, phenoxyethanol needs a limit check and linalool must be declared. The verifier confirms phenoxyethanol and linalool, sends hydroquinone to a person because of an exception for nail systems, and rejects nothing.",
+   "png": "example.png",
+   "size": [
+    1600,
+    900
+   ],
+   "png_sha256": "18c33e1a8947f7dba7e659b04b25a968c70ed8e73bc6413511f0c214db35c89d",
+   "values": {
+    "inci": {
+     "shown": "AQUA, GLYCERIN, HYDROQUINONE, PHENOXYETHANOL, LINALOOL, PARFUM",
+     "value": "AQUA, GLYCERIN, HYDROQUINONE, PHENOXYETHANOL, LINALOOL, PARFUM",
+     "format": "text",
+     "source": "try",
+     "paths": [
+      [
+       0,
+       "item",
+       "inci_text"
+      ]
+     ]
+    },
+    "model_text": {
+     "shown": "<verdict>{\"flags\":[{\"inci\":\"HYDROQUINONE\",\"rule_id\":\"EU-II-1339\",\"verdict\":\"not_allowed\"},{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LINALOOL\"],\"cannot_verify\":[]}</verdict>\nHYDROQUINONE is a prohibited substance (Annex II/1339); it must not be used in this product. 1 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LINALOOL.",
+     "value": "<verdict>{\"flags\":[{\"inci\":\"HYDROQUINONE\",\"rule_id\":\"EU-II-1339\",\"verdict\":\"not_allowed\"},{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LINALOOL\"],\"cannot_verify\":[]}</verdict>\nHYDROQUINONE is a prohibited substance (Annex II/1339); it must not be used in this product. 1 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LINALOOL.",
+     "format": "text",
+     "source": "try",
+     "paths": [
+      [
+       0,
+       "model_text"
+      ]
+     ]
+    },
+    "groups": {
+     "shown": "2 / 1 / 0",
+     "value": [
+      2,
+      1,
+      0
+     ],
+     "format": "text",
+     "derived": "confirmed / needs a check / rejected, pramaan.certify_text.certify_answer on the stored answer"
+    }
+   }
+  },
+  "pipeline": {
+   "title": "One verifier checks the training data and every answer",
+   "caption": "The pipeline. 2,385 rules from the EU annexes drive one verifier. It certifies the rows that Adaption's Adaptive Data enhanced and translated, and later it sorts each claim of an answer into confirmed, needs a check or rejected. Source `docs/assets/pipeline.mmd`.",
+   "alt": "Pipeline diagram. EU Regulation 1223/2009 becomes a table of 2,385 rules and a verifier. Open Beauty Facts labels go through Adaption Adaptive Data, certification by the verifier and AutoScientist LoRA training on Qwen3.5-4B to give adapters E3, E4 and E5. Each answer is checked by the same verifier and its claims are confirmed, need a check or are rejected.",
+   "png": "pipeline.png",
+   "size": [
+    1600,
+    700
+   ],
+   "png_sha256": "bde4d09abb1749eab4210a1f8fdd9f75f38c87d420870d75b4d5111678dd991d",
+   "values": {
+    "rules": {
+     "shown": "2,385",
+     "value": 2385,
+     "format": "int",
+     "source": "rules",
+     "paths": [
+      [
+       "count"
+      ]
+     ]
+    }
+   }
+  },
+  "facts": {
+   "values": {
+    "val_v1.n": {
+     "shown": "200",
+     "value": 200,
+     "format": "int",
+     "source": "val",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "summary",
+       "n"
+      ]
+     ]
+    },
+    "val_v1.T1": {
+     "shown": "80",
+     "value": 80,
+     "format": "int",
+     "source": "val",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "task",
+       "T1",
+       "n"
+      ]
+     ]
+    },
+    "val_v1.T2": {
+     "shown": "50",
+     "value": 50,
+     "format": "int",
+     "source": "val",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "task",
+       "T2",
+       "n"
+      ]
+     ]
+    },
+    "val_v1.T3": {
+     "shown": "30",
+     "value": 30,
+     "format": "int",
+     "source": "val",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "task",
+       "T3",
+       "n"
+      ]
+     ]
+    },
+    "val_v1.T5": {
+     "shown": "40",
+     "value": 40,
+     "format": "int",
+     "source": "val",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "task",
+       "T5",
+       "n"
+      ]
+     ]
+    },
+    "val_multi_v1.n": {
+     "shown": "753",
+     "value": 753,
+     "format": "int",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "summary",
+       "n"
+      ]
+     ]
+    },
+    "val_multi_v1.T1": {
+     "shown": "309",
+     "value": 309,
+     "format": "int",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "task",
+       "T1",
+       "n"
+      ]
+     ]
+    },
+    "val_multi_v1.T2": {
+     "shown": "177",
+     "value": 177,
+     "format": "int",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "task",
+       "T2",
+       "n"
+      ]
+     ]
+    },
+    "val_multi_v1.T3": {
+     "shown": "111",
+     "value": 111,
+     "format": "int",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "task",
+       "T3",
+       "n"
+      ]
+     ]
+    },
+    "val_multi_v1.T5": {
+     "shown": "156",
+     "value": 156,
+     "format": "int",
+     "source": "val_multi",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "task",
+       "T5",
+       "n"
+      ]
+     ]
+    },
+    "test_v1.n": {
+     "shown": "2,000",
+     "value": 2000,
+     "format": "int",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "summary",
+       "n"
+      ]
+     ]
+    },
+    "test_v1.T1": {
+     "shown": "800",
+     "value": 800,
+     "format": "int",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "task",
+       "T1",
+       "n"
+      ]
+     ]
+    },
+    "test_v1.T2": {
+     "shown": "500",
+     "value": 500,
+     "format": "int",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "task",
+       "T2",
+       "n"
+      ]
+     ]
+    },
+    "test_v1.T3": {
+     "shown": "300",
+     "value": 300,
+     "format": "int",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "task",
+       "T3",
+       "n"
+      ]
+     ]
+    },
+    "test_v1.T5": {
+     "shown": "400",
+     "value": 400,
+     "format": "int",
+     "source": "test",
+     "paths": [
+      [
+       "arms",
+       "E4",
+       "groups",
+       "task",
+       "T5",
+       "n"
+      ]
+     ]
+    },
+    "s0_train.n": {
+     "shown": "2,000",
+     "value": 2000,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "s0_train",
+       "rows"
+      ]
+     ]
+    },
+    "s0_train.T1": {
+     "shown": "800",
+     "value": 800,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "s0_train",
+       "tasks",
+       "T1"
+      ]
+     ]
+    },
+    "s0_train.T2": {
+     "shown": "500",
+     "value": 500,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "s0_train",
+       "tasks",
+       "T2"
+      ]
+     ]
+    },
+    "s0_train.T3": {
+     "shown": "300",
+     "value": 300,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "s0_train",
+       "tasks",
+       "T3"
+      ]
+     ]
+    },
+    "s0_train.T5": {
+     "shown": "400",
+     "value": 400,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "s0_train",
+       "tasks",
+       "T5"
+      ]
+     ]
+    },
+    "e2_train.n": {
+     "shown": "2,000",
+     "value": 2000,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e2_train",
+       "rows"
+      ]
+     ]
+    },
+    "e2_train.T1": {
+     "shown": "800",
+     "value": 800,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e2_train",
+       "tasks",
+       "T1"
+      ]
+     ]
+    },
+    "e2_train.T2": {
+     "shown": "500",
+     "value": 500,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e2_train",
+       "tasks",
+       "T2"
+      ]
+     ]
+    },
+    "e2_train.T3": {
+     "shown": "300",
+     "value": 300,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e2_train",
+       "tasks",
+       "T3"
+      ]
+     ]
+    },
+    "e2_train.T5": {
+     "shown": "400",
+     "value": 400,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e2_train",
+       "tasks",
+       "T5"
+      ]
+     ]
+    },
+    "e3_train.n": {
+     "shown": "2,000",
+     "value": 2000,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e3_train",
+       "rows"
+      ]
+     ]
+    },
+    "e3_train.T1": {
+     "shown": "800",
+     "value": 800,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e3_train",
+       "tasks",
+       "T1"
+      ]
+     ]
+    },
+    "e3_train.T2": {
+     "shown": "500",
+     "value": 500,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e3_train",
+       "tasks",
+       "T2"
+      ]
+     ]
+    },
+    "e3_train.T3": {
+     "shown": "300",
+     "value": 300,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e3_train",
+       "tasks",
+       "T3"
+      ]
+     ]
+    },
+    "e3_train.T5": {
+     "shown": "400",
+     "value": 400,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e3_train",
+       "tasks",
+       "T5"
+      ]
+     ]
+    },
+    "e4_train.n": {
+     "shown": "4,804",
+     "value": 4804,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e4_train",
+       "rows"
+      ]
+     ]
+    },
+    "e4_train.T1": {
+     "shown": "1,965",
+     "value": 1965,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e4_train",
+       "tasks",
+       "T1"
+      ]
+     ]
+    },
+    "e4_train.T2": {
+     "shown": "1,124",
+     "value": 1124,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e4_train",
+       "tasks",
+       "T2"
+      ]
+     ]
+    },
+    "e4_train.T3": {
+     "shown": "727",
+     "value": 727,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e4_train",
+       "tasks",
+       "T3"
+      ]
+     ]
+    },
+    "e4_train.T5": {
+     "shown": "988",
+     "value": 988,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e4_train",
+       "tasks",
+       "T5"
+      ]
+     ]
+    },
+    "e5_train.n": {
+     "shown": "2,000",
+     "value": 2000,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e5_train",
+       "rows"
+      ]
+     ]
+    },
+    "e5_train.T1": {
+     "shown": "800",
+     "value": 800,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e5_train",
+       "tasks",
+       "T1"
+      ]
+     ]
+    },
+    "e5_train.T2": {
+     "shown": "500",
+     "value": 500,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e5_train",
+       "tasks",
+       "T2"
+      ]
+     ]
+    },
+    "e5_train.T3": {
+     "shown": "300",
+     "value": 300,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e5_train",
+       "tasks",
+       "T3"
+      ]
+     ]
+    },
+    "e5_train.T5": {
+     "shown": "400",
+     "value": 400,
+     "format": "int",
+     "source": "funnel",
+     "paths": [
+      [
+       "training_sets",
+       "e5_train",
+       "tasks",
+       "T5"
+      ]
+     ]
+    },
+    "limit.prompt": {
+     "shown": "A leave-on product contains POLYSILICONE-15 at 13%. Is that within the EU limit under Regulation (EC) No 1223/2009?",
+     "value": "A leave-on product contains POLYSILICONE-15 at 13%. Is that within the EU limit under Regulation (EC) No 1223/2009?",
+     "format": "text",
+     "source": "val_items",
+     "paths": [
+      [
+       99,
+       "prompt"
+      ]
+     ]
+    },
+    "limit.verdict": {
+     "shown": "over_limit",
+     "value": "over_limit",
+     "format": "text",
+     "source": "val_items",
+     "paths": [
+      [
+       99,
+       "gold",
+       "flags",
+       0,
+       "verdict"
+      ]
+     ]
+    },
+    "limit.rule": {
+     "shown": "EU-VI-26",
+     "value": "EU-VI-26",
+     "format": "text",
+     "source": "val_items",
+     "paths": [
+      [
+       99,
+       "gold",
+       "flags",
+       0,
+       "rule_id"
+      ]
+     ]
+    },
+    "unknown.prompt": {
+     "shown": "Here is the ingredient list of a leave-on product (deodorant): ALCOHOL DENAT, BUTANE, PROPANE, CALCIUM LINOLEYL NIACINATE, PARFUM, PROPYLENE GLYCOL, ETHYLHEXYLGLYCERIN. Under the EU Cosmetics Regulation (EC) No 1223/2009, which of these ingredients are prohibited or restricted, and does anything need a label warning?",
+     "value": "Here is the ingredient list of a leave-on product (deodorant): ALCOHOL DENAT, BUTANE, PROPANE, CALCIUM LINOLEYL NIACINATE, PARFUM, PROPYLENE GLYCOL, ETHYLHEXYLGLYCERIN. Under the EU Cosmetics Regulation (EC) No 1223/2009, which of these ingredients are prohibited or restricted, and does anything need a label warning?",
+     "format": "text",
+     "source": "val_items",
+     "paths": [
+      [
+       169,
+       "prompt"
+      ]
+     ]
+    },
+    "unknown.name": {
+     "shown": "CALCIUM LINOLEYL NIACINATE",
+     "value": "CALCIUM LINOLEYL NIACINATE",
+     "format": "text",
+     "source": "val_items",
+     "paths": [
+      [
+       169,
+       "gold",
+       "cannot_verify",
+       0
+      ]
+     ]
+    },
+    "telugu.prompt": {
+     "shown": "ఒక లీవ్-ఆన్ ఉత్పత్తిలో 0.03% HEXAMIDINE ఉంది. Regulation (EC) No 1223/2009 కింద ఇది EU పరిమితిలో ఉందా?",
+     "value": "ఒక లీవ్-ఆన్ ఉత్పత్తిలో 0.03% HEXAMIDINE ఉంది. Regulation (EC) No 1223/2009 కింద ఇది EU పరిమితిలో ఉందా?",
+     "format": "text",
+     "source": "val_multi_items",
+     "paths": [
+      [
+       401,
+       "prompt"
+      ]
+     ]
+    },
+    "telugu.verdict": {
+     "shown": "within_limit",
+     "value": "within_limit",
+     "format": "text",
+     "source": "val_multi_items",
+     "paths": [
+      [
+       401,
+       "gold",
+       "flags",
+       0,
+       "verdict"
+      ]
+     ]
+    },
+    "telugu.rule": {
+     "shown": "EU-V-47",
+     "value": "EU-V-47",
+     "format": "text",
+     "source": "val_multi_items",
+     "paths": [
+      [
+       401,
+       "gold",
+       "flags",
+       0,
+       "rule_id"
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

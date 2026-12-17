@@ -1,0 +1,351 @@
+{
+  "batches": {
+    "pilot_a50": {
+      "file": "pilot_a50_certification.jsonl",
+      "description": "pilot run, 50 English rows (not used for training)",
+      "by_lang": {
+        "en": {
+          "adaption_rows": 50,
+          "decision": {
+            "repair": 46,
+            "drop": 3,
+            "keep": 1
+          },
+          "drop_reasons": {
+            "product context missing": 2,
+            "ingredient missing": 1
+          },
+          "repair_failed_claim_types_rows": {
+            "length": 42,
+            "annex_entry": 20,
+            "percentage": 14,
+            "conclusion": 2
+          },
+          "adaption_verdict_vs_gold": {
+            "other_schema": 23,
+            "missing": 19,
+            "identical": 6,
+            "unparseable": 2
+          }
+        }
+      },
+      "training_prompts_equal_to_a_pilot_prompt": {
+        "s0_train": 0,
+        "e2_train": 0,
+        "e3_train": 0,
+        "e4_train": 0,
+        "e5_train": 0
+      }
+    },
+    "seed v2": {
+      "file": "full_v2_certification.jsonl",
+      "description": "1,000 seed rows x en / fr / hi / te",
+      "by_lang": {
+        "en": {
+          "adaption_rows": 1000,
+          "decision": {
+            "repair": 912,
+            "drop": 53,
+            "keep": 35
+          },
+          "drop_reasons": {
+            "product context missing": 41,
+            "ingredient missing": 12
+          },
+          "repair_failed_claim_types_rows": {
+            "length": 873,
+            "annex_entry": 414,
+            "percentage": 274,
+            "conclusion": 88,
+            "regulation": 42
+          },
+          "adaption_verdict_vs_gold": {
+            "other_schema": 448,
+            "missing": 270,
+            "identical": 180,
+            "unparseable": 81,
+            "changed": 21
+          },
+          "certified_excluded_near_test": 0,
+          "used_in": {
+            "s0_train": 947,
+            "e2_train": 947,
+            "e3_train": 947,
+            "e4_train": 947,
+            "e5_train": 947
+          },
+          "certified_not_used": 0,
+          "dropped_but_used": 0
+        },
+        "fr": {
+          "adaption_rows": 1000,
+          "decision": {
+            "repair": 844,
+            "drop": 139,
+            "keep": 17
+          },
+          "drop_reasons": {
+            "INCI name translated": 139
+          },
+          "repair_failed_claim_types_rows": {
+            "length": 840,
+            "percentage": 245,
+            "annex_entry": 225,
+            "regulation": 2
+          },
+          "adaption_verdict_vs_gold": {
+            "other_schema": 399,
+            "missing": 351,
+            "identical": 191,
+            "unparseable": 40,
+            "changed": 19
+          },
+          "certified_excluded_near_test": 0,
+          "used_in": {
+            "s0_train": 0,
+            "e2_train": 0,
+            "e3_train": 0,
+            "e4_train": 861,
+            "e5_train": 0
+          },
+          "certified_not_used": 0,
+          "dropped_but_used": 0
+        },
+        "hi": {
+          "adaption_rows": 1000,
+          "decision": {
+            "repair": 951,
+            "keep": 27,
+            "drop": 22
+          },
+          "drop_reasons": {
+            "INCI name translated": 22
+          },
+          "repair_failed_claim_types_rows": {
+            "length": 943,
+            "percentage": 191,
+            "annex_entry": 61,
+            "regulation": 8,
+            "missing": 4
+          },
+          "adaption_verdict_vs_gold": {
+            "other_schema": 399,
+            "missing": 312,
+            "identical": 205,
+            "unparseable": 68,
+            "changed": 16
+          },
+          "certified_excluded_near_test": 0,
+          "used_in": {
+            "s0_train": 0,
+            "e2_train": 0,
+            "e3_train": 0,
+            "e4_train": 978,
+            "e5_train": 0
+          },
+          "certified_not_used": 0,
+          "dropped_but_used": 0
+        },
+        "te": {
+          "adaption_rows": 1000,
+          "decision": {
+            "repair": 936,
+            "drop": 35,
+            "keep": 29
+          },
+          "drop_reasons": {
+            "INCI name translated": 35
+          },
+          "repair_failed_claim_types_rows": {
+            "length": 930,
+            "percentage": 151,
+            "annex_entry": 29,
+            "missing": 4,
+            "regulation": 4
+          },
+          "adaption_verdict_vs_gold": {
+            "other_schema": 446,
+            "missing": 360,
+            "identical": 128,
+            "unparseable": 59,
+            "changed": 7
+          },
+          "certified_excluded_near_test": 0,
+          "used_in": {
+            "s0_train": 0,
+            "e2_train": 0,
+            "e3_train": 0,
+            "e4_train": 965,
+            "e5_train": 0
+          },
+          "certified_not_used": 0,
+          "dropped_but_used": 0
+        }
+      }
+    },
+    "seed v3-extra": {
+      "file": "full_v3x_certification.jsonl",
+      "description": "2,000 extra English seed rows",
+      "by_lang": {
+        "en": {
+          "adaption_rows": 2000,
+          "decision": {
+            "repair": 1809,
+            "drop": 125,
+            "keep": 66
+          },
+          "drop_reasons": {
+            "product context missing": 99,
+            "ingredient missing": 26
+          },
+          "repair_failed_claim_types_rows": {
+            "length": 1709,
+            "annex_entry": 809,
+            "percentage": 561,
+            "conclusion": 148,
+            "regulation": 117,
+            "missing": 6,
+            "medical": 4
+          },
+          "adaption_verdict_vs_gold": {
+            "other_schema": 881,
+            "missing": 552,
+            "identical": 351,
+            "unparseable": 185,
+            "changed": 31
+          },
+          "certified_excluded_near_test": 2,
+          "used_in": {
+            "s0_train": 1053,
+            "e2_train": 1053,
+            "e3_train": 1053,
+            "e4_train": 1053,
+            "e5_train": 1053
+          },
+          "certified_not_used": 820,
+          "dropped_but_used": 0
+        }
+      }
+    }
+  },
+  "training_sets": {
+    "s0_train": {
+      "rows": 2000,
+      "languages": {
+        "en": 2000
+      },
+      "tasks": {
+        "T1": 800,
+        "T2": 500,
+        "T3": 300,
+        "T5": 400
+      },
+      "source_batch": {
+        "seed v2": 947,
+        "seed v3-extra": 1053
+      },
+      "certification_decision": {
+        "repair": 1921,
+        "keep": 79
+      },
+      "completion_equals_certified_final_completion": 1923,
+      "verdict_equals_stored_seed_gold": 1999,
+      "completion_source": "original seed prompt; completion = verifier gold verdict + our English template explanation"
+    },
+    "e2_train": {
+      "rows": 2000,
+      "languages": {
+        "en": 2000
+      },
+      "tasks": {
+        "T1": 800,
+        "T2": 500,
+        "T3": 300,
+        "T5": 400
+      },
+      "source_batch": {
+        "seed v2": 947,
+        "seed v3-extra": 1053
+      },
+      "certification_decision": {
+        "repair": 1921,
+        "keep": 79
+      },
+      "completion_equals_certified_final_completion": 1,
+      "verdict_equals_stored_seed_gold": 354,
+      "completion_source": "Adaption's raw output, prompt and completion as generated (no certification)"
+    },
+    "e3_train": {
+      "rows": 2000,
+      "languages": {
+        "en": 2000
+      },
+      "tasks": {
+        "T1": 800,
+        "T2": 500,
+        "T3": 300,
+        "T5": 400
+      },
+      "source_batch": {
+        "seed v2": 947,
+        "seed v3-extra": 1053
+      },
+      "certification_decision": {
+        "repair": 1921,
+        "keep": 79
+      },
+      "completion_equals_certified_final_completion": 2000,
+      "verdict_equals_stored_seed_gold": 1999,
+      "completion_source": "Adaption's prompt; completion = verifier gold verdict + Adaption's explanation (keep) or our template explanation (repair)"
+    },
+    "e4_train": {
+      "rows": 4804,
+      "languages": {
+        "en": 2000,
+        "hi": 978,
+        "te": 965,
+        "fr": 861
+      },
+      "tasks": {
+        "T1": 1965,
+        "T2": 1124,
+        "T3": 727,
+        "T5": 988
+      },
+      "source_batch": {
+        "seed v2": 3751,
+        "seed v3-extra": 1053
+      },
+      "certification_decision": {
+        "repair": 4652,
+        "keep": 152
+      },
+      "completion_equals_certified_final_completion": 4804,
+      "verdict_equals_stored_seed_gold": 4800,
+      "completion_source": "e3_train + every certified fr / hi / te row, completions built the same way"
+    },
+    "e5_train": {
+      "rows": 2000,
+      "languages": {
+        "en": 2000
+      },
+      "tasks": {
+        "T1": 800,
+        "T2": 500,
+        "T3": 300,
+        "T5": 400
+      },
+      "source_batch": {
+        "seed v2": 947,
+        "seed v3-extra": 1053
+      },
+      "certification_decision": {
+        "repair": 1921,
+        "keep": 79
+      },
+      "completion_equals_certified_final_completion": 2000,
+      "verdict_equals_stored_seed_gold": 1999,
+      "completion_source": "e3_train rows with rule rows inserted before the question; completions identical to e3_train"
+    }
+  }
+}

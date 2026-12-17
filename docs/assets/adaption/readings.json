@@ -1,0 +1,80 @@
+{
+ "note": "Screenshots of the Adaption app and the values that the captions quote from them. 'read' holds what the picture shows. IDs are those of docs/ADAPTION_RUNS.md.",
+ "screenshots": {
+  "autoscientist_runs": {
+   "file": "autoscientist_runs.png",
+   "sha256": "a326b42aae36523eb16378b2fbbe21af9fcf828bccbbe7fba31062e739e72ea6",
+   "shows": "list of datasets and AutoScientist runs",
+   "read": {
+    "gain_percent": {
+     "E5": 2.8,
+     "E4": 28.3,
+     "E2": 67.1,
+     "S0": 53.8,
+     "E3": 25.5
+    }
+   }
+  },
+  "run_e4": {
+   "file": "run_e4.png",
+   "sha256": "2728625b6a19722424f707a122efd87fec83a0f2c5f2591080fa063e9d2d32a6",
+   "shows": "AutoScientist run page",
+   "dataset_id": "c240b3b9-97fe-47df-abf7-14507e6934b5",
+   "read": {
+    "win_rate_base": 72,
+    "win_rate_adapted": 28
+   }
+  },
+  "run_e5": {
+   "file": "run_e5.png",
+   "sha256": "3d13b605c3b875c050d4d16737212d4afc454ca49b30aa0aedec667291aba5cc",
+   "shows": "AutoScientist run page",
+   "dataset_id": "ccbf1725-a211-4117-b6d5-dc55221908f1",
+   "read": {
+    "win_rate_base": 97,
+    "win_rate_adapted": 3
+   }
+  },
+  "quality_eval_valmulti": {
+   "file": "quality_eval_valmulti.png",
+   "sha256": "bc26c6f03f426b4b488b1d5b14c3c675b03212a238cc265326ebafb81f386d5d",
+   "shows": "dataset quality evaluation",
+   "dataset_id": "975481c7-29bb-4aca-8c73-cc9822ac4f73",
+   "read": {
+    "id_on_screen": "1a7fe9b9-e503-4ea3-81e4-4ee5d03e6257",
+    "rows": 800,
+    "quality_before": 6.0,
+    "quality_after": 7.8
+   }
+  },
+  "visualize_valmulti": {
+   "file": "visualize_valmulti.png",
+   "sha256": "144286977bb7da0f0516c792007e43788d915396bdf0c41143a54a7580f26819",
+   "shows": "Visualize, suggested charts",
+   "dataset_id": "975481c7-29bb-4aca-8c73-cc9822ac4f73",
+   "read": {
+    "source_requests": 200,
+    "most_named_ingredient": "sodium benzoate",
+    "most_cited_annex": "III"
+   }
+  },
+  "visualize_chat": {
+   "file": "visualize_chat.png",
+   "sha256": "c58380524ea1d17a83da523595366fb20ddf928c6fc510b52c7761f65daee2b3",
+   "shows": "Visualize, chat",
+   "dataset_id": "50e5b29c-0fb9-4e0e-af08-6679e89a0f77",
+   "read": {
+    "rows": 1000,
+    "times_as_long": 3.35,
+    "mean_original": 599.6,
+    "mean_enhanced": 2007.6,
+    "median_original": 572,
+    "median_enhanced": 2020,
+    "longer": 999,
+    "over_4000_characters": 7,
+    "rows_with_different_or_additional_fact": 992
+   },
+   "rows_covered": "the first 1,000 of the 2,000 uploaded rows; their lengths in data/processed/full_v3_extra.jsonl give the same figures"
+  }
+ }
+}

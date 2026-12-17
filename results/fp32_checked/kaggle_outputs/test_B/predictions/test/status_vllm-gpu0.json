@@ -1,0 +1,21 @@
+{
+  "S0": {
+    "status": "pending_fp32_check",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "ecaa8dbd2f182b14520dbae1bcb6da89c3f06dbc2c7ec388e3ac226f997e6e88",
+    "pending_fp32_check": [
+      "test-T3-1300"
+    ],
+    "reason": "test-T3-1300: degenerate repetition in float16; float32 check pending",
+    "seconds": 5557.9
+  },
+  "E5": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "3d05e0967a7cb08d9744029ea3a1054c61f2038f8208aa4b877ba7bcf6f30fe5",
+    "seconds": 5122.5,
+    "gate_notes": []
+  }
+}

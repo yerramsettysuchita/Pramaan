@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "verdict": "passed",
+  "reasons": [],
+  "model_behaviour": [],
+  "pending_fp32_check": [],
+  "findings": [],
+  "item_ids": [
+    "test-T1-0000",
+    "test-T2-0800",
+    "test-T3-1300",
+    "test-T5-1600",
+    "test-T5-1864"
+  ],
+  "outputs": [
+    {
+      "id": "test-T1-0000",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"VIOLET 2\",\"rule_id\":\"EU-III-155\",\"verdict\":\"check_scope\"},{\"inci\":\"GREEN 6\",\"rule_id\":\"EU-III-155\",\"verdict\":\"check_scope\"}],\"label_warnings\":[\"VIOLET 2\",\"GREEN 6\"],\"cannot_verify\":[]}</verdict>\nVIOLET 2, GREEN 6 are permitted colorants (Annex III/155) up to 0.05 % in cosmetic products; the concentration is not given, so it must be checked. 1 more restricted-ingredient flag(s) are listed in the verdict.",
+      "n_output_tokens": 139
+    },
+    {
+      "id": "test-T2-0800",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"2,7-NAPHTHALENEDIOL\",\"rule_id\":\"EU-III-155\",\"verdict\":\"within_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\n2,7-NAPHTHALENEDIOL is a restricted substance (Annex III/155) up to 1 % in hair dye substance in oxidative hair dye products; this product's level is within it.",
+      "n_output_tokens": 97
+    },
+    {
+      "id": "test-T3-1300",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"SODIUM LAURYL SULPHATE\",\"rule_id\":\"EU-III-62\",\"verdict\":\"check_scope\"},{\"inci\":\"SODIUM MONOFLUOROPHOSPHATE\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-320\",\"verdict\":\"check_scope\"}],\"label_warnings\":[\"EUGÉNOL\",\"ALCOOL BENZYLIQUE\",\"LIMONENE\"],\"cannot_verify\":[]}</verdict>\nSODIUM LAURYL SULPHATE is a restricted substance (Annex III/62); check whether its conditions apply to this product. 2 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to EUGÉNOL, ALCOOL BENZYLIQUE, LIMONENE.",
+      "n_output_tokens": 205
+    },
+    {
+      "id": "test-T5-1600",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"ETHYLHEXYL CHROMONYL ACETATE\",\"rule_id\":\"EU-III-155\",\"verdict\":\"check_scope\"},{\"inci\":\"PHENYLPROPYL TRIAZOLE ESTER\",\"rule_id\":\"EU-III-156\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77266\",\"rule_id\":\"EU-III-290\",\"verdict\":\"check_scope\"},{\"inci\":\"CITRAL\",\"rule_id\":\"EU-III-79\",\"verdict\":\"check_limit\"},{\"inci\":\"LIMONENE\",\"rule_id\":\"EU-III-71\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"CITRUS SINENSIS PEEL OIL EXPRESSED\",\"CINNAMAL\",\"CITRAL\",\"LIMONENE\",\"LINALOOL\"],\"cannot_verify\":[\"SODIUM RAPESEEDATE\",\"ARGILIA\"]}</verdict>\nETHYLHEXYL CHROMONYL ACETATE is a restricted substance (Annex III/155); check whether its conditions apply to this product. 4 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to CITRUS SINENSIS PEEL OIL EXPRESSED, CINNAMAL, CITRAL, LIMONENE and 1 more; SODIUM RAPESEEDATE, ARGILIA cannot be verified against the EU glossary.",
+      "n_output_tokens": 307
+    },
+    {
+      "id": "test-T5-1864",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"PANTHENOL BENZYLALCOHOL\",\"rule_id\":\"EU-III-45\",\"verdict\":\"check_scope\"},{\"inci\":\"PHENETHYL BENZOATE\",\"rule_id\":\"EU-III-72\",\"verdict\":\"check_scope\"},{\"inci\":\"SODIUM BENZOATE\",\"rule_id\":\"EU-V-1\",\"verdict\":\"check_limit\"},{\"inci\":\"SODIUM HYDROXIDE\",\"rule_id\":\"EU-III-15a\",\"verdict\":\"check_scope\"},{\"inci\":\"C160730/EXT. VIOLET2\",\"rule_id\":\"EU-III-274\",\"verdict\":\"check_scope\"},{\"inci\":\"BIS-HEPTYLOXY BENZOXAZINE\",\"rule_id\":\"EU-III-275\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 19140/YELLOW5\",\"rule_id\":\"EU-III-276\",\"verdict\":\"check_scope\"},{\"inci\":\"C161570/GREEN 5. 004608 274865\",\"rule_id\":\"EU-III-277\",\"verdict\":\"check_scope\"}],\"label_warnings\":[\"LIMONENE\",\"C160730/EXT. VIOLET2\"],\"cannot_verify\":[\"PANTHENOL BENZYLALCOHOL\",\"SODIUM METHYL2-SULFOLAURATE\",\"COCONUTACID\",\"GLYCOL DISTEARATE\",\"DICAPRYLYL ETHER LAURYLALCOHOL\",\"POLYQUATERNIUM-7\",\"TETRASODIUM GLUTAMATE DIACETATE\",\"TRISODIUM ETHYLENEDIAMINE DISUCCINATE\",\"SODIUM LAURATE. TRIDECETH-5\"]}</verdict>\nPHENETHYL BENZOATE is a permitted preservative (Annex III/72) up to 0.5 % in rinse-off products; the concentration is not given, so it must be checked. 7 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LIMONENE and 1 more; PANTHENOL BENZYLALCOHOL, SODIUM METHYL2-SULFOLAURATE, COCONUTACID and 9 more cannot be verified against the EU glossary.",
+      "n_output_tokens": 518
+    }
+  ]
+}

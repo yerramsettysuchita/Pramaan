@@ -1,0 +1,45 @@
+Pramaan
+Copyright 2026 The Pramaan authors
+
+Which licence covers what
+-------------------------
+
+1. Pramaan source code (the "pramaan" Python package, examples/, scripts)
+   Apache License 2.0. Text: LICENSE.
+
+2. LoRA adapters (E3, E4, E5)
+   Our weights delta (the LoRA tensors): Apache License 2.0. Text: LICENSE.
+   The adapters only work on top of Qwen/Qwen3.5-4B, Copyright 2026 Alibaba Cloud, so the licence terms of that base model
+   apply as well: Apache License 2.0. Text: LICENSE-Qwen3.5-4B.txt. Changes: LoRA fine-tuning on the Pramaan training
+   sets. The base model weights are not included.
+
+3. EU regulation text, annex tables and ingredient names (the rule table, the name index and the glossary)
+   Source: European Union, EUR-Lex (https://eur-lex.europa.eu) and European Commission, CosIng.
+     - Regulation (EC) No 1223/2009 on cosmetic products, consolidated text of 18 May 2026
+       http://data.europa.eu/eli/reg/2009/1223/oj
+     - Commission Regulation (EU) 2023/1545
+       https://eur-lex.europa.eu/eli/reg/2023/1545/oj
+     - Commission Implementing Decision (EU) 2025/1175, glossary of common ingredient names
+       https://eur-lex.europa.eu/eli/dec_impl/2025/1175/oj
+     - CosIng exports of Annexes II to VI, last update 13 November 2026
+       https://api.tech.ec.europa.eu/cosing20/1.0/api/annexes/<N>/export-csv
+   (c) European Union, 1995-2026. Reuse is allowed under Commission Decision 2011/833/EU of 12 December 2011; the
+   consolidated texts and other EU-owned content are licensed under Creative Commons Attribution 4.0 International
+   (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
+   Terms: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+          https://commission.europa.eu/legal-notice_en
+   Changes: the annex entries were parsed into one row per rule (names, scopes, limits, conditions), names were
+   normalised and indexed, and a few entries were corrected by hand (overrides_eu_v1.json).
+   Only the Official Journal of the European Union is authentic and produces legal effects. The European Union does not
+   endorse this project.
+
+4. Evaluation and training sets (data/processed/*.jsonl)
+   Open Database License 1.0 (ODbL-1.0, https://opendatacommons.org/licenses/odbl/1-0/).
+   They contain information from Open Beauty Facts (https://world.openbeautyfacts.org), (c) Open Beauty Facts
+   contributors, which is made available under the Open Database License 1.0. Changes: products were selected, their
+   ingredient lists were turned into questions (some with invented names or stated concentrations), answers were computed
+   by our rule verifier, and part of the rows were reworded or translated. If you publish a database derived from these
+   sets, the ODbL asks you to keep this attribution and to share it under the ODbL.
+   The pramaan Python package contains no Open Beauty Facts data.
+
+Cosmetic regulatory information only. Not medical, legal or safety advice.

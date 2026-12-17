@@ -1,0 +1,90 @@
+{
+  "base_model": "/root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "base_model_repo": "Qwen/Qwen3.5-4B",
+  "base_model_commit": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "engine": "vllm",
+  "dtype": "float16",
+  "fake": false,
+  "batch_size": null,
+  "hf_oom_splits": null,
+  "hf_kernels": null,
+  "vllm_settings": {
+    "dtype": "float16",
+    "enforce_eager": true,
+    "gpu_memory_utilization": 0.85,
+    "max_model_len": 8192,
+    "max_num_seqs": 64,
+    "limit_mm_per_prompt": {
+      "image": 0,
+      "video": 0
+    },
+    "enable_lora": true,
+    "max_lora_rank": 16,
+    "max_loras": 1,
+    "seed": 0
+  },
+  "cuda_visible_devices": "0",
+  "worker": "vllm-gpu0",
+  "adapter_dir": "/kaggle/input/datasets/suchitayerramsetty/pramaan-adapters/models/s0_v1/adapter",
+  "adapter_sha256": "401648f919c58077d0281e9d08771bf0b7c3fe413aeefc0822712a0f22bd39b5",
+  "tokenizer": {
+    "policy": "per-arm-v1",
+    "kind": "training",
+    "file": "s0_v1/adapter/tokenizer.json",
+    "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "max_tokens": 2048,
+    "stop": [
+      "<|im_end|>"
+    ],
+    "seed": 0
+  },
+  "dataset": "val_v1.jsonl",
+  "dataset_sha256": "04e301cc3f980cba51a6f45a90327e46d2741a536e23069cfd4cea63896f067b",
+  "prompt_sha256": "34bd115a143a9d0b0000deab84655d5fb5730f69dd6ac5dfb2e2b8b2a18158d4",
+  "gate": {
+    "passed": true,
+    "verdict": "passed",
+    "reasons": [
+      "val-T1-0000: degenerate repetition in float16, reproduced in float32: model behaviour, kept and scored as wrong"
+    ],
+    "item_ids": [
+      "val-T1-0000",
+      "val-T2-0080",
+      "val-T3-0130",
+      "val-T5-0160",
+      "val-T1-0011"
+    ],
+    "model_behaviour": [
+      "val-T1-0000"
+    ],
+    "pending_fp32_check": [],
+    "fp32_check": {
+      "fp32_engine": "hf",
+      "fp32_dtype": "float32",
+      "checked_ids": [
+        "val-T1-0000"
+      ],
+      "fp32_repeats": [
+        "val-T1-0000"
+      ]
+    }
+  },
+  "degenerate_repetition_items": 15,
+  "seconds": 708.7,
+  "output_tokens": 69139,
+  "repetition_check": "span20>5",
+  "arm": "S0",
+  "arm_note": "base model + S0 LoRA adapter (seed prompts + gold verdict + template explanation, no Adaption)",
+  "n_items": 200,
+  "prompt_builder": "pramaan-prompt-v2",
+  "predictions_file": "S0.jsonl",
+  "predictions_sha256": "14e67631889f1f8f102b74b5c173c472a66f7085d126dc577fc1574f5b951e69",
+  "written_utc": "2026-12-16T17:50:18+00:00",
+  "excerpt_of": {
+    "predictions_sha256": "db902f86477aaa4148fde179b21cdd048a3974fdfc8a01d591885c0efda11a9f",
+    "dataset_sha256": "c73eb1fcc6fe96c3f8f15c4caeb55d6cd7c6e512a1d69d36e4b1a2d27f71e9d7"
+  }
+}

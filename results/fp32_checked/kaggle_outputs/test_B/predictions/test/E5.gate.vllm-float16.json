@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "verdict": "passed",
+  "reasons": [],
+  "model_behaviour": [],
+  "pending_fp32_check": [],
+  "findings": [],
+  "item_ids": [
+    "test-T1-0000",
+    "test-T2-0800",
+    "test-T3-1300",
+    "test-T5-1600",
+    "test-T5-1671"
+  ],
+  "outputs": [
+    {
+      "id": "test-T1-0000",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"VIOLET 2\",\"rule_id\":\"EU-II-1363\",\"verdict\":\"not_allowed\"},{\"inci\":\"VIOLET 2\",\"rule_id\":\"EU-IV-89\",\"verdict\":\"check_scope\"}],\"label_warnings\":[],\"cannot_verify\":[\"POLOXAMINE 1307\",\"PPG-3 MYRISTYL ETHER\"]}</verdict>\nVIOLET 2 is a prohibited substance (Annex II/1363); it must not be used in this product. 1 more restricted-ingredient flag(s) are listed in the verdict; POLOXAMINE 1307, PPG-3 MYRISTYL ETHER cannot be verified against the EU glossary.",
+      "n_output_tokens": 164
+    },
+    {
+      "id": "test-T2-0800",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"2,7-NAPHTHALENEDIOL\",\"rule_id\":\"EU-III-216\",\"verdict\":\"within_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\n2,7-NAPHTHALENEDIOL is a restricted substance (Annex III/216) up to 1 % in hair dye substance in oxidative hair dye products; this product's level is within it.",
+      "n_output_tokens": 97
+    },
+    {
+      "id": "test-T3-1300",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"CALCIUM CARBONATE\",\"rule_id\":\"EU-IV-124\",\"verdict\":\"check_scope\"},{\"inci\":\"SODIUM MONOFLUOROPHOSPHATE\",\"rule_id\":\"EU-III-27\",\"verdict\":\"check_limit\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-321\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-VI-27\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LIMONENE\"],\"cannot_verify\":[\"COPERNICIA CERIFERA (CARNAUBA) WAX\",\"CONDRUS CRISPUS (CARRAGEENAN)\",\"ALCOOL BENZYLIQUE\"]}</verdict>\nSODIUM MONOFLUOROPHOSPHATE is a restricted substance (Annex III/27) up to 0.15 % in oral products; the concentration is not given, so it must be checked. 3 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LIMONENE; COPERNICIA CERIFERA (CARNAUBA) WAX, CONDRUS CRISPUS (CARRAGEENAN), ALCOOL BENZYLIQUE cannot be verified against the EU glossary.",
+      "n_output_tokens": 314
+    },
+    {
+      "id": "test-T5-1600",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"CINNAMOMUM ZEYLANICUM BARK OIL\",\"rule_id\":\"EU-III-349\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77266\",\"rule_id\":\"EU-IV-126\",\"verdict\":\"check_scope\"},{\"inci\":\"CITRAL\",\"rule_id\":\"EU-III-70\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"CINNAMOMUM ZEYLANICUM BARK OIL\",\"CITRAL\",\"LIMONENE\",\"LINALOOL\"],\"cannot_verify\":[\"ETHYLHEXYL CHROMONYL ACETATE\",\"SODIUM SHEA BUTTERATE\",\"PHENYLPROPYL TRIAZOLE ESTER\",\"ARGILIA\"]}</verdict>\nCITRAL is a restricted substance (Annex III/70); check the concentration against the product's category limits. 2 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to CINNAMOMUM ZEYLANICUM BARK OIL, CITRAL, LIMONENE, LINALOOL; ETHYLHEXYL CHROMONYL ACETATE, SODIUM SHEA BUTTERATE, PHENYLPROPYL TRIAZOLE ESTER, ARGILIA cannot be verified against the EU glossary.",
+      "n_output_tokens": 290
+    },
+    {
+      "id": "test-T5-1671",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"CITRUS LIMON PEEL OIL\",\"rule_id\":\"EU-II-358\",\"verdict\":\"not_allowed\"},{\"inci\":\"CITRUS LIMON PEEL OIL\",\"rule_id\":\"EU-III-353\",\"verdict\":\"check_limit\"},{\"inci\":\"JUNIPERUS VIRGINIANA OIL\",\"rule_id\":\"EU-III-358\",\"verdict\":\"check_scope\"},{\"inci\":\"CITRAL\",\"rule_id\":\"EU-III-70\",\"verdict\":\"check_limit\"},{\"inci\":\"ISOEUGENOL\",\"rule_id\":\"EU-III-73\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LIMONENE\",\"TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES\",\"CITRUS LIMON PEEL OIL\",\"LINALYL ACETATE\",\"HEXAMETHYLINDANOPYRAN\",\"PINENE\",\"LINALOOL\",\"ACETYL CEDRENE\",\"POGOSTEMON CABLIN OIL\",\"JUNIPERUS VIRGINIANA OIL\",\"CINNAMYL ALCOHOL\",\"BETA-CARYOPHYLLENE\",\"CAMPHOR\",\"GERANYL ACETATE\",\"GERANIOL\",\"TERPINOLENE\",\"TRIMETHYLCYCLOPENTENYL METHYLISOPENTENOL\",\"ALPHA-TERPINENE\",\"EUGENOL\",\"CARVONE\",\"CITRONELLOL\"],\"cannot_verify\":[\"ALPHA-ISOMETHYL LONONE\",\"ACRYLOYL VALERIC CROSSPOLYMER-12\",\"ROSE KETONES\"]}</verdict>\nCITRUS LIMON PEEL OIL is a prohibited substance (Annex II/358); it must not be used in this product. 4 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LIMONENE, TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES and 22 more; ALPHA-ISOMETHYL LONONE, ACRYLOYL VALERIC CROSSPOLYMER-12 and 1 more cannot be verified against the EU glossary.",
+      "n_output_tokens": 469
+    }
+  ]
+}

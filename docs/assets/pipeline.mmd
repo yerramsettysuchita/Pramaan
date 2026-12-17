@@ -1,0 +1,21 @@
+%% Written by scripts/build_card_figures.py. The number of rules is the row count of data/interim/rules_eu_v1.csv.
+block-beta
+  columns 5
+  law["<b>EU law</b><br/>Annexes II to VI"] table["<b>Rule table</b><br/>2,385 rules"] verifier["<b>Verifier</b><br/>built on rules"] space:2
+  labels["<b>Real labels</b><br/>Open Beauty Facts"] adapt["<b>Adaptive Data</b><br/>enhance, translate"] cert["<b>Certification</b><br/>keep, repair, drop"] train["<b>AutoScientist</b><br/>LoRA, Qwen3.5-4B"] adapters["<b>Adapters</b><br/>E3, E4, E5"]
+  answer["<b>Answer</b><br/>from an adapter"] check["<b>Verifier</b><br/>checks each claim"] confirmed["<b>Confirmed</b><br/>matches a rule"] open["<b>Needs a check</b><br/>a person decides"] rejected["<b>Rejected</b><br/>breaks a rule"]
+  law --> table
+  table --> verifier
+  verifier --> cert
+  labels --> adapt
+  adapt --> cert
+  cert --> train
+  train --> adapters
+  answer --> check
+  check --> confirmed
+  classDef box fill:#ffffff,stroke:#CEDFE7,color:#111B31,stroke-width:1px
+  classDef rule fill:#193D56,stroke:#193D56,color:#ffffff
+  classDef ours fill:#177D79,stroke:#177D79,color:#ffffff
+  class law,table,labels,adapt,train,answer,confirmed,open,rejected box
+  class verifier,cert,check rule
+  class adapters ours

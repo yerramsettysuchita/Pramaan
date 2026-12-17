@@ -1,0 +1,66 @@
+available credits: 1029.0
+dataset ab93b234-0b14-49d3-9e0e-0608f7f57996 (pramaan-e3-train): rows 2000, status succeeded
+model Qwen/Qwen3.5-4B: methods ['sft', 'dpo'], training types ['lora', 'full'], context 262144.0
+
+payload for autoscientist create (E3):
+{
+  "dataset_id": "ab93b234-0b14-49d3-9e0e-0608f7f57996",
+  "model": "Qwen/Qwen3.5-4B",
+  "training_method": "instruction",
+  "data_format": "chat",
+  "column_mapping": {
+    "prompt": "prompt",
+    "completion": "completion"
+  },
+  "hyperparams": {
+    "training_type": "lora",
+    "n_epochs": 2.0,
+    "learning_rate": 0.0001,
+    "batch_size": "max",
+    "lora_r": 16.0,
+    "lora_alpha": 32.0,
+    "lora_dropout": 0.0,
+    "lora_trainable_modules": "all-linear",
+    "lr_scheduler_type": "cosine",
+    "min_lr_ratio": 0.1,
+    "scheduler_num_cycles": 0.5,
+    "warmup_ratio": 0.03,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.0,
+    "train_on_inputs": false
+  },
+  "augmentation_domain_rows": 0,
+  "augmentation_general_rows": 0,
+  "max_iterations": 1,
+  "idempotency_key": "pramaan-train-e3-v1"
+}
+Traceback (most recent call last):
+  File "c:\Projects\Pramaan\scripts\adaption_train.py", line 227, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "c:\Projects\Pramaan\scripts\adaption_train.py", line 219, in main
+    run = autoscientist_create(client, confirmation=args.confirm, expected_confirmation=expected, **payload)
+  File "C:\Projects\Pramaan\src\pramaan\adaption_guard.py", line 249, in autoscientist_create
+    return logged("autoscientist.create", lambda **a: client.autoscientist.create(**a), **kwargs)
+  File "C:\Projects\Pramaan\src\pramaan\adaption_guard.py", line 136, in logged
+    result = fn(**arguments)
+  File "C:\Projects\Pramaan\src\pramaan\adaption_guard.py", line 249, in <lambda>
+    return logged("autoscientist.create", lambda **a: client.autoscientist.create(**a), **kwargs)
+                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\adaption\resources\autoscientist.py", line 176, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/api/v1/autoscientist",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+        cast_to=AutoscientistRun,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\adaption\_base_client.py", line 1302, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Pramaan\.venv\Lib\site-packages\adaption\_base_client.py", line 1089, in request
+    raise self._make_status_error_from_response(err.response) from None
+adaption.BadRequestError: Error code: 400 - {'statusCode': 400, 'error': 'Bad Request', 'message': "Selected columns 'prompt' (prompt), 'completion' (completion) are not in this dataset. Re-pick columns or contact support."}
+exit 1

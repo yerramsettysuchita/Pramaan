@@ -1,0 +1,95 @@
+# Hugging Face model-index for the Pramaan model repo (scripts/release_hf.py puts this into the front matter of the
+# model README.md). Values are percent on test_v1 (2,000 items, scored once), from analysis_test.json
+# (scripts/analyse_results.py). exact_accuracy is the primary metric; it matches flags on (ingredient, verdict) and
+# ignores rule IDs. cited_exact (exact, and every flag cites one of the gold rule IDs) is secondary and was not
+# pre-declared. E5 gets oracle rule rows in its prompt: Rule rows come from our deterministic name resolver, the same
+# one that computed the gold answers, so retrieval recall on this benchmark is perfect by construction.
+# Simple name matching without that resolver recovers 97.2% (val) and 96.6% (test) of the rows gold needs; recall on harder
+# real labels is unmeasured.
+# E4 passed its float32 repetition check on 17 Dec 2026 (docs/LIMITATIONS.md). Values are scored from float16, with
+# degenerate items counted as wrong. Comment lines are not released.
+model-index:
+- name: Pramaan E3 (LoRA on Qwen/Qwen3.5-4B, certified training rows)
+  results:
+  - task:
+      type: text-generation
+      name: EU cosmetic ingredient compliance (verdict JSON)
+    dataset:
+      type: pramaan-test_v1
+      name: Pramaan test_v1 (2,000 items, scored once)
+      split: test
+    metrics:
+    - type: exact_match
+      name: exact answer, % (primary)
+      value: {{an_test.E3.exact_accuracy.num}}
+    - type: f1
+      name: flag F1, %
+      value: {{an_test.E3.flag_f1.num}}
+    - type: rule_consistency
+      name: rule-ID consistency, %
+      value: {{an_test.E3.rule_consistency.num}}
+    - type: hallucinated_rate
+      name: hallucinated ingredients, % (lower is better)
+      value: {{an_test.E3.hallucinated_rate.num}}
+    - type: parse_rate
+      name: parse rate, %
+      value: {{an_test.E3.parse_rate.num}}
+    - type: cited_exact
+      name: cited_exact, % (secondary, not pre-declared)
+      value: {{an_test.E3.cited_exact.num}}
+- name: Pramaan E4 (LoRA on Qwen/Qwen3.5-4B, certified rows in en, fr, hi, te)
+  results:
+  - task:
+      type: text-generation
+      name: EU cosmetic ingredient compliance (verdict JSON)
+    dataset:
+      type: pramaan-test_v1
+      name: Pramaan test_v1 (2,000 items, scored once)
+      split: test
+    metrics:
+    - type: exact_match
+      name: exact answer, % (primary)
+      value: {{an_test.E4.exact_accuracy.num}}
+    - type: f1
+      name: flag F1, %
+      value: {{an_test.E4.flag_f1.num}}
+    - type: rule_consistency
+      name: rule-ID consistency, %
+      value: {{an_test.E4.rule_consistency.num}}
+    - type: hallucinated_rate
+      name: hallucinated ingredients, % (lower is better)
+      value: {{an_test.E4.hallucinated_rate.num}}
+    - type: parse_rate
+      name: parse rate, %
+      value: {{an_test.E4.parse_rate.num}}
+    - type: cited_exact
+      name: cited_exact, % (secondary, not pre-declared)
+      value: {{an_test.E4.cited_exact.num}}
+- name: Pramaan E5 (LoRA on Qwen/Qwen3.5-4B, oracle rule rows in the prompt)
+  results:
+  - task:
+      type: text-generation
+      name: EU cosmetic ingredient compliance (verdict JSON), oracle rule rows given
+    dataset:
+      type: pramaan-test_v1
+      name: Pramaan test_v1 (2,000 items, scored once)
+      split: test
+    metrics:
+    - type: exact_match
+      name: exact answer, % (primary)
+      value: {{an_test.E5.exact_accuracy.num}}
+    - type: f1
+      name: flag F1, %
+      value: {{an_test.E5.flag_f1.num}}
+    - type: rule_consistency
+      name: rule-ID consistency, %
+      value: {{an_test.E5.rule_consistency.num}}
+    - type: hallucinated_rate
+      name: hallucinated ingredients, % (lower is better)
+      value: {{an_test.E5.hallucinated_rate.num}}
+    - type: parse_rate
+      name: parse rate, %
+      value: {{an_test.E5.parse_rate.num}}
+    - type: cited_exact
+      name: cited_exact, % (secondary, not pre-declared)
+      value: {{an_test.E5.cited_exact.num}}

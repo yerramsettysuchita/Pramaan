@@ -1,0 +1,1449 @@
+{
+  "audit_date": "2026-12-17",
+  "sdk_version": "0.20.0",
+  "calls": "read-only (HTTP GET) only",
+  "removed_from_raw_records": [
+    "created_by_user_id"
+  ],
+  "mapping": [
+    {
+      "arm": "S0",
+      "run_id": "7bec6f01-279f-4ffb-aacf-5057324167a4",
+      "dataset_id": "9e4f5614-c59b-4d1c-88da-0df73249771a",
+      "status": "confirmed",
+      "checks": {
+        "run_id_in_manifest": true,
+        "dataset_id_equal": true,
+        "created_at_equal": true,
+        "best_win_rate_equal": true,
+        "row_count_equal_to_local_csv": true,
+        "dataset_name_matches": true
+      }
+    },
+    {
+      "arm": "E2",
+      "run_id": "61ec63a0-b448-42bc-a101-36f419bd0bcf",
+      "dataset_id": "8c033eb0-3142-4a78-83bc-faa2151ce6da",
+      "status": "confirmed",
+      "checks": {
+        "run_id_in_manifest": true,
+        "dataset_id_equal": true,
+        "created_at_equal": true,
+        "best_win_rate_equal": true,
+        "row_count_equal_to_local_csv": true,
+        "dataset_name_matches": true
+      }
+    },
+    {
+      "arm": "E3",
+      "run_id": "f9ef183d-f1d5-4591-927c-127cd7d30df1",
+      "dataset_id": "ab93b234-0b14-49d3-9e0e-0608f7f57996",
+      "status": "confirmed",
+      "checks": {
+        "run_id_in_manifest": true,
+        "dataset_id_equal": true,
+        "created_at_equal": true,
+        "best_win_rate_equal": true,
+        "row_count_equal_to_local_csv": true,
+        "dataset_name_matches": true
+      }
+    },
+    {
+      "arm": "E4",
+      "run_id": "be01dc35-9202-4b78-9257-72f4511359f4",
+      "dataset_id": "c240b3b9-97fe-47df-abf7-14507e6934b5",
+      "status": "confirmed",
+      "checks": {
+        "run_id_in_manifest": true,
+        "dataset_id_equal": true,
+        "created_at_equal": true,
+        "best_win_rate_equal": true,
+        "row_count_equal_to_local_csv": true,
+        "dataset_name_matches": true
+      }
+    },
+    {
+      "arm": "E5",
+      "run_id": "b2307207-1754-49b5-97b9-05a810291497",
+      "dataset_id": "ccbf1725-a211-4117-b6d5-dc55221908f1",
+      "status": "confirmed",
+      "checks": {
+        "run_id_in_manifest": true,
+        "dataset_id_equal": true,
+        "created_at_equal": true,
+        "best_win_rate_equal": true,
+        "row_count_equal_to_local_csv": true,
+        "dataset_name_matches": true
+      }
+    },
+    {
+      "arm": null,
+      "run_id": "cc976886-3da5-4eb4-a73d-351a1392cbd5",
+      "dataset_id": "0109892e-861a-4041-b4ad-11b344bb8295",
+      "status": "not a Pramaan arm",
+      "why": "started from the Adaption web wizard, per the ledger note note.credit_discrepancy of 2026-12-02; base model Gemma 3 4B; its model is in no experiment"
+    }
+  ],
+  "e4_translation_evidence": {
+    "conclusion": "yes: all 2,804 fr / hi / te prompts of E4 come from an Adaption translate job; not a localize job",
+    "job": {
+      "method": "datasets.adapt",
+      "called_utc": "2026-12-02T12:49:07+00:00",
+      "dataset_id": "0109892e-861a-4041-b4ad-11b344bb8295",
+      "run_id": "dataset-183b6ef0-33ae-4193-b67d-cb77b30dbcb1-1796215747095",
+      "translate": {
+        "languages": [
+          "fr",
+          "hi",
+          "te"
+        ],
+        "sample_rate": 1.0
+      },
+      "localize": "not in the request",
+      "source": "data/processed/adaption_ledger.csv"
+    },
+    "download": {
+      "file": "data/processed/full_v2.jsonl",
+      "rows": 4000,
+      "target_language": {
+        "original": 1000,
+        "French": 1000,
+        "Hindi": 1000,
+        "Telugu": 1000
+      },
+      "translation_join_id_column": false
+    },
+    "e4_rows": {
+      "fr": {
+        "rows": 861,
+        "row_id_and_language_found_in_download": 861,
+        "prompt_identical_to_enhanced_prompt": 861,
+        "kept": 17,
+        "repaired": 844
+      },
+      "hi": {
+        "rows": 978,
+        "row_id_and_language_found_in_download": 978,
+        "prompt_identical_to_enhanced_prompt": 978,
+        "kept": 27,
+        "repaired": 951
+      },
+      "te": {
+        "rows": 965,
+        "row_id_and_language_found_in_download": 965,
+        "prompt_identical_to_enhanced_prompt": 965,
+        "kept": 29,
+        "repaired": 936
+      }
+    }
+  },
+  "qwen3_5_4b": {
+    "id": "Qwen/Qwen3.5-4B",
+    "display_name": "Qwen3.5 4B",
+    "api_model_size": "4B",
+    "context_length": 262144.0,
+    "methods": [
+      "sft",
+      "dpo"
+    ],
+    "training_types": [
+      "lora",
+      "full"
+    ],
+    "train_with_reasoning": true,
+    "model_size": "4B"
+  },
+  "runs": [
+    {
+      "id": "b2307207-1754-49b5-97b9-05a810291497",
+      "dataset_id": "ccbf1725-a211-4117-b6d5-dc55221908f1",
+      "model": "Qwen/Qwen3.5-4B",
+      "status": "succeeded",
+      "created_at": "2026-12-16T15:03:45.779000Z",
+      "completed_at": "2026-12-16T15:30:11.898000Z",
+      "iterations_completed": 1.0,
+      "max_iterations": 1.0,
+      "target_win_rate": 0.7,
+      "best_win_rate": 0.0284,
+      "training_method": "instruction",
+      "best_hyperparams": {
+        "training_type": "lora",
+        "n_epochs": 2.0,
+        "learning_rate": 0.0001,
+        "batch_size": "max",
+        "lora_r": 16.0,
+        "lora_alpha": 32.0,
+        "lora_dropout": 0.0,
+        "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+        "lr_scheduler_type": "cosine",
+        "min_lr_ratio": 0.1,
+        "scheduler_num_cycles": 0.5,
+        "warmup_ratio": 0.03,
+        "max_grad_norm": 1.0,
+        "weight_decay": 0.0,
+        "train_on_inputs": false,
+        "dpo_beta": null,
+        "dpo_normalize_logratios_by_length": null,
+        "rpo_alpha": null,
+        "simpo_gamma": null
+      },
+      "column_mapping": {
+        "prompt": "original_prompt",
+        "completion": "original_completion",
+        "reasoning_trace": null,
+        "chosen": null,
+        "rejected": null
+      },
+      "warm_start": null,
+      "download_available": true,
+      "error": null,
+      "score_metric": "win_rate",
+      "best_accuracy": null,
+      "alignment_dpo_fraction": null
+    },
+    {
+      "id": "be01dc35-9202-4b78-9257-72f4511359f4",
+      "dataset_id": "c240b3b9-97fe-47df-abf7-14507e6934b5",
+      "model": "Qwen/Qwen3.5-4B",
+      "status": "succeeded",
+      "created_at": "2026-12-14T13:02:46.414000Z",
+      "completed_at": "2026-12-14T13:27:37.925000Z",
+      "iterations_completed": 1.0,
+      "max_iterations": 1.0,
+      "target_win_rate": 0.7,
+      "best_win_rate": 0.2831,
+      "training_method": "instruction",
+      "best_hyperparams": {
+        "training_type": "lora",
+        "n_epochs": 2.0,
+        "learning_rate": 0.0001,
+        "batch_size": "max",
+        "lora_r": 16.0,
+        "lora_alpha": 32.0,
+        "lora_dropout": 0.0,
+        "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+        "lr_scheduler_type": "cosine",
+        "min_lr_ratio": 0.1,
+        "scheduler_num_cycles": 0.5,
+        "warmup_ratio": 0.03,
+        "max_grad_norm": 1.0,
+        "weight_decay": 0.0,
+        "train_on_inputs": false,
+        "dpo_beta": null,
+        "dpo_normalize_logratios_by_length": null,
+        "rpo_alpha": null,
+        "simpo_gamma": null
+      },
+      "column_mapping": {
+        "prompt": "original_prompt",
+        "completion": "original_completion",
+        "reasoning_trace": null,
+        "chosen": null,
+        "rejected": null
+      },
+      "warm_start": null,
+      "download_available": true,
+      "error": null,
+      "score_metric": "win_rate",
+      "best_accuracy": null,
+      "alignment_dpo_fraction": null
+    },
+    {
+      "id": "61ec63a0-b448-42bc-a101-36f419bd0bcf",
+      "dataset_id": "8c033eb0-3142-4a78-83bc-faa2151ce6da",
+      "model": "Qwen/Qwen3.5-4B",
+      "status": "succeeded",
+      "created_at": "2026-12-14T13:02:43.439000Z",
+      "completed_at": "2026-12-14T13:27:25.853000Z",
+      "iterations_completed": 1.0,
+      "max_iterations": 1.0,
+      "target_win_rate": 0.7,
+      "best_win_rate": 0.6711,
+      "training_method": "instruction",
+      "best_hyperparams": {
+        "training_type": "lora",
+        "n_epochs": 2.0,
+        "learning_rate": 0.0001,
+        "batch_size": "max",
+        "lora_r": 16.0,
+        "lora_alpha": 32.0,
+        "lora_dropout": 0.0,
+        "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+        "lr_scheduler_type": "cosine",
+        "min_lr_ratio": 0.1,
+        "scheduler_num_cycles": 0.5,
+        "warmup_ratio": 0.03,
+        "max_grad_norm": 1.0,
+        "weight_decay": 0.0,
+        "train_on_inputs": false,
+        "dpo_beta": null,
+        "dpo_normalize_logratios_by_length": null,
+        "rpo_alpha": null,
+        "simpo_gamma": null
+      },
+      "column_mapping": {
+        "prompt": "original_prompt",
+        "completion": "original_completion",
+        "reasoning_trace": null,
+        "chosen": null,
+        "rejected": null
+      },
+      "warm_start": null,
+      "download_available": true,
+      "error": null,
+      "score_metric": "win_rate",
+      "best_accuracy": null,
+      "alignment_dpo_fraction": null
+    },
+    {
+      "id": "7bec6f01-279f-4ffb-aacf-5057324167a4",
+      "dataset_id": "9e4f5614-c59b-4d1c-88da-0df73249771a",
+      "model": "Qwen/Qwen3.5-4B",
+      "status": "succeeded",
+      "created_at": "2026-12-14T12:37:50.346000Z",
+      "completed_at": "2026-12-14T13:00:21.103000Z",
+      "iterations_completed": 1.0,
+      "max_iterations": 1.0,
+      "target_win_rate": 0.7,
+      "best_win_rate": 0.5377,
+      "training_method": "instruction",
+      "best_hyperparams": {
+        "training_type": "lora",
+        "n_epochs": 2.0,
+        "learning_rate": 0.0001,
+        "batch_size": "max",
+        "lora_r": 16.0,
+        "lora_alpha": 32.0,
+        "lora_dropout": 0.0,
+        "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+        "lr_scheduler_type": "cosine",
+        "min_lr_ratio": 0.1,
+        "scheduler_num_cycles": 0.5,
+        "warmup_ratio": 0.03,
+        "max_grad_norm": 1.0,
+        "weight_decay": 0.0,
+        "train_on_inputs": false,
+        "dpo_beta": null,
+        "dpo_normalize_logratios_by_length": null,
+        "rpo_alpha": null,
+        "simpo_gamma": null
+      },
+      "column_mapping": {
+        "prompt": "original_prompt",
+        "completion": "original_completion",
+        "reasoning_trace": null,
+        "chosen": null,
+        "rejected": null
+      },
+      "warm_start": null,
+      "download_available": true,
+      "error": null,
+      "score_metric": "win_rate",
+      "best_accuracy": null,
+      "alignment_dpo_fraction": null
+    },
+    {
+      "id": "f9ef183d-f1d5-4591-927c-127cd7d30df1",
+      "dataset_id": "ab93b234-0b14-49d3-9e0e-0608f7f57996",
+      "model": "Qwen/Qwen3.5-4B",
+      "status": "succeeded",
+      "created_at": "2026-12-02T17:42:43.850000Z",
+      "completed_at": "2026-12-02T18:27:38.216000Z",
+      "iterations_completed": 1.0,
+      "max_iterations": 1.0,
+      "target_win_rate": 0.7,
+      "best_win_rate": 0.2549,
+      "training_method": "instruction",
+      "best_hyperparams": {
+        "training_type": "lora",
+        "n_epochs": 2.0,
+        "learning_rate": 0.0001,
+        "batch_size": "max",
+        "lora_r": 16.0,
+        "lora_alpha": 32.0,
+        "lora_dropout": 0.0,
+        "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+        "lr_scheduler_type": "cosine",
+        "min_lr_ratio": 0.1,
+        "scheduler_num_cycles": 0.5,
+        "warmup_ratio": 0.03,
+        "max_grad_norm": 1.0,
+        "weight_decay": 0.0,
+        "train_on_inputs": false,
+        "dpo_beta": null,
+        "dpo_normalize_logratios_by_length": null,
+        "rpo_alpha": null,
+        "simpo_gamma": null
+      },
+      "column_mapping": {
+        "prompt": "original_prompt",
+        "completion": "original_completion",
+        "reasoning_trace": null,
+        "chosen": null,
+        "rejected": null
+      },
+      "warm_start": null,
+      "download_available": true,
+      "error": null,
+      "score_metric": "win_rate",
+      "best_accuracy": null,
+      "alignment_dpo_fraction": null
+    },
+    {
+      "id": "cc976886-3da5-4eb4-a73d-351a1392cbd5",
+      "dataset_id": "0109892e-861a-4041-b4ad-11b344bb8295",
+      "model": "google/gemma-3-4b-pt",
+      "status": "succeeded",
+      "created_at": "2026-12-02T13:49:31.998000Z",
+      "completed_at": "2026-12-02T16:21:44.333000Z",
+      "iterations_completed": 3.0,
+      "max_iterations": 3.0,
+      "target_win_rate": 0.7,
+      "best_win_rate": 0.6122,
+      "training_method": "instruction",
+      "best_hyperparams": {
+        "training_type": "lora",
+        "n_epochs": 3.0,
+        "learning_rate": 1e-05,
+        "batch_size": "max",
+        "lora_r": 32.0,
+        "lora_alpha": 64.0,
+        "lora_dropout": 0.0,
+        "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+        "lr_scheduler_type": "cosine",
+        "min_lr_ratio": 0.1,
+        "scheduler_num_cycles": 0.5,
+        "warmup_ratio": 0.05,
+        "max_grad_norm": 1.0,
+        "weight_decay": 0.01,
+        "train_on_inputs": false,
+        "dpo_beta": null,
+        "dpo_normalize_logratios_by_length": null,
+        "rpo_alpha": null,
+        "simpo_gamma": null
+      },
+      "column_mapping": {
+        "prompt": "rephrased_prompt",
+        "completion": "fused_generation",
+        "reasoning_trace": null,
+        "chosen": null,
+        "rejected": null
+      },
+      "warm_start": null,
+      "download_available": true,
+      "error": null,
+      "score_metric": "win_rate",
+      "best_accuracy": null,
+      "alignment_dpo_fraction": null
+    }
+  ],
+  "datasets": [
+    {
+      "dataset_id": "8c033eb0-3142-4a78-83bc-faa2151ce6da",
+      "used_by_a_run": true,
+      "list": {
+        "dataset_id": "8c033eb0-3142-4a78-83bc-faa2151ce6da",
+        "name": "pramaan-e2-train",
+        "status": "succeeded",
+        "updated_at": "2026-12-02T14:19:56.256000Z",
+        "created_at": "2026-12-02T14:19:11.810000Z",
+        "row_count": 2000,
+        "description": null,
+        "created_by_user_id": "[removed: account user id]",
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": "passthrough-8c033eb0-3142-4a78-83bc-faa2151ce6da-1796221185281",
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null,
+        "kind": "uploaded",
+        "source_dataset_id": null
+      },
+      "get": {
+        "dataset_id": "8c033eb0-3142-4a78-83bc-faa2151ce6da",
+        "kind": "uploaded",
+        "source_dataset_id": null,
+        "name": "pramaan-e2-train",
+        "status": "succeeded",
+        "created_at": "2026-12-02T14:19:11.810000Z",
+        "created_by_user_id": "[removed: account user id]",
+        "updated_at": "2026-12-02T14:19:56.256000Z",
+        "row_count": 2000,
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": "passthrough-8c033eb0-3142-4a78-83bc-faa2151ce6da-1796221185281",
+        "progress": {
+          "percent": null,
+          "processed_rows": 2000,
+          "total_rows": 2000
+        },
+        "error_data": null,
+        "image_column_formats": null
+      },
+      "status": {
+        "dataset_id": "8c033eb0-3142-4a78-83bc-faa2151ce6da",
+        "status": "succeeded",
+        "row_count": 2000,
+        "progress": {
+          "percent": 100,
+          "processed_rows": 2000,
+          "total_rows": 2000
+        },
+        "error_data": null
+      },
+      "evaluation": {
+        "dataset_id": "8c033eb0-3142-4a78-83bc-faa2151ce6da",
+        "status": null,
+        "quality": null,
+        "raw_results": null
+      }
+    },
+    {
+      "dataset_id": "9e4f5614-c59b-4d1c-88da-0df73249771a",
+      "used_by_a_run": true,
+      "list": {
+        "dataset_id": "9e4f5614-c59b-4d1c-88da-0df73249771a",
+        "name": "pramaan-s0-train",
+        "status": "succeeded",
+        "updated_at": "2026-12-02T17:27:13.364000Z",
+        "created_at": "2026-12-02T17:26:47.937000Z",
+        "row_count": 2000,
+        "description": null,
+        "created_by_user_id": "[removed: account user id]",
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": "passthrough-9e4f5614-c59b-4d1c-88da-0df73249771a-1796232425698",
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null,
+        "kind": "uploaded",
+        "source_dataset_id": null
+      },
+      "get": {
+        "dataset_id": "9e4f5614-c59b-4d1c-88da-0df73249771a",
+        "kind": "uploaded",
+        "source_dataset_id": null,
+        "name": "pramaan-s0-train",
+        "status": "succeeded",
+        "created_at": "2026-12-02T17:26:47.937000Z",
+        "created_by_user_id": "[removed: account user id]",
+        "updated_at": "2026-12-02T17:27:13.364000Z",
+        "row_count": 2000,
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": "passthrough-9e4f5614-c59b-4d1c-88da-0df73249771a-1796232425698",
+        "progress": {
+          "percent": null,
+          "processed_rows": 2000,
+          "total_rows": 2000
+        },
+        "error_data": null,
+        "image_column_formats": null
+      },
+      "status": {
+        "dataset_id": "9e4f5614-c59b-4d1c-88da-0df73249771a",
+        "status": "succeeded",
+        "row_count": 2000,
+        "progress": {
+          "percent": 100,
+          "processed_rows": 2000,
+          "total_rows": 2000
+        },
+        "error_data": null
+      },
+      "evaluation": {
+        "dataset_id": "9e4f5614-c59b-4d1c-88da-0df73249771a",
+        "status": null,
+        "quality": null,
+        "raw_results": null
+      }
+    },
+    {
+      "dataset_id": "0109892e-861a-4041-b4ad-11b344bb8295",
+      "used_by_a_run": true,
+      "list": {
+        "dataset_id": "0109892e-861a-4041-b4ad-11b344bb8295",
+        "name": "eu_cosmetics_compliance_qa",
+        "status": "succeeded",
+        "updated_at": "2026-12-02T13:37:17.532000Z",
+        "created_at": "2026-12-02T12:20:24.463000Z",
+        "row_count": 1000,
+        "description": null,
+        "created_by_user_id": "[removed: account user id]",
+        "configured_column_mapping": null,
+        "evaluation_summary": {
+          "grade_before": "D",
+          "grade_after": "B",
+          "score_before": 5,
+          "score_after": 8,
+          "improvement_percent": 60
+        },
+        "run_id": "dataset-183b6ef0-33ae-4193-b67d-cb77b30dbcb1-1796215747095",
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null,
+        "kind": "uploaded",
+        "source_dataset_id": null
+      },
+      "get": {
+        "dataset_id": "0109892e-861a-4041-b4ad-11b344bb8295",
+        "kind": "uploaded",
+        "source_dataset_id": null,
+        "name": "eu_cosmetics_compliance_qa",
+        "status": "succeeded",
+        "created_at": "2026-12-02T12:20:24.463000Z",
+        "created_by_user_id": "[removed: account user id]",
+        "updated_at": "2026-12-02T13:37:17.532000Z",
+        "row_count": 1000,
+        "configured_column_mapping": {
+          "prompt": "prompt",
+          "completion": "completion",
+          "chat": null,
+          "context": [],
+          "image": null
+        },
+        "evaluation_summary": {
+          "grade_before": "D",
+          "grade_after": "B",
+          "score_before": 5.0,
+          "score_after": 8.0,
+          "improvement_percent": 60.0
+        },
+        "run_id": "dataset-183b6ef0-33ae-4193-b67d-cb77b30dbcb1-1796215747095",
+        "progress": {
+          "percent": null,
+          "processed_rows": 4000,
+          "total_rows": 1000
+        },
+        "error_data": null,
+        "image_column_formats": null
+      },
+      "status": {
+        "dataset_id": "0109892e-861a-4041-b4ad-11b344bb8295",
+        "status": "succeeded",
+        "row_count": 1000,
+        "progress": {
+          "percent": 100,
+          "processed_rows": 4000,
+          "total_rows": 1000
+        },
+        "error_data": null
+      },
+      "evaluation": {
+        "dataset_id": "0109892e-861a-4041-b4ad-11b344bb8295",
+        "status": "succeeded",
+        "quality": {
+          "grade_before": "D",
+          "grade_after": "B",
+          "score_before": 5.0,
+          "score_after": 8.0,
+          "percentile_after": 16.7,
+          "improvement_percent": 60.0
+        },
+        "raw_results": {
+          "gains": {
+            "overall_percentage_gain": 6.8,
+            "message_quality_absolute_gain": 0.45,
+            "message_quality_percentage_gain": 5.4,
+            "completion_quality_absolute_gain": 0.57,
+            "completion_quality_percentage_gain": 8.6
+          },
+          "columns": {
+            "enhanced_prompt": "rephrased_prompt",
+            "original_prompt": "original_prompt",
+            "enhanced_completion": "final_completion",
+            "original_completion": "original_completion"
+          },
+          "metrics": {
+            "timings": {
+              "data_loading": 1.588396549224854,
+              "enhanced_quality": 2.437729358673096,
+              "original_quality": 2.50760817527771
+            },
+            "timestamp": "2026-12-02T13:36:31.673562+00:00",
+            "row_counts": {
+              "input": 100
+            },
+            "eval_status": "completed",
+            "config_source": "s3://proteus-prod-datasets/output/dataset-183b6ef0-33ae-4193-b67d-cb77b30dbcb1-1796215747095.lance",
+            "reference_lance_path": "s3://proteus-prod-datasets/reference-datasets/numi_dataset_diagnosis.lance",
+            "quality_percentile_after": {
+              "quality_grade": "B",
+              "quality_score": 8,
+              "percentile_score": 16.7,
+              "message_quality_percentile": 28.9,
+              "dataset_avg_message_quality": 8.85,
+              "completion_quality_percentile": 4.5,
+              "dataset_avg_completion_quality": 7.17,
+              "reference_mean_message_quality": 8.36,
+              "reference_mean_completion_quality": 9.38
+            },
+            "quality_percentile_before": {
+              "quality_grade": "B",
+              "quality_score": 7.5,
+              "percentile_score": 15.8,
+              "message_quality_percentile": 28.9,
+              "dataset_avg_message_quality": 8.4,
+              "completion_quality_percentile": 2.7,
+              "dataset_avg_completion_quality": 6.6,
+              "reference_mean_message_quality": 8.36,
+              "reference_mean_completion_quality": 9.38
+            }
+          },
+          "summary": {
+            "message_quality": {
+              "after": 8.85,
+              "before": 8.4,
+              "gains_percentage": 5.4,
+              "percentile_after": 28.9,
+              "percentile_before": 28.9
+            },
+            "completion_quality": {
+              "after": 7.17,
+              "before": 6.6,
+              "gains_percentage": 8.6,
+              "percentile_after": 4.5,
+              "percentile_before": 2.7
+            }
+          },
+          "input_path": "s3://proteus-prod-datasets/output/dataset-183b6ef0-33ae-4193-b67d-cb77b30dbcb1-1796215747095.lance",
+          "eval_status": "completed",
+          "quality_after": {
+            "max_message_quality": 9,
+            "min_message_quality": 6,
+            "std_message_quality": 0.46,
+            "max_completion_quality": 10,
+            "median_message_quality": 9,
+            "min_completion_quality": 1,
+            "std_completion_quality": 3.28,
+            "average_message_quality": 8.85,
+            "median_completion_quality": 9,
+            "average_completion_quality": 7.17
+          },
+          "quality_before": {
+            "max_message_quality": 9,
+            "min_message_quality": 7,
+            "std_message_quality": 0.57,
+            "max_completion_quality": 9,
+            "median_message_quality": 8,
+            "min_completion_quality": 2,
+            "std_completion_quality": 2.59,
+            "average_message_quality": 8.4,
+            "median_completion_quality": 8,
+            "average_completion_quality": 6.6
+          }
+        }
+      }
+    },
+    {
+      "dataset_id": "ccbf1725-a211-4117-b6d5-dc55221908f1",
+      "used_by_a_run": true,
+      "list": {
+        "dataset_id": "ccbf1725-a211-4117-b6d5-dc55221908f1",
+        "name": "pramaan-e5-train",
+        "status": "succeeded",
+        "updated_at": "2026-12-16T15:02:56.259000Z",
+        "created_at": "2026-12-16T15:02:06.916000Z",
+        "row_count": 2000,
+        "description": null,
+        "created_by_user_id": "[removed: account user id]",
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": "passthrough-ccbf1725-a211-4117-b6d5-dc55221908f1-1797433365880",
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null,
+        "kind": "uploaded",
+        "source_dataset_id": null
+      },
+      "get": {
+        "dataset_id": "ccbf1725-a211-4117-b6d5-dc55221908f1",
+        "kind": "uploaded",
+        "source_dataset_id": null,
+        "name": "pramaan-e5-train",
+        "status": "succeeded",
+        "created_at": "2026-12-16T15:02:06.916000Z",
+        "created_by_user_id": "[removed: account user id]",
+        "updated_at": "2026-12-16T15:02:56.259000Z",
+        "row_count": 2000,
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": "passthrough-ccbf1725-a211-4117-b6d5-dc55221908f1-1797433365880",
+        "progress": {
+          "percent": null,
+          "processed_rows": 2000,
+          "total_rows": 2000
+        },
+        "error_data": null,
+        "image_column_formats": null
+      },
+      "status": {
+        "dataset_id": "ccbf1725-a211-4117-b6d5-dc55221908f1",
+        "status": "succeeded",
+        "row_count": 2000,
+        "progress": {
+          "percent": 100,
+          "processed_rows": 2000,
+          "total_rows": 2000
+        },
+        "error_data": null
+      },
+      "evaluation": {
+        "dataset_id": "ccbf1725-a211-4117-b6d5-dc55221908f1",
+        "status": null,
+        "quality": null,
+        "raw_results": null
+      }
+    },
+    {
+      "dataset_id": "c240b3b9-97fe-47df-abf7-14507e6934b5",
+      "used_by_a_run": true,
+      "list": {
+        "dataset_id": "c240b3b9-97fe-47df-abf7-14507e6934b5",
+        "name": "pramaan-e4-train",
+        "status": "succeeded",
+        "updated_at": "2026-12-14T12:35:25.075000Z",
+        "created_at": "2026-12-14T12:34:06.882000Z",
+        "row_count": 4804,
+        "description": null,
+        "created_by_user_id": "[removed: account user id]",
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": "passthrough-c240b3b9-97fe-47df-abf7-14507e6934b5-1797251718040",
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null,
+        "kind": "uploaded",
+        "source_dataset_id": null
+      },
+      "get": {
+        "dataset_id": "c240b3b9-97fe-47df-abf7-14507e6934b5",
+        "kind": "uploaded",
+        "source_dataset_id": null,
+        "name": "pramaan-e4-train",
+        "status": "succeeded",
+        "created_at": "2026-12-14T12:34:06.882000Z",
+        "created_by_user_id": "[removed: account user id]",
+        "updated_at": "2026-12-14T12:35:25.075000Z",
+        "row_count": 4804,
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": "passthrough-c240b3b9-97fe-47df-abf7-14507e6934b5-1797251718040",
+        "progress": {
+          "percent": null,
+          "processed_rows": 4804,
+          "total_rows": 4804
+        },
+        "error_data": null,
+        "image_column_formats": null
+      },
+      "status": {
+        "dataset_id": "c240b3b9-97fe-47df-abf7-14507e6934b5",
+        "status": "succeeded",
+        "row_count": 4804,
+        "progress": {
+          "percent": 100,
+          "processed_rows": 4804,
+          "total_rows": 4804
+        },
+        "error_data": null
+      },
+      "evaluation": {
+        "dataset_id": "c240b3b9-97fe-47df-abf7-14507e6934b5",
+        "status": null,
+        "quality": null,
+        "raw_results": null
+      }
+    },
+    {
+      "dataset_id": "ab93b234-0b14-49d3-9e0e-0608f7f57996",
+      "used_by_a_run": true,
+      "list": {
+        "dataset_id": "ab93b234-0b14-49d3-9e0e-0608f7f57996",
+        "name": "pramaan-e3-train",
+        "status": "succeeded",
+        "updated_at": "2026-12-02T14:20:26.613000Z",
+        "created_at": "2026-12-02T14:19:58.299000Z",
+        "row_count": 2000,
+        "description": null,
+        "created_by_user_id": "[removed: account user id]",
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": "passthrough-ab93b234-0b14-49d3-9e0e-0608f7f57996-1796221217471",
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null,
+        "kind": "uploaded",
+        "source_dataset_id": null
+      },
+      "get": {
+        "dataset_id": "ab93b234-0b14-49d3-9e0e-0608f7f57996",
+        "kind": "uploaded",
+        "source_dataset_id": null,
+        "name": "pramaan-e3-train",
+        "status": "succeeded",
+        "created_at": "2026-12-02T14:19:58.299000Z",
+        "created_by_user_id": "[removed: account user id]",
+        "updated_at": "2026-12-02T14:20:26.613000Z",
+        "row_count": 2000,
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": "passthrough-ab93b234-0b14-49d3-9e0e-0608f7f57996-1796221217471",
+        "progress": {
+          "percent": null,
+          "processed_rows": 2000,
+          "total_rows": 2000
+        },
+        "error_data": null,
+        "image_column_formats": null
+      },
+      "status": {
+        "dataset_id": "ab93b234-0b14-49d3-9e0e-0608f7f57996",
+        "status": "succeeded",
+        "row_count": 2000,
+        "progress": {
+          "percent": 100,
+          "processed_rows": 2000,
+          "total_rows": 2000
+        },
+        "error_data": null
+      },
+      "evaluation": {
+        "dataset_id": "ab93b234-0b14-49d3-9e0e-0608f7f57996",
+        "status": null,
+        "quality": null,
+        "raw_results": null
+      }
+    },
+    {
+      "dataset_id": "f0c89fbf-8837-4370-ad37-19399f208a80",
+      "used_by_a_run": false,
+      "list": {
+        "dataset_id": "f0c89fbf-8837-4370-ad37-19399f208a80",
+        "name": "pramaan-val-multi-v1-source",
+        "status": "awaiting_input",
+        "updated_at": "2026-12-14T13:24:31.204000Z",
+        "created_at": "2026-12-14T13:24:00.839000Z",
+        "row_count": 200,
+        "description": null,
+        "created_by_user_id": "[removed: account user id]",
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": null,
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null,
+        "kind": "uploaded",
+        "source_dataset_id": null
+      },
+      "get": {
+        "dataset_id": "f0c89fbf-8837-4370-ad37-19399f208a80",
+        "kind": "uploaded",
+        "source_dataset_id": null,
+        "name": "pramaan-val-multi-v1-source",
+        "status": "awaiting_input",
+        "created_at": "2026-12-14T13:24:00.839000Z",
+        "created_by_user_id": "[removed: account user id]",
+        "updated_at": "2026-12-14T13:24:31.204000Z",
+        "row_count": 200,
+        "configured_column_mapping": {
+          "prompt": "prompt",
+          "completion": "completion",
+          "chat": null,
+          "context": [],
+          "image": null
+        },
+        "evaluation_summary": null,
+        "run_id": null,
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null
+      },
+      "status": {
+        "dataset_id": "f0c89fbf-8837-4370-ad37-19399f208a80",
+        "status": "awaiting_input",
+        "row_count": 200,
+        "progress": null,
+        "error_data": null
+      },
+      "evaluation": {
+        "dataset_id": "f0c89fbf-8837-4370-ad37-19399f208a80",
+        "status": null,
+        "quality": null,
+        "raw_results": null
+      }
+    },
+    {
+      "dataset_id": "975481c7-29bb-4aca-8c73-cc9822ac4f73",
+      "used_by_a_run": false,
+      "list": {
+        "dataset_id": "975481c7-29bb-4aca-8c73-cc9822ac4f73",
+        "name": "eu_cosmetics_compliance",
+        "status": "succeeded",
+        "updated_at": "2026-12-14T13:22:41.912000Z",
+        "created_at": "2026-12-14T12:39:47.463000Z",
+        "row_count": 200,
+        "description": null,
+        "created_by_user_id": "[removed: account user id]",
+        "configured_column_mapping": null,
+        "evaluation_summary": {
+          "grade_before": "C",
+          "grade_after": "B",
+          "score_before": 6,
+          "score_after": 7.8,
+          "improvement_percent": 30
+        },
+        "run_id": "dataset-1a7fe9b9-e503-4ea3-81e4-4ee5d03e6257-1797253385604",
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null,
+        "kind": "uploaded",
+        "source_dataset_id": null
+      },
+      "get": {
+        "dataset_id": "975481c7-29bb-4aca-8c73-cc9822ac4f73",
+        "kind": "uploaded",
+        "source_dataset_id": null,
+        "name": "eu_cosmetics_compliance",
+        "status": "succeeded",
+        "created_at": "2026-12-14T12:39:47.463000Z",
+        "created_by_user_id": "[removed: account user id]",
+        "updated_at": "2026-12-14T13:22:41.912000Z",
+        "row_count": 200,
+        "configured_column_mapping": {
+          "prompt": "prompt",
+          "completion": "completion",
+          "chat": null,
+          "context": [],
+          "image": null
+        },
+        "evaluation_summary": {
+          "grade_before": "C",
+          "grade_after": "B",
+          "score_before": 6.0,
+          "score_after": 7.8,
+          "improvement_percent": 30.0
+        },
+        "run_id": "dataset-1a7fe9b9-e503-4ea3-81e4-4ee5d03e6257-1797253385604",
+        "progress": {
+          "percent": null,
+          "processed_rows": 800,
+          "total_rows": 200
+        },
+        "error_data": null,
+        "image_column_formats": null
+      },
+      "status": {
+        "dataset_id": "975481c7-29bb-4aca-8c73-cc9822ac4f73",
+        "status": "succeeded",
+        "row_count": 200,
+        "progress": {
+          "percent": 100,
+          "processed_rows": 800,
+          "total_rows": 200
+        },
+        "error_data": null
+      },
+      "evaluation": {
+        "dataset_id": "975481c7-29bb-4aca-8c73-cc9822ac4f73",
+        "status": "succeeded",
+        "quality": {
+          "grade_before": "C",
+          "grade_after": "B",
+          "score_before": 6.0,
+          "score_after": 7.8,
+          "percentile_after": 17.8,
+          "improvement_percent": 30.0
+        },
+        "raw_results": {
+          "gains": {
+            "overall_percentage_gain": 23.83,
+            "message_quality_absolute_gain": -0.82,
+            "message_quality_percentage_gain": -9.9,
+            "completion_quality_absolute_gain": 3.83,
+            "completion_quality_percentage_gain": 87.4
+          },
+          "columns": {
+            "enhanced_prompt": "original_prompt",
+            "original_prompt": "original_prompt",
+            "enhanced_completion": "final_completion",
+            "original_completion": "original_completion"
+          },
+          "metrics": {
+            "timings": {
+              "data_loading": 0.7112569808959961,
+              "enhanced_quality": 2.740900278091431,
+              "original_quality": 2.884700298309326
+            },
+            "timestamp": "2026-12-14T13:21:56.785603+00:00",
+            "row_counts": {
+              "input": 100
+            },
+            "eval_status": "completed",
+            "config_source": "s3://proteus-prod-datasets/output/dataset-1a7fe9b9-e503-4ea3-81e4-4ee5d03e6257-1797253385604.lance",
+            "reference_lance_path": "s3://proteus-prod-datasets/reference-datasets/numi_dataset_diagnosis.lance",
+            "quality_percentile_after": {
+              "quality_grade": "B",
+              "quality_score": 7.8,
+              "percentile_score": 17.8,
+              "message_quality_percentile": 26.1,
+              "dataset_avg_message_quality": 7.43,
+              "completion_quality_percentile": 9.4,
+              "dataset_avg_completion_quality": 8.21,
+              "reference_mean_message_quality": 8.36,
+              "reference_mean_completion_quality": 9.38
+            },
+            "quality_percentile_before": {
+              "quality_grade": "C",
+              "quality_score": 6.3,
+              "percentile_score": 15.3,
+              "message_quality_percentile": 28.9,
+              "dataset_avg_message_quality": 8.25,
+              "completion_quality_percentile": 1.6,
+              "dataset_avg_completion_quality": 4.38,
+              "reference_mean_message_quality": 8.36,
+              "reference_mean_completion_quality": 9.38
+            }
+          },
+          "summary": {
+            "message_quality": {
+              "after": 7.43,
+              "before": 8.25,
+              "gains_percentage": -9.9,
+              "percentile_after": 26.1,
+              "percentile_before": 28.9
+            },
+            "completion_quality": {
+              "after": 8.21,
+              "before": 4.38,
+              "gains_percentage": 87.4,
+              "percentile_after": 9.4,
+              "percentile_before": 1.6
+            }
+          },
+          "input_path": "s3://proteus-prod-datasets/output/dataset-1a7fe9b9-e503-4ea3-81e4-4ee5d03e6257-1797253385604.lance",
+          "eval_status": "completed",
+          "quality_after": {
+            "max_message_quality": 9,
+            "min_message_quality": 6,
+            "std_message_quality": 1.11,
+            "max_completion_quality": 10,
+            "median_message_quality": 7,
+            "min_completion_quality": 1,
+            "std_completion_quality": 3.58,
+            "average_message_quality": 7.43,
+            "median_completion_quality": 10,
+            "average_completion_quality": 8.21
+          },
+          "quality_before": {
+            "max_message_quality": 9,
+            "min_message_quality": 6,
+            "std_message_quality": 0.7,
+            "max_completion_quality": 10,
+            "median_message_quality": 8,
+            "min_completion_quality": 1,
+            "std_completion_quality": 2.99,
+            "average_message_quality": 8.25,
+            "median_completion_quality": 2,
+            "average_completion_quality": 4.38
+          }
+        }
+      }
+    },
+    {
+      "dataset_id": "19011c94-1526-4f05-8941-882868bc8ac9",
+      "used_by_a_run": false,
+      "list": {
+        "dataset_id": "19011c94-1526-4f05-8941-882868bc8ac9",
+        "name": "eu_cosmetics_compliance_qa (augmented)",
+        "status": "succeeded",
+        "updated_at": "2026-12-02T14:18:02.020000Z",
+        "created_at": "2026-12-02T14:17:47.697000Z",
+        "row_count": 18562,
+        "description": null,
+        "created_by_user_id": "[removed: account user id]",
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": "augmented-19011c94-1526-4f05-8941-882868bc8ac9-1796221065112",
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null,
+        "kind": "augmented",
+        "source_dataset_id": "0109892e-861a-4041-b4ad-11b344bb8295"
+      },
+      "get": {
+        "dataset_id": "19011c94-1526-4f05-8941-882868bc8ac9",
+        "kind": "augmented",
+        "source_dataset_id": "0109892e-861a-4041-b4ad-11b344bb8295",
+        "name": "eu_cosmetics_compliance_qa (augmented)",
+        "status": "succeeded",
+        "created_at": "2026-12-02T14:17:47.697000Z",
+        "created_by_user_id": "[removed: account user id]",
+        "updated_at": "2026-12-02T14:18:02.020000Z",
+        "row_count": 18562,
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": "augmented-19011c94-1526-4f05-8941-882868bc8ac9-1796221065112",
+        "progress": {
+          "percent": null,
+          "processed_rows": 18562,
+          "total_rows": 18562
+        },
+        "error_data": null,
+        "image_column_formats": null
+      },
+      "status": {
+        "dataset_id": "19011c94-1526-4f05-8941-882868bc8ac9",
+        "status": "succeeded",
+        "row_count": 18562,
+        "progress": {
+          "percent": 100,
+          "processed_rows": 18562,
+          "total_rows": 18562
+        },
+        "error_data": null
+      },
+      "evaluation": {
+        "dataset_id": "19011c94-1526-4f05-8941-882868bc8ac9",
+        "status": null,
+        "quality": null,
+        "raw_results": null
+      }
+    },
+    {
+      "dataset_id": "50e5b29c-0fb9-4e0e-af08-6679e89a0f77",
+      "used_by_a_run": false,
+      "list": {
+        "dataset_id": "50e5b29c-0fb9-4e0e-af08-6679e89a0f77",
+        "name": "eu_cosmetics_compliance",
+        "status": "succeeded",
+        "updated_at": "2026-12-02T14:17:23.866000Z",
+        "created_at": "2026-12-02T13:50:54.901000Z",
+        "row_count": 2000,
+        "description": null,
+        "created_by_user_id": "[removed: account user id]",
+        "configured_column_mapping": null,
+        "evaluation_summary": {
+          "grade_before": "D",
+          "grade_after": "B",
+          "score_before": 5,
+          "score_after": 7.9,
+          "improvement_percent": 58
+        },
+        "run_id": "dataset-d4a0392f-d50a-4607-822e-2552296772a2-1796219480155",
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null,
+        "kind": "uploaded",
+        "source_dataset_id": null
+      },
+      "get": {
+        "dataset_id": "50e5b29c-0fb9-4e0e-af08-6679e89a0f77",
+        "kind": "uploaded",
+        "source_dataset_id": null,
+        "name": "eu_cosmetics_compliance",
+        "status": "succeeded",
+        "created_at": "2026-12-02T13:50:54.901000Z",
+        "created_by_user_id": "[removed: account user id]",
+        "updated_at": "2026-12-02T14:17:23.866000Z",
+        "row_count": 2000,
+        "configured_column_mapping": {
+          "prompt": "prompt",
+          "completion": "completion",
+          "chat": null,
+          "context": [],
+          "image": null
+        },
+        "evaluation_summary": {
+          "grade_before": "D",
+          "grade_after": "B",
+          "score_before": 5.0,
+          "score_after": 7.9,
+          "improvement_percent": 58.0
+        },
+        "run_id": "dataset-d4a0392f-d50a-4607-822e-2552296772a2-1796219480155",
+        "progress": {
+          "percent": null,
+          "processed_rows": 2000,
+          "total_rows": 2000
+        },
+        "error_data": null,
+        "image_column_formats": null
+      },
+      "status": {
+        "dataset_id": "50e5b29c-0fb9-4e0e-af08-6679e89a0f77",
+        "status": "succeeded",
+        "row_count": 2000,
+        "progress": {
+          "percent": 100,
+          "processed_rows": 2000,
+          "total_rows": 2000
+        },
+        "error_data": null
+      },
+      "evaluation": {
+        "dataset_id": "50e5b29c-0fb9-4e0e-af08-6679e89a0f77",
+        "status": "succeeded",
+        "quality": {
+          "grade_before": "D",
+          "grade_after": "B",
+          "score_before": 5.0,
+          "score_after": 7.9,
+          "percentile_after": 16.7,
+          "improvement_percent": 58.0
+        },
+        "raw_results": {
+          "gains": {
+            "overall_percentage_gain": -2.6,
+            "message_quality_absolute_gain": 0.22,
+            "message_quality_percentage_gain": 2.6,
+            "completion_quality_absolute_gain": -0.64,
+            "completion_quality_percentage_gain": -8.3
+          },
+          "columns": {
+            "enhanced_prompt": "rephrased_prompt",
+            "original_prompt": "original_prompt",
+            "enhanced_completion": "final_completion",
+            "original_completion": "original_completion"
+          },
+          "metrics": {
+            "timings": {
+              "data_loading": 0.753882646560669,
+              "enhanced_quality": 2.100357294082642,
+              "original_quality": 2.21850848197937
+            },
+            "timestamp": "2026-12-02T14:07:15.021432+00:00",
+            "row_counts": {
+              "input": 100
+            },
+            "eval_status": "completed",
+            "config_source": "s3://proteus-prod-datasets/output/dataset-d4a0392f-d50a-4607-822e-2552296772a2-1796219480155.lance",
+            "reference_lance_path": "s3://proteus-prod-datasets/reference-datasets/numi_dataset_diagnosis.lance",
+            "quality_percentile_after": {
+              "quality_grade": "B",
+              "quality_score": 7.9,
+              "percentile_score": 16.7,
+              "message_quality_percentile": 28.9,
+              "dataset_avg_message_quality": 8.71,
+              "completion_quality_percentile": 4.5,
+              "dataset_avg_completion_quality": 7.05,
+              "reference_mean_message_quality": 8.36,
+              "reference_mean_completion_quality": 9.38
+            },
+            "quality_percentile_before": {
+              "quality_grade": "B",
+              "quality_score": 8.1,
+              "percentile_score": 16.7,
+              "message_quality_percentile": 28.9,
+              "dataset_avg_message_quality": 8.49,
+              "completion_quality_percentile": 4.5,
+              "dataset_avg_completion_quality": 7.69,
+              "reference_mean_message_quality": 8.36,
+              "reference_mean_completion_quality": 9.38
+            }
+          },
+          "summary": {
+            "message_quality": {
+              "after": 8.71,
+              "before": 8.49,
+              "gains_percentage": 2.6,
+              "percentile_after": 28.9,
+              "percentile_before": 28.9
+            },
+            "completion_quality": {
+              "after": 7.05,
+              "before": 7.69,
+              "gains_percentage": -8.3,
+              "percentile_after": 4.5,
+              "percentile_before": 4.5
+            }
+          },
+          "input_path": "s3://proteus-prod-datasets/output/dataset-d4a0392f-d50a-4607-822e-2552296772a2-1796219480155.lance",
+          "eval_status": "completed",
+          "quality_after": {
+            "max_message_quality": 9,
+            "min_message_quality": 7,
+            "std_message_quality": 0.52,
+            "max_completion_quality": 10,
+            "median_message_quality": 9,
+            "min_completion_quality": 2,
+            "std_completion_quality": 3.15,
+            "average_message_quality": 8.71,
+            "median_completion_quality": 8.5,
+            "average_completion_quality": 7.05
+          },
+          "quality_before": {
+            "max_message_quality": 9,
+            "min_message_quality": 6,
+            "std_message_quality": 0.69,
+            "max_completion_quality": 10,
+            "median_message_quality": 9,
+            "min_completion_quality": 2,
+            "std_completion_quality": 1.88,
+            "average_message_quality": 8.49,
+            "median_completion_quality": 8,
+            "average_completion_quality": 7.69
+          }
+        }
+      }
+    },
+    {
+      "dataset_id": "52ff3510-84f4-4c38-8d21-66afef241d1f",
+      "used_by_a_run": false,
+      "list": {
+        "dataset_id": "52ff3510-84f4-4c38-8d21-66afef241d1f",
+        "name": "pramaan-seed-v1",
+        "status": "awaiting_input",
+        "updated_at": "2026-12-02T10:58:08.429000Z",
+        "created_at": "2026-12-02T10:57:48.965000Z",
+        "row_count": 1000,
+        "description": null,
+        "created_by_user_id": "[removed: account user id]",
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": null,
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null,
+        "kind": "uploaded",
+        "source_dataset_id": null
+      },
+      "get": {
+        "dataset_id": "52ff3510-84f4-4c38-8d21-66afef241d1f",
+        "kind": "uploaded",
+        "source_dataset_id": null,
+        "name": "pramaan-seed-v1",
+        "status": "awaiting_input",
+        "created_at": "2026-12-02T10:57:48.965000Z",
+        "created_by_user_id": "[removed: account user id]",
+        "updated_at": "2026-12-02T10:58:08.429000Z",
+        "row_count": 1000,
+        "configured_column_mapping": {
+          "prompt": "prompt",
+          "completion": "completion",
+          "chat": null,
+          "context": [],
+          "image": null
+        },
+        "evaluation_summary": null,
+        "run_id": null,
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null
+      },
+      "status": {
+        "dataset_id": "52ff3510-84f4-4c38-8d21-66afef241d1f",
+        "status": "awaiting_input",
+        "row_count": 1000,
+        "progress": null,
+        "error_data": null
+      },
+      "evaluation": {
+        "dataset_id": "52ff3510-84f4-4c38-8d21-66afef241d1f",
+        "status": null,
+        "quality": null,
+        "raw_results": null
+      }
+    }
+  ]
+}

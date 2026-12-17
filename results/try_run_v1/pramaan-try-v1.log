@@ -1,0 +1,200 @@
+[{"stream_name":"stderr","time":9.105703571,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.105759467,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.105766521,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.105771338,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.837097048,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.837136565,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.837140585,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.837144438,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.291163064,"data":"pramaan-code: 47 files match their SHA-256\n"}
+,{"stream_name":"stdout","time":18.906556158,"data":"pramaan-eu-cosmetic-rules, adapters/e5/: 11 files match their SHA-256\n"}
+,{"stream_name":"stdout","time":20.198273045,"data":"product 1: 6 ingredients\n"}
+,{"stream_name":"stdout","time":20.198320674,"data":"  I'm checking a leave-on product (face cream). Ingredients: AQUA, GLYCERIN, HYDROQUINONE, PHENOXYETHANOL, LINALOOL, PARFUM. Is everything allowed in the EU? Flag any prohibited or restricted ingredient, any required label declaration, and any name you cannot verify.\n"}
+,{"stream_name":"stdout","time":20.198328755,"data":"\n"}
+,{"stream_name":"stdout","time":20.198333479,"data":"product 2: 8 ingredients\n"}
+,{"stream_name":"stdout","time":20.198358259,"data":"  मैं एक रिन्स-ऑफ उत्पाद (साबुन) की जाँच कर रहा हूँ। सामग्री: SODIUM TALLOWATE, SODIUM COCOATE, AQUA, GLYCERIN, PARFUM, SODIUM CHLORIDE, TETRASODIUM ETIDRONATE, CI 77891। क्या यूरोपीय संघ (EU) में सब कुछ अनुमति प्राप्त है? किसी भी प्रतिबंधित या सीमित सामग्री, किसी भी आवश्यक लेबल घोषणा, और किसी भी ऐसे नाम को चिह्नित करें जिसे मैं सत्यापित नहीं कर सकता।\n"}
+,{"stream_name":"stdout","time":20.198367485,"data":"\n"}
+,{"stream_name":"stdout","time":20.19837153,"data":"product 3: 12 ingredients\n"}
+,{"stream_name":"stdout","time":20.198375687,"data":"  ఇది ఒక లీవ్-ఆన్ ఉత్పత్తి (యూ డి కోలొగ్న్, ఫైన్ ఫ్రెగ్రెన్స్) యొక్క పదార్థాల జాబితా: ALCOHOL DENAT, AQUA, PARFUM, LIMONENE, LINALOOL, PEG-40 HYDROGENATED CASTOR OIL, CITRAL, EUGENOL, COUMARIN, LACTIC ACID, CI 19140, CI 42090. EU కాస్మెటిక్స్ రెగ్యులేషన్ (EC) No 1223/2009 ప్రకారం, ఈ పదార్థాలలో ఏవి నిషిద్ధించబడ్డాయి లేదా పరిమితం చేయబడ్డాయి, మరియు ఏదైనా లేబుల్ హెచ్చరిక అవసరమా?\n"}
+,{"stream_name":"stdout","time":20.198389351,"data":"\n"}
+,{"stream_name":"stdout","time":20.396163551,"data":"cuda_home = /usr/local/cuda  (flashinfer order: CUDA_HOME, CUDA_PATH, which nvcc, /usr/local/cuda)\n"}
+,{"stream_name":"stdout","time":20.396218646,"data":"$ ls -la /usr/local/cuda/lib64/stubs/ | grep -i cuda\n"}
+,{"stream_name":"stdout","time":20.39624375,"data":"[exit 1]\n"}
+,{"stream_name":"stdout","time":20.396248771,"data":"\n"}
+,{"stream_name":"stdout","time":20.396253086,"data":"$ ldconfig -p | grep -E \"libcuda|libcudart\"\n"}
+,{"stream_name":"stdout","time":20.396257946,"data":"[exit 0]\n"}
+,{"stream_name":"stdout","time":20.396262301,"data":"\tlibcudart.so.13 (libc6,x86-64) =\u003e /usr/local/cuda/targets/x86_64-linux/lib/libcudart.so.13\n"}
+,{"stream_name":"stdout","time":20.396266846,"data":"\tlibcudart.so (libc6,x86-64) =\u003e /usr/local/cuda/targets/x86_64-linux/lib/libcudart.so\n"}
+,{"stream_name":"stdout","time":20.396271011,"data":"\n"}
+,{"stream_name":"stdout","time":20.396274659,"data":"$ /usr/local/cuda/bin/nvcc --version\n"}
+,{"stream_name":"stdout","time":20.396278675,"data":"[exit 0]\n"}
+,{"stream_name":"stdout","time":20.396282426,"data":"nvcc: NVIDIA (R) Cuda compiler driver\n"}
+,{"stream_name":"stdout","time":20.396286259,"data":"Copyright (c) 2005-2025 NVIDIA Corporation\n"}
+,{"stream_name":"stdout","time":20.396290148,"data":"Built on Wed_Aug_20_01:58:59_PM_PDT_2025\n"}
+,{"stream_name":"stdout","time":20.396293993,"data":"Cuda compilation tools, release 13.0, V13.0.88\n"}
+,{"stream_name":"stdout","time":20.396297818,"data":"Build cuda_13.0.r13.0/compiler.36424714_0\n"}
+,{"stream_name":"stdout","time":20.396301732,"data":"\n"}
+,{"stream_name":"stdout","time":20.396305481,"data":"$ nvcc --version\n"}
+,{"stream_name":"stdout","time":20.396311257,"data":"[exit 0]\n"}
+,{"stream_name":"stdout","time":20.396330566,"data":"nvcc: NVIDIA (R) Cuda compiler driver\n"}
+,{"stream_name":"stdout","time":20.396348997,"data":"Copyright (c) 2005-2025 NVIDIA Corporation\n"}
+,{"stream_name":"stdout","time":20.396353535,"data":"Built on Wed_Aug_20_01:58:59_PM_PDT_2025\n"}
+,{"stream_name":"stdout","time":20.396357783,"data":"Cuda compilation tools, release 13.0, V13.0.88\n"}
+,{"stream_name":"stdout","time":20.396361635,"data":"Build cuda_13.0.r13.0/compiler.36424714_0\n"}
+,{"stream_name":"stdout","time":20.396384006,"data":"\n"}
+,{"stream_name":"stdout","time":20.396388254,"data":"$ c++ --version\n"}
+,{"stream_name":"stdout","time":20.396392132,"data":"[exit 0]\n"}
+,{"stream_name":"stdout","time":20.396395766,"data":"c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\n"}
+,{"stream_name":"stdout","time":20.396399661,"data":"Copyright (C) 2023 Free Software Foundation, Inc.\n"}
+,{"stream_name":"stdout","time":20.396409763,"data":"This is free software; see the source for copying conditions.  There is NO\n"}
+,{"stream_name":"stdout","time":20.39641393,"data":"warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n"}
+,{"stream_name":"stdout","time":20.396417892,"data":"\n"}
+,{"stream_name":"stdout","time":20.396421523,"data":"\n"}
+,{"stream_name":"stdout","time":20.396425152,"data":"$ /usr/bin/python3 --version\n"}
+,{"stream_name":"stdout","time":20.396429046,"data":"[exit 0]\n"}
+,{"stream_name":"stdout","time":20.396433384,"data":"Python 3.13.16\n"}
+,{"stream_name":"stdout","time":20.396437834,"data":"\n"}
+,{"stream_name":"stdout","time":23.395779096,"data":"$ /usr/local/cuda/bin/nvcc -arch=sm_75 --compiler-options=-fPIC -c /kaggle/working/diag/link_test/pramaan_link_test.cu -o /kaggle/working/diag/link_test/pramaan_link_test.cuda.o\n"}
+,{"stream_name":"stdout","time":23.395817189,"data":"[exit 0]\n"}
+,{"stream_name":"stdout","time":23.395822474,"data":"\n"}
+,{"stream_name":"stdout","time":23.395826525,"data":"$ c++ /kaggle/working/diag/link_test/pramaan_link_test.cuda.o -shared -L/usr/local/cuda/lib64 -L/usr/local/cuda/lib64/stubs -lcudart -lcuda -o /kaggle/working/diag/link_test/pramaan_link_test.so\n"}
+,{"stream_name":"stdout","time":23.39585028,"data":"[exit 1]\n"}
+,{"stream_name":"stdout","time":23.39585324,"data":"/usr/bin/ld: cannot find -lcuda: No such file or directory\n"}
+,{"stream_name":"stdout","time":23.395855740000002,"data":"collect2: error: ld returned 1 exit status\n"}
+,{"stream_name":"stdout","time":23.395858235,"data":"\n"}
+,{"stream_name":"stdout","time":23.39586062,"data":"$ c++ /kaggle/working/diag/link_test/pramaan_link_test.cuda.o -shared -L/usr/local/cuda/lib64 -L/usr/local/cuda/lib64/stubs -lcudart -lcuda -o /kaggle/working/diag/link_test/pramaan_link_test.so -v\n"}
+,{"stream_name":"stdout","time":23.395863532,"data":"[exit 1]\n"}
+,{"stream_name":"stdout","time":23.39586596,"data":"Using built-in specs.\n"}
+,{"stream_name":"stdout","time":23.395868404,"data":"COLLECT_GCC=c++\n"}
+,{"stream_name":"stdout","time":23.39587091,"data":"COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper\n"}
+,{"stream_name":"stdout","time":23.395873557,"data":"OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa\n"}
+,{"stream_name":"stdout","time":23.395876122,"data":"OFFLOAD_TARGET_DEFAULT=1\n"}
+,{"stream_name":"stdout","time":23.395878548,"data":"Target: x86_64-linux-gnu\n"}
+,{"stream_name":"stdout","time":23.395884783,"data":"Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2\n"}
+,{"stream_name":"stdout","time":23.395890669,"data":"Thread model: posix\n"}
+,{"stream_name":"stdout","time":23.395893192,"data":"Supported LTO compression algorithms: zlib zstd\n"}
+,{"stream_name":"stdout","time":23.395895703,"data":"gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) \n"}
+,{"stream_name":"stdout","time":23.395898249,"data":"COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/\n"}
+,{"stream_name":"stdout","time":23.395901153,"data":"LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/local/cuda/lib64/stubs/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/\n"}
+,{"stream_name":"stdout","time":23.39590421,"data":"COLLECT_GCC_OPTIONS='-shared' '-L/usr/local/cuda/lib64' '-L/usr/local/cuda/lib64/stubs' '-o' '/kaggle/working/diag/link_test/pramaan_link_test.so' '-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' '/kaggle/working/diag/link_test/pramaan_link_test.so.'\n"}
+,{"stream_name":"stdout","time":23.395910844,"data":" /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccL7Wl83.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -shared -z relro -o /kaggle/working/diag/link_test/pramaan_link_test.so /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/local/cuda/lib64 -L/usr/local/cuda/lib64/stubs -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/local/cuda/lib64/stubs -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. /kaggle/working/diag/link_test/pramaan_link_test.cuda.o -lcudart -lcuda -lstdc++ -lm -lgcc_s -lc -lgcc_s /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o\n"}
+,{"stream_name":"stdout","time":23.395916848,"data":"/usr/bin/ld: cannot find -lcuda: No such file or directory\n"}
+,{"stream_name":"stdout","time":23.395920314,"data":"collect2: error: ld returned 1 exit status\n"}
+,{"stream_name":"stdout","time":23.395923247,"data":"\n"}
+,{"stream_name":"stdout","time":23.395925718,"data":"$ ldconfig -p | grep -E \"libcuda\"\n"}
+,{"stream_name":"stdout","time":23.395928307,"data":"[exit 0]\n"}
+,{"stream_name":"stdout","time":23.395930726,"data":"\tlibcudart.so.13 (libc6,x86-64) =\u003e /usr/local/cuda/targets/x86_64-linux/lib/libcudart.so.13\n"}
+,{"stream_name":"stdout","time":23.395933749,"data":"\tlibcudart.so (libc6,x86-64) =\u003e /usr/local/cuda/targets/x86_64-linux/lib/libcudart.so\n"}
+,{"stream_name":"stdout","time":23.395936501,"data":"\n"}
+,{"stream_name":"stdout","time":23.395938862,"data":"$ ls -1 /usr/local/cuda/lib64/stubs/\n"}
+,{"stream_name":"stdout","time":23.39594135,"data":"[exit 0]\n"}
+,{"stream_name":"stdout","time":23.395943762,"data":"\n"}
+,{"stream_name":"stdout","time":23.395946195,"data":"step 1: where does the dynamic loader find the driver library? (ctypes.CDLL('libcuda.so.1'))\n"}
+,{"stream_name":"stdout","time":23.650601701,"data":"$ /usr/bin/python3 -c \n"}
+,{"stream_name":"stdout","time":23.650635623,"data":"import ctypes, json, os, re\n"}
+,{"stream_name":"stdout","time":23.650641622,"data":"res = {\"loaded\": False, \"error\": None, \"maps\": []}\n"}
+,{"stream_name":"stdout","time":23.65064647,"data":"try:\n"}
+,{"stream_name":"stdout","time":23.650650435,"data":"    ctypes.CDLL(\"libcuda.so.1\")\n"}
+,{"stream_name":"stdout","time":23.650654936,"data":"    res[\"loaded\"] = True\n"}
+,{"stream_name":"stdout","time":23.650659613,"data":"except OSError as e:\n"}
+,{"stream_name":"stdout","time":23.650663693,"data":"    res[\"error\"] = str(e)\n"}
+,{"stream_name":"stdout","time":23.650667509,"data":"with open(\"/proc/self/maps\") as f:\n"}
+,{"stream_name":"stdout","time":23.650671452,"data":"    for line in f:\n"}
+,{"stream_name":"stdout","time":23.650675012,"data":"        parts = line.split()\n"}
+,{"stream_name":"stdout","time":23.65067934,"data":"        if len(parts) \u003e= 6 and re.match(r\"^libcuda\\.so(\\.\\d+)*$\", os.path.basename(parts[-1])) and parts[-1] not in res[\"maps\"]:\n"}
+,{"stream_name":"stdout","time":23.650684184,"data":"            res[\"maps\"].append(parts[-1])\n"}
+,{"stream_name":"stdout","time":23.650693661,"data":"res[\"realpaths\"] = [os.path.realpath(p) for p in res[\"maps\"]]\n"}
+,{"stream_name":"stdout","time":23.650709142,"data":"print(\"LIBCUDA_PROBE \" + json.dumps(res))\n"}
+,{"stream_name":"stdout","time":23.65071198,"data":"\n"}
+,{"stream_name":"stdout","time":23.650714384,"data":"[exit 0]\n"}
+,{"stream_name":"stdout","time":23.650716955,"data":"LIBCUDA_PROBE {\"loaded\": true, \"error\": null, \"maps\": [\"/usr/local/nvidia/lib64/libcuda.so.580.178.04\"], \"realpaths\": [\"/usr/local/nvidia/lib64/libcuda.so.580.178.04\"]}\n"}
+,{"stream_name":"stdout","time":23.650720089,"data":"\n"}
+,{"stream_name":"stdout","time":23.650722672,"data":"libcuda probe (ctypes + /proc/self/maps): loaded True; mapped ['/usr/local/nvidia/lib64/libcuda.so.580.178.04']; real files ['/usr/local/nvidia/lib64/libcuda.so.580.178.04']\n"}
+,{"stream_name":"stdout","time":23.650725416,"data":"step 2: libcuda* in 7 directories\n"}
+,{"stream_name":"stdout","time":23.650728087,"data":"  /usr/local/nvidia/lib64: libcuda.so -\u003e libcuda.so.1; libcuda.so.1 -\u003e libcuda.so.580.178.04; libcuda.so.580.178.04\n"}
+,{"stream_name":"stdout","time":23.650730882,"data":"  /usr/local/nvidia/lib: does not exist\n"}
+,{"stream_name":"stdout","time":23.650733353,"data":"  /usr/lib64-nvidia: does not exist\n"}
+,{"stream_name":"stdout","time":23.650735822,"data":"  /usr/lib/x86_64-linux-gnu: no libcuda*\n"}
+,{"stream_name":"stdout","time":23.650738384,"data":"  /usr/lib64: no libcuda*\n"}
+,{"stream_name":"stdout","time":23.650740878,"data":"  /usr/local/cuda/compat: libcuda.so -\u003e libcuda.so.1; libcuda.so.1 -\u003e libcuda.so.580.126.20; libcuda.so.580.126.20\n"}
+,{"stream_name":"stdout","time":23.650743677,"data":"  /usr/local/cuda/lib64: libcudadevrt.a\n"}
+,{"stream_name":"stdout","time":23.650746166,"data":"driver library candidates, best first: ['/usr/local/nvidia/lib64/libcuda.so.580.178.04', '/usr/local/cuda/compat/libcuda.so.1']\n"}
+,{"stream_name":"stdout","time":23.650748855,"data":"libcuda.so shim: APPLY: libcuda.so is missing but /usr/local/nvidia/lib64/libcuda.so.580.178.04 exists\n"}
+,{"stream_name":"stdout","time":23.650751518,"data":"step 3: ACTION: created symlink /kaggle/working/diag/libcuda_shim/libcuda.so -\u003e /usr/local/nvidia/lib64/libcuda.so.580.178.04 (private directory; nothing else changed)\n"}
+,{"stream_name":"stdout","time":23.650754407,"data":"step 3: retrying the link test with LIBRARY_PATH=/kaggle/working/diag/libcuda_shim:/usr/local/cuda/lib64/stubs\n"}
+,{"stream_name":"stdout","time":24.843572126,"data":"$ /usr/local/cuda/bin/nvcc -arch=sm_75 --compiler-options=-fPIC -c /kaggle/working/diag/link_test_retry/pramaan_link_test.cu -o /kaggle/working/diag/link_test_retry/pramaan_link_test.cuda.o\n"}
+,{"stream_name":"stdout","time":24.843609568,"data":"[exit 0]\n"}
+,{"stream_name":"stdout","time":24.843614962,"data":"\n"}
+,{"stream_name":"stdout","time":24.843619043,"data":"$ c++ /kaggle/working/diag/link_test_retry/pramaan_link_test.cuda.o -shared -L/usr/local/cuda/lib64 -L/usr/local/cuda/lib64/stubs -lcudart -lcuda -o /kaggle/working/diag/link_test_retry/pramaan_link_test.so\n"}
+,{"stream_name":"stdout","time":24.843623657,"data":"[exit 0]\n"}
+,{"stream_name":"stdout","time":24.843627869,"data":"\n"}
+,{"stream_name":"stdout","time":24.843632853,"data":"retry: compile exit 0, link exit 0\n"}
+,{"stream_name":"stdout","time":24.843637336,"data":"step 4: RETRY PASSED: the vLLM workers get LIBRARY_PATH=/kaggle/working/diag/libcuda_shim:/usr/local/cuda/lib64/stubs (prepended; only they do)\n"}
+,{"stream_name":"stderr","time":304.430949796,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":304.431021637,"data":"ydata-profiling 4.18.4 requires numba\u003c0.63,\u003e=0.60, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.431029658,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.431035062,"data":"numba-cuda 0.28.2 requires cuda-core\u003c1.0.0,\u003e=0.5.1, but you have cuda-core 1.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.431039422,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.431043629,"data":"cuml-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.431048103,"data":"cudf-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.431052297,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.431056417,"data":"google-adk 2.7.1 requires opentelemetry-api\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-api 1.46.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.431062533,"data":"google-adk 2.7.1 requires opentelemetry-sdk\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-sdk 1.46.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636355855,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":304.636383094,"data":"ydata-profiling 4.18.4 requires numba\u003c0.63,\u003e=0.60, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636388888,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636412524,"data":"numba-cuda 0.28.2 requires cuda-core\u003c1.0.0,\u003e=0.5.1, but you have cuda-core 1.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636417678,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636422838,"data":"cuml-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636427217,"data":"cudf-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636431503,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636436834,"data":"google-adk 2.7.1 requires opentelemetry-api\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-api 1.46.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636441901,"data":"google-adk 2.7.1 requires opentelemetry-sdk\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-sdk 1.46.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636447006,"data":"\n"}
+,{"stream_name":"stderr","time":304.636451198,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":304.6364561,"data":"ydata-profiling 4.18.4 requires numba\u003c0.63,\u003e=0.60, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636472922,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636478087,"data":"numba-cuda 0.28.2 requires cuda-core\u003c1.0.0,\u003e=0.5.1, but you have cuda-core 1.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636483016,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636488805,"data":"cuml-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636493463,"data":"cudf-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636497905,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636517046,"data":"google-adk 2.7.1 requires opentelemetry-api\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-api 1.46.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":304.636522081,"data":"google-adk 2.7.1 requires opentelemetry-sdk\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-sdk 1.46.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":306.265981442,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":306.266012811,"data":"\n"}
+,{"stream_name":"stderr","time":306.266019134,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":356.033882559,"data":"installed and downloaded in 331s\n"}
+,{"stream_name":"stdout","time":373.215424667,"data":"[gpu-check 12:22:37] GPU 0 Tesla T4: mem_get_info free 14.46 GiB / total 14.56 GiB (used 0.10 GiB)\n"}
+,{"stream_name":"stdout","time":373.215468627,"data":"[gpu-check 12:22:37] GPU 1 Tesla T4: mem_get_info free 14.46 GiB / total 14.56 GiB (used 0.10 GiB)\n"}
+,{"stream_name":"stdout","time":373.215475395,"data":"[prebuild vllm-gpu0] building flashinfer norm in /tmp/pramaan-flashinfer/vllm-gpu0 with the worker's environment (CUDA_VISIBLE_DEVICES=0, LIBRARY_PATH=/kaggle/working/diag/libcuda_shim:/usr/local/cuda/lib64/stubs)\n"}
+,{"stream_name":"stdout","time":433.593361838,"data":"[prebuild vllm-gpu0] exit 0 in 60s; full output:\n"}
+,{"stream_name":"stdout","time":433.593412581,"data":"PREBUILD build_dir /tmp/pramaan-flashinfer/vllm-gpu0/.cache/flashinfer/0.7.3/75/cached_ops/norm\n"}
+,{"stream_name":"stdout","time":433.593421115,"data":"ninja: Entering directory `/tmp/pramaan-flashinfer/vllm-gpu0/.cache/flashinfer/0.7.3/75/cached_ops/norm'\n"}
+,{"stream_name":"stdout","time":433.593430333,"data":"[1/3]  /usr/local/cuda/bin/nvcc --generate-dependencies-with-compile -MF /tmp/pramaan-flashinfer/vllm-gpu0/.cache/flashinfer/0.7.3/75/cached_ops/norm/csrc_flashinfer_norm_binding.cuda.o.d -DPy_LIMITED_API=0x03090000 -D_GLIBCXX_USE_CXX11_ABI=1 -I/usr/local/lib/python3.13/dist-packages/flashinfer/data/cccl/cub -I/usr/local/lib/python3.13/dist-packages/flashinfer/data/cccl/libcudacxx/include -I/usr/local/lib/python3.13/dist-packages/flashinfer/data/cccl/thrust -isystem /usr/include/python3.13 -isystem /usr/local/cuda/include -isystem /usr/local/lib/python3.13/dist-packages/tvm_ffi/include -isystem /usr/local/lib/python3.13/dist-packages/tvm_ffi/include -isystem /usr/local/lib/python3.13/dist-packages/flashinfer/data/include -isystem /usr/local/lib/python3.13/dist-packages/flashinfer/data/csrc -isystem /usr/local/lib/python3.13/dist-packages/flashinfer/data/cutlass/include -isystem /usr/local/lib/python3.13/dist-packages/flashinfer/data/cutlass/tools/util/include -isystem /usr/local/lib/python3.13/dist-packages/flashinfer/data/spdlog/include --compiler-options=-fPIC --expt-relaxed-constexpr -static-global-template-stub=false -gencode=arch=compute_75,code=sm_75 -DFLASHINFER_ENABLE_FP8_E8M0 -DFLASHINFER_ENABLE_FP4_E2M1 -std=c++17 --threads=1 -use_fast_math -Xfatbin=-compress-all --compress-mode=size -DFLASHINFER_ENABLE_F16 -DFLASHINFER_ENABLE_BF16 -DFLASHINFER_ENABLE_FP8_E4M3 -DFLASHINFER_ENABLE_FP8_E5M2 -DNDEBUG -O3 -DENABLE_BF16 -DENABLE_FP8 -c /usr/local/lib/python3.13/dist-packages/flashinfer/data/csrc/flashinfer_norm_binding.cu -o /tmp/pramaan-flashinfer/vllm-gpu0/.cache/flashinfer/0.7.3/75/cached_ops/norm/csrc_flashinfer_norm_binding.cuda.o \n"}
+,{"stream_name":"stdout","time":433.593455715,"data":"[2/3]  /usr/local/cuda/bin/nvcc --generate-dependencies-with-compile -MF /tmp/pramaan-flashinfer/vllm-gpu0/.cache/flashinfer/0.7.3/75/cached_ops/norm/csrc_norm.cuda.o.d -DPy_LIMITED_API=0x03090000 -D_GLIBCXX_USE_CXX11_ABI=1 -I/usr/local/lib/python3.13/dist-packages/flashinfer/data/cccl/cub -I/usr/local/lib/python3.13/dist-packages/flashinfer/data/cccl/libcudacxx/include -I/usr/local/lib/python3.13/dist-packages/flashinfer/data/cccl/thrust -isystem /usr/include/python3.13 -isystem /usr/local/cuda/include -isystem /usr/local/lib/python3.13/dist-packages/tvm_ffi/include -isystem /usr/local/lib/python3.13/dist-packages/tvm_ffi/include -isystem /usr/local/lib/python3.13/dist-packages/flashinfer/data/include -isystem /usr/local/lib/python3.13/dist-packages/flashinfer/data/csrc -isystem /usr/local/lib/python3.13/dist-packages/flashinfer/data/cutlass/include -isystem /usr/local/lib/python3.13/dist-packages/flashinfer/data/cutlass/tools/util/include -isystem /usr/local/lib/python3.13/dist-packages/flashinfer/data/spdlog/include --compiler-options=-fPIC --expt-relaxed-constexpr -static-global-template-stub=false -gencode=arch=compute_75,code=sm_75 -DFLASHINFER_ENABLE_FP8_E8M0 -DFLASHINFER_ENABLE_FP4_E2M1 -std=c++17 --threads=1 -use_fast_math -Xfatbin=-compress-all --compress-mode=size -DFLASHINFER_ENABLE_F16 -DFLASHINFER_ENABLE_BF16 -DFLASHINFER_ENABLE_FP8_E4M3 -DFLASHINFER_ENABLE_FP8_E5M2 -DNDEBUG -O3 -DENABLE_BF16 -DENABLE_FP8 -c /usr/local/lib/python3.13/dist-packages/flashinfer/data/csrc/norm.cu -o /tmp/pramaan-flashinfer/vllm-gpu0/.cache/flashinfer/0.7.3/75/cached_ops/norm/csrc_norm.cuda.o \n"}
+,{"stream_name":"stdout","time":433.593465298,"data":"[3/3] c++ /tmp/pramaan-flashinfer/vllm-gpu0/.cache/flashinfer/0.7.3/75/cached_ops/norm/csrc_norm.cuda.o /tmp/pramaan-flashinfer/vllm-gpu0/.cache/flashinfer/0.7.3/75/cached_ops/norm/csrc_flashinfer_norm_binding.cuda.o -shared -L/usr/local/cuda/lib64 -L/usr/local/cuda/lib64/stubs -lcudart -lcuda -o /tmp/pramaan-flashinfer/vllm-gpu0/.cache/flashinfer/0.7.3/75/cached_ops/norm/norm.so\n"}
+,{"stream_name":"stdout","time":433.593470604,"data":"PREBUILD_RESULT {\"so\": \"/tmp/pramaan-flashinfer/vllm-gpu0/.cache/flashinfer/0.7.3/75/cached_ops/norm/norm.so\", \"exists\": true, \"bytes\": 1520920, \"seconds\": 59.1}\n"}
+,{"stream_name":"stdout","time":433.593475867,"data":"2026-12-17 12:22:48,643 - INFO - core.py:635 - flashinfer.jit: Building JIT module norm; this can take several minutes on first use.\n"}
+,{"stream_name":"stdout","time":433.593479937,"data":"\n"}
+,{"stream_name":"stdout","time":433.593498354,"data":"[prebuild vllm-gpu0] OK: /tmp/pramaan-flashinfer/vllm-gpu0/.cache/flashinfer/0.7.3/75/cached_ops/norm/norm.so exists (1520920 bytes)\n"}
+,{"stream_name":"stdout","time":435.582802197,"data":"[vllm-gpu0 12:23:43] worker start: engine vllm, dtype float16, arms E5, CUDA_VISIBLE_DEVICES=0, PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True, FLASHINFER_WORKSPACE_BASE=/tmp/pramaan-flashinfer/vllm-gpu0, LIBRARY_PATH=/kaggle/working/diag/libcuda_shim:/usr/local/cuda/lib64/stubs\n"}
+,{"stream_name":"stdout","time":437.583211106,"data":"[vllm-gpu0 12:23:46] GPU 0 Tesla T4: mem_get_info free 14.46 GiB / total 14.56 GiB (used 0.10 GiB)\n"}
+,{"stream_name":"stdout","time":439.58342362,"data":"[vllm-gpu0 12:23:47] longest rendered prompt per arm (tokens, each arm's own tokenizer): {'E5': 1064}; + 2048 fits in 8192; tokenizers {\"E5\": {\"policy\": \"per-arm-v1\", \"kind\": \"training\", \"file\": \"e5_v1/adapter/tokenizer.json\", \"sha256\": \"06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523\"}}\n"}
+,{"stream_name":"stdout","time":1031.684615234,"data":"[vllm-gpu0 12:33:39] engine ready (594s to load); wrote ready_vllm-gpu0.json\n"}
+,{"stream_name":"stdout","time":1031.684669756,"data":"[vllm-gpu0 12:33:39] vLLM engine loaded; mem_get_info free 3.06 / 14.56 GiB\n"}
+,{"stream_name":"stdout","time":1113.696983286,"data":"[vllm-gpu0 12:35:02] E5: 3 items in 82.4s, 483 output tokens (5.9 tokens/s)\n"}
+,{"stream_name":"stdout","time":1113.697030741,"data":"[vllm-gpu0 12:35:02] ----- E5 · try-000 · 131 tokens · finish stop · nonfinite False\n"}
+,{"stream_name":"stdout","time":1113.697040568,"data":"[vllm-gpu0 12:35:02] ----- E5 · try-002 · 258 tokens · finish stop · nonfinite False\n"}
+,{"stream_name":"stdout","time":1113.697046885,"data":"[vllm-gpu0 12:35:02] ----- E5 · try-001 · 94 tokens · finish stop · nonfinite False\n"}
+,{"stream_name":"stdout","time":1113.697052869,"data":"[vllm-gpu0 12:35:02] E5: gate verdict (vllm, float16): passed\n"}
+,{"stream_name":"stdout","time":1119.494468716,"data":"3 answer(s) in 763s\n"}
+,{"stream_name":"stderr","time":1123.41839755,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1123.41843352,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1123.638434805,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1123.638465944,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1124.758099636,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1124.861380009,"data":"[NbConvertApp] Writing 110563 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1128.226861794,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1129.217894435,"data":"[NbConvertApp] Writing 434495 bytes to __results__.html\n"}
+]

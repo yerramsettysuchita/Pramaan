@@ -1,0 +1,72 @@
+{
+  "base_model": "/root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "base_model_repo": "Qwen/Qwen3.5-4B",
+  "base_model_commit": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "engine": "vllm",
+  "dtype": "float16",
+  "fake": false,
+  "batch_size": null,
+  "hf_oom_splits": null,
+  "hf_kernels": null,
+  "vllm_settings": {
+    "dtype": "float16",
+    "enforce_eager": true,
+    "gpu_memory_utilization": 0.85,
+    "max_model_len": 8192,
+    "max_num_seqs": 64,
+    "limit_mm_per_prompt": {
+      "image": 0,
+      "video": 0
+    },
+    "enable_lora": true,
+    "max_lora_rank": 16,
+    "max_loras": 1,
+    "seed": 0
+  },
+  "cuda_visible_devices": "1",
+  "worker": "vllm-gpu1",
+  "adapter_dir": "/kaggle/input/datasets/suchitayerramsetty/pramaan-adapters/models/e3_v1/adapter",
+  "adapter_sha256": "a9ca03f72952c7dba1ee4349f77b65db26c6935934dc190a091ef503161d6a5f",
+  "tokenizer": {
+    "policy": "per-arm-v1",
+    "kind": "training",
+    "file": "e3_v1/adapter/tokenizer.json",
+    "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "max_tokens": 2048,
+    "stop": [
+      "<|im_end|>"
+    ],
+    "seed": 0
+  },
+  "dataset": "val_v1.jsonl",
+  "dataset_sha256": "c73eb1fcc6fe96c3f8f15c4caeb55d6cd7c6e512a1d69d36e4b1a2d27f71e9d7",
+  "prompt_sha256": "34bd115a143a9d0b0000deab84655d5fb5730f69dd6ac5dfb2e2b8b2a18158d4",
+  "gate": {
+    "passed": true,
+    "verdict": "passed",
+    "reasons": [],
+    "item_ids": [
+      "val-T1-0000",
+      "val-T2-0080",
+      "val-T3-0130",
+      "val-T5-0160",
+      "val-T1-0011"
+    ],
+    "model_behaviour": [],
+    "pending_fp32_check": []
+  },
+  "degenerate_repetition_items": 4,
+  "seconds": 493.2,
+  "output_tokens": 51968,
+  "repetition_check": "span20>5",
+  "arm": "E3",
+  "arm_note": "base model + E3 LoRA adapter (training rendering, no system message)",
+  "n_items": 200,
+  "prompt_builder": "pramaan-prompt-v2",
+  "predictions_file": "E3.jsonl",
+  "predictions_sha256": "aff5684d3a9d1900df4ab3b68438026c46e2e7600f034042d6acd5350ba80429",
+  "written_utc": "2026-12-16T17:39:23+00:00"
+}

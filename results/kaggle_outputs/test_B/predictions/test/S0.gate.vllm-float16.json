@@ -1,0 +1,52 @@
+{
+  "passed": false,
+  "verdict": "pending",
+  "reasons": [
+    "test-T3-1300: degenerate repetition in float16; float32 check pending"
+  ],
+  "model_behaviour": [],
+  "pending_fp32_check": [
+    "test-T3-1300"
+  ],
+  "findings": [
+    {
+      "id": "test-T3-1300",
+      "kind": "repetition",
+      "reason": "test-T3-1300: degenerate repetition (a 20-token span occurs more than 5 times)"
+    }
+  ],
+  "item_ids": [
+    "test-T1-0000",
+    "test-T2-0800",
+    "test-T3-1300",
+    "test-T5-1600",
+    "test-T5-1864"
+  ],
+  "outputs": [
+    {
+      "id": "test-T1-0000",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"VIOLET 2\",\"rule_id\":\"EU-III-155\",\"verdict\":\"check_scope\"},{\"inci\":\"GREEN 6\",\"rule_id\":\"EU-III-155\",\"verdict\":\"check_scope\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\nVIOLET 2 is a restricted substance (Annex III/155); check whether its conditions apply to this product. 1 more restricted-ingredient flag(s) are listed in the verdict.",
+      "n_output_tokens": 111
+    },
+    {
+      "id": "test-T2-0800",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"2,7-NAPHTHALENEDIOL\",\"rule_id\":\"EU-III-155\",\"verdict\":\"over_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\n2,7-NAPHTHALENEDIOL is a restricted substance (Annex III/155) up to 0.3 % in hair dye substance in oxidative hair dye products; this product's level exceeds it.",
+      "n_output_tokens": 98
+    },
+    {
+      "id": "test-T3-1300",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"SODIUM LAURYL SULPHATE\",\"rule_id\":\"EU-III-15a\",\"verdict\":\"check_scope\"},{\"inci\":\"SODIUM MONOFLUOROPHOSPHATE\",\"rule_id\":\"EU-V-24\",\"verdict\":\"check_limit\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-29\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-32\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-33\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-34\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-35\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-36\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-37\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-38\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-39\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-40\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-41\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-42\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-43\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-44\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-45\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-46\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-47\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-48\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-49\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-50\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-51\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-52\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-53\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-54\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-55\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-56\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-57\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-58\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-59\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-60\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-61\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-62\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-63\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-64\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-65\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-66\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-67\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-68\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-69\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-70\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-71\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-72\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-73\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-74\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-75\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-76\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-77\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-78\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-79\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-80\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-81\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-82\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-83\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-84\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-85\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-86\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule",
+      "n_output_tokens": 2048
+    },
+    {
+      "id": "test-T5-1600",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"ETHYLHEXYL CHROMONYL ACETATE\",\"rule_id\":\"EU-III-155\",\"verdict\":\"check_scope\"},{\"inci\":\"PHENYLPROPYL TRIAZOLE ESTER\",\"rule_id\":\"EU-V-25\",\"verdict\":\"check_limit\"},{\"inci\":\"CI 77266\",\"rule_id\":\"EU-III-291\",\"verdict\":\"check_scope\"}],\"label_warnings\":[\"CITRUS SINENSIS PEEL OIL EXPRESSED\",\"CINNAMAL\",\"CITRAL\",\"LIMONENE\",\"LINALOOL\"],\"cannot_verify\":[\"SODIUM RAPESEEDATE\",\"ARGILIA\"]}</verdict>\nETHYLHEXYL CHROMONYL ACETATE is a restricted substance (Annex III/155); check whether its conditions apply to this product. 2 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to CITRUS SINENSIS PEEL OIL EXPRESSED, CINNAMAL, CITRAL, LIMONENE, LINALOOL; SODIUM RAPESEEDATE, ARGILIA cannot be verified against the EU glossary.",
+      "n_output_tokens": 261
+    },
+    {
+      "id": "test-T5-1864",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"SODIUM BENZOATE\",\"rule_id\":\"EU-V-1\",\"verdict\":\"check_limit\"},{\"inci\":\"SODIUM HYDROXIDE\",\"rule_id\":\"EU-III-15a\",\"verdict\":\"check_scope\"},{\"inci\":\"C160730/EXT. VIOLET2\",\"rule_id\":\"EU-III-273\",\"verdict\":\"not_allowed\"},{\"inci\":\"BIS-HEPTYLOXY BENZOXAZINE\",\"rule_id\":\"EU-VI-29\",\"verdict\":\"check_limit\"},{\"inci\":\"CI 19140/YELLOW5\",\"rule_id\":\"EU-III-32\",\"verdict\":\"check_scope\"},{\"inci\":\"C161570/GREEN 5. 004608 274865\",\"rule_id\":\"EU-III-32\",\"verdict\":\"check_scope\"}],\"label_warnings\":[\"LIMONENE\"],\"cannot_verify\":[\"PANTHENOL BENZYLALCOHOL\",\"PHENETHYL BENZOATE\",\"SODIUM METHYL2-SULFOLAURATE\",\"COCONUTACID\",\"GLYCOL DISTEARATE\",\"DICAPRYLYL ETHER LAURYLALCOHOL\",\"POLYQUATERNIUM-7\",\"GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE\",\"AMODIMETHICONE/SILSESQUIOXANE COPOLYMER\",\"TETRASODIUM GLUTAMATE DIACETATE\",\"DISODIUM 2-SULFOLAURATE\",\"TRISODIUM ETHYLENEDIAMINE DISUCCINATE\"]}</verdict>\nSODIUM BENZOATE is a permitted preservative (Annex V/1) up to 2.5 % in rinse-off products, except oral care products; the concentration is not given, so it must be checked. 5 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LIMONENE; PANTHENOL BENZYLALCOHOL, PHENETHYL BENZOATE, SODIUM METHYL2-SULFOLAURATE, COCONUTACID, GLYCOL DISTEARATE, DICAPRYLYL ETHER LAURYLALCOHOL, POLYQUATERNIUM-7, GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, AMODIMETHICONE/SILSESQUIOXANE COPOLYMER, TETRASODIUM GLUTAMATE DIACETATE, DISODIUM 2-SULFOLAURATE, TRISODIUM ETHYLENEDIAMINE DISUCCINATE cannot be verified against the EU glossary.",
+      "n_output_tokens": 598
+    }
+  ]
+}

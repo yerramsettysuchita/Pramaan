@@ -1,0 +1,150 @@
+{
+  "fake": false,
+  "repetition_rule": "span20>5",
+  "prompt_builder": "pramaan-prompt-v2",
+  "base_model": "Qwen/Qwen3.5-4B",
+  "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "versions": {
+    "image": {
+      "peft": "0.21.2",
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2",
+      "torchao": "0.10.0",
+      "vllm": null
+    },
+    "used": {
+      "peft": "0.21.2",
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2",
+      "torchao": "0.18.0",
+      "vllm": null
+    }
+  },
+  "torchao": "upgraded",
+  "code_manifest_sha256": "93318b28c21e1f54abe6aaa02e5159c68220ff06e0a44ddfcef0f5de9d2efd40",
+  "checks": [
+    {
+      "split": "test",
+      "arm": "S0",
+      "id": "test-T3-1300",
+      "float16_repeats": true,
+      "float32_repeats": true,
+      "verdict": "passed",
+      "fp16_predictions_sha256": "ecaa8dbd2f182b14520dbae1bcb6da89c3f06dbc2c7ec388e3ac226f997e6e88",
+      "reasons": [
+        "test-T3-1300: degenerate repetition in float16, reproduced in float32: model behaviour, kept and scored as wrong"
+      ],
+      "seconds": 200.0,
+      "n_output_tokens": 2048,
+      "report": "fp32_check/test/S0.repeat-check.hf-float32.json",
+      "report_sha256": "312568dfb1cca4f7dee498efcfebfaa192fc24596a55039fa375bcf8c8682acf"
+    },
+    {
+      "split": "test",
+      "arm": "E4",
+      "id": "test-T5-1600",
+      "float16_repeats": true,
+      "float32_repeats": true,
+      "verdict": "passed",
+      "fp16_predictions_sha256": "99eceeb660bc834bc78cfeec1f76dbdbcbf4780426cc595dbf56964645b4f709",
+      "reasons": [
+        "test-T5-1600: degenerate repetition in float16, reproduced in float32: model behaviour, kept and scored as wrong"
+      ],
+      "seconds": 200.7,
+      "n_output_tokens": 2048,
+      "report": "fp32_check/test/E4.repeat-check.hf-float32.json",
+      "report_sha256": "b444eb56009b12f057ac19c03a7288bd7dac2a287e9aa57568491d958df8a123"
+    },
+    {
+      "split": "val",
+      "arm": "S0",
+      "id": "val-T1-0000",
+      "float16_repeats": true,
+      "float32_repeats": true,
+      "verdict": "passed",
+      "fp16_predictions_sha256": "db902f86477aaa4148fde179b21cdd048a3974fdfc8a01d591885c0efda11a9f",
+      "reasons": [
+        "val-T1-0000: degenerate repetition in float16, reproduced in float32: model behaviour, kept and scored as wrong"
+      ],
+      "seconds": 196.7,
+      "n_output_tokens": 2048,
+      "report": "fp32_check/val/S0.repeat-check.hf-float32.json",
+      "report_sha256": "2ae6c97c5c8ef58ecf83dd54860ec40ffec6dda419eadff4b5955dd965fee30f"
+    }
+  ],
+  "arm_status": {
+    "test": {
+      "S0": {
+        "status": "ok",
+        "engine": "vllm",
+        "dtype": "float16",
+        "predictions_sha256": "ecaa8dbd2f182b14520dbae1bcb6da89c3f06dbc2c7ec388e3ac226f997e6e88",
+        "seconds": 5557.9,
+        "gate_notes": [
+          "test-T3-1300: degenerate repetition in float16, reproduced in float32: model behaviour, kept and scored as wrong"
+        ],
+        "history": [
+          {
+            "status": "pending_fp32_check",
+            "engine": "vllm",
+            "dtype": "float16",
+            "predictions_sha256": "ecaa8dbd2f182b14520dbae1bcb6da89c3f06dbc2c7ec388e3ac226f997e6e88",
+            "pending_fp32_check": [
+              "test-T3-1300"
+            ],
+            "reason": "test-T3-1300: degenerate repetition in float16; float32 check pending",
+            "seconds": 5557.9
+          }
+        ]
+      },
+      "E4": {
+        "status": "ok",
+        "engine": "vllm",
+        "dtype": "float16",
+        "predictions_sha256": "99eceeb660bc834bc78cfeec1f76dbdbcbf4780426cc595dbf56964645b4f709",
+        "seconds": 3907.4,
+        "gate_notes": [
+          "test-T5-1600: degenerate repetition in float16, reproduced in float32: model behaviour, kept and scored as wrong"
+        ],
+        "history": [
+          {
+            "status": "pending_fp32_check",
+            "engine": "vllm",
+            "dtype": "float16",
+            "predictions_sha256": "99eceeb660bc834bc78cfeec1f76dbdbcbf4780426cc595dbf56964645b4f709",
+            "pending_fp32_check": [
+              "test-T5-1600"
+            ],
+            "reason": "test-T5-1600: degenerate repetition in float16; float32 check pending",
+            "seconds": 3907.4
+          }
+        ]
+      }
+    },
+    "val": {
+      "S0": {
+        "status": "ok",
+        "engine": "vllm",
+        "dtype": "float16",
+        "predictions_sha256": "db902f86477aaa4148fde179b21cdd048a3974fdfc8a01d591885c0efda11a9f",
+        "seconds": 708.7,
+        "gate_notes": [
+          "val-T1-0000: degenerate repetition in float16, reproduced in float32: model behaviour, kept and scored as wrong"
+        ],
+        "history": [
+          {
+            "status": "pending_fp32_check",
+            "engine": "vllm",
+            "dtype": "float16",
+            "predictions_sha256": "db902f86477aaa4148fde179b21cdd048a3974fdfc8a01d591885c0efda11a9f",
+            "pending_fp32_check": [
+              "val-T1-0000"
+            ],
+            "reason": "val-T1-0000: degenerate repetition in float16; float32 check pending",
+            "seconds": 708.7
+          }
+        ]
+      }
+    }
+  }
+}

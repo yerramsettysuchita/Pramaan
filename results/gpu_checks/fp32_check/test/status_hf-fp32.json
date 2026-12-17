@@ -1,0 +1,22 @@
+{
+  "S0": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "57418964dfd57f5ef3c7066118b7e54579beb2d3f77f5f1f76ad0aa23b0417f6",
+    "seconds": 5557.9,
+    "gate_notes": [
+      "test-T3-1300: degenerate repetition in float16, reproduced in float32: model behaviour, kept and scored as wrong"
+    ]
+  },
+  "E4": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "53ef870d0cfb0382edeb1cc7362bd3e06b35035d97e58cc286b19d6bee744270",
+    "seconds": 3907.4,
+    "gate_notes": [
+      "test-T5-1600: degenerate repetition in float16, reproduced in float32: model behaviour, kept and scored as wrong"
+    ]
+  }
+}

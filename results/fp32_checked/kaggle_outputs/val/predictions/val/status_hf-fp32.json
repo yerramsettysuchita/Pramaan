@@ -1,0 +1,9 @@
+{
+  "S0": {
+    "status": "check_failed",
+    "engine": "hf",
+    "dtype": "float32",
+    "reason": "ImportError: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported",
+    "error_file": "error_hf-fp32.txt"
+  }
+}

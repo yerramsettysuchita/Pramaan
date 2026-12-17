@@ -1,0 +1,76 @@
+{
+  "base_model": "/root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "base_model_repo": "Qwen/Qwen3.5-4B",
+  "base_model_commit": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "engine": "vllm",
+  "dtype": "float16",
+  "fake": false,
+  "batch_size": null,
+  "hf_oom_splits": null,
+  "hf_kernels": null,
+  "vllm_settings": {
+    "dtype": "float16",
+    "enforce_eager": true,
+    "gpu_memory_utilization": 0.85,
+    "max_model_len": 8192,
+    "max_num_seqs": 64,
+    "limit_mm_per_prompt": {
+      "image": 0,
+      "video": 0
+    },
+    "enable_lora": true,
+    "max_lora_rank": 16,
+    "max_loras": 1,
+    "seed": 0
+  },
+  "cuda_visible_devices": "1",
+  "worker": "vllm-gpu1",
+  "adapter_dir": "/kaggle/input/datasets/suchitayerramsetty/pramaan-adapters/models/e4_v1/adapter",
+  "adapter_sha256": "5f8ec9b282db8927508b8032941e053a2fdaf838278b283fa8719eb1b88e432f",
+  "tokenizer": {
+    "policy": "per-arm-v1",
+    "kind": "training",
+    "file": "e4_v1/adapter/tokenizer.json",
+    "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "max_tokens": 2048,
+    "stop": [
+      "<|im_end|>"
+    ],
+    "seed": 0
+  },
+  "dataset": "test_v1.jsonl",
+  "dataset_sha256": "ae339e52032f6725becc7cac1a928dcda56d01d62f5a3951d989e122d45811d6",
+  "prompt_sha256": "0ce6a9ce44799bbf844346920d1de4e3c3c1d5137fe3ee75bede1c543a6cdf41",
+  "gate": {
+    "passed": false,
+    "verdict": "pending",
+    "reasons": [
+      "test-T5-1600: degenerate repetition in float16; float32 check pending"
+    ],
+    "item_ids": [
+      "test-T1-0000",
+      "test-T2-0800",
+      "test-T3-1300",
+      "test-T5-1600",
+      "test-T5-1864"
+    ],
+    "model_behaviour": [],
+    "pending_fp32_check": [
+      "test-T5-1600"
+    ]
+  },
+  "degenerate_repetition_items": 65,
+  "seconds": 3907.4,
+  "output_tokens": 598457,
+  "repetition_check": "span20>5",
+  "arm": "E4",
+  "arm_note": "base model + E4 LoRA adapter (E3 rows + certified fr/hi/te rows)",
+  "n_items": 2000,
+  "prompt_builder": "pramaan-prompt-v2",
+  "predictions_file": "E4.jsonl",
+  "predictions_sha256": "99eceeb660bc834bc78cfeec1f76dbdbcbf4780426cc595dbf56964645b4f709",
+  "written_utc": "2026-12-16T21:05:17+00:00"
+}

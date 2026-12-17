@@ -1,0 +1,71 @@
+{
+  "base_model": "/root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "base_model_repo": "Qwen/Qwen3.5-4B",
+  "base_model_commit": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "engine": "vllm",
+  "dtype": "float16",
+  "fake": false,
+  "batch_size": null,
+  "hf_oom_splits": null,
+  "hf_kernels": null,
+  "vllm_settings": {
+    "dtype": "float16",
+    "enforce_eager": true,
+    "gpu_memory_utilization": 0.85,
+    "max_model_len": 8192,
+    "max_num_seqs": 64,
+    "limit_mm_per_prompt": {
+      "image": 0,
+      "video": 0
+    },
+    "enable_lora": true,
+    "max_lora_rank": 16,
+    "max_loras": 1,
+    "seed": 0
+  },
+  "cuda_visible_devices": "0",
+  "worker": "vllm-gpu0",
+  "adapter_dir": null,
+  "adapter_sha256": null,
+  "tokenizer": {
+    "policy": "per-arm-v1",
+    "kind": "base",
+    "source": "AutoTokenizer.from_pretrained(base_model)"
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "max_tokens": 2048,
+    "stop": [
+      "<|im_end|>"
+    ],
+    "seed": 0
+  },
+  "dataset": "val_multi_v1.jsonl",
+  "dataset_sha256": "dad564baf50b249a31ee7aa9de24be4731091b199d3b0f71a7af74a97f956a3f",
+  "prompt_sha256": "99db81627d678346a52c4ddde703c6ef3e7b1c1c17eb1786239a5f3e6d9da1da",
+  "gate": {
+    "passed": true,
+    "verdict": "passed",
+    "reasons": [],
+    "item_ids": [
+      "val-T1-0000-en",
+      "val-T2-0080-en",
+      "val-T3-0130-en",
+      "val-T5-0160-en",
+      "val-T1-0011-en"
+    ],
+    "model_behaviour": [],
+    "pending_fp32_check": []
+  },
+  "degenerate_repetition_items": 33,
+  "seconds": 1613.8,
+  "output_tokens": 227050,
+  "repetition_check": "span20>5",
+  "arm": "E0-3shot",
+  "arm_note": "base model + schema + 3 fixed s0_train examples (T1, T2, T5)",
+  "n_items": 753,
+  "prompt_builder": "pramaan-prompt-v2",
+  "predictions_file": "E0-3shot.jsonl",
+  "predictions_sha256": "c093e97562e0378d57fbb16aeb105adf9184cb10582977257154e06b17d62ae8",
+  "written_utc": "2026-12-16T22:52:16+00:00"
+}

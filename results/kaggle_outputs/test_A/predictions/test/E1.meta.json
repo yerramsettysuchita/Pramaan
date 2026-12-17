@@ -1,0 +1,71 @@
+{
+  "base_model": "/root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "base_model_repo": "Qwen/Qwen3.5-4B",
+  "base_model_commit": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "engine": "vllm",
+  "dtype": "float16",
+  "fake": false,
+  "batch_size": null,
+  "hf_oom_splits": null,
+  "hf_kernels": null,
+  "vllm_settings": {
+    "dtype": "float16",
+    "enforce_eager": true,
+    "gpu_memory_utilization": 0.85,
+    "max_model_len": 8192,
+    "max_num_seqs": 64,
+    "limit_mm_per_prompt": {
+      "image": 0,
+      "video": 0
+    },
+    "enable_lora": true,
+    "max_lora_rank": 16,
+    "max_loras": 1,
+    "seed": 0
+  },
+  "cuda_visible_devices": "1",
+  "worker": "vllm-gpu1",
+  "adapter_dir": null,
+  "adapter_sha256": null,
+  "tokenizer": {
+    "policy": "per-arm-v1",
+    "kind": "base",
+    "source": "AutoTokenizer.from_pretrained(base_model)"
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "max_tokens": 2048,
+    "stop": [
+      "<|im_end|>"
+    ],
+    "seed": 0
+  },
+  "dataset": "test_v1.jsonl",
+  "dataset_sha256": "ae339e52032f6725becc7cac1a928dcda56d01d62f5a3951d989e122d45811d6",
+  "prompt_sha256": "471257381e91819f07d37ed0cd35b32a02068271d26bcdfcd76a5cd886ec76c4",
+  "gate": {
+    "passed": true,
+    "verdict": "passed",
+    "reasons": [],
+    "item_ids": [
+      "test-T1-0000",
+      "test-T2-0800",
+      "test-T3-1300",
+      "test-T5-1600",
+      "test-T5-1671"
+    ],
+    "model_behaviour": [],
+    "pending_fp32_check": []
+  },
+  "degenerate_repetition_items": 8,
+  "seconds": 4048.7,
+  "output_tokens": 516466,
+  "repetition_check": "span20>5",
+  "arm": "E1",
+  "arm_note": "base model + oracle rule-row retrieval (our name index; same resolver as gold)",
+  "n_items": 2000,
+  "prompt_builder": "pramaan-prompt-v2",
+  "predictions_file": "E1.jsonl",
+  "predictions_sha256": "b93aef154429d136d53c12ce3405430d2a1a3bbb920d1a7e8fdd126323751313",
+  "written_utc": "2026-12-16T19:22:54+00:00"
+}

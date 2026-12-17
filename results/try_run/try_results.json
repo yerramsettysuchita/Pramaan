@@ -1,0 +1,124 @@
+[
+  {
+    "item": {
+      "id": "try-000",
+      "task": "TRY",
+      "lang": "en",
+      "prompt": "I'm checking a leave-on product (face cream). Ingredients: AQUA, GLYCERIN, HYDROQUINONE, PHENOXYETHANOL, LINALOOL, PARFUM. Is everything allowed in the EU? Flag any prohibited or restricted ingredient, any required label declaration, and any name you cannot verify.",
+      "inci_text": "AQUA, GLYCERIN, HYDROQUINONE, PHENOXYETHANOL, LINALOOL, PARFUM",
+      "product_type": "leave_on",
+      "product_context": "face cream",
+      "concentrations": null
+    },
+    "arm": "E5",
+    "fake": false,
+    "model_text": "<verdict>{\"flags\":[{\"inci\":\"HYDROQUINONE\",\"rule_id\":\"EU-II-1339\",\"verdict\":\"not_allowed\"},{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LINALOOL\"],\"cannot_verify\":[]}</verdict>\nHYDROQUINONE is a prohibited substance (Annex II/1339); it must not be used in this product. 1 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LINALOOL.",
+    "parsed": true,
+    "claims": [
+      [
+        "flag",
+        "PHENOXYETHANOL",
+        "check_limit (EU-V-29)",
+        null
+      ],
+      [
+        "flag",
+        "HYDROQUINONE",
+        "not_allowed (EU-II-1339)",
+        "wrong verdict (expected check_scope)"
+      ],
+      [
+        "label declaration",
+        "LINALOOL",
+        "",
+        null
+      ]
+    ],
+    "certified": {
+      "flags": [
+        {
+          "inci": "PHENOXYETHANOL",
+          "rule_id": "EU-V-29",
+          "verdict": "check_limit"
+        }
+      ],
+      "label_warnings": [
+        "LINALOOL"
+      ],
+      "cannot_verify": []
+    },
+    "verifier": {
+      "jurisdiction": "EU",
+      "flags": [
+        {
+          "inci": "HYDROQUINONE",
+          "rule_id": "EU-II-1339",
+          "annex": "II",
+          "status": "prohibited",
+          "limit_text": "no conditions stated",
+          "branch": null,
+          "verdict": "check_scope",
+          "reason": "Annex II: prohibited only under a condition the input cannot show: 1,4-Dihydroxybenzene (Hydroquinone), with the exception of entry 14 in Annex III"
+        },
+        {
+          "inci": "HYDROQUINONE",
+          "rule_id": "EU-III-14",
+          "annex": "III",
+          "status": "restricted",
+          "limit_text": "Artificial nail systems [after_mixing] max 0.02% (after mixing for use)",
+          "branch": null,
+          "verdict": "check_scope",
+          "reason": "no branch clearly applies to this product (after-mixing limits apply only to hair dye products); limits: Artificial nail systems [after_mixing] max 0.02% (after mixing for use); product type column: Artificial nail systems"
+        },
+        {
+          "inci": "PHENOXYETHANOL",
+          "rule_id": "EU-V-29",
+          "annex": "V",
+          "status": "allowed_preservative",
+          "limit_text": "max 1%",
+          "branch": {
+            "label": null,
+            "scope": null,
+            "max_pct": 1.0,
+            "min_pct": null,
+            "basis": null,
+            "alt_pct": null,
+            "alt_basis": null,
+            "user": null,
+            "condition": null,
+            "limit_type": "product",
+            "source": "parsed",
+            "note": null
+          },
+          "verdict": "check_limit",
+          "reason": "concentration unknown; limit: max 1%"
+        }
+      ],
+      "label_warnings": [
+        {
+          "inci": "LINALOOL",
+          "rule_id": "EU-III-84",
+          "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+        }
+      ],
+      "cannot_verify": [],
+      "no_restriction": [
+        "AQUA",
+        "GLYCERIN",
+        "PARFUM"
+      ]
+    },
+    "missed": [
+      [
+        "flag",
+        "HYDROQUINONE",
+        "check_scope (EU-II-1339)"
+      ],
+      [
+        "flag",
+        "HYDROQUINONE",
+        "check_scope (EU-III-14)"
+      ]
+    ]
+  }
+]

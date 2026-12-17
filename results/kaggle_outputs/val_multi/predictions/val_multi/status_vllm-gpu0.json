@@ -1,0 +1,10 @@
+{
+  "E0-3shot": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "c093e97562e0378d57fbb16aeb105adf9184cb10582977257154e06b17d62ae8",
+    "seconds": 1613.8,
+    "gate_notes": []
+  }
+}

@@ -1,0 +1,558 @@
+{
+  "mode": "test",
+  "items": "test_v1.jsonl",
+  "items_sha256": "ae339e52032f6725becc7cac1a928dcda56d01d62f5a3951d989e122d45811d6",
+  "base_model": "Qwen/Qwen3.5-4B",
+  "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "engine": "vllm",
+  "fake": false,
+  "n_boot": 1000,
+  "arms": {
+    "E5": {
+      "predictions_sha256": "3d05e0967a7cb08d9744029ea3a1054c61f2038f8208aa4b877ba7bcf6f30fe5",
+      "summary": {
+        "n": 2000,
+        "parse_rate": 0.9995,
+        "flag_precision": 0.7059300283668782,
+        "flag_recall": 0.8423597678916828,
+        "flag_f1": 0.7681340486514294,
+        "rule_consistency": 0.9992246058413027,
+        "hallucinated_rate": 0.006064065063851038,
+        "label_warning_precision": 0.9533148582391814,
+        "label_warning_recall": 0.9065477397121428,
+        "label_warning_f1": 0.9293433083956775,
+        "cannot_verify_precision": 0.2999240698557327,
+        "cannot_verify_recall": 0.5192813321647678,
+        "exact_accuracy": 0.248,
+        "flags_exact_accuracy": 0.47,
+        "explanation_pass_rate": 0.943471735867934,
+        "explanation_checked": 1999,
+        "invented_name_recall": 0.7394957983193278,
+        "false_cannot_verify_per_item": 1.383
+      },
+      "by_task": {
+        "T1": {
+          "n": 800,
+          "parse_rate": 1.0,
+          "flag_precision": 0.7022714981070849,
+          "flag_recall": 0.8520341207349081,
+          "flag_f1": 0.7699377408834865,
+          "rule_consistency": 0.9992248062015504,
+          "hallucinated_rate": 0.006338028169014085,
+          "label_warning_precision": 0.9817127564674398,
+          "label_warning_recall": 0.9068809229501442,
+          "label_warning_f1": 0.9428143071321482,
+          "cannot_verify_precision": 0.19082908754052802,
+          "cannot_verify_recall": 0.47465437788018433,
+          "exact_accuracy": 0.06,
+          "flags_exact_accuracy": 0.3525,
+          "explanation_pass_rate": 0.95125,
+          "explanation_checked": 800,
+          "invented_name_recall": null,
+          "false_cannot_verify_per_item": 2.18375
+        },
+        "T2": {
+          "n": 500,
+          "parse_rate": 1.0,
+          "flag_precision": 0.9382470119521913,
+          "flag_recall": 0.8674033149171271,
+          "flag_f1": 0.9014354066985646,
+          "rule_consistency": 1.0,
+          "hallucinated_rate": 0.0,
+          "label_warning_precision": null,
+          "label_warning_recall": 0.0,
+          "label_warning_f1": 0.0,
+          "cannot_verify_precision": 1.0,
+          "cannot_verify_recall": 1.0,
+          "exact_accuracy": 0.836,
+          "flags_exact_accuracy": 0.864,
+          "explanation_pass_rate": 0.946,
+          "explanation_checked": 500,
+          "invented_name_recall": null,
+          "false_cannot_verify_per_item": 0.0
+        },
+        "T3": {
+          "n": 300,
+          "parse_rate": 1.0,
+          "flag_precision": 0.6764705882352942,
+          "flag_recall": 0.7991525423728814,
+          "flag_f1": 0.7327117327117327,
+          "rule_consistency": 0.9993069993069993,
+          "hallucinated_rate": 0.006166122597025753,
+          "label_warning_precision": 0.8763052208835341,
+          "label_warning_recall": 0.936480686695279,
+          "label_warning_f1": 0.9053941908713693,
+          "cannot_verify_precision": 0.21768707482993196,
+          "cannot_verify_recall": 0.3775811209439528,
+          "exact_accuracy": 0.03666666666666667,
+          "flags_exact_accuracy": 0.2633333333333333,
+          "explanation_pass_rate": 0.9333333333333333,
+          "explanation_checked": 300,
+          "invented_name_recall": null,
+          "false_cannot_verify_per_item": 1.5333333333333334
+        },
+        "T5": {
+          "n": 400,
+          "parse_rate": 0.9975,
+          "flag_precision": 0.6716417910447762,
+          "flag_recall": 0.8478715980460573,
+          "flag_f1": 0.7495373226403454,
+          "rule_consistency": 0.9989440337909187,
+          "hallucinated_rate": 0.006284153005464481,
+          "label_warning_precision": 0.9800664451827242,
+          "label_warning_recall": 0.8932626797880394,
+          "label_warning_f1": 0.9346534653465347,
+          "cannot_verify_precision": 0.5357142857142857,
+          "cannot_verify_recall": 0.6,
+          "exact_accuracy": 0.0475,
+          "flags_exact_accuracy": 0.3675,
+          "explanation_pass_rate": 0.9323308270676691,
+          "explanation_checked": 399,
+          "invented_name_recall": 0.7394957983193278,
+          "false_cannot_verify_per_item": 1.3975
+        }
+      },
+      "output": {
+        "n": 2000,
+        "cap": 2048,
+        "mean_output_tokens": 253.254,
+        "p95_output_tokens": 493,
+        "max_output_tokens": 1136,
+        "hit_cap": 0,
+        "parse_fail_truncated": 0,
+        "parse_fail_malformed": 1,
+        "partial_schema": 0,
+        "degenerate_repetition": 0
+      },
+      "bootstrap": {
+        "exact_accuracy": [
+          0.248,
+          0.2295,
+          0.268
+        ],
+        "flags_exact_accuracy": [
+          0.47,
+          0.4485,
+          0.4925
+        ],
+        "parse_rate": [
+          0.9995,
+          0.9985,
+          1.0
+        ],
+        "flag_f1": [
+          0.7681340486514294,
+          0.7555096926365445,
+          0.7810057513641055
+        ],
+        "label_warning_f1": [
+          0.9293433083956775,
+          0.9220711839784165,
+          0.9365094989664337
+        ],
+        "cannot_verify_recall": [
+          0.5192813321647678,
+          0.49708911777877296,
+          0.5456448911222781
+        ],
+        "explanation_pass_rate": [
+          0.943471735867934,
+          0.933,
+          0.9534767383691846
+        ]
+      },
+      "engine": "vllm",
+      "dtype": "float16",
+      "gate": {
+        "passed": true,
+        "verdict": "passed",
+        "reasons": [],
+        "item_ids": [
+          "test-T1-0000",
+          "test-T2-0800",
+          "test-T3-1300",
+          "test-T5-1600",
+          "test-T5-1671"
+        ],
+        "model_behaviour": [],
+        "pending_fp32_check": []
+      }
+    },
+    "E2": {
+      "predictions_sha256": "c4d6584fdd92c121ecb3332f4dd96e95c0780102a2509223b1eb3c76793bc9e3",
+      "summary": {
+        "n": 2000,
+        "parse_rate": 0.6265,
+        "flag_precision": 0.4131979695431472,
+        "flag_recall": 0.06560283687943262,
+        "flag_f1": 0.11322854360829045,
+        "rule_consistency": 0.08719851576994433,
+        "hallucinated_rate": 0.07873154729360306,
+        "label_warning_precision": 0.5053763440860215,
+        "label_warning_recall": 0.03811068315426718,
+        "label_warning_f1": 0.07087653157398681,
+        "cannot_verify_precision": 0.17857142857142858,
+        "cannot_verify_recall": 0.054776511831726556,
+        "exact_accuracy": 0.0055,
+        "flags_exact_accuracy": 0.0465,
+        "explanation_pass_rate": 0.03112529928172386,
+        "explanation_checked": 1253,
+        "invented_name_recall": 0.10084033613445378,
+        "false_cannot_verify_per_item": 0.2875
+      },
+      "by_task": {
+        "T1": {
+          "n": 800,
+          "parse_rate": 0.8375,
+          "flag_precision": 0.4172661870503597,
+          "flag_recall": 0.09514435695538058,
+          "flag_f1": 0.15495591771306438,
+          "rule_consistency": 0.09517601043024772,
+          "hallucinated_rate": 0.08147578785549578,
+          "label_warning_precision": 0.5078740157480315,
+          "label_warning_recall": 0.05315203955500618,
+          "label_warning_f1": 0.09623274897426333,
+          "cannot_verify_precision": 0.09780439121756487,
+          "cannot_verify_recall": 0.056451612903225805,
+          "exact_accuracy": 0.01,
+          "flags_exact_accuracy": 0.0675,
+          "explanation_pass_rate": 0.0,
+          "explanation_checked": 670,
+          "invented_name_recall": null,
+          "false_cannot_verify_per_item": 0.565
+        },
+        "T2": {
+          "n": 500,
+          "parse_rate": 0.266,
+          "flag_precision": null,
+          "flag_recall": 0.0,
+          "flag_f1": 0.0,
+          "rule_consistency": null,
+          "hallucinated_rate": 0.0,
+          "label_warning_precision": null,
+          "label_warning_recall": 0.0,
+          "label_warning_f1": 0.0,
+          "cannot_verify_precision": 1.0,
+          "cannot_verify_recall": 1.0,
+          "exact_accuracy": 0.0,
+          "flags_exact_accuracy": 0.0,
+          "explanation_pass_rate": 0.12781954887218044,
+          "explanation_checked": 133,
+          "invented_name_recall": null,
+          "false_cannot_verify_per_item": 0.0
+        },
+        "T3": {
+          "n": 300,
+          "parse_rate": 0.37666666666666665,
+          "flag_precision": null,
+          "flag_recall": 0.0,
+          "flag_f1": 0.0,
+          "rule_consistency": null,
+          "hallucinated_rate": 0.0,
+          "label_warning_precision": null,
+          "label_warning_recall": 0.0,
+          "label_warning_f1": 0.0,
+          "cannot_verify_precision": null,
+          "cannot_verify_recall": 0.0,
+          "exact_accuracy": 0.0,
+          "flags_exact_accuracy": 0.013333333333333334,
+          "explanation_pass_rate": 0.19469026548672566,
+          "explanation_checked": 113,
+          "invented_name_recall": null,
+          "false_cannot_verify_per_item": 0.0
+        },
+        "T5": {
+          "n": 400,
+          "parse_rate": 0.8425,
+          "flag_precision": 0.40344827586206894,
+          "flag_recall": 0.08164689462665736,
+          "flag_f1": 0.13580963435867674,
+          "rule_consistency": 0.06752411575562701,
+          "hallucinated_rate": 0.07196969696969698,
+          "label_warning_precision": 0.5,
+          "label_warning_recall": 0.04466313398940197,
+          "label_warning_f1": 0.08200138985406533,
+          "cannot_verify_precision": 0.38190954773869346,
+          "cannot_verify_recall": 0.07069767441860465,
+          "exact_accuracy": 0.0075,
+          "flags_exact_accuracy": 0.0875,
+          "explanation_pass_rate": 0.0,
+          "explanation_checked": 337,
+          "invented_name_recall": 0.10084033613445378,
+          "false_cannot_verify_per_item": 0.3075
+        }
+      },
+      "output": {
+        "n": 2000,
+        "cap": 2048,
+        "mean_output_tokens": 520.34,
+        "p95_output_tokens": 1051,
+        "max_output_tokens": 2048,
+        "hit_cap": 80,
+        "parse_fail_truncated": 78,
+        "parse_fail_malformed": 639,
+        "partial_schema": 1063,
+        "degenerate_repetition": 109
+      },
+      "bootstrap": {
+        "exact_accuracy": [
+          0.0055,
+          0.0025,
+          0.0085
+        ],
+        "flags_exact_accuracy": [
+          0.0465,
+          0.037,
+          0.056
+        ],
+        "parse_rate": [
+          0.6265,
+          0.604,
+          0.6475
+        ],
+        "flag_f1": [
+          0.11322854360829045,
+          0.09643310305935429,
+          0.13047711781888996
+        ],
+        "label_warning_f1": [
+          0.07087653157398681,
+          0.05251396648044693,
+          0.08996815286624203
+        ],
+        "cannot_verify_recall": [
+          0.054776511831726556,
+          0.043710972346119537,
+          0.06714095153401511
+        ],
+        "explanation_pass_rate": [
+          0.03112529928172386,
+          0.0219435736677116,
+          0.04126984126984127
+        ]
+      },
+      "engine": "vllm",
+      "dtype": "float16",
+      "gate": {
+        "passed": true,
+        "verdict": "passed",
+        "reasons": [],
+        "item_ids": [
+          "test-T1-0000",
+          "test-T2-0800",
+          "test-T3-1300",
+          "test-T5-1600",
+          "test-T5-1864"
+        ],
+        "model_behaviour": [],
+        "pending_fp32_check": []
+      }
+    }
+  },
+  "failed_arms": {
+    "S0": {
+      "status": "check_failed",
+      "engine": "hf",
+      "dtype": "float32",
+      "reason": "ImportError: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported",
+      "error_file": "error_hf-fp32.txt",
+      "history": [
+        {
+          "status": "pending_fp32_check",
+          "engine": "vllm",
+          "dtype": "float16",
+          "predictions_sha256": "ecaa8dbd2f182b14520dbae1bcb6da89c3f06dbc2c7ec388e3ac226f997e6e88",
+          "pending_fp32_check": [
+            "test-T3-1300"
+          ],
+          "reason": "test-T3-1300: degenerate repetition in float16; float32 check pending",
+          "seconds": 5557.9
+        }
+      ]
+    },
+    "E4": {
+      "status": "check_failed",
+      "engine": "hf",
+      "dtype": "float32",
+      "reason": "ImportError: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported",
+      "error_file": "error_hf-fp32.txt",
+      "history": [
+        {
+          "status": "pending_fp32_check",
+          "engine": "vllm",
+          "dtype": "float16",
+          "predictions_sha256": "99eceeb660bc834bc78cfeec1f76dbdbcbf4780426cc595dbf56964645b4f709",
+          "pending_fp32_check": [
+            "test-T5-1600"
+          ],
+          "reason": "test-T5-1600: degenerate repetition in float16; float32 check pending",
+          "seconds": 3907.4
+        }
+      ]
+    }
+  },
+  "max_new_tokens": 2048,
+  "tokenizer_check": {
+    "policy": "per-arm-v1",
+    "mode": "test",
+    "split": "test_v1",
+    "intended": {
+      "E0": "AutoTokenizer(base)",
+      "E0-3shot": "AutoTokenizer(base)",
+      "E1": "AutoTokenizer(base)",
+      "E3": "training tokenizer.json",
+      "S0": "training tokenizer.json",
+      "E2": "training tokenizer.json",
+      "E4": "training tokenizer.json",
+      "E5": "training tokenizer.json"
+    },
+    "training_tokenizer_sha256": {
+      "e3_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "s0_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "e2_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "e4_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "e5_v1": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+    },
+    "texts": {
+      "test_v1 \u00b7 E0": 2000,
+      "test_v1 \u00b7 E0-3shot": 2000,
+      "test_v1 \u00b7 E1": 2000,
+      "test_v1 \u00b7 E3": 2000,
+      "test_v1 \u00b7 S0": 2000,
+      "test_v1 \u00b7 E2": 2000,
+      "test_v1 \u00b7 E4": 2000,
+      "test_v1 \u00b7 E5": 2000,
+      "e3_train \u00b7 prompt": 2000,
+      "e3_train \u00b7 full example": 2000
+    },
+    "inference_tokenizer": "AutoTokenizer(Qwen/Qwen3.5-4B@851bf6e8): Qwen3_5Tokenizer",
+    "transformers": "5.20.2",
+    "tokenizers": "0.23.3",
+    "worker_vs_intended": {
+      "test_v1 \u00b7 E0": 0,
+      "test_v1 \u00b7 E0-3shot": 0,
+      "test_v1 \u00b7 E1": 0,
+      "test_v1 \u00b7 E3": 0,
+      "test_v1 \u00b7 S0": 0,
+      "test_v1 \u00b7 E2": 0,
+      "test_v1 \u00b7 E4": 0,
+      "test_v1 \u00b7 E5": 0,
+      "e3_train \u00b7 prompt": 0,
+      "e3_train \u00b7 full example": 0
+    },
+    "worker_vs_vllm_text_tokenization": {
+      "test_v1 \u00b7 E0": 0,
+      "test_v1 \u00b7 E0-3shot": 0,
+      "test_v1 \u00b7 E1": 0,
+      "test_v1 \u00b7 E3": 0,
+      "test_v1 \u00b7 S0": 0,
+      "test_v1 \u00b7 E2": 0,
+      "test_v1 \u00b7 E4": 0,
+      "test_v1 \u00b7 E5": 0,
+      "e3_train \u00b7 prompt": 0,
+      "e3_train \u00b7 full example": 0
+    },
+    "training_tokenizer_vs_vllm_text_tokenization": {
+      "test_v1 \u00b7 E0": 0,
+      "test_v1 \u00b7 E0-3shot": 0,
+      "test_v1 \u00b7 E1": 0,
+      "test_v1 \u00b7 E3": 0,
+      "test_v1 \u00b7 S0": 0,
+      "test_v1 \u00b7 E2": 0,
+      "test_v1 \u00b7 E4": 0,
+      "test_v1 \u00b7 E5": 0,
+      "e3_train \u00b7 prompt": 0,
+      "e3_train \u00b7 full example": 0
+    },
+    "longest_prompt": {
+      "test_v1 \u00b7 E0": 711,
+      "test_v1 \u00b7 E0-3shot": 1856,
+      "test_v1 \u00b7 E1": 3380,
+      "test_v1 \u00b7 E3": 537,
+      "test_v1 \u00b7 S0": 537,
+      "test_v1 \u00b7 E2": 537,
+      "test_v1 \u00b7 E4": 537,
+      "test_v1 \u00b7 E5": 3206
+    }
+  },
+  "paired": {},
+  "skipped_arms": {},
+  "test_protocol": {
+    "statement": "test_v1 is scored once and never used to change anything: arms, prompts and settings were frozen before this run (after the val review and explicit approval).",
+    "frozen_before_run": {
+      "arms": [
+        "E0",
+        "E0-3shot",
+        "E1",
+        "E3",
+        "S0",
+        "E2",
+        "E4",
+        "E5"
+      ],
+      "prompt_builder": "pramaan-prompt-v2",
+      "tokenizer_policy": "per-arm-v1",
+      "sampling": {
+        "temperature": 0.0,
+        "max_tokens": 2048,
+        "stop": [
+          "<|im_end|>"
+        ],
+        "seed": 0
+      },
+      "max_model_len": 8192,
+      "base_model": "Qwen/Qwen3.5-4B",
+      "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "test_parts": {
+        "A": [
+          [
+            "E0-3shot",
+            "E3"
+          ],
+          [
+            "E0",
+            "E1"
+          ]
+        ],
+        "B": [
+          [
+            "S0",
+            "E5"
+          ],
+          [
+            "E2",
+            "E4"
+          ]
+        ]
+      },
+      "n_boot": 1000,
+      "max_new_tokens": 2048,
+      "datasets_built_utc": {
+        "pramaan-code": "2026-12-16T15:58:29+00:00",
+        "pramaan-adapters": "2026-12-14T18:12:39+00:00",
+        "pramaan-test": "2026-12-16T15:34:54+00:00",
+        "pramaan-adapters-e5": "2026-12-16T15:34:54+00:00"
+      },
+      "datasets_manifest_sha256": {
+        "pramaan-code": "93318b28c21e1f54abe6aaa02e5159c68220ff06e0a44ddfcef0f5de9d2efd40",
+        "pramaan-adapters": "5ad5a4f1f4a5ead0aadfd81324d5928588e4eebfb356b689e240d6ad0ab75ea0",
+        "pramaan-test": "758c72edfa436c1f7c8b0453af3fb7d9d7b7a815e8a9e5e4cef8d41d5264335c",
+        "pramaan-adapters-e5": "e42aa666dea26a71fadbca5f1c8fd7046a443c98a1f9397f3b92f146878bf691"
+      },
+      "test_v1_sha256": "ae339e52032f6725becc7cac1a928dcda56d01d62f5a3951d989e122d45811d6"
+    },
+    "part": "B",
+    "part_worker_groups": [
+      [
+        "S0",
+        "E5"
+      ],
+      [
+        "E2",
+        "E4"
+      ]
+    ],
+    "started_utc": "2026-12-16T18:10:04Z"
+  },
+  "cross_lingual": {}
+}

@@ -1,0 +1,318 @@
+{
+ "what": "exact normalised-name match against the public rule table vs the gold rule rows",
+ "post_hoc": true,
+ "model_run": false,
+ "rules_csv_sha256": "4b7c7ea806a1564451ed49482320cc135fbe1e069232efda687ae1e839ce980a",
+ "sets": {
+  "val_v1": {
+   "items_sha256": "c73eb1fcc6fe96c3f8f15c4caeb55d6cd7c6e512a1d69d36e4b1a2d27f71e9d7",
+   "all": {
+    "n_items": 200,
+    "answer_rules": {
+     "gold_rows": 831,
+     "found": 808,
+     "recall": 0.9723225030084236,
+     "items_with_gold_rows": 183,
+     "items_all_found": 172,
+     "items_all_found_rate": 0.9398907103825137,
+     "retrieved_rows": 979,
+     "missed_why": {
+      "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 23
+     },
+     "retrieved_rows_not_in_context_rules": 104
+    },
+    "context_rules": {
+     "gold_rows": 916,
+     "found": 875,
+     "recall": 0.9552401746724891,
+     "items_with_gold_rows": 187,
+     "items_all_found": 176,
+     "items_all_found_rate": 0.9411764705882353,
+     "retrieved_rows": 979,
+     "missed_why": {
+      "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 41
+     }
+    }
+   },
+   "by_task": {
+    "T1": {
+     "n_items": 80,
+     "answer_rules": {
+      "gold_rows": 366,
+      "found": 354,
+      "recall": 0.9672131147540983,
+      "items_with_gold_rows": 68,
+      "items_all_found": 64,
+      "items_all_found_rate": 0.9411764705882353,
+      "retrieved_rows": 430,
+      "missed_why": {
+       "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 12
+      },
+      "retrieved_rows_not_in_context_rules": 44
+     },
+     "context_rules": {
+      "gold_rows": 404,
+      "found": 386,
+      "recall": 0.9554455445544554,
+      "items_with_gold_rows": 71,
+      "items_all_found": 67,
+      "items_all_found_rate": 0.9436619718309859,
+      "retrieved_rows": 430,
+      "missed_why": {
+       "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 18
+      }
+     }
+    },
+    "T2": {
+     "n_items": 50,
+     "answer_rules": {
+      "gold_rows": 52,
+      "found": 52,
+      "recall": 1.0,
+      "items_with_gold_rows": 50,
+      "items_all_found": 50,
+      "items_all_found_rate": 1.0,
+      "retrieved_rows": 55,
+      "missed_why": {},
+      "retrieved_rows_not_in_context_rules": 1
+     },
+     "context_rules": {
+      "gold_rows": 54,
+      "found": 54,
+      "recall": 1.0,
+      "items_with_gold_rows": 50,
+      "items_all_found": 50,
+      "items_all_found_rate": 1.0,
+      "retrieved_rows": 55,
+      "missed_why": {}
+     }
+    },
+    "T3": {
+     "n_items": 30,
+     "answer_rules": {
+      "gold_rows": 222,
+      "found": 217,
+      "recall": 0.9774774774774775,
+      "items_with_gold_rows": 30,
+      "items_all_found": 27,
+      "items_all_found_rate": 0.9,
+      "retrieved_rows": 259,
+      "missed_why": {
+       "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 5
+      },
+      "retrieved_rows_not_in_context_rules": 21
+     },
+     "context_rules": {
+      "gold_rows": 250,
+      "found": 238,
+      "recall": 0.952,
+      "items_with_gold_rows": 30,
+      "items_all_found": 27,
+      "items_all_found_rate": 0.9,
+      "retrieved_rows": 259,
+      "missed_why": {
+       "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 12
+      }
+     }
+    },
+    "T5": {
+     "n_items": 40,
+     "answer_rules": {
+      "gold_rows": 191,
+      "found": 185,
+      "recall": 0.9685863874345549,
+      "items_with_gold_rows": 35,
+      "items_all_found": 31,
+      "items_all_found_rate": 0.8857142857142857,
+      "retrieved_rows": 235,
+      "missed_why": {
+       "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 6
+      },
+      "retrieved_rows_not_in_context_rules": 38
+     },
+     "context_rules": {
+      "gold_rows": 208,
+      "found": 197,
+      "recall": 0.9471153846153846,
+      "items_with_gold_rows": 36,
+      "items_all_found": 32,
+      "items_all_found_rate": 0.8888888888888888,
+      "retrieved_rows": 235,
+      "missed_why": {
+       "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 11
+      }
+     }
+    }
+   }
+  },
+  "test_v1": {
+   "items_sha256": "ae339e52032f6725becc7cac1a928dcda56d01d62f5a3951d989e122d45811d6",
+   "all": {
+    "n_items": 2000,
+    "answer_rules": {
+     "gold_rows": 10333,
+     "found": 9982,
+     "recall": 0.966031162295558,
+     "items_with_gold_rows": 1954,
+     "items_all_found": 1757,
+     "items_all_found_rate": 0.8991811668372569,
+     "retrieved_rows": 11891,
+     "missed_why": {
+      "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 351
+     },
+     "retrieved_rows_not_in_context_rules": 704
+    },
+    "context_rules": {
+     "gold_rows": 11843,
+     "found": 11187,
+     "recall": 0.9446086295702103,
+     "items_with_gold_rows": 1973,
+     "items_all_found": 1754,
+     "items_all_found_rate": 0.8890015205271161,
+     "retrieved_rows": 11891,
+     "missed_why": {
+      "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 656
+     }
+    }
+   },
+   "by_task": {
+    "T1": {
+     "n_items": 800,
+     "answer_rules": {
+      "gold_rows": 5073,
+      "found": 4904,
+      "recall": 0.9666863788685196,
+      "items_with_gold_rows": 770,
+      "items_all_found": 674,
+      "items_all_found_rate": 0.8753246753246753,
+      "retrieved_rows": 5825,
+      "missed_why": {
+       "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 169
+      },
+      "retrieved_rows_not_in_context_rules": 366
+     },
+     "context_rules": {
+      "gold_rows": 5782,
+      "found": 5459,
+      "recall": 0.9441369768246282,
+      "items_with_gold_rows": 780,
+      "items_all_found": 672,
+      "items_all_found_rate": 0.8615384615384616,
+      "retrieved_rows": 5825,
+      "missed_why": {
+       "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 323
+      }
+     }
+    },
+    "T2": {
+     "n_items": 500,
+     "answer_rules": {
+      "gold_rows": 571,
+      "found": 571,
+      "recall": 1.0,
+      "items_with_gold_rows": 500,
+      "items_all_found": 500,
+      "items_all_found_rate": 1.0,
+      "retrieved_rows": 586,
+      "missed_why": {},
+      "retrieved_rows_not_in_context_rules": 2
+     },
+     "context_rules": {
+      "gold_rows": 584,
+      "found": 584,
+      "recall": 1.0,
+      "items_with_gold_rows": 500,
+      "items_all_found": 500,
+      "items_all_found_rate": 1.0,
+      "retrieved_rows": 586,
+      "missed_why": {}
+     }
+    },
+    "T3": {
+     "n_items": 300,
+     "answer_rules": {
+      "gold_rows": 2143,
+      "found": 2073,
+      "recall": 0.9673355109659356,
+      "items_with_gold_rows": 295,
+      "items_all_found": 255,
+      "items_all_found_rate": 0.864406779661017,
+      "retrieved_rows": 2552,
+      "missed_why": {
+       "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 70
+      },
+      "retrieved_rows_not_in_context_rules": 143
+     },
+     "context_rules": {
+      "gold_rows": 2539,
+      "found": 2409,
+      "recall": 0.9487987396612839,
+      "items_with_gold_rows": 300,
+      "items_all_found": 256,
+      "items_all_found_rate": 0.8533333333333334,
+      "retrieved_rows": 2552,
+      "missed_why": {
+       "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 130
+      }
+     }
+    },
+    "T5": {
+     "n_items": 400,
+     "answer_rules": {
+      "gold_rows": 2546,
+      "found": 2434,
+      "recall": 0.9560094265514533,
+      "items_with_gold_rows": 389,
+      "items_all_found": 328,
+      "items_all_found_rate": 0.8431876606683805,
+      "retrieved_rows": 2928,
+      "missed_why": {
+       "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 112
+      },
+      "retrieved_rows_not_in_context_rules": 193
+     },
+     "context_rules": {
+      "gold_rows": 2938,
+      "found": 2735,
+      "recall": 0.9309053778080327,
+      "items_with_gold_rows": 393,
+      "items_all_found": 326,
+      "items_all_found_rate": 0.8295165394402035,
+      "retrieved_rows": 2928,
+      "missed_why": {
+       "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 203
+      }
+     }
+    }
+   },
+   "unseen_rule_items": {
+    "n_items": 714,
+    "answer_rules": {
+     "gold_rows": 4809,
+     "found": 4608,
+     "recall": 0.958203368683718,
+     "items_with_gold_rows": 700,
+     "items_all_found": 591,
+     "items_all_found_rate": 0.8442857142857143,
+     "retrieved_rows": 5522,
+     "missed_why": {
+      "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 201
+     },
+     "retrieved_rows_not_in_context_rules": 229
+    },
+    "context_rules": {
+     "gold_rows": 5680,
+     "found": 5293,
+     "recall": 0.9318661971830986,
+     "items_with_gold_rows": 714,
+     "items_all_found": 594,
+     "items_all_found_rate": 0.8319327731092437,
+     "retrieved_rows": 5522,
+     "missed_why": {
+      "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 387
+     }
+    }
+   }
+  }
+ }
+}

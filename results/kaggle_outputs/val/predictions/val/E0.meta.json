@@ -1,0 +1,75 @@
+{
+  "base_model": "/root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "base_model_repo": "Qwen/Qwen3.5-4B",
+  "base_model_commit": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "engine": "vllm",
+  "dtype": "float16",
+  "fake": false,
+  "batch_size": null,
+  "hf_oom_splits": null,
+  "hf_kernels": null,
+  "vllm_settings": {
+    "dtype": "float16",
+    "enforce_eager": true,
+    "gpu_memory_utilization": 0.85,
+    "max_model_len": 8192,
+    "max_num_seqs": 64,
+    "limit_mm_per_prompt": {
+      "image": 0,
+      "video": 0
+    },
+    "enable_lora": true,
+    "max_lora_rank": 16,
+    "max_loras": 1,
+    "seed": 0
+  },
+  "cuda_visible_devices": "0",
+  "worker": "vllm-gpu0",
+  "adapter_dir": null,
+  "adapter_sha256": null,
+  "tokenizer": {
+    "policy": "per-arm-v1",
+    "kind": "base",
+    "source": "AutoTokenizer.from_pretrained(base_model)"
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "max_tokens": 2048,
+    "stop": [
+      "<|im_end|>"
+    ],
+    "seed": 0
+  },
+  "dataset": "val_v1.jsonl",
+  "dataset_sha256": "c73eb1fcc6fe96c3f8f15c4caeb55d6cd7c6e512a1d69d36e4b1a2d27f71e9d7",
+  "prompt_sha256": "d7b43879ffd1e6d5476dc112d5bcd668af06029cfe478ba9810f75e5445b6109",
+  "gate": {
+    "passed": true,
+    "verdict": "passed",
+    "reasons": [
+      "val-T1-0011: degenerate repetition in float16, reproduced in float32 earlier (fp32_repetition_evidence_v1.json: Kaggle run 1, transformers float32 gate (E0.gate.hf-float32.json)): model behaviour, kept and scored as wrong"
+    ],
+    "item_ids": [
+      "val-T1-0000",
+      "val-T2-0080",
+      "val-T3-0130",
+      "val-T5-0160",
+      "val-T1-0011"
+    ],
+    "model_behaviour": [
+      "val-T1-0011"
+    ],
+    "pending_fp32_check": []
+  },
+  "degenerate_repetition_items": 10,
+  "seconds": 426.0,
+  "output_tokens": 52381,
+  "repetition_check": "span20>5",
+  "arm": "E0",
+  "arm_note": "base model, zero-shot (schema stated in the system message)",
+  "n_items": 200,
+  "prompt_builder": "pramaan-prompt-v2",
+  "predictions_file": "E0.jsonl",
+  "predictions_sha256": "d5cabf0b302201e4427682d07b353a416ff6974b6e263ab55ae66de13943e103",
+  "written_utc": "2026-12-16T17:31:38+00:00"
+}

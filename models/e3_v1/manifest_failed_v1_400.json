@@ -1,0 +1,36 @@
+{
+  "arm": "E3",
+  "payload": {
+    "dataset_id": "ab93b234-0b14-49d3-9e0e-0608f7f57996",
+    "model": "Qwen/Qwen3.5-4B",
+    "training_method": "instruction",
+    "data_format": "chat",
+    "column_mapping": {
+      "prompt": "prompt",
+      "completion": "completion"
+    },
+    "hyperparams": {
+      "training_type": "lora",
+      "n_epochs": 2.0,
+      "learning_rate": 0.0001,
+      "batch_size": "max",
+      "lora_r": 16.0,
+      "lora_alpha": 32.0,
+      "lora_dropout": 0.0,
+      "lora_trainable_modules": "all-linear",
+      "lr_scheduler_type": "cosine",
+      "min_lr_ratio": 0.1,
+      "scheduler_num_cycles": 0.5,
+      "warmup_ratio": 0.03,
+      "max_grad_norm": 1.0,
+      "weight_decay": 0.0,
+      "train_on_inputs": false
+    },
+    "augmentation_domain_rows": 0,
+    "augmentation_general_rows": 0,
+    "max_iterations": 1,
+    "idempotency_key": "pramaan-train-e3-v1"
+  },
+  "credits_before": 1029.0,
+  "launched_utc": "2026-12-02T17:32:04+00:00"
+}

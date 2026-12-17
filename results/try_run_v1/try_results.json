@@ -1,0 +1,407 @@
+[
+  {
+    "item": {
+      "id": "try-000",
+      "task": "TRY",
+      "lang": "en",
+      "prompt": "I'm checking a leave-on product (face cream). Ingredients: AQUA, GLYCERIN, HYDROQUINONE, PHENOXYETHANOL, LINALOOL, PARFUM. Is everything allowed in the EU? Flag any prohibited or restricted ingredient, any required label declaration, and any name you cannot verify.",
+      "inci_text": "AQUA, GLYCERIN, HYDROQUINONE, PHENOXYETHANOL, LINALOOL, PARFUM",
+      "product_type": "leave_on",
+      "product_context": "face cream",
+      "concentrations": null
+    },
+    "arm": "E5",
+    "fake": false,
+    "model_text": "<verdict>{\"flags\":[{\"inci\":\"HYDROQUINONE\",\"rule_id\":\"EU-II-1339\",\"verdict\":\"not_allowed\"},{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LINALOOL\"],\"cannot_verify\":[]}</verdict>\nHYDROQUINONE is a prohibited substance (Annex II/1339); it must not be used in this product. 1 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LINALOOL.",
+    "parsed": true,
+    "claims": [
+      [
+        "flag",
+        "PHENOXYETHANOL",
+        "check_limit (EU-V-29)",
+        null
+      ],
+      [
+        "flag",
+        "HYDROQUINONE",
+        "not_allowed (EU-II-1339)",
+        "wrong verdict (expected check_scope)"
+      ],
+      [
+        "label declaration",
+        "LINALOOL",
+        "",
+        null
+      ]
+    ],
+    "certified": {
+      "flags": [
+        {
+          "inci": "PHENOXYETHANOL",
+          "rule_id": "EU-V-29",
+          "verdict": "check_limit"
+        }
+      ],
+      "label_warnings": [
+        "LINALOOL"
+      ],
+      "cannot_verify": []
+    },
+    "needs_check": [
+      {
+        "inci": "HYDROQUINONE",
+        "rule_id": "EU-II-1339",
+        "claimed": "not_allowed",
+        "verifier": "check_scope",
+        "reason": "Annex II: prohibited only under a condition the input cannot show: 1,4-Dihydroxybenzene (Hydroquinone), with the exception of entry 14 in Annex III",
+        "exception": "1,4-Dihydroxybenzene (Hydroquinone), with the exception of entry 14 in Annex III. EU-III-14: Artificial nail systems [after_mixing] max 0.02% (after mixing for use)"
+      }
+    ],
+    "missed": [
+      [
+        "flag",
+        "HYDROQUINONE",
+        "check_scope (EU-II-1339)"
+      ],
+      [
+        "flag",
+        "HYDROQUINONE",
+        "check_scope (EU-III-14)"
+      ]
+    ],
+    "added": [
+      [
+        "flag",
+        "HYDROQUINONE",
+        "check_scope (EU-III-14)",
+        "no branch clearly applies to this product (after-mixing limits apply only to hair dye products); limits: Artificial nail systems [after_mixing] max 0.02% (after mixing for use); product type column: Artificial nail systems"
+      ]
+    ],
+    "verifier": {
+      "jurisdiction": "EU",
+      "flags": [
+        {
+          "inci": "HYDROQUINONE",
+          "rule_id": "EU-II-1339",
+          "annex": "II",
+          "status": "prohibited",
+          "limit_text": "no conditions stated",
+          "branch": null,
+          "verdict": "check_scope",
+          "reason": "Annex II: prohibited only under a condition the input cannot show: 1,4-Dihydroxybenzene (Hydroquinone), with the exception of entry 14 in Annex III"
+        },
+        {
+          "inci": "HYDROQUINONE",
+          "rule_id": "EU-III-14",
+          "annex": "III",
+          "status": "restricted",
+          "limit_text": "Artificial nail systems [after_mixing] max 0.02% (after mixing for use)",
+          "branch": null,
+          "verdict": "check_scope",
+          "reason": "no branch clearly applies to this product (after-mixing limits apply only to hair dye products); limits: Artificial nail systems [after_mixing] max 0.02% (after mixing for use); product type column: Artificial nail systems"
+        },
+        {
+          "inci": "PHENOXYETHANOL",
+          "rule_id": "EU-V-29",
+          "annex": "V",
+          "status": "allowed_preservative",
+          "limit_text": "max 1%",
+          "branch": {
+            "label": null,
+            "scope": null,
+            "max_pct": 1.0,
+            "min_pct": null,
+            "basis": null,
+            "alt_pct": null,
+            "alt_basis": null,
+            "user": null,
+            "condition": null,
+            "limit_type": "product",
+            "source": "parsed",
+            "note": null
+          },
+          "verdict": "check_limit",
+          "reason": "concentration unknown; limit: max 1%"
+        }
+      ],
+      "label_warnings": [
+        {
+          "inci": "LINALOOL",
+          "rule_id": "EU-III-84",
+          "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+        }
+      ],
+      "cannot_verify": [],
+      "no_restriction": [
+        "AQUA",
+        "GLYCERIN",
+        "PARFUM"
+      ]
+    }
+  },
+  {
+    "item": {
+      "id": "try-001",
+      "task": "TRY",
+      "lang": "hi",
+      "prompt": "मैं एक रिन्स-ऑफ उत्पाद (साबुन) की जाँच कर रहा हूँ। सामग्री: SODIUM TALLOWATE, SODIUM COCOATE, AQUA, GLYCERIN, PARFUM, SODIUM CHLORIDE, TETRASODIUM ETIDRONATE, CI 77891। क्या यूरोपीय संघ (EU) में सब कुछ अनुमति प्राप्त है? किसी भी प्रतिबंधित या सीमित सामग्री, किसी भी आवश्यक लेबल घोषणा, और किसी भी ऐसे नाम को चिह्नित करें जिसे मैं सत्यापित नहीं कर सकता।",
+      "inci_text": "SODIUM TALLOWATE, SODIUM COCOATE, AQUA, GLYCERIN, PARFUM, SODIUM CHLORIDE, TETRASODIUM ETIDRONATE, CI 77891",
+      "product_type": "rinse_off",
+      "product_context": "soap",
+      "concentrations": null
+    },
+    "arm": "E5",
+    "fake": false,
+    "model_text": "<verdict>{\"flags\":[{\"inci\":\"TETRASODIUM ETIDRONATE\",\"rule_id\":\"EU-III-53\",\"verdict\":\"check_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\nTETRASODIUM ETIDRONATE is a restricted substance (Annex III/53) up to 0.2 % in soap; the concentration is not given, so it must be checked.",
+    "parsed": true,
+    "claims": [
+      [
+        "flag",
+        "TETRASODIUM ETIDRONATE",
+        "check_limit (EU-III-53)",
+        null
+      ]
+    ],
+    "certified": {
+      "flags": [
+        {
+          "inci": "TETRASODIUM ETIDRONATE",
+          "rule_id": "EU-III-53",
+          "verdict": "check_limit"
+        }
+      ],
+      "label_warnings": [],
+      "cannot_verify": []
+    },
+    "needs_check": [],
+    "missed": [],
+    "added": [],
+    "verifier": {
+      "jurisdiction": "EU",
+      "flags": [
+        {
+          "inci": "TETRASODIUM ETIDRONATE",
+          "rule_id": "EU-III-53",
+          "annex": "III",
+          "status": "restricted",
+          "limit_text": "(a) Hair product max 1.5% (as etidronic acid); (b) Soap max 0.2% (as etidronic acid)",
+          "branch": {
+            "label": "b",
+            "scope": "Soap",
+            "max_pct": 0.2,
+            "min_pct": null,
+            "basis": "as etidronic acid",
+            "alt_pct": null,
+            "alt_basis": null,
+            "user": null,
+            "condition": null,
+            "limit_type": "product",
+            "source": "parsed",
+            "note": null
+          },
+          "verdict": "check_limit",
+          "reason": "concentration unknown; limit: (b) Soap max 0.2% (as etidronic acid)"
+        }
+      ],
+      "label_warnings": [],
+      "cannot_verify": [],
+      "no_restriction": [
+        "SODIUM TALLOWATE",
+        "SODIUM COCOATE",
+        "AQUA",
+        "GLYCERIN",
+        "PARFUM",
+        "SODIUM CHLORIDE",
+        "CI 77891"
+      ]
+    }
+  },
+  {
+    "item": {
+      "id": "try-002",
+      "task": "TRY",
+      "lang": "te",
+      "prompt": "ఇది ఒక లీవ్-ఆన్ ఉత్పత్తి (యూ డి కోలొగ్న్, ఫైన్ ఫ్రెగ్రెన్స్) యొక్క పదార్థాల జాబితా: ALCOHOL DENAT, AQUA, PARFUM, LIMONENE, LINALOOL, PEG-40 HYDROGENATED CASTOR OIL, CITRAL, EUGENOL, COUMARIN, LACTIC ACID, CI 19140, CI 42090. EU కాస్మెటిక్స్ రెగ్యులేషన్ (EC) No 1223/2009 ప్రకారం, ఈ పదార్థాలలో ఏవి నిషిద్ధించబడ్డాయి లేదా పరిమితం చేయబడ్డాయి, మరియు ఏదైనా లేబుల్ హెచ్చరిక అవసరమా?",
+      "inci_text": "ALCOHOL DENAT, AQUA, PARFUM, LIMONENE, LINALOOL, PEG-40 HYDROGENATED CASTOR OIL, CITRAL, EUGENOL, COUMARIN, LACTIC ACID, CI 19140, CI 42090",
+      "product_type": "leave_on",
+      "product_context": "eau de cologne, fine fragrance",
+      "concentrations": null
+    },
+    "arm": "E5",
+    "fake": false,
+    "model_text": "<verdict>{\"flags\":[{\"inci\":\"LIMONENE\",\"rule_id\":\"EU-III-88\",\"verdict\":\"check_limit\"},{\"inci\":\"CITRAL\",\"rule_id\":\"EU-III-70\",\"verdict\":\"check_limit\"},{\"inci\":\"CI 19140\",\"rule_id\":\"EU-III-189\",\"verdict\":\"check_scope\"},{\"inci\":\"CI 42090\",\"rule_id\":\"EU-III-190\",\"verdict\":\"check_scope\"}],\"label_warnings\":[\"LIMONENE\",\"LINALOOL\",\"CITRAL\",\"EUGENOL\",\"COUMARIN\"],\"cannot_verify\":[\"PEG-40 HYDROGENATED CASTOR OIL\"]}</verdict>\nLIMONENE is a restricted substance (Annex III/88) up to 0.01 % in rinse-off products; the concentration is not given, so it must be checked. 3 more restricted-ingredient flag(s) are listed in the verdict; fragrance-allergen labelling applies to LIMONENE, LINALOOL, CITRAL and 2 more; PEG-40 HYDROGENATED CASTOR OIL cannot be verified against the EU glossary.",
+    "parsed": true,
+    "claims": [
+      [
+        "flag",
+        "CI 19140",
+        "check_scope (EU-III-189)",
+        null
+      ],
+      [
+        "flag",
+        "CI 42090",
+        "check_scope (EU-III-190)",
+        null
+      ],
+      [
+        "flag",
+        "LIMONENE",
+        "check_limit (EU-III-88)",
+        "rule does not apply to this ingredient in this product"
+      ],
+      [
+        "flag",
+        "CITRAL",
+        "check_limit (EU-III-70)",
+        "wrong verdict (expected check_scope)"
+      ],
+      [
+        "label declaration",
+        "LIMONENE",
+        "",
+        null
+      ],
+      [
+        "label declaration",
+        "LINALOOL",
+        "",
+        null
+      ],
+      [
+        "label declaration",
+        "CITRAL",
+        "",
+        null
+      ],
+      [
+        "label declaration",
+        "EUGENOL",
+        "",
+        null
+      ],
+      [
+        "label declaration",
+        "COUMARIN",
+        "",
+        null
+      ],
+      [
+        "cannot verify",
+        "PEG-40 HYDROGENATED CASTOR OIL",
+        "",
+        "the verifier knows this name, or it is not in the list"
+      ]
+    ],
+    "certified": {
+      "flags": [
+        {
+          "inci": "CI 19140",
+          "rule_id": "EU-III-189",
+          "verdict": "check_scope"
+        },
+        {
+          "inci": "CI 42090",
+          "rule_id": "EU-III-190",
+          "verdict": "check_scope"
+        }
+      ],
+      "label_warnings": [
+        "LIMONENE",
+        "LINALOOL",
+        "CITRAL",
+        "EUGENOL",
+        "COUMARIN"
+      ],
+      "cannot_verify": []
+    },
+    "needs_check": [
+      {
+        "inci": "CITRAL",
+        "rule_id": "EU-III-70",
+        "claimed": "check_limit",
+        "verifier": "check_scope",
+        "reason": "no branch clearly applies to this product; limits: (a) Lip make-up products, lipstick, lip salves max 0.11%; (b) Deodorants and antiperspirants max 0.032%; (c) Eye products, face make-up and make-up remover max 0.65%; (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) max 0.6%; (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products max 0.15%; (f) Oral products max 0.35%; (g) Hair leave-on products max 1.2%; (h) Skin and hair rinse-off products max 1.2%; (i) Leave-on products for the anogenital area (baby wipes and intimate wipes) max 0.063%; product type column: (a) Lip make-up products, lipstick, lip salves (b) Deodorants and antiperspirants (c) Eye products, face make-up and make-up remover (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products (f) Oral products (g) Hair leave-on products (h) Skin and hair rinse-off products (i) Leave-on products for the anogenital area (baby wipes and intimate wipes)",
+        "exception": null
+      }
+    ],
+    "missed": [
+      [
+        "flag",
+        "CITRAL",
+        "check_scope (EU-III-70)"
+      ]
+    ],
+    "added": [],
+    "verifier": {
+      "jurisdiction": "EU",
+      "flags": [
+        {
+          "inci": "CITRAL",
+          "rule_id": "EU-III-70",
+          "annex": "III",
+          "status": "restricted",
+          "limit_text": "(a) Lip make-up products, lipstick, lip salves max 0.11%; (b) Deodorants and antiperspirants max 0.032%; (c) Eye products, face make-up and make-up remover max 0.65%; (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) max 0.6%; (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products max 0.15%; (f) Oral products max 0.35%; (g) Hair leave-on products max 1.2%; (h) Skin and hair rinse-off products max 1.2%; (i) Leave-on products for the anogenital area (baby wipes and intimate wipes) max 0.063%",
+          "branch": null,
+          "verdict": "check_scope",
+          "reason": "no branch clearly applies to this product; limits: (a) Lip make-up products, lipstick, lip salves max 0.11%; (b) Deodorants and antiperspirants max 0.032%; (c) Eye products, face make-up and make-up remover max 0.65%; (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) max 0.6%; (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products max 0.15%; (f) Oral products max 0.35%; (g) Hair leave-on products max 1.2%; (h) Skin and hair rinse-off products max 1.2%; (i) Leave-on products for the anogenital area (baby wipes and intimate wipes) max 0.063%; product type column: (a) Lip make-up products, lipstick, lip salves (b) Deodorants and antiperspirants (c) Eye products, face make-up and make-up remover (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products (f) Oral products (g) Hair leave-on products (h) Skin and hair rinse-off products (i) Leave-on products for the anogenital area (baby wipes and intimate wipes)"
+        },
+        {
+          "inci": "CI 19140",
+          "rule_id": "EU-III-189",
+          "annex": "III",
+          "status": "restricted",
+          "limit_text": "Hair dye substance in non-oxidative hair dye products max 0.5%",
+          "branch": null,
+          "verdict": "check_scope",
+          "reason": "no branch clearly applies to this product; limits: Hair dye substance in non-oxidative hair dye products max 0.5%; product type column: Hair dye substance in non-oxidative hair dye products"
+        },
+        {
+          "inci": "CI 42090",
+          "rule_id": "EU-III-190",
+          "annex": "III",
+          "status": "restricted",
+          "limit_text": "Hair dye substance in non-oxidative hair dye products max 0.5%",
+          "branch": null,
+          "verdict": "check_scope",
+          "reason": "no branch clearly applies to this product; limits: Hair dye substance in non-oxidative hair dye products max 0.5%; product type column: Hair dye substance in non-oxidative hair dye products"
+        }
+      ],
+      "label_warnings": [
+        {
+          "inci": "LIMONENE",
+          "rule_id": "EU-III-88",
+          "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+        },
+        {
+          "inci": "LINALOOL",
+          "rule_id": "EU-III-84",
+          "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+        },
+        {
+          "inci": "CITRAL",
+          "rule_id": "EU-III-70",
+          "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+        },
+        {
+          "inci": "EUGENOL",
+          "rule_id": "EU-III-71",
+          "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+        },
+        {
+          "inci": "COUMARIN",
+          "rule_id": "EU-III-77",
+          "reason": "declare if above 0.001% (leave-on) or 0.01% (rinse-off)"
+        }
+      ],
+      "cannot_verify": [],
+      "no_restriction": [
+        "ALCOHOL DENAT",
+        "AQUA",
+        "PARFUM",
+        "PEG-40 HYDROGENATED CASTOR OIL",
+        "LACTIC ACID"
+      ]
+    }
+  }
+]

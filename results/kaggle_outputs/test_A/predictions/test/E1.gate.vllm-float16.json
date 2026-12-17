@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "verdict": "passed",
+  "reasons": [],
+  "model_behaviour": [],
+  "pending_fp32_check": [],
+  "findings": [],
+  "item_ids": [
+    "test-T1-0000",
+    "test-T2-0800",
+    "test-T3-1300",
+    "test-T5-1600",
+    "test-T5-1671"
+  ],
+  "outputs": [
+    {
+      "id": "test-T1-0000",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"VIOLET 2\",\"rule_id\":\"EU-II-1363\",\"verdict\":\"not_allowed\"},{\"inci\":\"GREEN 6\",\"rule_id\":\"EU-II-1363\",\"verdict\":\"not_allowed\"}],\"label_warnings\":[\"FRAGRANCE\"],\"cannot_verify\":[]}</verdict>\n\nVIOLET 2 and GREEN 6 are prohibited colourants in Annex II of the EU Cosmetics Regulation, making them illegal in this leave-on product. The ingredient FRAGRANCE must be declared on the label if it contains any of the 26 fragrance allergens.",
+      "n_output_tokens": 128
+    },
+    {
+      "id": "test-T2-0800",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"2,7-NAPHTHALENEDIOL\",\"rule_id\":\"EU-III-216\",\"verdict\":\"within_limit\"}],\"label_warnings\":[\"The mixing ratio. Hair colourants can cause severe allergic reactions. Read and follow instructions. This product...\"],\"cannot_verify\":[]}</verdict>\n\nThe ingredient 2,7-NAPHTHALENEDIOL is permitted at 0.5% in oxidative hair dye products, which is below the maximum limit of 1% after mixing. The provided label warnings regarding mixing ratios and allergic reactions are mandatory for this specific product type.",
+      "n_output_tokens": 130
+    },
+    {
+      "id": "test-T3-1300",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"CALCIUM CARBONATE\",\"rule_id\":\"EU-IV-124\",\"verdict\":\"within_limit\"},{\"inci\":\"SODIUM MONOFLUOROPHOSPHATE\",\"rule_id\":\"EU-III-27\",\"verdict\":\"within_limit\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-III-321\",\"verdict\":\"within_limit\"},{\"inci\":\"CI 77891 (TITANIUM DIOXIDE)\",\"rule_id\":\"EU-VI-27\",\"verdict\":\"within_limit\"},{\"inci\":\"LIMONENE\",\"rule_id\":\"EU-III-88\",\"verdict\":\"within_limit\"}],\"label_warnings\":[\"LIMONENE\",\"EUGÉNOL\"],\"cannot_verify\":[]}</verdict>\n\nThe rinse-off product (toothpaste) contains Limonene at 0.012%, which exceeds the 0.01% threshold for rinse-off products, requiring it to be declared in the ingredient list. Additionally, Eugenol is a fragrance allergen present in the formula and must be named on the label.",
+      "n_output_tokens": 251
+    },
+    {
+      "id": "test-T5-1600",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"CINNAMOMUM ZEYLANICUM BARK OIL\",\"rule_id\":\"EU-III-349\",\"verdict\":\"check_limit\"},{\"inci\":\"CINNAMAL\",\"rule_id\":\"EU-III-76\",\"verdict\":\"check_limit\"},{\"inci\":\"CITRAL\",\"rule_id\":\"EU-III-70\",\"verdict\":\"check_limit\"},{\"inci\":\"LIMONENE\",\"rule_id\":\"EU-III-88\",\"verdict\":\"check_limit\"},{\"inci\":\"LINALOOL\",\"rule_id\":\"EU-III-84\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"CITRUS SINENSIS PEEL OIL EXPRESSED\",\"CINNAMOMUM ZEYLANICUM BARK OIL\",\"CINNAMAL\",\"CITRAL\",\"LIMONENE\",\"LINALOOL\"],\"cannot_verify\":[\"ETHYLHEXYL CHROMONYL ACETATE\",\"PHENYLPROPYL TRIAZOLE ESTER\",\"ARGILIA\"]}</verdict>\n\nThe product is a rinse-off soap, so ingredients like Cinnamomum Zeylanicum Bark Oil, Cinnamal, Citral, Limonene, and Linalool are restricted only if they exceed 0.01% and must be declared on the label if present. Two ingredient names (Ethylhexyl Chromonyl Acetate and Phenylpropyl Triazole Ester) are not found in the EU glossary and cannot be verified against the regulation.",
+      "n_output_tokens": 320
+    },
+    {
+      "id": "test-T5-1671",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"CITRUS LIMON PEEL OIL\",\"rule_id\":\"EU-II-358\",\"verdict\":\"not_allowed\"},{\"inci\":\"CITRUS LIMON PEEL OIL\",\"rule_id\":\"EU-III-353\",\"verdict\":\"check_limit\"},{\"inci\":\"LIMONENE\",\"rule_id\":\"EU-III-88\",\"verdict\":\"check_limit\"},{\"inci\":\"TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES\",\"rule_id\":\"EU-III-344\",\"verdict\":\"check_limit\"},{\"inci\":\"LINALYL ACETATE\",\"rule_id\":\"EU-III-337\",\"verdict\":\"check_limit\"},{\"inci\":\"HEXAMETHYLINDANOPYRAN\",\"rule_id\":\"EU-III-336\",\"verdict\":\"check_limit\"},{\"inci\":\"PINENE\",\"rule_id\":\"EU-III-371\",\"verdict\":\"check_limit\"},{\"inci\":\"LINALOOL\",\"rule_id\":\"EU-III-84\",\"verdict\":\"check_limit\"},{\"inci\":\"ACETYL CEDRENE\",\"rule_id\":\"EU-III-327\",\"verdict\":\"check_limit\"},{\"inci\":\"POGOSTEMON CABLIN OIL\",\"rule_id\":\"EU-III-365\",\"verdict\":\"check_limit\"},{\"inci\":\"JUNIPERUS VIRGINIANA OIL\",\"rule_id\":\"EU-III-358\",\"verdict\":\"check_limit\"},{\"inci\":\"CINNAMYL ALCOHOL\",\"rule_id\":\"EU-III-69\",\"verdict\":\"check_limit\"},{\"inci\":\"CITRAL\",\"rule_id\":\"EU-III-70\",\"verdict\":\"check_limit\"},{\"inci\":\"BETA-CARYOPHYLLENE\",\"rule_id\":\"EU-III-332\",\"verdict\":\"check_limit\"},{\"inci\":\"CAMPHOR\",\"rule_id\":\"EU-III-331\",\"verdict\":\"check_limit\"},{\"inci\":\"GERANYL ACETATE\",\"rule_id\":\"EU-III-369\",\"verdict\":\"check_limit\"},{\"inci\":\"GERANIOL\",\"rule_id\":\"EU-III-78\",\"verdict\":\"check_limit\"},{\"inci\":\"TERPINOLENE\",\"rule_id\":\"EU-III-133\",\"verdict\":\"check_limit\"},{\"inci\":\"TERPINEOL\",\"rule_id\":\"EU-III-343\",\"verdict\":\"check_limit\"},{\"inci\":\"TRIMETHYLCYCLOPENTENYL METHYLISOPENTENOL\",\"rule_id\":\"EU-III-339\",\"verdict\":\"check_limit\"},{\"inci\":\"ALPHA-TERPINENE\",\"rule_id\":\"EU-III-131\",\"verdict\":\"check_limit\"},{\"inci\":\"EUGENOL\",\"rule_id\":\"EU-III-71\",\"verdict\":\"check_limit\"},{\"inci\":\"CARVONE\",\"rule_id\":\"EU-III-333\",\"verdict\":\"check_limit\"},{\"inci\":\"COUMARIN\",\"rule_id\":\"EU-III-77\",\"verdict\":\"check_limit\"},{\"inci\":\"CITRONELLOL\",\"rule_id\":\"EU-III-86\",\"verdict\":\"check_limit\"},{\"inci\":\"ISOEUGENOL\",\"rule_id\":\"EU-III-73\",\"verdict\":\"check_limit\"}],\"label_warnings\":[\"LIMONENE\",\"TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES\",\"CITRUS LIMON PEEL OIL\",\"LINALYL ACETATE\",\"HEXAMETHYLINDANOPYRAN\",\"PINENE\",\"LINALOOL\",\"ACETYL CEDRENE\",\"POGOSTEMON CABLIN OIL\",\"JUNIPERUS VIRGINIANA OIL\",\"CINNAMYL ALCOHOL\",\"CITRAL\",\"BETA-CARYOPHYLLENE\",\"CAMPHOR\",\"GERANYL ACETATE\",\"GERANIOL\",\"TERPINOLENE\",\"TERPINEOL\",\"TRIMETHYLCYCLOPENTENYL METHYLISOPENTENOL\",\"ALPHA-TERPINENE\",\"EUGENOL\",\"CARVONE\",\"COUMARIN\",\"CITRONELLOL\",\"ISOEUGENOL\"],\"cannot_verify\":[\"ALPHA-ISOMETHYL LONONE\"]} }</verdict>\n\nThe ingredient \"CITRUS LIMON PEEL OIL\" is prohibited in Annex II but restricted in Annex III, so its presence is not allowed unless it is listed as a fragrance substance under Annex III rules. All other listed ingredients are restricted in Annex III and require label declaration if they exceed 0.001% in this leave-on product, while \"ALPHA-ISOMETHYL LONONE\" cannot be verified against the EU glossary.",
+      "n_output_tokens": 994
+    }
+  ]
+}

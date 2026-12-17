@@ -1,0 +1,34 @@
+{
+  "E1": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "6576e32fb9eb7a38163c863f9172c44d857300d7a34ba5f6cd72a2f2435d8902",
+    "seconds": 324.7,
+    "gate_notes": []
+  },
+  "E3": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "aff5684d3a9d1900df4ab3b68438026c46e2e7600f034042d6acd5350ba80429",
+    "seconds": 493.2,
+    "gate_notes": []
+  },
+  "E2": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "3023cc3997faff38b5326ccc9ef89fa9f478a5ebefd85e862c87c6f32e39e2f5",
+    "seconds": 666.4,
+    "gate_notes": []
+  },
+  "E5": {
+    "status": "ok",
+    "engine": "vllm",
+    "dtype": "float16",
+    "predictions_sha256": "0707113167eea71197a28e7e5f6809a69964f70d5534a60890276b5b31a79efd",
+    "seconds": 451.8,
+    "gate_notes": []
+  }
+}

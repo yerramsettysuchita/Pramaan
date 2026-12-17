@@ -1,0 +1,77 @@
+{
+  "statement": "test_v1 is scored once and never used to change anything: arms, prompts and settings were frozen before this run (after the val review and explicit approval).",
+  "frozen_before_run": {
+    "arms": [
+      "E0",
+      "E0-3shot",
+      "E1",
+      "E3",
+      "S0",
+      "E2",
+      "E4",
+      "E5"
+    ],
+    "prompt_builder": "pramaan-prompt-v2",
+    "tokenizer_policy": "per-arm-v1",
+    "sampling": {
+      "temperature": 0.0,
+      "max_tokens": 2048,
+      "stop": [
+        "<|im_end|>"
+      ],
+      "seed": 0
+    },
+    "max_model_len": 8192,
+    "base_model": "Qwen/Qwen3.5-4B",
+    "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "test_parts": {
+      "A": [
+        [
+          "E0-3shot",
+          "E3"
+        ],
+        [
+          "E0",
+          "E1"
+        ]
+      ],
+      "B": [
+        [
+          "S0",
+          "E5"
+        ],
+        [
+          "E2",
+          "E4"
+        ]
+      ]
+    },
+    "n_boot": 1000,
+    "max_new_tokens": 2048,
+    "datasets_built_utc": {
+      "pramaan-code": "2026-12-16T15:58:29+00:00",
+      "pramaan-adapters": "2026-12-14T18:12:39+00:00",
+      "pramaan-test": "2026-12-16T15:34:54+00:00",
+      "pramaan-adapters-e5": "2026-12-16T15:34:54+00:00"
+    },
+    "datasets_manifest_sha256": {
+      "pramaan-code": "93318b28c21e1f54abe6aaa02e5159c68220ff06e0a44ddfcef0f5de9d2efd40",
+      "pramaan-adapters": "5ad5a4f1f4a5ead0aadfd81324d5928588e4eebfb356b689e240d6ad0ab75ea0",
+      "pramaan-test": "758c72edfa436c1f7c8b0453af3fb7d9d7b7a815e8a9e5e4cef8d41d5264335c",
+      "pramaan-adapters-e5": "e42aa666dea26a71fadbca5f1c8fd7046a443c98a1f9397f3b92f146878bf691"
+    },
+    "test_v1_sha256": "ae339e52032f6725becc7cac1a928dcda56d01d62f5a3951d989e122d45811d6"
+  },
+  "part": "B",
+  "part_worker_groups": [
+    [
+      "S0",
+      "E5"
+    ],
+    [
+      "E2",
+      "E4"
+    ]
+  ],
+  "started_utc": "2026-12-16T18:10:04Z"
+}

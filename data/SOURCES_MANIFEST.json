@@ -1,0 +1,65 @@
+{
+ "snapshot_date": "2026-12-02",
+ "files": {
+  "data/interim/glossary_2025_1175.json": {
+   "sha256": "8bcd64301846700d9789ba22c5d269b3af255906eea082e9486ff025dd87b7fc",
+   "bytes": 1376270,
+   "origin": "built by scripts/build_glossary.py"
+  },
+  "data/raw/eu_annexes/annex_II.csv": {
+   "sha256": "4c729dd15583f8b9ae4b658abdd170556a844eee0a0c43843bd70e67aac7f745",
+   "bytes": 650518,
+   "origin": "CosIng annex CSV export, https://api.tech.ec.europa.eu/cosing20/1.0/api/annexes/<N>/export-csv, last update 13/11/2026"
+  },
+  "data/raw/eu_annexes/annex_III.csv": {
+   "sha256": "4dd79219c2a6732af311840b1ca3cd75d59df447868944f9c89a88f3230eaf44",
+   "bytes": 296566,
+   "origin": "CosIng annex CSV export, https://api.tech.ec.europa.eu/cosing20/1.0/api/annexes/<N>/export-csv, last update 13/11/2026"
+  },
+  "data/raw/eu_annexes/annex_IV.csv": {
+   "sha256": "86eb67adc29fc7f3a607dcc0fc1e9a961e2a846544c4ae1644a8fcfaaa9996d0",
+   "bytes": 47319,
+   "origin": "CosIng annex CSV export, https://api.tech.ec.europa.eu/cosing20/1.0/api/annexes/<N>/export-csv, last update 13/11/2026"
+  },
+  "data/raw/eu_annexes/annex_V.csv": {
+   "sha256": "0ceb13682d85e936ba37eb2b35c097507bf5c692aa39236dee78af90a18fe90a",
+   "bytes": 31439,
+   "origin": "CosIng annex CSV export, https://api.tech.ec.europa.eu/cosing20/1.0/api/annexes/<N>/export-csv, last update 13/11/2026"
+  },
+  "data/raw/eu_annexes/annex_VI.csv": {
+   "sha256": "ba006d133874366d758e6814aeddd81edf0b790329eccb469ec8fd5bb84ceaf4",
+   "bytes": 19161,
+   "origin": "CosIng annex CSV export, https://api.tech.ec.europa.eu/cosing20/1.0/api/annexes/<N>/export-csv, last update 13/11/2026"
+  },
+  "data/raw/eu_glossary/OJ_L_202501175_EN_TXT.pdf": {
+   "sha256": "03f8a31f86326b6ab6c659685e6442bb63295860b2aaded00c3b12858f4d952a",
+   "bytes": 20755194,
+   "origin": "EUR-Lex, https://eur-lex.europa.eu/eli/dec_impl/2025/1175/oj"
+  },
+  "data/raw/eu_regulation/CELEX_02009R1223-20260518_EN_TXT.pdf": {
+   "sha256": "cb50d98f70a0b478498324aadee7b225ddd448a1593a71c245d86b3d0539cefb",
+   "bytes": 2971408,
+   "origin": "EUR-Lex, http://data.europa.eu/eli/reg/2009/1223/oj (consolidated 18.05.2026) and https://eur-lex.europa.eu/eli/reg/2023/1545/oj"
+  },
+  "data/raw/eu_regulation/CELEX_32009R1223_EN_TXT.pdf": {
+   "sha256": "450fdd7240e8702ae2d97a3aae826ff7d6acb4c5f8efccfd41ad1235be09895c",
+   "bytes": 3286373,
+   "origin": "EUR-Lex, http://data.europa.eu/eli/reg/2009/1223/oj (consolidated 18.05.2026) and https://eur-lex.europa.eu/eli/reg/2023/1545/oj"
+  },
+  "data/raw/eu_regulation/CELEX_32023R1545_EN_TXT.pdf": {
+   "sha256": "6bf4fb39ece222c6425f746e87a83694fae152c9879d6d9b6f0d296f80fb1b27",
+   "bytes": 680958,
+   "origin": "EUR-Lex, http://data.europa.eu/eli/reg/2009/1223/oj (consolidated 18.05.2026) and https://eur-lex.europa.eu/eli/reg/2023/1545/oj"
+  },
+  "data/raw/india/Cosmetics_Rules_2020.pdf": {
+   "sha256": "baf622fd41acd2bd42333ceba332362a9223c60b32cb8544ad408b5ae57e6e0f",
+   "bytes": 791563,
+   "origin": "CDSCO, https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf"
+  },
+  "data/raw/openbeautyfacts/beauty.parquet": {
+   "sha256": "9f91d8533269454cbc947210c035f46f9bf2bd61ed09bfdf2e4f5c5fd0adbc42",
+   "bytes": 69851572,
+   "origin": "Open Beauty Facts via Hugging Face, openfoodfacts/product-database beauty.parquet, ODbL"
+  }
+ }
+}

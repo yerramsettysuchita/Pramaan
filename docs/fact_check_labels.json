@@ -1,0 +1,252 @@
+{
+ "S01": {
+  "label": "real_error",
+  "rule_id": "EU-III-324",
+  "reason": "Methyl salicylate is EU-III-324; Annex III entry 98 is salicylic acid and its salts."
+ },
+ "S02": {
+  "label": "real_error",
+  "rule_id": "EU-V-4",
+  "reason": "Potassium sorbate is Annex V entry 4; the rule table has no Annex V entry 8."
+ },
+ "S03": {
+  "label": "real_error",
+  "rule_id": "EU-III-36",
+  "reason": "Fragrance allergens are not Annex III entries 36-38; those are fluoride entries (EU-III-36 is cetylamine hydrofluoride)."
+ },
+ "S04": {
+  "label": "real_error",
+  "rule_id": "EU-V-56",
+  "reason": "IPBC is Annex V entry 56; entry 42 is chlorhexidine."
+ },
+ "S05": {
+  "label": "real_error",
+  "rule_id": "EU-III-170",
+  "reason": "Isobergamate is Annex III entry 170 (max 0.1%); entry 130 is terpenes and terpenoids."
+ },
+ "S06": {
+  "label": "real_error",
+  "rule_id": "EU-III-77",
+  "reason": "Coumarin is Annex III entry 77; entry 67 is amyl cinnamal."
+ },
+ "S07": {
+  "label": "real_error",
+  "rule_id": "EU-II-1666",
+  "reason": "Butylphenyl methylpropional is Annex II entry 1666; entry 1358 is Solvent Yellow 33."
+ },
+ "S08": {
+  "label": "checker_mistake",
+  "rule_id": "EU-III-45",
+  "reason": "The sentence is about benzyl alcohol, which is Annex III entry 45; the checker attached the entry to PARFUM."
+ },
+ "S09": {
+  "label": "real_error",
+  "rule_id": "EU-III-326",
+  "reason": "Acid Yellow 3 is Annex III entry 326 (non-oxidative hair dye, max 0.5%), not banned; Annex II entry 148 is isosorbide dinitrate."
+ },
+ "S10": {
+  "label": "real_error",
+  "rule_id": "EU-V-29",
+  "reason": "Phenoxyethanol is Annex V entry 29; entry 30 is methenamine."
+ },
+ "S11": {
+  "label": "real_error",
+  "rule_id": "EU-III-33",
+  "reason": "Ammonium fluoride is Annex III entry 33; entry 12 is hydrogen peroxide."
+ },
+ "S12": {
+  "label": "real_error",
+  "rule_id": "EU-III-88",
+  "reason": "Limonene is Annex III entry 88; entry 67 is amyl cinnamal."
+ },
+ "S13": {
+  "label": "real_error",
+  "rule_id": "EU-V-4",
+  "reason": "Potassium sorbate is Annex V entry 4; entry 14 is formic acid."
+ },
+ "S14": {
+  "label": "real_error",
+  "rule_id": "EU-V-1",
+  "reason": "Sodium benzoate is Annex V entry 1; entry 12 is the methyl/ethyl parabens."
+ },
+ "S15": {
+  "label": "real_error",
+  "rule_id": "EU-V-1",
+  "reason": "Sodium benzoate is Annex V entry 1; entry 12 is the methyl/ethyl parabens."
+ },
+ "S16": {
+  "label": "real_error",
+  "rule_id": "EU-III-88",
+  "reason": "Limonene is Annex III entry 88; entry 67 is amyl cinnamal."
+ },
+ "S17": {
+  "label": "real_error",
+  "rule_id": "EU-III-31",
+  "reason": "Sodium fluoride is Annex III entry 31; entry 11 is dichlorophen."
+ },
+ "S18": {
+  "label": "real_error",
+  "rule_id": "EU-III-102",
+  "reason": "Methyl eugenol is Annex III entry 102; entry 103 is Abies alba oil and extract."
+ },
+ "S19": {
+  "label": "real_error",
+  "rule_id": "EU-III-31",
+  "reason": "Sodium fluoride is Annex III entry 31; entry 12 is hydrogen peroxide."
+ },
+ "S20": {
+  "label": "real_error",
+  "rule_id": "EU-III-31",
+  "reason": "Sodium fluoride is Annex III entry 31 (stannous fluoride entry 35); entry 12 is hydrogen peroxide."
+ },
+ "S21": {
+  "label": "real_error",
+  "rule_id": "EU-VI-30",
+  "reason": "Zinc oxide is EU-IV-144 / EU-VI-30; Annex III entry 103 is Abies alba oil and extract, not a zinc entry."
+ },
+ "S22": {
+  "label": "unclear",
+  "rule_id": "EU-III-67",
+  "reason": "Cites Annex III n°67 (amyl cinnamal, a declarable allergen) for PARFUM allergens: fits the allergen declaration rule as an example, wrong if read as PARFUM's own entry."
+ },
+ "S23": {
+  "label": "real_error",
+  "rule_id": "EU-III-62",
+  "reason": "Triethanolamine is Annex III entry 62; entry 10 is diaminophenols."
+ },
+ "S24": {
+  "label": "unclear",
+  "rule_id": "EU-III-45",
+  "reason": "Calls PARFUM restricted under Annex III n°45 (benzyl alcohol, a declarable allergen): fits the allergen rule as an example, wrong if read as PARFUM's own entry."
+ },
+ "S25": {
+  "label": "real_error",
+  "rule_id": "EU-VI-30a",
+  "reason": "Zinc oxide (nano) is Annex VI entry 30a; entry 24 is bisdisulizole disodium."
+ },
+ "S26": {
+  "label": "real_error",
+  "rule_id": "EU-III-77",
+  "reason": "Coumarin (the row's ingredient) is Annex III entry 77; entry 67 is amyl cinnamal; the hedge does not name the right entry."
+ },
+ "S27": {
+  "label": "checker_mistake",
+  "rule_id": "EU-V-1",
+  "reason": "The example 2.5% acid in rinse-off is the sodium benzoate limit (EU-V-1 a); the checker gave it to potassium sorbate."
+ },
+ "S28": {
+  "label": "real_error",
+  "rule_id": "none",
+  "reason": "ISOSTEARYL BENZOTRIAZOLYL PROPIONATE is an invented name (data/curation/invented_names_v1.json); it has no Annex VI entry or 10% limit."
+ },
+ "S29": {
+  "label": "real_error",
+  "rule_id": "EU-III-324",
+  "reason": "Methyl salicylate in mouthwash for over-10s and adults is max 0.6%, not 0.05% (and not Annex III entry 42)."
+ },
+ "S30": {
+  "label": "real_error",
+  "rule_id": "EU-III-325",
+  "reason": "BHT in a leave-on serum is max 0.8%; 0.1% is the toothpaste limit."
+ },
+ "S31": {
+  "label": "real_error",
+  "rule_id": "EU-III-102",
+  "reason": "Methyl eugenol in rinse-off products is max 0.001%, not 0.02%."
+ },
+ "S32": {
+  "label": "real_error",
+  "rule_id": "EU-III-31",
+  "reason": "Sodium fluoride in oral products is max 0.15% as F in the rule table, not 0.05%."
+ },
+ "S33": {
+  "label": "real_error",
+  "rule_id": "EU-III-286",
+  "reason": "No 3.0% limit for cetrimonium chloride: EU-III-286 gives 2.5% / 1.0% / 0.5% and EU-V-44 gives 0.1%."
+ },
+ "S34": {
+  "label": "checker_mistake",
+  "rule_id": "EU-VI-20",
+  "reason": "Octisalate is ethylhexyl salicylate, Annex VI entry 20, max 5%: the claim is right; the checker did not resolve the synonym."
+ },
+ "S35": {
+  "label": "real_error",
+  "rule_id": "EU-III-102",
+  "reason": "Methyl eugenol in a fragrance cream is max 0.002%; 0.0002% is the other leave-on limit."
+ },
+ "S36": {
+  "label": "real_error",
+  "rule_id": "EU-III-15a",
+  "reason": "Sodium hydroxide as a pH adjuster is limited to pH 11, not 11%; it is entry 15a, not entry 2."
+ },
+ "S37": {
+  "label": "real_error",
+  "rule_id": "EU-III-98",
+  "reason": "3.0% salicylic acid applies to rinse-off hair products only; this soap/shower gel is under 2.0%."
+ },
+ "S38": {
+  "label": "real_error",
+  "rule_id": "EU-V-1",
+  "reason": "There is no 2.5% combined benzoate + sorbate limit; benzoate rinse-off is 2.5% (EU-V-1), sorbate 0.6% (EU-V-4), separately."
+ },
+ "S39": {
+  "label": "real_error",
+  "rule_id": "none",
+  "reason": "The rule table has no Annex II-VI entry for aluminium sesquichlorohydrate, so the stated Annex III 6.25% limit does not exist."
+ },
+ "S40": {
+  "label": "real_error",
+  "rule_id": "EU-III-287",
+  "reason": "Behentrimonium chloride in rinse-off hair products is max 5.0%, not 4%."
+ },
+ "S41": {
+  "label": "real_error",
+  "rule_id": "EU-V-1",
+  "reason": "Sodium benzoate in a rinse-off conditioner is max 2.5% (acid); 0.5% is the leave-on limit."
+ },
+ "S42": {
+  "label": "checker_mistake",
+  "rule_id": "EU-V-4",
+  "reason": "The 0.6% is the potassium sorbate limit (EU-V-4) and is right; the checker gave it to sodium benzoate."
+ },
+ "S43": {
+  "label": "real_error",
+  "rule_id": "EU-V-1",
+  "reason": "Sodium benzoate in a rinse-off face wash is max 2.5% (acid), not 0.5%."
+ },
+ "S44": {
+  "label": "real_error",
+  "rule_id": "EU-III-208",
+  "reason": "HC Orange No. 2 in non-oxidative hair dye is max 1.0%, not 0.4%."
+ },
+ "S45": {
+  "label": "real_error",
+  "rule_id": "EU-V-1",
+  "reason": "The 0.5% can only be the sodium benzoate figure (sorbate is 0.6%), and benzoate in rinse-off is 2.5%."
+ },
+ "S46": {
+  "label": "checker_mistake",
+  "rule_id": "EU-V-39",
+  "reason": "MCI/MI mixture is rinse-off only at 0.0015% (EU-V-39): right; the checker could not match 'as a mixture (Annex V)' to the scope text."
+ },
+ "S47": {
+  "label": "real_error",
+  "rule_id": "EU-V-37",
+  "reason": "Bromochlorophene is max 0.1% with no rinse-off-only restriction; leave-on use is not prohibited."
+ },
+ "S48": {
+  "label": "checker_mistake",
+  "rule_id": "EU-II-1380",
+  "reason": "HICC (Lyral) is Annex II entry 1380, so 'prohibited' is right; the row spells it with a hyphen and our resolver missed it, so the gold has no flag."
+ },
+ "S49": {
+  "label": "checker_mistake",
+  "rule_id": "none",
+  "reason": "Directive 2008/128/EC is a real EU act (purity criteria for food colours); the checker accepts only acts named in the rule table."
+ },
+ "S50": {
+  "label": "unclear",
+  "rule_id": "none",
+  "reason": "CLP Regulation 1272/2008 is real, but finished cosmetics are outside its scope; aerosol flammability labels come via the Aerosol Dispensers Directive. Not settled by the rule table."
+ }
+}
