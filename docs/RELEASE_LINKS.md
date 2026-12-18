@@ -1,6 +1,6 @@
 # Pramaan: release links
 
-Written on 17 Dec 2026. Every link below opens without an account.
+Written on 17 Dec 2026, updated on 18 Dec 2026. Every link below opens without an account.
 
 ## Hugging Face
 
@@ -14,16 +14,30 @@ Written on 17 Dec 2026. Every link below opens without an account.
 (`docs/assets/adaption/`) and, in the dataset, the source files of those figures and a post-hoc count of the names that the
 resolver recognises on harder labels. The adapters, the evaluation and training sets and the reported numbers are the same as in v1.1.
 
+### Test predictions
+
+The answers of all eight arms on test_v1 are in the dataset repository, in [`results/kaggle_outputs/test_A/predictions/test`](https://huggingface.co/datasets/yerramsettysuchita/pramaan-certified-inci/tree/main/results/kaggle_outputs/test_A/predictions/test) (E0, E0-3shot, E1 and E3)
+and [`results/kaggle_outputs/test_B/predictions/test`](https://huggingface.co/datasets/yerramsettysuchita/pramaan-certified-inci/tree/main/results/kaggle_outputs/test_B/predictions/test) (S0, E2, E4 and E5). Commit
+[`87159cab73e7fde6e01cc031ebcbd2349ff9158f`](https://huggingface.co/datasets/yerramsettysuchita/pramaan-certified-inci/tree/87159cab73e7fde6e01cc031ebcbd2349ff9158f) added them after v1.1. `scripts/verify_release.py` downloads them from that commit.
+
 ## Kaggle
 
 | What | Link | v1.0 | v1.1 | Cards with figures |
 |---|---|---|---|---|
 | Dataset: adapters, rule table, data and results | https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-eu-cosmetic-rules | version 1 | [version 2](https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-eu-cosmetic-rules/versions/2) | [version 3](https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-eu-cosmetic-rules/versions/3) |
 | Dataset: the code the evaluation notebooks ran | https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-code | version 3 | [version 4](https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-code/versions/4) | same as v1.1 |
-| Notebook: results and figures (CPU, no internet, public datasets only) | https://www.kaggle.com/code/suchitayerramsetty/pramaan-results | – | version 1 | version 2, rewritten as a research paper |
-| Notebook: check your own product (GPU, internet on, public datasets only) | https://www.kaggle.com/code/suchitayerramsetty/pramaan-try-v1 | – | – | version 1 |
+| Notebook: results and figures (CPU, no internet, public datasets only) | https://www.kaggle.com/code/suchitayerramsetty/pramaan-results | – | version 1 | version 2, rewritten as a research paper. Version 3 is current, with a new header |
+| Notebook: check your own product (GPU, internet on, public datasets only) | https://www.kaggle.com/code/suchitayerramsetty/pramaan-try-v1 | – | – | version 1. Version 2 is current, with a new header |
 
-The evaluation and GPU check notebooks are not public on Kaggle; they use private datasets.
+Three more Kaggle datasets are public. They are the inputs of the evaluation notebook, as it used them.
+
+| What | Link |
+|---|---|
+| Dataset: the adapters of the evaluation runs, without E5 | https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-adapters |
+| Dataset: the adapter E5 | https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-adapters-e5 |
+| Dataset: the test set, kept apart from the other inputs | https://www.kaggle.com/datasets/suchitayerramsetty/pramaan-test |
+
+The evaluation and GPU check notebooks themselves are not public on Kaggle.
 
 ## What changed in v1.1
 

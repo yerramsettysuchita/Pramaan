@@ -3,6 +3,8 @@
 Usage: python scripts/retrieval_recall.py      (CPU, seconds; reads the frozen item files, changes nothing in them)
 Writes docs/retrieval_nonoracle.json and docs/RETRIEVAL_NONORACLE.md. No model is run: this measures which rule rows
 would reach the prompt, not how a model would answer with them.
+Each set is measured without and with the curated synonym list of v1.2 ("with_synonyms"). The script stops if the list loses
+a rule row, or if the verifier no longer gives the stored gold answers.
 
 Two gold sets per item:
   answer rules   rule IDs of the gold answer (gold_full flags + label warnings): missing one makes the answer wrong
@@ -19,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from pramaan import retrieve_public as P, verifier as V  # noqa: E402
-from pramaan.release import RETRIEVAL_WORDING  # noqa: E402
+from pramaan.readme_facts import retrieval_wording  # noqa: E402
 
 SETS = ("val_v1", "test_v1")
 
@@ -46,13 +48,13 @@ def why_missed(item: dict, rid: str) -> str:
     return "gold rule not attached to a parsed name"
 
 
-def measure(items: list[dict]) -> dict:
+def measure(items: list[dict], synonyms: bool = False) -> dict:
     def block(gold_of) -> dict:
         hit = total = full = with_gold = got_total = 0
         missed: Counter = Counter()
         for it in items:
             gold = gold_of(it)
-            got = {r for _, rids in P.retrieve(it["inci_text"]) for r in rids}
+            got = {r for _, rids in P.retrieve(it["inci_text"], synonyms) for r in rids}
             hit, total, got_total = hit + len(gold & got), total + len(gold), got_total + len(got)
             if gold:
                 with_gold += 1
@@ -68,9 +70,24 @@ def measure(items: list[dict]) -> dict:
     return {"n_items": len(items), "answer_rules": ans, "context_rules": ctx}
 
 
+def with_synonyms(items: list[dict]) -> dict:
+    """The same measure with the synonym list, plus what the list changes. Gold answers are recomputed and compared."""
+    lost = gained_items = gained_rows = gold_changed = 0
+    for it in items:
+        old, new = ({r for _, rids in P.retrieve(it["inci_text"], s) for r in rids} for s in (False, True))
+        lost += len(old - new)
+        gained_rows += len(new - old)
+        gained_items += bool(new - old)
+        gold_changed += V.analyse(it["inci_text"], it["product_type"], it["product_context"], it["concentrations"]) != it["gold_full"]
+    if lost or gold_changed:
+        raise SystemExit(f"the synonym list loses {lost} rule rows and {gold_changed} gold answers differ")
+    return {**measure(items, True), "rows_lost": lost, "rows_gained": gained_rows, "items_with_gained_rows": gained_items,
+            "gold_answers_changed": gold_changed, "gold_answers_recomputed": len(items)}
+
+
 def run() -> dict:
     out = {"what": "exact normalised-name match against the public rule table vs the gold rule rows",
-           "post_hoc": True, "model_run": False, "rules_csv_sha256": sha(P.RULES_CSV), "sets": {}}
+           "post_hoc": True, "model_run": False, "rules_csv_sha256": sha(P.RULES_CSV), "synonyms_sha256": sha(P.SYNONYMS_JSON), "sets": {}}
     for name in SETS:
         p = ROOT / "data" / "processed" / f"{name}.jsonl"
         before = sha(p)
@@ -79,6 +96,7 @@ def run() -> dict:
         items = [json.loads(l) for l in p.read_text(encoding="utf-8").splitlines() if l.strip()]
         m = {"items_sha256": before, "all": measure(items),
              "by_task": {t: measure([i for i in items if i["task"] == t]) for t in sorted({i["task"] for i in items})}}
+        m["with_synonyms"] = with_synonyms(items)
         if any(i.get("heldout_rule_ids") for i in items):
             m["unseen_rule_items"] = measure([i for i in items if i["heldout_rule_ids"]])
         out["sets"][name] = m
@@ -93,7 +111,7 @@ def markdown(d: dict) -> str:
     L = ["# How much of the rule context would a simple, non-oracle retriever find?", "",
          "Post-hoc check, added after the validation and test runs. CPU only. **No model was run with these rows**, so it "
          "says which rows would reach the prompt, not how accurate E5 would be with them.", "",
-         "E1 and E5 get rule rows in the prompt. " + RETRIEVAL_WORDING, "",
+         "E1 and E5 get rule rows in the prompt. " + retrieval_wording(ROOT), "",
          "Here the resolver is replaced by the simplest alternative (`src/pramaan/retrieve_public.py`): split the list "
          "at commas, upper-case, and match each name exactly against the names printed in the public rule table. No "
          "glossary, synonyms, bracket or slash variants, and no combination or nano filters.", "",
@@ -110,6 +128,7 @@ def markdown(d: dict) -> str:
         L += [row(f"{name}, {t}", m) for t, m in s["by_task"].items()]
         if "unseen_rule_items" in s:
             L.append(row(f"{name}, items with a held-out rule", s["unseen_rule_items"]))
+    syn = json.loads(P.SYNONYMS_JSON.read_text(encoding="utf-8"))
     L += ["", "\"Items with every such row\" counts only items whose gold answer has at least one rule row.", "",
           "## Why rows of the gold answer are missed", "", "| Set | Reason | Rows |", "|---|---|---|"]
     for name, s in d["sets"].items():
@@ -120,7 +139,19 @@ def markdown(d: dict) -> str:
           "nano-only entries):", "", "| Set | Rows retrieved | Not among the gold context rows |", "|---|---|---|"]
     L += [f"| {n} | {s['all']['context_rules']['retrieved_rows']:,} | "
           f"{s['all']['answer_rules']['retrieved_rows_not_in_context_rules']:,} |" for n, s in d["sets"].items()]
-    L += ["", "## Limits", "",
+    L += ["", "## With the curated synonym list", "",
+          f"Post-hoc, added in v1.2 (18 Dec 2026). `data/curation/synonyms_public_v1.json` maps {len(syn['entries'])} everyday, French, Spanish, "
+          f"German, Portuguese and Italian label names and spelling variants to {len({e['inci'] for e in syn['entries']})} INCI names. Each entry says why. "
+          f"{len(syn['rejected'])} other names were considered and left out, because more than one INCI name fits them or because they are no names of one ingredient. "
+          f"{sum(len(b['names']) for b in syn['borderline'])} of the listed names are borderline and marked so in the file, for example because the same material has a second official name. "
+          "Only `pramaan.retrieve_public` reads the list. The gold answers, the verifier and every evaluated arm are untouched. No chemist or translator has reviewed it.", "",
+          "| Set | Rows of the gold answer found, before | After | Rows lost | Rows added | Gold answers that change |", "|---|---|---|---|---|---|"]
+    for n, s in d["sets"].items():
+        a, w = s["all"]["answer_rules"], s["with_synonyms"]
+        L.append(f"| {n} | {pct(a['recall'])} ({a['found']:,}/{a['gold_rows']:,}) | {pct(w['answer_rules']['recall'])} ({w['answer_rules']['found']:,}/{a['gold_rows']:,}) | "
+                 f"{w['rows_lost']} | {w['rows_gained']} | {w['gold_answers_changed']} of {w['gold_answers_recomputed']:,} |")
+    L += ["", "The list helps little here, because the benchmark kept only lists that the resolver could already read. What it does on harder labels is in "
+          "`results/posthoc/coverage_hard_labels_v12.md`.", "", "## Limits", "",
           "- The gold rows themselves come from our resolver. A name neither method knows is not counted as a miss, so "
           "this is recall against our gold, not against the true set of rules for a real product.",
           "- The two methods are not independent. The gold resolver's name index is built from the same `inci_names` "

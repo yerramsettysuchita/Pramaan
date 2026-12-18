@@ -34,6 +34,77 @@ def _one(values, what: str):
     return s.pop()
 
 
+def share(s: dict) -> str:
+    return f"{100 * s['share']:.1f}% [{100 * s['ci95'][0]:.1f}, {100 * s['ci95'][1]:.1f}]"
+
+
+def retrieval_wording(root: Path) -> str:
+    """What we know about finding the rule rows. The cards, the README, pramaan_config.json and the notebook use this text."""
+    recall = _json(root, "docs/retrieval_nonoracle.json")["sets"]
+    val, test = (f"{100 * recall[s]['all']['answer_rules']['recall']:.1f}%" for s in ("val_v1", "test_v1"))
+    hard = _json(root, "results/posthoc/coverage_hard_labels.json")
+    new = _json(root, "results/posthoc/coverage_hard_labels_v12.json")["samples"]["fresh"]
+    return ("Rule rows come from our deterministic name resolver, the same one that computed the gold answers, so retrieval recall on this "
+            "benchmark is perfect by construction. It runs on any ingredient list, but its recall on real-world labels is not yet measured. "
+            f"Simple name matching, without that resolver, recovers {val} (val) and {test} (test) of the rule rows the gold answers need. "
+            "The benchmark kept only lists the resolver could read at 70% or more. "
+            f"On {hard['n_products']} products that this rule left out, the resolver recognised {share(hard['shares']['resolved'])} of the ingredient names "
+            "(post-hoc, coverage only). For v1.2 (18 Dec 2026, post-hoc) we added a curated list of everyday and other-language names to public "
+            f"retrieval only. On {new['products']} other such products it raises this share from {share(new['before']['resolved'])} to "
+            f"{share(new['after']['resolved'])}. No evaluated arm used that list, and correctness on such labels is still unmeasured.")
+
+
+LARGE_NAMES = {"E1": "E1, Qwen3.5-4B, untrained", "E5": "E5, Qwen3.5-4B with our adapter"}
+LARGE_METRICS = ("exact_accuracy", "flag_f1", "hallucinated_rate")
+
+
+def large_table(d: dict, arms: dict, pairs: dict) -> str:
+    """One Markdown table of the bigger-model comparison. Differences are in points."""
+    pc = lambda t: f"{100 * t[0]:.1f}% [{100 * t[1]:.1f}, {100 * t[2]:.1f}]"
+    pp = lambda t: f"{100 * t[0]:+.1f} [{100 * t[1]:+.1f}, {100 * t[2]:+.1f}]"
+    big = d["model"].split("/")[1]
+    rows = ["| Model | Exact answers | Flag F1 | Ingredients not in the list |", "|---|---|---|---|"]
+    rows += ["| " + " | ".join([LARGE_NAMES.get(a, f"{a}, untrained"), *(pc(arms[a][m]) for m in LARGE_METRICS)]) + " |" for a in ("E1", big, "E5")]
+    rows += ["| " + " | ".join([f"{x} minus {y}, in points", *(pp(pairs[f"{x}-{y}"][m]) for m in LARGE_METRICS)]) + " |" for x, y in ((big, "E1"), ("E5", big))]
+    return "\n".join(rows)
+
+
+def large_facts(d: dict) -> dict[str, str]:
+    """Tables, counts and the three sentences on results/baseline_large/analysis.json. A sentence that the numbers do not support is an error."""
+    big, loose, content = d["model"].split("/")[1], d["lenient"], d["content"]
+    a, un = d["parse_audit"], {x: sum(k["answers"] for k in d["parse_audit"][x]["unreadable"].values()) for x in (d["model"].split("/")[1], "E1", "E5")}
+    kinds = a[big]["unreadable"]
+    part = lambda start: next((v for k, v in kinds.items() if k.startswith(start)), {"answers": 0, "content_exact": 0})
+    bare, tag, broken, cut = (part(s) for s in ("bare list", "complete object", "starts as a bare list", "cut off"))
+    invalid = a[big]["parse_status"].get("invalid_json", 0)
+    if bare["answers"] + tag["answers"] + broken["answers"] != invalid or invalid + cut["answers"] != un[big]:
+        raise ValueError("the parse audit has answers that the text does not name")
+    if loose["rewritten"] != {big: bare["answers"], "E1": 0, "E5": 0}:
+        raise ValueError("the lenient parser changed other answers than the bare lists of the bigger model")
+    if content["rewritten"] != {big: bare["answers"] + tag["answers"], "E1": 0, "E5": 0}:
+        raise ValueError("the third parser changed other answers than the bare lists and complete objects of the bigger model")
+    strict1, loose1, content1 = (x["pairs"][f"{big}-E1"] for x in (d, loose, content))
+    if not (strict1["exact_accuracy"][2] < 0 and loose1["exact_accuracy"][2] < 0 and loose1["flag_f1"][1] < 0 < loose1["flag_f1"][2]
+            and all(content1[m][1] < 0 < content1[m][2] for m in ("exact_accuracy", "flag_f1"))
+            and all(x["pairs"][f"E5-{big}"][m][1] > 0 for x in (d, loose, content) for m in ("exact_accuracy", "flag_f1"))):
+        raise ValueError("the sentences on the bigger model do not fit the numbers any more")
+    f1 = [f"{100 * x['arms'][big]['flag_f1'][0]:.1f}%" for x in (d, loose)]
+    gap = lambda t: f"{100 * t[0]:+.1f} [{100 * t[1]:+.1f}, {100 * t[2]:+.1f}]"
+    meaning = [
+        f"With the official scorer {big} gives fewer exact answers than E1, and {un[big]} of its {d['items']} answers cannot be read because they do not keep the required format.",
+        f"When a bare list is accepted, its flag F1 rises from {f1[0]} to {f1[1]} and is no longer clearly different from that of E1, and when the complete objects are read too, the gap in exact answers is not clear either, "
+        f"at {gap(content1['exact_accuracy'])} points.",
+        "E5 leads clearly in exact answers and flag F1 in all three tables, so size without training did not replace its training on this prompt, but with the format set aside there is no evidence that the bigger model handles the rules less well than E1."]
+    leads = [100 * x["pairs"][f"E5-{big}"]["exact_accuracy"][0] for x in (d, loose, content)]
+    exact = d["arms"][big]["exact_accuracy"]
+    return {"exact": f"{100 * exact[0]:.1f}% [{100 * exact[1]:.1f}, {100 * exact[2]:.1f}]", "lead.min": f"{min(leads):.1f}", "lead.max": f"{max(leads):.1f}",
+            "model": big, "n": str(d["items"]), "strict": large_table(d, d["arms"], d["pairs"]), "lenient": large_table(d, loose["arms"], loose["pairs"]),
+            "content": large_table(d, content["arms"], content["pairs"]),
+            "unreadable": str(un[big]), "unreadable.E1": str(un["E1"]), "unreadable.E5": str(un["E5"]), "invalid": str(invalid), "cut": str(cut["answers"]),
+            "bare": str(bare["answers"]), "tag": str(tag["answers"]), "tag.exact": str(tag["content_exact"]), "broken": str(broken["answers"]),
+            "repeats": str(d["repeats_itself"]), "meaning": " ".join(meaning), **{f"meaning.{i}": s for i, s in enumerate(meaning, 1)}}
+
+
 def facts(root: Path) -> dict[str, str]:
     f: dict[str, str] = {}
     f["glossary.n"] = f"{len(_json(root, 'data/interim/glossary_2025_1175.json')):,}"
@@ -103,6 +174,18 @@ def facts(root: Path) -> dict[str, str]:
         s = c["shares"][k]
         f[f"coverage.{k}"] = f"{100 * s['share']:.1f}%"
         f[f"coverage.{k}.ci"] = f"[{100 * s['ci95'][0]:.1f}, {100 * s['ci95'][1]:.1f}]"
+
+    v12 = _json(root, "results/posthoc/coverage_hard_labels_v12.json")["samples"]
+    for k in ("same", "fresh"):
+        for w in ("before", "after"):
+            for m in ("resolved", "cannot_verify"):
+                f[f"coverage12.{k}.{w}.{m}"] = share(v12[k][w][m])
+    f["retrieval"] = retrieval_wording(root)
+    syn = _json(root, "data/curation/synonyms_public_v1.json")
+    f["synonyms.n"], f["synonyms.inci"] = str(len(syn["entries"])), str(len({e["inci"] for e in syn["entries"]}))
+    f["synonyms.rejected"] = str(len(syn["rejected"]))
+
+    f.update({f"large.{k}": v for k, v in large_facts(_json(root, "results/baseline_large/analysis.json")).items()})
 
     bad, = _json(root, "results/gpu_checks/quickstart/loads_fallback.json")
     f["fallback.modules"], f["fallback.nonzero"] = str(bad["lora_B_tensors"]), str(bad["lora_B_not_zero"])

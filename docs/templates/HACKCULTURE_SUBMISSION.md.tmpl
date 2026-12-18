@@ -103,3 +103,11 @@ Licences: code Apache 2.0; data ODbL-1.0, derived from Open Beauty Facts (© Ope
 Qwen3.5-4B (`NOTICE`).
 
 Scope: cosmetic regulatory information (EU Annexes II to VI) only. Not medical, legal or safety advice.
+
+## Post-hoc, added after submission (v1.2, 18 Dec 2026)
+
+The form was submitted on 17 Dec 2026. The text above is the version that this repository held on that day, and only this section was added later.
+
+We added a curated list of {{facts.synonyms.n}} everyday and other-language names to public retrieval. On 300 hard-label products that were drawn after the list was first written, it raises the share of recognised ingredient names from {{facts.coverage12.fresh.before.resolved}} to {{facts.coverage12.fresh.after.resolved}}. This is coverage only. No evaluated arm used the list, no result above changed, and no chemist or translator has reviewed it. Correctness on such labels is still unmeasured.
+
+We also ran an untrained {{facts.large.model}}, with the same rule rows and the same prompt as E1, on the {{facts.large.n}} validation items only. Under the strict protocol it scored {{facts.large.exact}} exact answers. Across the three reading rules (strict, lenient and content), E5 gave {{facts.large.lead.min}} to {{facts.large.lead.max}} points more exact answers than this bigger model. Much of the gap between the bigger model and E1 is output format, as the parse audit in `results/baseline_large/analysis.md` shows. test_v1 was not used.

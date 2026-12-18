@@ -179,7 +179,7 @@ Headline on test_v1 ({{fig.results_test.value.n}} items, scored once, 95% bootst
 
 The float32 repetition check passed for E4 (17 Dec 2026). The checked answer repeats itself in float32 too, word for word, so this is the model's own behaviour and not a float16 fault. Answers like that count as wrong ([docs/LIMITATIONS.md](docs/LIMITATIONS.md)).
 
-E5 (like the E1 prompting arm) gets rule rows in its prompt. Rule rows come from our deterministic name resolver, the same one that computed the gold answers, so retrieval recall on this benchmark is perfect by construction. It runs on any ingredient list, but its recall on real-world labels is not yet measured. Simple name matching, without that resolver, recovers 97.2% (val) and 96.6% (test) of the rule rows the gold answers need. The benchmark kept only lists the resolver could read at 70% or more. On {{facts.coverage.products}} products that this rule left out, the resolver recognised {{facts.coverage.resolved}} {{facts.coverage.resolved.ci}} of the ingredient names (post-hoc, coverage only), and correctness on such labels is still unmeasured.
+E5 (like the E1 prompting arm) gets rule rows in its prompt. {{facts.retrieval}}
 
 </details>
 
@@ -197,6 +197,28 @@ Exact answers on val_multi_v1, which holds the {{fig.languages.value.n.en}} vali
 E4's French, Hindi and Telugu questions come from an Adaption translate job: {{fig.funnel.value.e4.rows}} of {{fig.funnel.value.e4.rows}} are identical to Adaption's output. Certification kept {{fig.funnel.value.e4.keep}} of Adaption's answers and repaired the other {{fig.funnel.value.e4.repair}} ([docs/ADAPTION_RUNS.md](docs/ADAPTION_RUNS.md)).
 
 </details>
+
+## Bigger model, same rules
+
+Post-hoc, v1.2 (18 Dec 2026), validation only. {{facts.large.model}} is untrained and gets exactly the prompts of E1, with the same rule rows and the same decoding. By the size of its weights it is the largest Qwen3.5 model that fits on Kaggle's two T4 cards in float16. All {{facts.large.n}} items are from val_v1.
+
+**Strict scoring, our protocol.** An answer that the official scorer cannot read counts as wrong.
+
+{{facts.large.strict}}
+
+{{facts.large.unreadable}} answers of {{facts.large.model}} cannot be read, against {{facts.large.unreadable.E1}} of E1 and {{facts.large.unreadable.E5}} of E5. {{facts.large.bare}} are a bare list of flags instead of the required object. {{facts.large.tag}} hold the complete object but misplace or omit the closing tag, {{facts.large.broken}} are a broken object and {{facts.large.cut}} was cut off.
+
+**Lenient parser, a sensitivity analysis.** It also reads a bare list as the flags and accepts nothing else. The same parser was applied to all three models.
+
+{{facts.large.lenient}}
+
+**Format set aside, a second sensitivity analysis.** Post-hoc, and added after we had seen the two tables above. This parser also reads the {{facts.large.tag}} complete objects whose closing tag is missing or misplaced. It was applied to all three models too.
+
+{{facts.large.content}}
+
+{{facts.large.meaning}}
+
+The limits are one prompt, written for the 4B model and not tuned for the bigger one, float16 and a single run. Only the strict table follows our protocol, and the {{facts.large.broken}} broken objects and the cut-off answer count as wrong in all three. The full audit is in [results/baseline_large/analysis.md](results/baseline_large/analysis.md).
 
 ## How we kept it honest, with frozen sets and one test run
 
@@ -218,6 +240,18 @@ timeline
 - **One tokenizer per arm.** Each adapter is tested with the tokenizer it was trained with.
 - **Rule before the check.** The float32 decision rule was written at {{facts.rule.time}}, before the checks ran. The test results were already known then, and [the limitations](docs/LIMITATIONS.md) say so.
 - **Post-hoc is labelled.** Comparisons that we added after seeing results are marked post-hoc.
+
+## Check our numbers yourself
+
+This was added in v1.2 (18 Dec 2026), after the test run. One command scores the saved answers of all eight arms again and compares the result with the published table.
+
+```
+python scripts/verify_release.py
+```
+
+It needs no GPU and no account, only this repository with pandas and pyarrow (`pip install -r requirements.txt`). It downloads the public model answers, the test set and the rule table from [Hugging Face](https://huggingface.co/datasets/yerramsettysuchita/pramaan-certified-inci) and checks each file's SHA-256. Then it recomputes exact answers, flag F1 and hallucinated ingredients for every arm, and the paired differences E5 minus E1, E4 minus E0-3shot and E4 minus S0, with their intervals.
+
+It prints PASS or FAIL beside each value, and a difference in the last digit is a FAIL. It took under a minute on our laptop, downloads included. PASS means that our numbers follow from our files. It does not show that the gold answers are right, because they come from our own verifier.
 
 ## How we used Adaption, and what its win rate did not tell us
 
@@ -463,6 +497,12 @@ flowchart LR
 - **EU only.** It covers Annexes II to VI of one regulation and no other jurisdiction.
 
 The full record, with the file behind each statement, is in [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
+
+## Changelog
+
+- **v1.0 (17 Dec 2026).** First public release with the adapters E3, E4 and E5, the rule table, the frozen question sets and the results.
+- **v1.1 (17 Dec 2026).** The float32 repetition checks passed for S0 and E4, and `examples/infer.py` now stops if an adapter was not applied. No reported number changed.
+- **v1.2 (18 Dec 2026).** Post-hoc additions are a one-command check of the test numbers, {{facts.synonyms.n}} synonyms for public retrieval, a bigger untrained model on the validation items and a label sheet for an expert check. No adapter, frozen set or reported v1.1 number changed.
 
 ## Licences, citation and thanks
 

@@ -1,0 +1,4286 @@
+{
+ "version": "synonyms_public_v1",
+ "label": "post-hoc, added in v1.2 (18 Dec 2026)",
+ "used_by": "pramaan.retrieve_public only. The rule verifier, the name resolver behind the gold answers and every evaluated arm do not read this file.",
+ "rule": "A name is listed only when it points to one substance or material, whatever the product is. Names that can mean different ones, or whose INCI name depends on the product, cut-off names, classes of substances and reading errors are under rejected, with the reason. The borderline names are kept. Most of them have a second official name for the same material. Colour names of United States labels (FD&C and similar) are left out.",
+ "matching": "Upper case, single spaces, and accents are ignored, so ACIDO CITRICO also matches ÁCIDO CÍTRICO. A name that the rule table itself prints is never replaced.",
+ "review": "Compiled and checked by Claude Code from general chemical and language knowledge and against the EU glossary of common ingredient names. No chemist or translator has reviewed it.",
+ "changes": "Still before the release of v1.2, a review of the first 684 entries moved 89 ambiguous names to rejected.",
+ "borderline": [
+  {
+   "names": [
+    "ACEITE MINERAL",
+    "HUILE MINÉRALE",
+    "LIGHT LIQUID PARAFFIN",
+    "LIQUID PARAFFIN",
+    "MINERALÖL",
+    "OLIO MINERALE",
+    "PARAFFIN LIQUIDUM",
+    "PARAFFINA LIQUIDA",
+    "PARAFFINE LIQUIDE",
+    "PARAFINA LÍQUIDA",
+    "ÓLEO MINERAL"
+   ],
+   "note": "the glossary also lists MINERAL OIL for this material"
+  },
+  {
+   "names": [
+    "MEERSALZ",
+    "SAL MARINA",
+    "SALE MARINO",
+    "SEL DE MER",
+    "SEL MARIN"
+   ],
+   "note": "the glossary also lists SEA SALT for this material"
+  },
+  {
+   "names": [
+    "BIENENWACHS",
+    "CERA D'API",
+    "CERA DE ABEJA",
+    "CERA DE ABEJAS",
+    "CERA DE ABELHA",
+    "CIRE D'ABEILLE"
+   ],
+   "note": "the glossary also lists BEESWAX for this material"
+  },
+  {
+   "names": [
+    "HONIG",
+    "MIEL",
+    "MIELE"
+   ],
+   "note": "the glossary also lists HONEY for this material"
+  },
+  {
+   "names": [
+    "CARNAUBA WAX",
+    "CARNAUBAWACHS",
+    "CERA CARNAÚBA",
+    "CERA DE CARNAUBA",
+    "CIRE DE CARNAUBA"
+   ],
+   "note": "the glossary also lists COPERNICIA CERIFERA WAX for this material"
+  },
+  {
+   "names": [
+    "ESTEARATO DE GLICERILO",
+    "GLICERIL STEARATO",
+    "GLYCEROL MONOSTEARATE",
+    "GLYCERYL MONOSTEARATE",
+    "MONOESTEARATO DE GLICERILO",
+    "MONOSTÉARATE DE GLYCÉROL",
+    "STÉARATE DE GLYCÉRYLE"
+   ],
+   "note": "the self-emulsifying grade has its own name, GLYCERYL STEARATE SE"
+  },
+  {
+   "names": [
+    "AZÚCAR",
+    "AÇÚCAR",
+    "SUCRE",
+    "SUGAR",
+    "ZUCCHERO",
+    "ZUCKER"
+   ],
+   "note": "an everyday word, read here as SUCROSE"
+  },
+  {
+   "names": [
+    "TALCO",
+    "TALKUM"
+   ],
+   "note": "a mineral name, with one name in the glossary"
+  },
+  {
+   "names": [
+    "SILICE HYDRATÉE",
+    "SILICE IDRATA",
+    "SÍLICE HIDRATADA"
+   ],
+   "note": "a mineral name, with one name in the glossary"
+  }
+ ],
+ "entries": [
+  {
+   "name": "PURIFIED WATER",
+   "inci": "AQUA",
+   "lang": "en",
+   "why": "PURIFIED WATER is an English label name of water, INCI AQUA"
+  },
+  {
+   "name": "DISTILLED WATER",
+   "inci": "AQUA",
+   "lang": "en",
+   "why": "DISTILLED WATER is an English label name of water, INCI AQUA"
+  },
+  {
+   "name": "DEIONIZED WATER",
+   "inci": "AQUA",
+   "lang": "en",
+   "why": "DEIONIZED WATER is an English label name of water, INCI AQUA"
+  },
+  {
+   "name": "DEIONISED WATER",
+   "inci": "AQUA",
+   "lang": "en",
+   "why": "DEIONISED WATER is an English label name of water, INCI AQUA"
+  },
+  {
+   "name": "DEMINERALIZED WATER",
+   "inci": "AQUA",
+   "lang": "en",
+   "why": "DEMINERALIZED WATER is an English label name of water, INCI AQUA"
+  },
+  {
+   "name": "DEMINERALISED WATER",
+   "inci": "AQUA",
+   "lang": "en",
+   "why": "DEMINERALISED WATER is an English label name of water, INCI AQUA"
+  },
+  {
+   "name": "EAU",
+   "inci": "AQUA",
+   "lang": "fr",
+   "why": "EAU is French for water, INCI AQUA"
+  },
+  {
+   "name": "EAU PURIFIÉE",
+   "inci": "AQUA",
+   "lang": "fr",
+   "why": "EAU PURIFIÉE is French for water, INCI AQUA"
+  },
+  {
+   "name": "EAU DISTILLÉE",
+   "inci": "AQUA",
+   "lang": "fr",
+   "why": "EAU DISTILLÉE is French for water, INCI AQUA"
+  },
+  {
+   "name": "EAU DÉMINÉRALISÉE",
+   "inci": "AQUA",
+   "lang": "fr",
+   "why": "EAU DÉMINÉRALISÉE is French for water, INCI AQUA"
+  },
+  {
+   "name": "AGUA",
+   "inci": "AQUA",
+   "lang": "es",
+   "why": "AGUA is Spanish for water, INCI AQUA"
+  },
+  {
+   "name": "AGUA PURIFICADA",
+   "inci": "AQUA",
+   "lang": "es",
+   "why": "AGUA PURIFICADA is Spanish for water, INCI AQUA"
+  },
+  {
+   "name": "AGUA DESTILADA",
+   "inci": "AQUA",
+   "lang": "es",
+   "why": "AGUA DESTILADA is Spanish for water, INCI AQUA"
+  },
+  {
+   "name": "AGUA DESIONIZADA",
+   "inci": "AQUA",
+   "lang": "es",
+   "why": "AGUA DESIONIZADA is Spanish for water, INCI AQUA"
+  },
+  {
+   "name": "AGUA DESMINERALIZADA",
+   "inci": "AQUA",
+   "lang": "es",
+   "why": "AGUA DESMINERALIZADA is Spanish for water, INCI AQUA"
+  },
+  {
+   "name": "ACQUA",
+   "inci": "AQUA",
+   "lang": "it",
+   "why": "ACQUA is Italian for water, INCI AQUA"
+  },
+  {
+   "name": "ACQUA DEPURATA",
+   "inci": "AQUA",
+   "lang": "it",
+   "why": "ACQUA DEPURATA is Italian for water, INCI AQUA"
+  },
+  {
+   "name": "ACQUA DEMINERALIZZATA",
+   "inci": "AQUA",
+   "lang": "it",
+   "why": "ACQUA DEMINERALIZZATA is Italian for water, INCI AQUA"
+  },
+  {
+   "name": "ACQUA DISTILLATA",
+   "inci": "AQUA",
+   "lang": "it",
+   "why": "ACQUA DISTILLATA is Italian for water, INCI AQUA"
+  },
+  {
+   "name": "WASSER",
+   "inci": "AQUA",
+   "lang": "de",
+   "why": "WASSER is German for water, INCI AQUA"
+  },
+  {
+   "name": "GEREINIGTES WASSER",
+   "inci": "AQUA",
+   "lang": "de",
+   "why": "GEREINIGTES WASSER is German for water, INCI AQUA"
+  },
+  {
+   "name": "DESTILLIERTES WASSER",
+   "inci": "AQUA",
+   "lang": "de",
+   "why": "DESTILLIERTES WASSER is German for water, INCI AQUA"
+  },
+  {
+   "name": "DEMINERALISIERTES WASSER",
+   "inci": "AQUA",
+   "lang": "de",
+   "why": "DEMINERALISIERTES WASSER is German for water, INCI AQUA"
+  },
+  {
+   "name": "GLYCEROL",
+   "inci": "GLYCERIN",
+   "lang": "en",
+   "why": "GLYCEROL is an English label name of glycerin, INCI GLYCERIN"
+  },
+  {
+   "name": "VEGETABLE GLYCERIN",
+   "inci": "GLYCERIN",
+   "lang": "en",
+   "why": "VEGETABLE GLYCERIN is an English label name of glycerin, INCI GLYCERIN"
+  },
+  {
+   "name": "VEGETABLE GLYCERINE",
+   "inci": "GLYCERIN",
+   "lang": "en",
+   "why": "VEGETABLE GLYCERINE is an English label name of glycerin, INCI GLYCERIN"
+  },
+  {
+   "name": "GLYCERINE",
+   "inci": "GLYCERIN",
+   "lang": "spelling",
+   "why": "GLYCERINE is a spelling variant of GLYCERIN"
+  },
+  {
+   "name": "GLYCÉRINE VÉGÉTALE",
+   "inci": "GLYCERIN",
+   "lang": "fr",
+   "why": "GLYCÉRINE VÉGÉTALE is French for glycerin, INCI GLYCERIN"
+  },
+  {
+   "name": "GLICERINA VEGETAL",
+   "inci": "GLYCERIN",
+   "lang": "es",
+   "why": "GLICERINA VEGETAL is Spanish for glycerin, INCI GLYCERIN"
+  },
+  {
+   "name": "GLICEROL",
+   "inci": "GLYCERIN",
+   "lang": "es",
+   "why": "GLICEROL is Spanish for glycerin, INCI GLYCERIN"
+  },
+  {
+   "name": "GLICERINA",
+   "inci": "GLYCERIN",
+   "lang": "it",
+   "why": "GLICERINA is Italian for glycerin, INCI GLYCERIN"
+  },
+  {
+   "name": "GLICEROLO",
+   "inci": "GLYCERIN",
+   "lang": "it",
+   "why": "GLICEROLO is Italian for glycerin, INCI GLYCERIN"
+  },
+  {
+   "name": "GLICERINA VEGETALE",
+   "inci": "GLYCERIN",
+   "lang": "it",
+   "why": "GLICERINA VEGETALE is Italian for glycerin, INCI GLYCERIN"
+  },
+  {
+   "name": "GLYZERIN",
+   "inci": "GLYCERIN",
+   "lang": "de",
+   "why": "GLYZERIN is German for glycerin, INCI GLYCERIN"
+  },
+  {
+   "name": "PFLANZLICHES GLYCERIN",
+   "inci": "GLYCERIN",
+   "lang": "de",
+   "why": "PFLANZLICHES GLYCERIN is German for glycerin, INCI GLYCERIN"
+  },
+  {
+   "name": "DENATURED ALCOHOL",
+   "inci": "ALCOHOL DENAT.",
+   "lang": "en",
+   "why": "DENATURED ALCOHOL is an English label name of denatured alcohol, INCI ALCOHOL DENAT."
+  },
+  {
+   "name": "ALCOHOL DENATURED",
+   "inci": "ALCOHOL DENAT.",
+   "lang": "en",
+   "why": "ALCOHOL DENATURED is an English label name of denatured alcohol, INCI ALCOHOL DENAT."
+  },
+  {
+   "name": "ALCOOL DÉNATURÉ",
+   "inci": "ALCOHOL DENAT.",
+   "lang": "fr",
+   "why": "ALCOOL DÉNATURÉ is French for denatured alcohol, INCI ALCOHOL DENAT."
+  },
+  {
+   "name": "ALCOHOL DESNATURALIZADO",
+   "inci": "ALCOHOL DENAT.",
+   "lang": "es",
+   "why": "ALCOHOL DESNATURALIZADO is Spanish for denatured alcohol, INCI ALCOHOL DENAT."
+  },
+  {
+   "name": "ÁLCOOL DESNATURADO",
+   "inci": "ALCOHOL DENAT.",
+   "lang": "pt",
+   "why": "ÁLCOOL DESNATURADO is Portuguese for denatured alcohol, INCI ALCOHOL DENAT."
+  },
+  {
+   "name": "ALCOL DENATURATO",
+   "inci": "ALCOHOL DENAT.",
+   "lang": "it",
+   "why": "ALCOL DENATURATO is Italian for denatured alcohol, INCI ALCOHOL DENAT."
+  },
+  {
+   "name": "ALCOOL DENATURATO",
+   "inci": "ALCOHOL DENAT.",
+   "lang": "it",
+   "why": "ALCOOL DENATURATO is Italian for denatured alcohol, INCI ALCOHOL DENAT."
+  },
+  {
+   "name": "VERGÄLLTER ALKOHOL",
+   "inci": "ALCOHOL DENAT.",
+   "lang": "de",
+   "why": "VERGÄLLTER ALKOHOL is German for denatured alcohol, INCI ALCOHOL DENAT."
+  },
+  {
+   "name": "VITAMIN E ACETATE",
+   "inci": "TOCOPHERYL ACETATE",
+   "lang": "en",
+   "why": "VITAMIN E ACETATE is an English label name of tocopheryl acetate, INCI TOCOPHERYL ACETATE"
+  },
+  {
+   "name": "TOCOPHEROL ACETATE",
+   "inci": "TOCOPHERYL ACETATE",
+   "lang": "en",
+   "why": "TOCOPHEROL ACETATE is an English label name of tocopheryl acetate, INCI TOCOPHERYL ACETATE"
+  },
+  {
+   "name": "ACÉTATE DE TOCOPHÉRYLE",
+   "inci": "TOCOPHERYL ACETATE",
+   "lang": "fr",
+   "why": "ACÉTATE DE TOCOPHÉRYLE is French for tocopheryl acetate, INCI TOCOPHERYL ACETATE"
+  },
+  {
+   "name": "ACÉTATE DE VITAMINE E",
+   "inci": "TOCOPHERYL ACETATE",
+   "lang": "fr",
+   "why": "ACÉTATE DE VITAMINE E is French for tocopheryl acetate, INCI TOCOPHERYL ACETATE"
+  },
+  {
+   "name": "ACETATO DE TOCOFERILO",
+   "inci": "TOCOPHERYL ACETATE",
+   "lang": "es",
+   "why": "ACETATO DE TOCOFERILO is Spanish for tocopheryl acetate, INCI TOCOPHERYL ACETATE"
+  },
+  {
+   "name": "ACETATO DE TOCOFERILA",
+   "inci": "TOCOPHERYL ACETATE",
+   "lang": "pt",
+   "why": "ACETATO DE TOCOFERILA is Portuguese for tocopheryl acetate, INCI TOCOPHERYL ACETATE"
+  },
+  {
+   "name": "ACETATO DI TOCOFERILE",
+   "inci": "TOCOPHERYL ACETATE",
+   "lang": "it",
+   "why": "ACETATO DI TOCOFERILE is Italian for tocopheryl acetate, INCI TOCOPHERYL ACETATE"
+  },
+  {
+   "name": "TOCOFERIL ACETATO",
+   "inci": "TOCOPHERYL ACETATE",
+   "lang": "it",
+   "why": "TOCOFERIL ACETATO is Italian for tocopheryl acetate, INCI TOCOPHERYL ACETATE"
+  },
+  {
+   "name": "TOCOPHERYLACETAT",
+   "inci": "TOCOPHERYL ACETATE",
+   "lang": "de",
+   "why": "TOCOPHERYLACETAT is German for tocopheryl acetate, INCI TOCOPHERYL ACETATE"
+  },
+  {
+   "name": "TOCOFEROL",
+   "inci": "TOCOPHEROL",
+   "lang": "es",
+   "why": "TOCOFEROL is Spanish for tocopherol, INCI TOCOPHEROL"
+  },
+  {
+   "name": "TOCOFEROLO",
+   "inci": "TOCOPHEROL",
+   "lang": "it",
+   "why": "TOCOFEROLO is Italian for tocopherol, INCI TOCOPHEROL"
+  },
+  {
+   "name": "L-ASCORBIC ACID",
+   "inci": "ASCORBIC ACID",
+   "lang": "en",
+   "why": "L-ASCORBIC ACID is an English label name of ascorbic acid, INCI ASCORBIC ACID"
+  },
+  {
+   "name": "ACIDE ASCORBIQUE",
+   "inci": "ASCORBIC ACID",
+   "lang": "fr",
+   "why": "ACIDE ASCORBIQUE is French for ascorbic acid, INCI ASCORBIC ACID"
+  },
+  {
+   "name": "ACIDE L-ASCORBIQUE",
+   "inci": "ASCORBIC ACID",
+   "lang": "fr",
+   "why": "ACIDE L-ASCORBIQUE is French for ascorbic acid, INCI ASCORBIC ACID"
+  },
+  {
+   "name": "ÁCIDO ASCÓRBICO",
+   "inci": "ASCORBIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO ASCÓRBICO is Spanish for ascorbic acid, INCI ASCORBIC ACID"
+  },
+  {
+   "name": "ASCORBINSÄURE",
+   "inci": "ASCORBIC ACID",
+   "lang": "de",
+   "why": "ASCORBINSÄURE is German for ascorbic acid, INCI ASCORBIC ACID"
+  },
+  {
+   "name": "L-ASCORBINSÄURE",
+   "inci": "ASCORBIC ACID",
+   "lang": "de",
+   "why": "L-ASCORBINSÄURE is German for ascorbic acid, INCI ASCORBIC ACID"
+  },
+  {
+   "name": "PROVITAMIN B5",
+   "inci": "PANTHENOL",
+   "lang": "en",
+   "why": "PROVITAMIN B5 is an English label name of panthenol, INCI PANTHENOL"
+  },
+  {
+   "name": "PRO-VITAMIN B5",
+   "inci": "PANTHENOL",
+   "lang": "en",
+   "why": "PRO-VITAMIN B5 is an English label name of panthenol, INCI PANTHENOL"
+  },
+  {
+   "name": "D-PANTHENOL",
+   "inci": "PANTHENOL",
+   "lang": "en",
+   "why": "D-PANTHENOL is an English label name of panthenol, INCI PANTHENOL"
+  },
+  {
+   "name": "DL-PANTHENOL",
+   "inci": "PANTHENOL",
+   "lang": "en",
+   "why": "DL-PANTHENOL is an English label name of panthenol, INCI PANTHENOL"
+  },
+  {
+   "name": "PANTENOL",
+   "inci": "PANTHENOL",
+   "lang": "es",
+   "why": "PANTENOL is Spanish for panthenol, INCI PANTHENOL"
+  },
+  {
+   "name": "PANTENOLO",
+   "inci": "PANTHENOL",
+   "lang": "it",
+   "why": "PANTENOLO is Italian for panthenol, INCI PANTHENOL"
+  },
+  {
+   "name": "PYRIDOXINE HYDROCHLORIDE",
+   "inci": "PYRIDOXINE HCL",
+   "lang": "en",
+   "why": "PYRIDOXINE HYDROCHLORIDE is an English label name of pyridoxine hydrochloride, INCI PYRIDOXINE HCL"
+  },
+  {
+   "name": "CHLORHYDRATE DE PYRIDOXINE",
+   "inci": "PYRIDOXINE HCL",
+   "lang": "fr",
+   "why": "CHLORHYDRATE DE PYRIDOXINE is French for pyridoxine hydrochloride, INCI PYRIDOXINE HCL"
+  },
+  {
+   "name": "CLORHIDRATO DE PIRIDOXINA",
+   "inci": "PYRIDOXINE HCL",
+   "lang": "es",
+   "why": "CLORHIDRATO DE PIRIDOXINA is Spanish for pyridoxine hydrochloride, INCI PYRIDOXINE HCL"
+  },
+  {
+   "name": "NICOTINAMIDE",
+   "inci": "NIACINAMIDE",
+   "lang": "en",
+   "why": "NICOTINAMIDE is an English label name of niacinamide, also called nicotinamide, INCI NIACINAMIDE"
+  },
+  {
+   "name": "NIACINAMIDA",
+   "inci": "NIACINAMIDE",
+   "lang": "es",
+   "why": "NIACINAMIDA is Spanish for niacinamide, also called nicotinamide, INCI NIACINAMIDE"
+  },
+  {
+   "name": "NICOTINAMIDA",
+   "inci": "NIACINAMIDE",
+   "lang": "es",
+   "why": "NICOTINAMIDA is Spanish for niacinamide, also called nicotinamide, INCI NIACINAMIDE"
+  },
+  {
+   "name": "NICOTINAMMIDE",
+   "inci": "NIACINAMIDE",
+   "lang": "it",
+   "why": "NICOTINAMMIDE is Italian for niacinamide, also called nicotinamide, INCI NIACINAMIDE"
+  },
+  {
+   "name": "NICOTINSÄUREAMID",
+   "inci": "NIACINAMIDE",
+   "lang": "de",
+   "why": "NICOTINSÄUREAMID is German for niacinamide, also called nicotinamide, INCI NIACINAMIDE"
+  },
+  {
+   "name": "VITAMIN D3",
+   "inci": "CHOLECALCIFEROL",
+   "lang": "en",
+   "why": "VITAMIN D3 is an English label name of vitamin D3, INCI CHOLECALCIFEROL"
+  },
+  {
+   "name": "COLECALCIFEROL",
+   "inci": "CHOLECALCIFEROL",
+   "lang": "en",
+   "why": "COLECALCIFEROL is an English label name of vitamin D3, INCI CHOLECALCIFEROL"
+  },
+  {
+   "name": "VITAMINE D3",
+   "inci": "CHOLECALCIFEROL",
+   "lang": "fr",
+   "why": "VITAMINE D3 is French for vitamin D3, INCI CHOLECALCIFEROL"
+  },
+  {
+   "name": "VITAMINA D3",
+   "inci": "CHOLECALCIFEROL",
+   "lang": "es",
+   "why": "VITAMINA D3 is Spanish for vitamin D3, INCI CHOLECALCIFEROL"
+  },
+  {
+   "name": "VITAMIN K1",
+   "inci": "PHYTONADIONE",
+   "lang": "en",
+   "why": "VITAMIN K1 is an English label name of vitamin K1, INCI PHYTONADIONE"
+  },
+  {
+   "name": "PHYTOMENADIONE",
+   "inci": "PHYTONADIONE",
+   "lang": "en",
+   "why": "PHYTOMENADIONE is an English label name of vitamin K1, INCI PHYTONADIONE"
+  },
+  {
+   "name": "VITAMINE K1",
+   "inci": "PHYTONADIONE",
+   "lang": "fr",
+   "why": "VITAMINE K1 is French for vitamin K1, INCI PHYTONADIONE"
+  },
+  {
+   "name": "VITAMINA K1",
+   "inci": "PHYTONADIONE",
+   "lang": "es",
+   "why": "VITAMINA K1 is Spanish for vitamin K1, INCI PHYTONADIONE"
+  },
+  {
+   "name": "SHEA BUTTER",
+   "inci": "BUTYROSPERMUM PARKII BUTTER",
+   "lang": "en",
+   "why": "SHEA BUTTER is an English label name of shea butter, INCI BUTYROSPERMUM PARKII BUTTER"
+  },
+  {
+   "name": "BEURRE DE KARITÉ",
+   "inci": "BUTYROSPERMUM PARKII BUTTER",
+   "lang": "fr",
+   "why": "BEURRE DE KARITÉ is French for shea butter, INCI BUTYROSPERMUM PARKII BUTTER"
+  },
+  {
+   "name": "MANTECA DE KARITÉ",
+   "inci": "BUTYROSPERMUM PARKII BUTTER",
+   "lang": "es",
+   "why": "MANTECA DE KARITÉ is Spanish for shea butter, INCI BUTYROSPERMUM PARKII BUTTER"
+  },
+  {
+   "name": "MANTEIGA DE KARITÉ",
+   "inci": "BUTYROSPERMUM PARKII BUTTER",
+   "lang": "pt",
+   "why": "MANTEIGA DE KARITÉ is Portuguese for shea butter, INCI BUTYROSPERMUM PARKII BUTTER"
+  },
+  {
+   "name": "BURRO DI KARITÉ",
+   "inci": "BUTYROSPERMUM PARKII BUTTER",
+   "lang": "it",
+   "why": "BURRO DI KARITÉ is Italian for shea butter, INCI BUTYROSPERMUM PARKII BUTTER"
+  },
+  {
+   "name": "SHEABUTTER",
+   "inci": "BUTYROSPERMUM PARKII BUTTER",
+   "lang": "de",
+   "why": "SHEABUTTER is German for shea butter, INCI BUTYROSPERMUM PARKII BUTTER"
+  },
+  {
+   "name": "KARITÉBUTTER",
+   "inci": "BUTYROSPERMUM PARKII BUTTER",
+   "lang": "de",
+   "why": "KARITÉBUTTER is German for shea butter, INCI BUTYROSPERMUM PARKII BUTTER"
+  },
+  {
+   "name": "COCOA BUTTER",
+   "inci": "THEOBROMA CACAO SEED BUTTER",
+   "lang": "en",
+   "why": "COCOA BUTTER is an English label name of cocoa butter, INCI THEOBROMA CACAO SEED BUTTER"
+  },
+  {
+   "name": "BEURRE DE CACAO",
+   "inci": "THEOBROMA CACAO SEED BUTTER",
+   "lang": "fr",
+   "why": "BEURRE DE CACAO is French for cocoa butter, INCI THEOBROMA CACAO SEED BUTTER"
+  },
+  {
+   "name": "MANTECA DE CACAO",
+   "inci": "THEOBROMA CACAO SEED BUTTER",
+   "lang": "es",
+   "why": "MANTECA DE CACAO is Spanish for cocoa butter, INCI THEOBROMA CACAO SEED BUTTER"
+  },
+  {
+   "name": "MANTEIGA DE CACAU",
+   "inci": "THEOBROMA CACAO SEED BUTTER",
+   "lang": "pt",
+   "why": "MANTEIGA DE CACAU is Portuguese for cocoa butter, INCI THEOBROMA CACAO SEED BUTTER"
+  },
+  {
+   "name": "BURRO DI CACAO",
+   "inci": "THEOBROMA CACAO SEED BUTTER",
+   "lang": "it",
+   "why": "BURRO DI CACAO is Italian for cocoa butter, INCI THEOBROMA CACAO SEED BUTTER"
+  },
+  {
+   "name": "KAKAOBUTTER",
+   "inci": "THEOBROMA CACAO SEED BUTTER",
+   "lang": "de",
+   "why": "KAKAOBUTTER is German for cocoa butter, INCI THEOBROMA CACAO SEED BUTTER"
+  },
+  {
+   "name": "COCONUT OIL",
+   "inci": "COCOS NUCIFERA OIL",
+   "lang": "en",
+   "why": "COCONUT OIL is an English label name of coconut oil, INCI COCOS NUCIFERA OIL"
+  },
+  {
+   "name": "HUILE DE COCO",
+   "inci": "COCOS NUCIFERA OIL",
+   "lang": "fr",
+   "why": "HUILE DE COCO is French for coconut oil, INCI COCOS NUCIFERA OIL"
+  },
+  {
+   "name": "HUILE DE NOIX DE COCO",
+   "inci": "COCOS NUCIFERA OIL",
+   "lang": "fr",
+   "why": "HUILE DE NOIX DE COCO is French for coconut oil, INCI COCOS NUCIFERA OIL"
+  },
+  {
+   "name": "ACEITE DE COCO",
+   "inci": "COCOS NUCIFERA OIL",
+   "lang": "es",
+   "why": "ACEITE DE COCO is Spanish for coconut oil, INCI COCOS NUCIFERA OIL"
+  },
+  {
+   "name": "ÓLEO DE COCO",
+   "inci": "COCOS NUCIFERA OIL",
+   "lang": "pt",
+   "why": "ÓLEO DE COCO is Portuguese for coconut oil, INCI COCOS NUCIFERA OIL"
+  },
+  {
+   "name": "OLIO DI COCCO",
+   "inci": "COCOS NUCIFERA OIL",
+   "lang": "it",
+   "why": "OLIO DI COCCO is Italian for coconut oil, INCI COCOS NUCIFERA OIL"
+  },
+  {
+   "name": "KOKOSÖL",
+   "inci": "COCOS NUCIFERA OIL",
+   "lang": "de",
+   "why": "KOKOSÖL is German for coconut oil, INCI COCOS NUCIFERA OIL"
+  },
+  {
+   "name": "JOJOBA OIL",
+   "inci": "SIMMONDSIA CHINENSIS SEED OIL",
+   "lang": "en",
+   "why": "JOJOBA OIL is an English label name of jojoba oil, INCI SIMMONDSIA CHINENSIS SEED OIL"
+  },
+  {
+   "name": "JOJOBA SEED OIL",
+   "inci": "SIMMONDSIA CHINENSIS SEED OIL",
+   "lang": "en",
+   "why": "JOJOBA SEED OIL is an English label name of jojoba oil, INCI SIMMONDSIA CHINENSIS SEED OIL"
+  },
+  {
+   "name": "HUILE DE JOJOBA",
+   "inci": "SIMMONDSIA CHINENSIS SEED OIL",
+   "lang": "fr",
+   "why": "HUILE DE JOJOBA is French for jojoba oil, INCI SIMMONDSIA CHINENSIS SEED OIL"
+  },
+  {
+   "name": "ACEITE DE JOJOBA",
+   "inci": "SIMMONDSIA CHINENSIS SEED OIL",
+   "lang": "es",
+   "why": "ACEITE DE JOJOBA is Spanish for jojoba oil, INCI SIMMONDSIA CHINENSIS SEED OIL"
+  },
+  {
+   "name": "ÓLEO DE JOJOBA",
+   "inci": "SIMMONDSIA CHINENSIS SEED OIL",
+   "lang": "pt",
+   "why": "ÓLEO DE JOJOBA is Portuguese for jojoba oil, INCI SIMMONDSIA CHINENSIS SEED OIL"
+  },
+  {
+   "name": "OLIO DI JOJOBA",
+   "inci": "SIMMONDSIA CHINENSIS SEED OIL",
+   "lang": "it",
+   "why": "OLIO DI JOJOBA is Italian for jojoba oil, INCI SIMMONDSIA CHINENSIS SEED OIL"
+  },
+  {
+   "name": "JOJOBAÖL",
+   "inci": "SIMMONDSIA CHINENSIS SEED OIL",
+   "lang": "de",
+   "why": "JOJOBAÖL is German for jojoba oil, INCI SIMMONDSIA CHINENSIS SEED OIL"
+  },
+  {
+   "name": "SWEET ALMOND OIL",
+   "inci": "PRUNUS AMYGDALUS DULCIS OIL",
+   "lang": "en",
+   "why": "SWEET ALMOND OIL is an English label name of sweet almond oil, INCI PRUNUS AMYGDALUS DULCIS OIL"
+  },
+  {
+   "name": "HUILE D'AMANDE DOUCE",
+   "inci": "PRUNUS AMYGDALUS DULCIS OIL",
+   "lang": "fr",
+   "why": "HUILE D'AMANDE DOUCE is French for sweet almond oil, INCI PRUNUS AMYGDALUS DULCIS OIL"
+  },
+  {
+   "name": "HUILE D'AMANDES DOUCES",
+   "inci": "PRUNUS AMYGDALUS DULCIS OIL",
+   "lang": "fr",
+   "why": "HUILE D'AMANDES DOUCES is French for sweet almond oil, INCI PRUNUS AMYGDALUS DULCIS OIL"
+  },
+  {
+   "name": "ACEITE DE ALMENDRAS DULCES",
+   "inci": "PRUNUS AMYGDALUS DULCIS OIL",
+   "lang": "es",
+   "why": "ACEITE DE ALMENDRAS DULCES is Spanish for sweet almond oil, INCI PRUNUS AMYGDALUS DULCIS OIL"
+  },
+  {
+   "name": "ÓLEO DE AMÊNDOAS DOCES",
+   "inci": "PRUNUS AMYGDALUS DULCIS OIL",
+   "lang": "pt",
+   "why": "ÓLEO DE AMÊNDOAS DOCES is Portuguese for sweet almond oil, INCI PRUNUS AMYGDALUS DULCIS OIL"
+  },
+  {
+   "name": "OLIO DI MANDORLE DOLCI",
+   "inci": "PRUNUS AMYGDALUS DULCIS OIL",
+   "lang": "it",
+   "why": "OLIO DI MANDORLE DOLCI is Italian for sweet almond oil, INCI PRUNUS AMYGDALUS DULCIS OIL"
+  },
+  {
+   "name": "SÜSSMANDELÖL",
+   "inci": "PRUNUS AMYGDALUS DULCIS OIL",
+   "lang": "de",
+   "why": "SÜSSMANDELÖL is German for sweet almond oil, INCI PRUNUS AMYGDALUS DULCIS OIL"
+  },
+  {
+   "name": "SUNFLOWER SEED OIL",
+   "inci": "HELIANTHUS ANNUUS SEED OIL",
+   "lang": "en",
+   "why": "SUNFLOWER SEED OIL is an English label name of sunflower oil, INCI HELIANTHUS ANNUUS SEED OIL"
+  },
+  {
+   "name": "OLIVE FRUIT OIL",
+   "inci": "OLEA EUROPAEA FRUIT OIL",
+   "lang": "en",
+   "why": "OLIVE FRUIT OIL is an English label name of olive oil, INCI OLEA EUROPAEA FRUIT OIL"
+  },
+  {
+   "name": "CASTOR OIL",
+   "inci": "RICINUS COMMUNIS SEED OIL",
+   "lang": "en",
+   "why": "CASTOR OIL is an English label name of castor oil, INCI RICINUS COMMUNIS SEED OIL"
+  },
+  {
+   "name": "CASTOR SEED OIL",
+   "inci": "RICINUS COMMUNIS SEED OIL",
+   "lang": "en",
+   "why": "CASTOR SEED OIL is an English label name of castor oil, INCI RICINUS COMMUNIS SEED OIL"
+  },
+  {
+   "name": "HUILE DE RICIN",
+   "inci": "RICINUS COMMUNIS SEED OIL",
+   "lang": "fr",
+   "why": "HUILE DE RICIN is French for castor oil, INCI RICINUS COMMUNIS SEED OIL"
+  },
+  {
+   "name": "ACEITE DE RICINO",
+   "inci": "RICINUS COMMUNIS SEED OIL",
+   "lang": "es",
+   "why": "ACEITE DE RICINO is Spanish for castor oil, INCI RICINUS COMMUNIS SEED OIL"
+  },
+  {
+   "name": "ÓLEO DE RÍCINO",
+   "inci": "RICINUS COMMUNIS SEED OIL",
+   "lang": "pt",
+   "why": "ÓLEO DE RÍCINO is Portuguese for castor oil, INCI RICINUS COMMUNIS SEED OIL"
+  },
+  {
+   "name": "OLIO DI RICINO",
+   "inci": "RICINUS COMMUNIS SEED OIL",
+   "lang": "it",
+   "why": "OLIO DI RICINO is Italian for castor oil, INCI RICINUS COMMUNIS SEED OIL"
+  },
+  {
+   "name": "RIZINUSÖL",
+   "inci": "RICINUS COMMUNIS SEED OIL",
+   "lang": "de",
+   "why": "RIZINUSÖL is German for castor oil, INCI RICINUS COMMUNIS SEED OIL"
+  },
+  {
+   "name": "ARGAN OIL",
+   "inci": "ARGANIA SPINOSA KERNEL OIL",
+   "lang": "en",
+   "why": "ARGAN OIL is an English label name of argan oil, INCI ARGANIA SPINOSA KERNEL OIL"
+  },
+  {
+   "name": "ARGAN KERNEL OIL",
+   "inci": "ARGANIA SPINOSA KERNEL OIL",
+   "lang": "en",
+   "why": "ARGAN KERNEL OIL is an English label name of argan oil, INCI ARGANIA SPINOSA KERNEL OIL"
+  },
+  {
+   "name": "HUILE D'ARGAN",
+   "inci": "ARGANIA SPINOSA KERNEL OIL",
+   "lang": "fr",
+   "why": "HUILE D'ARGAN is French for argan oil, INCI ARGANIA SPINOSA KERNEL OIL"
+  },
+  {
+   "name": "ACEITE DE ARGÁN",
+   "inci": "ARGANIA SPINOSA KERNEL OIL",
+   "lang": "es",
+   "why": "ACEITE DE ARGÁN is Spanish for argan oil, INCI ARGANIA SPINOSA KERNEL OIL"
+  },
+  {
+   "name": "ÓLEO DE ARGAN",
+   "inci": "ARGANIA SPINOSA KERNEL OIL",
+   "lang": "pt",
+   "why": "ÓLEO DE ARGAN is Portuguese for argan oil, INCI ARGANIA SPINOSA KERNEL OIL"
+  },
+  {
+   "name": "OLIO DI ARGAN",
+   "inci": "ARGANIA SPINOSA KERNEL OIL",
+   "lang": "it",
+   "why": "OLIO DI ARGAN is Italian for argan oil, INCI ARGANIA SPINOSA KERNEL OIL"
+  },
+  {
+   "name": "ARGANÖL",
+   "inci": "ARGANIA SPINOSA KERNEL OIL",
+   "lang": "de",
+   "why": "ARGANÖL is German for argan oil, INCI ARGANIA SPINOSA KERNEL OIL"
+  },
+  {
+   "name": "APRICOT KERNEL OIL",
+   "inci": "PRUNUS ARMENIACA KERNEL OIL",
+   "lang": "en",
+   "why": "APRICOT KERNEL OIL is an English label name of apricot kernel oil, INCI PRUNUS ARMENIACA KERNEL OIL"
+  },
+  {
+   "name": "HUILE DE NOYAU D'ABRICOT",
+   "inci": "PRUNUS ARMENIACA KERNEL OIL",
+   "lang": "fr",
+   "why": "HUILE DE NOYAU D'ABRICOT is French for apricot kernel oil, INCI PRUNUS ARMENIACA KERNEL OIL"
+  },
+  {
+   "name": "HUILE DE NOYAUX D'ABRICOT",
+   "inci": "PRUNUS ARMENIACA KERNEL OIL",
+   "lang": "fr",
+   "why": "HUILE DE NOYAUX D'ABRICOT is French for apricot kernel oil, INCI PRUNUS ARMENIACA KERNEL OIL"
+  },
+  {
+   "name": "APRIKOSENKERNÖL",
+   "inci": "PRUNUS ARMENIACA KERNEL OIL",
+   "lang": "de",
+   "why": "APRIKOSENKERNÖL is German for apricot kernel oil, INCI PRUNUS ARMENIACA KERNEL OIL"
+  },
+  {
+   "name": "RASPBERRY SEED OIL",
+   "inci": "RUBUS IDAEUS SEED OIL",
+   "lang": "en",
+   "why": "RASPBERRY SEED OIL is an English label name of raspberry seed oil, INCI RUBUS IDAEUS SEED OIL"
+  },
+  {
+   "name": "HUILE DE PÉPINS DE FRAMBOISE",
+   "inci": "RUBUS IDAEUS SEED OIL",
+   "lang": "fr",
+   "why": "HUILE DE PÉPINS DE FRAMBOISE is French for raspberry seed oil, INCI RUBUS IDAEUS SEED OIL"
+  },
+  {
+   "name": "SESAME OIL",
+   "inci": "SESAMUM INDICUM SEED OIL",
+   "lang": "en",
+   "why": "SESAME OIL is an English label name of sesame oil, INCI SESAMUM INDICUM SEED OIL"
+  },
+  {
+   "name": "SESAME SEED OIL",
+   "inci": "SESAMUM INDICUM SEED OIL",
+   "lang": "en",
+   "why": "SESAME SEED OIL is an English label name of sesame oil, INCI SESAMUM INDICUM SEED OIL"
+  },
+  {
+   "name": "HUILE DE SÉSAME",
+   "inci": "SESAMUM INDICUM SEED OIL",
+   "lang": "fr",
+   "why": "HUILE DE SÉSAME is French for sesame oil, INCI SESAMUM INDICUM SEED OIL"
+  },
+  {
+   "name": "ACEITE DE SÉSAMO",
+   "inci": "SESAMUM INDICUM SEED OIL",
+   "lang": "es",
+   "why": "ACEITE DE SÉSAMO is Spanish for sesame oil, INCI SESAMUM INDICUM SEED OIL"
+  },
+  {
+   "name": "OLIO DI SESAMO",
+   "inci": "SESAMUM INDICUM SEED OIL",
+   "lang": "it",
+   "why": "OLIO DI SESAMO is Italian for sesame oil, INCI SESAMUM INDICUM SEED OIL"
+  },
+  {
+   "name": "SESAMÖL",
+   "inci": "SESAMUM INDICUM SEED OIL",
+   "lang": "de",
+   "why": "SESAMÖL is German for sesame oil, INCI SESAMUM INDICUM SEED OIL"
+  },
+  {
+   "name": "AVOCADO OIL",
+   "inci": "PERSEA GRATISSIMA OIL",
+   "lang": "en",
+   "why": "AVOCADO OIL is an English label name of avocado oil, INCI PERSEA GRATISSIMA OIL"
+  },
+  {
+   "name": "HUILE D'AVOCAT",
+   "inci": "PERSEA GRATISSIMA OIL",
+   "lang": "fr",
+   "why": "HUILE D'AVOCAT is French for avocado oil, INCI PERSEA GRATISSIMA OIL"
+  },
+  {
+   "name": "ACEITE DE AGUACATE",
+   "inci": "PERSEA GRATISSIMA OIL",
+   "lang": "es",
+   "why": "ACEITE DE AGUACATE is Spanish for avocado oil, INCI PERSEA GRATISSIMA OIL"
+  },
+  {
+   "name": "OLIO DI AVOCADO",
+   "inci": "PERSEA GRATISSIMA OIL",
+   "lang": "it",
+   "why": "OLIO DI AVOCADO is Italian for avocado oil, INCI PERSEA GRATISSIMA OIL"
+  },
+  {
+   "name": "AVOCADOÖL",
+   "inci": "PERSEA GRATISSIMA OIL",
+   "lang": "de",
+   "why": "AVOCADOÖL is German for avocado oil, INCI PERSEA GRATISSIMA OIL"
+  },
+  {
+   "name": "GRAPESEED OIL",
+   "inci": "VITIS VINIFERA SEED OIL",
+   "lang": "en",
+   "why": "GRAPESEED OIL is an English label name of grape seed oil, INCI VITIS VINIFERA SEED OIL"
+  },
+  {
+   "name": "GRAPE SEED OIL",
+   "inci": "VITIS VINIFERA SEED OIL",
+   "lang": "en",
+   "why": "GRAPE SEED OIL is an English label name of grape seed oil, INCI VITIS VINIFERA SEED OIL"
+  },
+  {
+   "name": "HUILE DE PÉPINS DE RAISIN",
+   "inci": "VITIS VINIFERA SEED OIL",
+   "lang": "fr",
+   "why": "HUILE DE PÉPINS DE RAISIN is French for grape seed oil, INCI VITIS VINIFERA SEED OIL"
+  },
+  {
+   "name": "ACEITE DE SEMILLA DE UVA",
+   "inci": "VITIS VINIFERA SEED OIL",
+   "lang": "es",
+   "why": "ACEITE DE SEMILLA DE UVA is Spanish for grape seed oil, INCI VITIS VINIFERA SEED OIL"
+  },
+  {
+   "name": "TRAUBENKERNÖL",
+   "inci": "VITIS VINIFERA SEED OIL",
+   "lang": "de",
+   "why": "TRAUBENKERNÖL is German for grape seed oil, INCI VITIS VINIFERA SEED OIL"
+  },
+  {
+   "name": "RICE BRAN OIL",
+   "inci": "ORYZA SATIVA BRAN OIL",
+   "lang": "en",
+   "why": "RICE BRAN OIL is an English label name of rice bran oil, INCI ORYZA SATIVA BRAN OIL"
+  },
+  {
+   "name": "EVENING PRIMROSE OIL",
+   "inci": "OENOTHERA BIENNIS OIL",
+   "lang": "en",
+   "why": "EVENING PRIMROSE OIL is an English label name of evening primrose oil, INCI OENOTHERA BIENNIS OIL"
+  },
+  {
+   "name": "HUILE D'ONAGRE",
+   "inci": "OENOTHERA BIENNIS OIL",
+   "lang": "fr",
+   "why": "HUILE D'ONAGRE is French for evening primrose oil, INCI OENOTHERA BIENNIS OIL"
+  },
+  {
+   "name": "CORN STARCH",
+   "inci": "ZEA MAYS STARCH",
+   "lang": "en",
+   "why": "CORN STARCH is an English label name of corn starch, INCI ZEA MAYS STARCH"
+  },
+  {
+   "name": "CORNSTARCH",
+   "inci": "ZEA MAYS STARCH",
+   "lang": "en",
+   "why": "CORNSTARCH is an English label name of corn starch, INCI ZEA MAYS STARCH"
+  },
+  {
+   "name": "ZEA MAIS STARCH",
+   "inci": "ZEA MAYS STARCH",
+   "lang": "spelling",
+   "why": "ZEA MAIS STARCH is a spelling variant of ZEA MAYS STARCH"
+  },
+  {
+   "name": "AMIDON DE MAÏS",
+   "inci": "ZEA MAYS STARCH",
+   "lang": "fr",
+   "why": "AMIDON DE MAÏS is French for corn starch, INCI ZEA MAYS STARCH"
+  },
+  {
+   "name": "ALMIDÓN DE MAÍZ",
+   "inci": "ZEA MAYS STARCH",
+   "lang": "es",
+   "why": "ALMIDÓN DE MAÍZ is Spanish for corn starch, INCI ZEA MAYS STARCH"
+  },
+  {
+   "name": "AMIDO DE MILHO",
+   "inci": "ZEA MAYS STARCH",
+   "lang": "pt",
+   "why": "AMIDO DE MILHO is Portuguese for corn starch, INCI ZEA MAYS STARCH"
+  },
+  {
+   "name": "AMIDO DI MAIS",
+   "inci": "ZEA MAYS STARCH",
+   "lang": "it",
+   "why": "AMIDO DI MAIS is Italian for corn starch, INCI ZEA MAYS STARCH"
+  },
+  {
+   "name": "MAISSTÄRKE",
+   "inci": "ZEA MAYS STARCH",
+   "lang": "de",
+   "why": "MAISSTÄRKE is German for corn starch, INCI ZEA MAYS STARCH"
+  },
+  {
+   "name": "POTATO STARCH",
+   "inci": "SOLANUM TUBEROSUM STARCH",
+   "lang": "en",
+   "why": "POTATO STARCH is an English label name of potato starch, INCI SOLANUM TUBEROSUM STARCH"
+  },
+  {
+   "name": "FÉCULE DE POMME DE TERRE",
+   "inci": "SOLANUM TUBEROSUM STARCH",
+   "lang": "fr",
+   "why": "FÉCULE DE POMME DE TERRE is French for potato starch, INCI SOLANUM TUBEROSUM STARCH"
+  },
+  {
+   "name": "KARTOFFELSTÄRKE",
+   "inci": "SOLANUM TUBEROSUM STARCH",
+   "lang": "de",
+   "why": "KARTOFFELSTÄRKE is German for potato starch, INCI SOLANUM TUBEROSUM STARCH"
+  },
+  {
+   "name": "CARNAUBA WAX",
+   "inci": "COPERNICIA CERIFERA CERA",
+   "lang": "en",
+   "why": "CARNAUBA WAX is an English label name of carnauba wax, INCI COPERNICIA CERIFERA CERA"
+  },
+  {
+   "name": "CIRE DE CARNAUBA",
+   "inci": "COPERNICIA CERIFERA CERA",
+   "lang": "fr",
+   "why": "CIRE DE CARNAUBA is French for carnauba wax, INCI COPERNICIA CERIFERA CERA"
+  },
+  {
+   "name": "CERA DE CARNAUBA",
+   "inci": "COPERNICIA CERIFERA CERA",
+   "lang": "es",
+   "why": "CERA DE CARNAUBA is Spanish for carnauba wax, INCI COPERNICIA CERIFERA CERA"
+  },
+  {
+   "name": "CERA CARNAÚBA",
+   "inci": "COPERNICIA CERIFERA CERA",
+   "lang": "pt",
+   "why": "CERA CARNAÚBA is Portuguese for carnauba wax, INCI COPERNICIA CERIFERA CERA"
+  },
+  {
+   "name": "CARNAUBAWACHS",
+   "inci": "COPERNICIA CERIFERA CERA",
+   "lang": "de",
+   "why": "CARNAUBAWACHS is German for carnauba wax, INCI COPERNICIA CERIFERA CERA"
+  },
+  {
+   "name": "CIRE D'ABEILLE",
+   "inci": "CERA ALBA",
+   "lang": "fr",
+   "why": "CIRE D'ABEILLE is French for beeswax, INCI CERA ALBA"
+  },
+  {
+   "name": "CERA DE ABEJA",
+   "inci": "CERA ALBA",
+   "lang": "es",
+   "why": "CERA DE ABEJA is Spanish for beeswax, INCI CERA ALBA"
+  },
+  {
+   "name": "CERA DE ABEJAS",
+   "inci": "CERA ALBA",
+   "lang": "es",
+   "why": "CERA DE ABEJAS is Spanish for beeswax, INCI CERA ALBA"
+  },
+  {
+   "name": "CERA DE ABELHA",
+   "inci": "CERA ALBA",
+   "lang": "pt",
+   "why": "CERA DE ABELHA is Portuguese for beeswax, INCI CERA ALBA"
+  },
+  {
+   "name": "CERA D'API",
+   "inci": "CERA ALBA",
+   "lang": "it",
+   "why": "CERA D'API is Italian for beeswax, INCI CERA ALBA"
+  },
+  {
+   "name": "BIENENWACHS",
+   "inci": "CERA ALBA",
+   "lang": "de",
+   "why": "BIENENWACHS is German for beeswax, INCI CERA ALBA"
+  },
+  {
+   "name": "CIRE MICROCRISTALLINE",
+   "inci": "CERA MICROCRISTALLINA",
+   "lang": "fr",
+   "why": "CIRE MICROCRISTALLINE is French for microcrystalline wax, INCI CERA MICROCRISTALLINA"
+  },
+  {
+   "name": "CERA MICROCRISTALINA",
+   "inci": "CERA MICROCRISTALLINA",
+   "lang": "es",
+   "why": "CERA MICROCRISTALINA is Spanish for microcrystalline wax, INCI CERA MICROCRISTALLINA"
+  },
+  {
+   "name": "MIKROKRISTALLINES WACHS",
+   "inci": "CERA MICROCRISTALLINA",
+   "lang": "de",
+   "why": "MIKROKRISTALLINES WACHS is German for microcrystalline wax, INCI CERA MICROCRISTALLINA"
+  },
+  {
+   "name": "MIEL",
+   "inci": "MEL",
+   "lang": "fr",
+   "why": "MIEL is French for honey, INCI MEL"
+  },
+  {
+   "name": "MIELE",
+   "inci": "MEL",
+   "lang": "it",
+   "why": "MIELE is Italian for honey, INCI MEL"
+  },
+  {
+   "name": "HONIG",
+   "inci": "MEL",
+   "lang": "de",
+   "why": "HONIG is German for honey, INCI MEL"
+  },
+  {
+   "name": "LANOLINE",
+   "inci": "LANOLIN",
+   "lang": "fr",
+   "why": "LANOLINE is French for lanolin, INCI LANOLIN"
+  },
+  {
+   "name": "LANOLINA",
+   "inci": "LANOLIN",
+   "lang": "es",
+   "why": "LANOLINA is Spanish for lanolin, INCI LANOLIN"
+  },
+  {
+   "name": "PETROLEUM JELLY",
+   "inci": "PETROLATUM",
+   "lang": "en",
+   "why": "PETROLEUM JELLY is an English label name of petroleum jelly, INCI PETROLATUM"
+  },
+  {
+   "name": "VASELINE",
+   "inci": "PETROLATUM",
+   "lang": "en",
+   "why": "VASELINE is an English label name of petroleum jelly, INCI PETROLATUM"
+  },
+  {
+   "name": "WHITE PETROLATUM",
+   "inci": "PETROLATUM",
+   "lang": "en",
+   "why": "WHITE PETROLATUM is an English label name of petroleum jelly, INCI PETROLATUM"
+  },
+  {
+   "name": "WHITE SOFT PARAFFIN",
+   "inci": "PETROLATUM",
+   "lang": "en",
+   "why": "WHITE SOFT PARAFFIN is an English label name of petroleum jelly, INCI PETROLATUM"
+  },
+  {
+   "name": "VASELINA",
+   "inci": "PETROLATUM",
+   "lang": "es",
+   "why": "VASELINA is Spanish for petroleum jelly, INCI PETROLATUM"
+  },
+  {
+   "name": "LIQUID PARAFFIN",
+   "inci": "PARAFFINUM LIQUIDUM",
+   "lang": "en",
+   "why": "LIQUID PARAFFIN is an English label name of mineral oil, INCI PARAFFINUM LIQUIDUM"
+  },
+  {
+   "name": "LIGHT LIQUID PARAFFIN",
+   "inci": "PARAFFINUM LIQUIDUM",
+   "lang": "en",
+   "why": "LIGHT LIQUID PARAFFIN is an English label name of mineral oil, INCI PARAFFINUM LIQUIDUM"
+  },
+  {
+   "name": "PARAFFIN LIQUIDUM",
+   "inci": "PARAFFINUM LIQUIDUM",
+   "lang": "spelling",
+   "why": "PARAFFIN LIQUIDUM is a spelling variant of PARAFFINUM LIQUIDUM"
+  },
+  {
+   "name": "HUILE MINÉRALE",
+   "inci": "PARAFFINUM LIQUIDUM",
+   "lang": "fr",
+   "why": "HUILE MINÉRALE is French for mineral oil, INCI PARAFFINUM LIQUIDUM"
+  },
+  {
+   "name": "PARAFFINE LIQUIDE",
+   "inci": "PARAFFINUM LIQUIDUM",
+   "lang": "fr",
+   "why": "PARAFFINE LIQUIDE is French for mineral oil, INCI PARAFFINUM LIQUIDUM"
+  },
+  {
+   "name": "ACEITE MINERAL",
+   "inci": "PARAFFINUM LIQUIDUM",
+   "lang": "es",
+   "why": "ACEITE MINERAL is Spanish for mineral oil, INCI PARAFFINUM LIQUIDUM"
+  },
+  {
+   "name": "PARAFINA LÍQUIDA",
+   "inci": "PARAFFINUM LIQUIDUM",
+   "lang": "es",
+   "why": "PARAFINA LÍQUIDA is Spanish for mineral oil, INCI PARAFFINUM LIQUIDUM"
+  },
+  {
+   "name": "ÓLEO MINERAL",
+   "inci": "PARAFFINUM LIQUIDUM",
+   "lang": "pt",
+   "why": "ÓLEO MINERAL is Portuguese for mineral oil, INCI PARAFFINUM LIQUIDUM"
+  },
+  {
+   "name": "OLIO MINERALE",
+   "inci": "PARAFFINUM LIQUIDUM",
+   "lang": "it",
+   "why": "OLIO MINERALE is Italian for mineral oil, INCI PARAFFINUM LIQUIDUM"
+  },
+  {
+   "name": "PARAFFINA LIQUIDA",
+   "inci": "PARAFFINUM LIQUIDUM",
+   "lang": "it",
+   "why": "PARAFFINA LIQUIDA is Italian for mineral oil, INCI PARAFFINUM LIQUIDUM"
+  },
+  {
+   "name": "MINERALÖL",
+   "inci": "PARAFFINUM LIQUIDUM",
+   "lang": "de",
+   "why": "MINERALÖL is German for mineral oil, INCI PARAFFINUM LIQUIDUM"
+  },
+  {
+   "name": "DEXTROSE",
+   "inci": "GLUCOSE",
+   "lang": "en",
+   "why": "DEXTROSE is an English label name of glucose, sold as dextrose, INCI GLUCOSE"
+  },
+  {
+   "name": "SUGAR",
+   "inci": "SUCROSE",
+   "lang": "en",
+   "why": "SUGAR is an English label name of table sugar, INCI SUCROSE"
+  },
+  {
+   "name": "SUCRE",
+   "inci": "SUCROSE",
+   "lang": "fr",
+   "why": "SUCRE is French for table sugar, INCI SUCROSE"
+  },
+  {
+   "name": "SACCHAROSE",
+   "inci": "SUCROSE",
+   "lang": "fr",
+   "why": "SACCHAROSE is French for table sugar, INCI SUCROSE"
+  },
+  {
+   "name": "AZÚCAR",
+   "inci": "SUCROSE",
+   "lang": "es",
+   "why": "AZÚCAR is Spanish for table sugar, INCI SUCROSE"
+  },
+  {
+   "name": "SACAROSA",
+   "inci": "SUCROSE",
+   "lang": "es",
+   "why": "SACAROSA is Spanish for table sugar, INCI SUCROSE"
+  },
+  {
+   "name": "AÇÚCAR",
+   "inci": "SUCROSE",
+   "lang": "pt",
+   "why": "AÇÚCAR is Portuguese for table sugar, INCI SUCROSE"
+  },
+  {
+   "name": "SACAROSE",
+   "inci": "SUCROSE",
+   "lang": "pt",
+   "why": "SACAROSE is Portuguese for table sugar, INCI SUCROSE"
+  },
+  {
+   "name": "ZUCCHERO",
+   "inci": "SUCROSE",
+   "lang": "it",
+   "why": "ZUCCHERO is Italian for table sugar, INCI SUCROSE"
+  },
+  {
+   "name": "SACCAROSIO",
+   "inci": "SUCROSE",
+   "lang": "it",
+   "why": "SACCAROSIO is Italian for table sugar, INCI SUCROSE"
+  },
+  {
+   "name": "ZUCKER",
+   "inci": "SUCROSE",
+   "lang": "de",
+   "why": "ZUCKER is German for table sugar, INCI SUCROSE"
+  },
+  {
+   "name": "ACIDE CITRIQUE",
+   "inci": "CITRIC ACID",
+   "lang": "fr",
+   "why": "ACIDE CITRIQUE is French for citric acid, INCI CITRIC ACID"
+  },
+  {
+   "name": "ÁCIDO CÍTRICO",
+   "inci": "CITRIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO CÍTRICO is Spanish for citric acid, INCI CITRIC ACID"
+  },
+  {
+   "name": "CITRONENSÄURE",
+   "inci": "CITRIC ACID",
+   "lang": "de",
+   "why": "CITRONENSÄURE is German for citric acid, INCI CITRIC ACID"
+  },
+  {
+   "name": "ZITRONENSÄURE",
+   "inci": "CITRIC ACID",
+   "lang": "de",
+   "why": "ZITRONENSÄURE is German for citric acid, INCI CITRIC ACID"
+  },
+  {
+   "name": "ACIDE LACTIQUE",
+   "inci": "LACTIC ACID",
+   "lang": "fr",
+   "why": "ACIDE LACTIQUE is French for lactic acid, INCI LACTIC ACID"
+  },
+  {
+   "name": "ÁCIDO LÁCTICO",
+   "inci": "LACTIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO LÁCTICO is Spanish for lactic acid, INCI LACTIC ACID"
+  },
+  {
+   "name": "ACIDO LATTICO",
+   "inci": "LACTIC ACID",
+   "lang": "it",
+   "why": "ACIDO LATTICO is Italian for lactic acid, INCI LACTIC ACID"
+  },
+  {
+   "name": "MILCHSÄURE",
+   "inci": "LACTIC ACID",
+   "lang": "de",
+   "why": "MILCHSÄURE is German for lactic acid, INCI LACTIC ACID"
+  },
+  {
+   "name": "ACIDE STÉARIQUE",
+   "inci": "STEARIC ACID",
+   "lang": "fr",
+   "why": "ACIDE STÉARIQUE is French for stearic acid, INCI STEARIC ACID"
+  },
+  {
+   "name": "ÁCIDO ESTEÁRICO",
+   "inci": "STEARIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO ESTEÁRICO is Spanish for stearic acid, INCI STEARIC ACID"
+  },
+  {
+   "name": "ACIDO STEARICO",
+   "inci": "STEARIC ACID",
+   "lang": "it",
+   "why": "ACIDO STEARICO is Italian for stearic acid, INCI STEARIC ACID"
+  },
+  {
+   "name": "STEARINSÄURE",
+   "inci": "STEARIC ACID",
+   "lang": "de",
+   "why": "STEARINSÄURE is German for stearic acid, INCI STEARIC ACID"
+  },
+  {
+   "name": "ACIDE PALMITIQUE",
+   "inci": "PALMITIC ACID",
+   "lang": "fr",
+   "why": "ACIDE PALMITIQUE is French for palmitic acid, INCI PALMITIC ACID"
+  },
+  {
+   "name": "ÁCIDO PALMÍTICO",
+   "inci": "PALMITIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO PALMÍTICO is Spanish for palmitic acid, INCI PALMITIC ACID"
+  },
+  {
+   "name": "PALMITINSÄURE",
+   "inci": "PALMITIC ACID",
+   "lang": "de",
+   "why": "PALMITINSÄURE is German for palmitic acid, INCI PALMITIC ACID"
+  },
+  {
+   "name": "ACIDE MYRISTIQUE",
+   "inci": "MYRISTIC ACID",
+   "lang": "fr",
+   "why": "ACIDE MYRISTIQUE is French for myristic acid, INCI MYRISTIC ACID"
+  },
+  {
+   "name": "ÁCIDO MIRÍSTICO",
+   "inci": "MYRISTIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO MIRÍSTICO is Spanish for myristic acid, INCI MYRISTIC ACID"
+  },
+  {
+   "name": "ACIDE LAURIQUE",
+   "inci": "LAURIC ACID",
+   "lang": "fr",
+   "why": "ACIDE LAURIQUE is French for lauric acid, INCI LAURIC ACID"
+  },
+  {
+   "name": "ÁCIDO LÁURICO",
+   "inci": "LAURIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO LÁURICO is Spanish for lauric acid, INCI LAURIC ACID"
+  },
+  {
+   "name": "ACIDE OLÉIQUE",
+   "inci": "OLEIC ACID",
+   "lang": "fr",
+   "why": "ACIDE OLÉIQUE is French for oleic acid, INCI OLEIC ACID"
+  },
+  {
+   "name": "ÁCIDO OLEICO",
+   "inci": "OLEIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO OLEICO is Spanish for oleic acid, INCI OLEIC ACID"
+  },
+  {
+   "name": "ÖLSÄURE",
+   "inci": "OLEIC ACID",
+   "lang": "de",
+   "why": "ÖLSÄURE is German for oleic acid, INCI OLEIC ACID"
+  },
+  {
+   "name": "ACIDE BENZOÏQUE",
+   "inci": "BENZOIC ACID",
+   "lang": "fr",
+   "why": "ACIDE BENZOÏQUE is French for benzoic acid, INCI BENZOIC ACID"
+  },
+  {
+   "name": "ÁCIDO BENZOICO",
+   "inci": "BENZOIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO BENZOICO is Spanish for benzoic acid, INCI BENZOIC ACID"
+  },
+  {
+   "name": "BENZOESÄURE",
+   "inci": "BENZOIC ACID",
+   "lang": "de",
+   "why": "BENZOESÄURE is German for benzoic acid, INCI BENZOIC ACID"
+  },
+  {
+   "name": "ACIDE SALICYLIQUE",
+   "inci": "SALICYLIC ACID",
+   "lang": "fr",
+   "why": "ACIDE SALICYLIQUE is French for salicylic acid, INCI SALICYLIC ACID"
+  },
+  {
+   "name": "ÁCIDO SALICÍLICO",
+   "inci": "SALICYLIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO SALICÍLICO is Spanish for salicylic acid, INCI SALICYLIC ACID"
+  },
+  {
+   "name": "SALICYLSÄURE",
+   "inci": "SALICYLIC ACID",
+   "lang": "de",
+   "why": "SALICYLSÄURE is German for salicylic acid, INCI SALICYLIC ACID"
+  },
+  {
+   "name": "ACIDE GLYCOLIQUE",
+   "inci": "GLYCOLIC ACID",
+   "lang": "fr",
+   "why": "ACIDE GLYCOLIQUE is French for glycolic acid, INCI GLYCOLIC ACID"
+  },
+  {
+   "name": "ÁCIDO GLICÓLICO",
+   "inci": "GLYCOLIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO GLICÓLICO is Spanish for glycolic acid, INCI GLYCOLIC ACID"
+  },
+  {
+   "name": "GLYKOLSÄURE",
+   "inci": "GLYCOLIC ACID",
+   "lang": "de",
+   "why": "GLYKOLSÄURE is German for glycolic acid, INCI GLYCOLIC ACID"
+  },
+  {
+   "name": "ACIDE BORIQUE",
+   "inci": "BORIC ACID",
+   "lang": "fr",
+   "why": "ACIDE BORIQUE is French for boric acid, INCI BORIC ACID"
+  },
+  {
+   "name": "ÁCIDO BÓRICO",
+   "inci": "BORIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO BÓRICO is Spanish for boric acid, INCI BORIC ACID"
+  },
+  {
+   "name": "BORSÄURE",
+   "inci": "BORIC ACID",
+   "lang": "de",
+   "why": "BORSÄURE is German for boric acid, INCI BORIC ACID"
+  },
+  {
+   "name": "ACIDE THIOGLYCOLIQUE",
+   "inci": "THIOGLYCOLIC ACID",
+   "lang": "fr",
+   "why": "ACIDE THIOGLYCOLIQUE is French for thioglycolic acid, INCI THIOGLYCOLIC ACID"
+  },
+  {
+   "name": "ÁCIDO TIOGLICÓLICO",
+   "inci": "THIOGLYCOLIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO TIOGLICÓLICO is Spanish for thioglycolic acid, INCI THIOGLYCOLIC ACID"
+  },
+  {
+   "name": "THIOGLYKOLSÄURE",
+   "inci": "THIOGLYCOLIC ACID",
+   "lang": "de",
+   "why": "THIOGLYKOLSÄURE is German for thioglycolic acid, INCI THIOGLYCOLIC ACID"
+  },
+  {
+   "name": "ACIDE KOJIQUE",
+   "inci": "KOJIC ACID",
+   "lang": "fr",
+   "why": "ACIDE KOJIQUE is French for kojic acid, INCI KOJIC ACID"
+  },
+  {
+   "name": "ÁCIDO KÓJICO",
+   "inci": "KOJIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO KÓJICO is Spanish for kojic acid, INCI KOJIC ACID"
+  },
+  {
+   "name": "ACIDE ÉTIDRONIQUE",
+   "inci": "ETIDRONIC ACID",
+   "lang": "fr",
+   "why": "ACIDE ÉTIDRONIQUE is French for etidronic acid, INCI ETIDRONIC ACID"
+  },
+  {
+   "name": "ÁCIDO ETIDRÓNICO",
+   "inci": "ETIDRONIC ACID",
+   "lang": "es",
+   "why": "ÁCIDO ETIDRÓNICO is Spanish for etidronic acid, INCI ETIDRONIC ACID"
+  },
+  {
+   "name": "2-PHENOXYETHANOL",
+   "inci": "PHENOXYETHANOL",
+   "lang": "en",
+   "why": "2-PHENOXYETHANOL is an English label name of phenoxyethanol, INCI PHENOXYETHANOL"
+  },
+  {
+   "name": "PHENOXY ETHANOL",
+   "inci": "PHENOXYETHANOL",
+   "lang": "spelling",
+   "why": "PHENOXY ETHANOL is a spelling variant of PHENOXYETHANOL"
+  },
+  {
+   "name": "FENOXIETANOL",
+   "inci": "PHENOXYETHANOL",
+   "lang": "es",
+   "why": "FENOXIETANOL is Spanish for phenoxyethanol, INCI PHENOXYETHANOL"
+  },
+  {
+   "name": "FENOSSIETANOLO",
+   "inci": "PHENOXYETHANOL",
+   "lang": "it",
+   "why": "FENOSSIETANOLO is Italian for phenoxyethanol, INCI PHENOXYETHANOL"
+  },
+  {
+   "name": "PROPYLÈNE GLYCOL",
+   "inci": "PROPYLENE GLYCOL",
+   "lang": "fr",
+   "why": "PROPYLÈNE GLYCOL is French for propylene glycol, INCI PROPYLENE GLYCOL"
+  },
+  {
+   "name": "PROPILENGLICOL",
+   "inci": "PROPYLENE GLYCOL",
+   "lang": "es",
+   "why": "PROPILENGLICOL is Spanish for propylene glycol, INCI PROPYLENE GLYCOL"
+  },
+  {
+   "name": "PROPILENOGLICOL",
+   "inci": "PROPYLENE GLYCOL",
+   "lang": "es",
+   "why": "PROPILENOGLICOL is Spanish for propylene glycol, INCI PROPYLENE GLYCOL"
+  },
+  {
+   "name": "GLICOLE PROPILENICO",
+   "inci": "PROPYLENE GLYCOL",
+   "lang": "it",
+   "why": "GLICOLE PROPILENICO is Italian for propylene glycol, INCI PROPYLENE GLYCOL"
+  },
+  {
+   "name": "PROPYLENGLYKOL",
+   "inci": "PROPYLENE GLYCOL",
+   "lang": "de",
+   "why": "PROPYLENGLYKOL is German for propylene glycol, INCI PROPYLENE GLYCOL"
+  },
+  {
+   "name": "BUTYLÈNE GLYCOL",
+   "inci": "BUTYLENE GLYCOL",
+   "lang": "fr",
+   "why": "BUTYLÈNE GLYCOL is French for butylene glycol, INCI BUTYLENE GLYCOL"
+  },
+  {
+   "name": "BUTILENGLICOL",
+   "inci": "BUTYLENE GLYCOL",
+   "lang": "es",
+   "why": "BUTILENGLICOL is Spanish for butylene glycol, INCI BUTYLENE GLYCOL"
+  },
+  {
+   "name": "BUTILENOGLICOL",
+   "inci": "BUTYLENE GLYCOL",
+   "lang": "es",
+   "why": "BUTILENOGLICOL is Spanish for butylene glycol, INCI BUTYLENE GLYCOL"
+  },
+  {
+   "name": "BUTYLENGLYKOL",
+   "inci": "BUTYLENE GLYCOL",
+   "lang": "de",
+   "why": "BUTYLENGLYKOL is German for butylene glycol, INCI BUTYLENE GLYCOL"
+  },
+  {
+   "name": "PENTILENE GLICOLE",
+   "inci": "PENTYLENE GLYCOL",
+   "lang": "it",
+   "why": "PENTILENE GLICOLE is Italian for pentylene glycol, INCI PENTYLENE GLYCOL"
+  },
+  {
+   "name": "PENTYLENGLYKOL",
+   "inci": "PENTYLENE GLYCOL",
+   "lang": "de",
+   "why": "PENTYLENGLYKOL is German for pentylene glycol, INCI PENTYLENE GLYCOL"
+  },
+  {
+   "name": "DIPROPILENE GLICOLE",
+   "inci": "DIPROPYLENE GLYCOL",
+   "lang": "it",
+   "why": "DIPROPILENE GLICOLE is Italian for dipropylene glycol, INCI DIPROPYLENE GLYCOL"
+  },
+  {
+   "name": "DIPROPILENGLICOL",
+   "inci": "DIPROPYLENE GLYCOL",
+   "lang": "es",
+   "why": "DIPROPILENGLICOL is Spanish for dipropylene glycol, INCI DIPROPYLENE GLYCOL"
+  },
+  {
+   "name": "CAPRILIL GLICOLE",
+   "inci": "CAPRYLYL GLYCOL",
+   "lang": "it",
+   "why": "CAPRILIL GLICOLE is Italian for caprylyl glycol, INCI CAPRYLYL GLYCOL"
+  },
+  {
+   "name": "CAPRILIL GLICOL",
+   "inci": "CAPRYLYL GLYCOL",
+   "lang": "es",
+   "why": "CAPRILIL GLICOL is Spanish for caprylyl glycol, INCI CAPRYLYL GLYCOL"
+  },
+  {
+   "name": "METHYL PARABEN",
+   "inci": "METHYLPARABEN",
+   "lang": "spelling",
+   "why": "METHYL PARABEN is a spelling variant of METHYLPARABEN"
+  },
+  {
+   "name": "METILPARABENO",
+   "inci": "METHYLPARABEN",
+   "lang": "es",
+   "why": "METILPARABENO is Spanish for methylparaben, INCI METHYLPARABEN"
+  },
+  {
+   "name": "METILPARABENE",
+   "inci": "METHYLPARABEN",
+   "lang": "it",
+   "why": "METILPARABENE is Italian for methylparaben, INCI METHYLPARABEN"
+  },
+  {
+   "name": "PROPYL PARABEN",
+   "inci": "PROPYLPARABEN",
+   "lang": "spelling",
+   "why": "PROPYL PARABEN is a spelling variant of PROPYLPARABEN"
+  },
+  {
+   "name": "PROPILPARABENO",
+   "inci": "PROPYLPARABEN",
+   "lang": "es",
+   "why": "PROPILPARABENO is Spanish for propylparaben, INCI PROPYLPARABEN"
+  },
+  {
+   "name": "PROPILPARABENE",
+   "inci": "PROPYLPARABEN",
+   "lang": "it",
+   "why": "PROPILPARABENE is Italian for propylparaben, INCI PROPYLPARABEN"
+  },
+  {
+   "name": "BUTYL PARABEN",
+   "inci": "BUTYLPARABEN",
+   "lang": "spelling",
+   "why": "BUTYL PARABEN is a spelling variant of BUTYLPARABEN"
+  },
+  {
+   "name": "BUTILPARABENO",
+   "inci": "BUTYLPARABEN",
+   "lang": "es",
+   "why": "BUTILPARABENO is Spanish for butylparaben, INCI BUTYLPARABEN"
+  },
+  {
+   "name": "BUTILPARABENE",
+   "inci": "BUTYLPARABEN",
+   "lang": "it",
+   "why": "BUTILPARABENE is Italian for butylparaben, INCI BUTYLPARABEN"
+  },
+  {
+   "name": "ETHYL PARABEN",
+   "inci": "ETHYLPARABEN",
+   "lang": "spelling",
+   "why": "ETHYL PARABEN is a spelling variant of ETHYLPARABEN"
+  },
+  {
+   "name": "ETILPARABENO",
+   "inci": "ETHYLPARABEN",
+   "lang": "es",
+   "why": "ETILPARABENO is Spanish for ethylparaben, INCI ETHYLPARABEN"
+  },
+  {
+   "name": "ETILPARABENE",
+   "inci": "ETHYLPARABEN",
+   "lang": "it",
+   "why": "ETILPARABENE is Italian for ethylparaben, INCI ETHYLPARABEN"
+  },
+  {
+   "name": "BENZOATE DE SODIUM",
+   "inci": "SODIUM BENZOATE",
+   "lang": "fr",
+   "why": "BENZOATE DE SODIUM is French for sodium benzoate, INCI SODIUM BENZOATE"
+  },
+  {
+   "name": "BENZOATO DE SODIO",
+   "inci": "SODIUM BENZOATE",
+   "lang": "es",
+   "why": "BENZOATO DE SODIO is Spanish for sodium benzoate, INCI SODIUM BENZOATE"
+  },
+  {
+   "name": "BENZOATO SÓDICO",
+   "inci": "SODIUM BENZOATE",
+   "lang": "es",
+   "why": "BENZOATO SÓDICO is Spanish for sodium benzoate, INCI SODIUM BENZOATE"
+  },
+  {
+   "name": "BENZOATO DI SODIO",
+   "inci": "SODIUM BENZOATE",
+   "lang": "it",
+   "why": "BENZOATO DI SODIO is Italian for sodium benzoate, INCI SODIUM BENZOATE"
+  },
+  {
+   "name": "SODIO BENZOATO",
+   "inci": "SODIUM BENZOATE",
+   "lang": "it",
+   "why": "SODIO BENZOATO is Italian for sodium benzoate, INCI SODIUM BENZOATE"
+  },
+  {
+   "name": "NATRIUMBENZOAT",
+   "inci": "SODIUM BENZOATE",
+   "lang": "de",
+   "why": "NATRIUMBENZOAT is German for sodium benzoate, INCI SODIUM BENZOATE"
+  },
+  {
+   "name": "SORBATE DE POTASSIUM",
+   "inci": "POTASSIUM SORBATE",
+   "lang": "fr",
+   "why": "SORBATE DE POTASSIUM is French for potassium sorbate, INCI POTASSIUM SORBATE"
+  },
+  {
+   "name": "SORBATO DE POTASIO",
+   "inci": "POTASSIUM SORBATE",
+   "lang": "es",
+   "why": "SORBATO DE POTASIO is Spanish for potassium sorbate, INCI POTASSIUM SORBATE"
+  },
+  {
+   "name": "SORBATO POTÁSICO",
+   "inci": "POTASSIUM SORBATE",
+   "lang": "es",
+   "why": "SORBATO POTÁSICO is Spanish for potassium sorbate, INCI POTASSIUM SORBATE"
+  },
+  {
+   "name": "SORBATO DE POTÁSSIO",
+   "inci": "POTASSIUM SORBATE",
+   "lang": "pt",
+   "why": "SORBATO DE POTÁSSIO is Portuguese for potassium sorbate, INCI POTASSIUM SORBATE"
+  },
+  {
+   "name": "SORBATO DI POTASSIO",
+   "inci": "POTASSIUM SORBATE",
+   "lang": "it",
+   "why": "SORBATO DI POTASSIO is Italian for potassium sorbate, INCI POTASSIUM SORBATE"
+  },
+  {
+   "name": "POTASSIO SORBATO",
+   "inci": "POTASSIUM SORBATE",
+   "lang": "it",
+   "why": "POTASSIO SORBATO is Italian for potassium sorbate, INCI POTASSIUM SORBATE"
+  },
+  {
+   "name": "KALIUMSORBAT",
+   "inci": "POTASSIUM SORBATE",
+   "lang": "de",
+   "why": "KALIUMSORBAT is German for potassium sorbate, INCI POTASSIUM SORBATE"
+  },
+  {
+   "name": "SODIUM CHLORURE",
+   "inci": "SODIUM CHLORIDE",
+   "lang": "mixed",
+   "why": "SODIUM CHLORURE mixes the English and the French name of sodium chloride, INCI SODIUM CHLORIDE"
+  },
+  {
+   "name": "CHLORURE DE SODIUM",
+   "inci": "SODIUM CHLORIDE",
+   "lang": "fr",
+   "why": "CHLORURE DE SODIUM is French for sodium chloride, or table salt, INCI SODIUM CHLORIDE"
+  },
+  {
+   "name": "CLORURO DE SODIO",
+   "inci": "SODIUM CHLORIDE",
+   "lang": "es",
+   "why": "CLORURO DE SODIO is Spanish for sodium chloride, or table salt, INCI SODIUM CHLORIDE"
+  },
+  {
+   "name": "CLORURO SÓDICO",
+   "inci": "SODIUM CHLORIDE",
+   "lang": "es",
+   "why": "CLORURO SÓDICO is Spanish for sodium chloride, or table salt, INCI SODIUM CHLORIDE"
+  },
+  {
+   "name": "CLORETO DE SÓDIO",
+   "inci": "SODIUM CHLORIDE",
+   "lang": "pt",
+   "why": "CLORETO DE SÓDIO is Portuguese for sodium chloride, or table salt, INCI SODIUM CHLORIDE"
+  },
+  {
+   "name": "CLORURO DI SODIO",
+   "inci": "SODIUM CHLORIDE",
+   "lang": "it",
+   "why": "CLORURO DI SODIO is Italian for sodium chloride, or table salt, INCI SODIUM CHLORIDE"
+  },
+  {
+   "name": "SODIO CLORURO",
+   "inci": "SODIUM CHLORIDE",
+   "lang": "it",
+   "why": "SODIO CLORURO is Italian for sodium chloride, or table salt, INCI SODIUM CHLORIDE"
+  },
+  {
+   "name": "NATRIUMCHLORID",
+   "inci": "SODIUM CHLORIDE",
+   "lang": "de",
+   "why": "NATRIUMCHLORID is German for sodium chloride, or table salt, INCI SODIUM CHLORIDE"
+  },
+  {
+   "name": "KOCHSALZ",
+   "inci": "SODIUM CHLORIDE",
+   "lang": "de",
+   "why": "KOCHSALZ is German for sodium chloride, or table salt, INCI SODIUM CHLORIDE"
+  },
+  {
+   "name": "SEL MARIN",
+   "inci": "MARIS SAL",
+   "lang": "fr",
+   "why": "SEL MARIN is French for sea salt, INCI MARIS SAL"
+  },
+  {
+   "name": "SEL DE MER",
+   "inci": "MARIS SAL",
+   "lang": "fr",
+   "why": "SEL DE MER is French for sea salt, INCI MARIS SAL"
+  },
+  {
+   "name": "SAL MARINA",
+   "inci": "MARIS SAL",
+   "lang": "es",
+   "why": "SAL MARINA is Spanish for sea salt, INCI MARIS SAL"
+  },
+  {
+   "name": "SALE MARINO",
+   "inci": "MARIS SAL",
+   "lang": "it",
+   "why": "SALE MARINO is Italian for sea salt, INCI MARIS SAL"
+  },
+  {
+   "name": "MEERSALZ",
+   "inci": "MARIS SAL",
+   "lang": "de",
+   "why": "MEERSALZ is German for sea salt, INCI MARIS SAL"
+  },
+  {
+   "name": "CHLORURE DE MAGNÉSIUM",
+   "inci": "MAGNESIUM CHLORIDE",
+   "lang": "fr",
+   "why": "CHLORURE DE MAGNÉSIUM is French for magnesium chloride, INCI MAGNESIUM CHLORIDE"
+  },
+  {
+   "name": "CLORURO DE MAGNESIO",
+   "inci": "MAGNESIUM CHLORIDE",
+   "lang": "es",
+   "why": "CLORURO DE MAGNESIO is Spanish for magnesium chloride, INCI MAGNESIUM CHLORIDE"
+  },
+  {
+   "name": "CLORURO DI MAGNESIO",
+   "inci": "MAGNESIUM CHLORIDE",
+   "lang": "it",
+   "why": "CLORURO DI MAGNESIO is Italian for magnesium chloride, INCI MAGNESIUM CHLORIDE"
+  },
+  {
+   "name": "MAGNESIUMCHLORID",
+   "inci": "MAGNESIUM CHLORIDE",
+   "lang": "de",
+   "why": "MAGNESIUMCHLORID is German for magnesium chloride, INCI MAGNESIUM CHLORIDE"
+  },
+  {
+   "name": "CHLORURE DE CÉTRIMONIUM",
+   "inci": "CETRIMONIUM CHLORIDE",
+   "lang": "fr",
+   "why": "CHLORURE DE CÉTRIMONIUM is French for cetrimonium chloride, INCI CETRIMONIUM CHLORIDE"
+  },
+  {
+   "name": "CLORURO DE CETRIMONIO",
+   "inci": "CETRIMONIUM CHLORIDE",
+   "lang": "es",
+   "why": "CLORURO DE CETRIMONIO is Spanish for cetrimonium chloride, INCI CETRIMONIUM CHLORIDE"
+  },
+  {
+   "name": "CLORURO DI CETRIMONIO",
+   "inci": "CETRIMONIUM CHLORIDE",
+   "lang": "it",
+   "why": "CLORURO DI CETRIMONIO is Italian for cetrimonium chloride, INCI CETRIMONIUM CHLORIDE"
+  },
+  {
+   "name": "SODIUM HYDROXYDE",
+   "inci": "SODIUM HYDROXIDE",
+   "lang": "spelling",
+   "why": "SODIUM HYDROXYDE is a spelling variant of SODIUM HYDROXIDE"
+  },
+  {
+   "name": "HYDROXYDE DE SODIUM",
+   "inci": "SODIUM HYDROXIDE",
+   "lang": "fr",
+   "why": "HYDROXYDE DE SODIUM is French for sodium hydroxide, INCI SODIUM HYDROXIDE"
+  },
+  {
+   "name": "HIDRÓXIDO DE SODIO",
+   "inci": "SODIUM HYDROXIDE",
+   "lang": "es",
+   "why": "HIDRÓXIDO DE SODIO is Spanish for sodium hydroxide, INCI SODIUM HYDROXIDE"
+  },
+  {
+   "name": "HIDRÓXIDO SÓDICO",
+   "inci": "SODIUM HYDROXIDE",
+   "lang": "es",
+   "why": "HIDRÓXIDO SÓDICO is Spanish for sodium hydroxide, INCI SODIUM HYDROXIDE"
+  },
+  {
+   "name": "IDROSSIDO DI SODIO",
+   "inci": "SODIUM HYDROXIDE",
+   "lang": "it",
+   "why": "IDROSSIDO DI SODIO is Italian for sodium hydroxide, INCI SODIUM HYDROXIDE"
+  },
+  {
+   "name": "SODIO IDROSSIDO",
+   "inci": "SODIUM HYDROXIDE",
+   "lang": "it",
+   "why": "SODIO IDROSSIDO is Italian for sodium hydroxide, INCI SODIUM HYDROXIDE"
+  },
+  {
+   "name": "NATRIUMHYDROXID",
+   "inci": "SODIUM HYDROXIDE",
+   "lang": "de",
+   "why": "NATRIUMHYDROXID is German for sodium hydroxide, INCI SODIUM HYDROXIDE"
+  },
+  {
+   "name": "HYDROXYDE DE POTASSIUM",
+   "inci": "POTASSIUM HYDROXIDE",
+   "lang": "fr",
+   "why": "HYDROXYDE DE POTASSIUM is French for potassium hydroxide, INCI POTASSIUM HYDROXIDE"
+  },
+  {
+   "name": "HIDRÓXIDO DE POTASIO",
+   "inci": "POTASSIUM HYDROXIDE",
+   "lang": "es",
+   "why": "HIDRÓXIDO DE POTASIO is Spanish for potassium hydroxide, INCI POTASSIUM HYDROXIDE"
+  },
+  {
+   "name": "HIDRÓXIDO DE POTÁSSIO",
+   "inci": "POTASSIUM HYDROXIDE",
+   "lang": "pt",
+   "why": "HIDRÓXIDO DE POTÁSSIO is Portuguese for potassium hydroxide, INCI POTASSIUM HYDROXIDE"
+  },
+  {
+   "name": "IDROSSIDO DI POTASSIO",
+   "inci": "POTASSIUM HYDROXIDE",
+   "lang": "it",
+   "why": "IDROSSIDO DI POTASSIO is Italian for potassium hydroxide, INCI POTASSIUM HYDROXIDE"
+  },
+  {
+   "name": "KALIUMHYDROXID",
+   "inci": "POTASSIUM HYDROXIDE",
+   "lang": "de",
+   "why": "KALIUMHYDROXID is German for potassium hydroxide, INCI POTASSIUM HYDROXIDE"
+  },
+  {
+   "name": "HYDROXYDE DE CALCIUM",
+   "inci": "CALCIUM HYDROXIDE",
+   "lang": "fr",
+   "why": "HYDROXYDE DE CALCIUM is French for calcium hydroxide, INCI CALCIUM HYDROXIDE"
+  },
+  {
+   "name": "HIDRÓXIDO DE CALCIO",
+   "inci": "CALCIUM HYDROXIDE",
+   "lang": "es",
+   "why": "HIDRÓXIDO DE CALCIO is Spanish for calcium hydroxide, INCI CALCIUM HYDROXIDE"
+  },
+  {
+   "name": "IDROSSIDO DI CALCIO",
+   "inci": "CALCIUM HYDROXIDE",
+   "lang": "it",
+   "why": "IDROSSIDO DI CALCIO is Italian for calcium hydroxide, INCI CALCIUM HYDROXIDE"
+  },
+  {
+   "name": "CALCIUMHYDROXID",
+   "inci": "CALCIUM HYDROXIDE",
+   "lang": "de",
+   "why": "CALCIUMHYDROXID is German for calcium hydroxide, INCI CALCIUM HYDROXIDE"
+  },
+  {
+   "name": "BAKING SODA",
+   "inci": "SODIUM BICARBONATE",
+   "lang": "en",
+   "why": "BAKING SODA is an English label name of sodium bicarbonate, or baking soda, INCI SODIUM BICARBONATE"
+  },
+  {
+   "name": "BICARBONATE DE SODIUM",
+   "inci": "SODIUM BICARBONATE",
+   "lang": "fr",
+   "why": "BICARBONATE DE SODIUM is French for sodium bicarbonate, or baking soda, INCI SODIUM BICARBONATE"
+  },
+  {
+   "name": "BICARBONATO DE SODIO",
+   "inci": "SODIUM BICARBONATE",
+   "lang": "es",
+   "why": "BICARBONATO DE SODIO is Spanish for sodium bicarbonate, or baking soda, INCI SODIUM BICARBONATE"
+  },
+  {
+   "name": "BICARBONATO DI SODIO",
+   "inci": "SODIUM BICARBONATE",
+   "lang": "it",
+   "why": "BICARBONATO DI SODIO is Italian for sodium bicarbonate, or baking soda, INCI SODIUM BICARBONATE"
+  },
+  {
+   "name": "NATRIUMHYDROGENCARBONAT",
+   "inci": "SODIUM BICARBONATE",
+   "lang": "de",
+   "why": "NATRIUMHYDROGENCARBONAT is German for sodium bicarbonate, or baking soda, INCI SODIUM BICARBONATE"
+  },
+  {
+   "name": "CARBONATE DE SODIUM",
+   "inci": "SODIUM CARBONATE",
+   "lang": "fr",
+   "why": "CARBONATE DE SODIUM is French for sodium carbonate, INCI SODIUM CARBONATE"
+  },
+  {
+   "name": "CARBONATO DE SODIO",
+   "inci": "SODIUM CARBONATE",
+   "lang": "es",
+   "why": "CARBONATO DE SODIO is Spanish for sodium carbonate, INCI SODIUM CARBONATE"
+  },
+  {
+   "name": "CARBONATO DI SODIO",
+   "inci": "SODIUM CARBONATE",
+   "lang": "it",
+   "why": "CARBONATO DI SODIO is Italian for sodium carbonate, INCI SODIUM CARBONATE"
+  },
+  {
+   "name": "NATRIUMCARBONAT",
+   "inci": "SODIUM CARBONATE",
+   "lang": "de",
+   "why": "NATRIUMCARBONAT is German for sodium carbonate, INCI SODIUM CARBONATE"
+  },
+  {
+   "name": "LACTATE DE SODIUM",
+   "inci": "SODIUM LACTATE",
+   "lang": "fr",
+   "why": "LACTATE DE SODIUM is French for sodium lactate, INCI SODIUM LACTATE"
+  },
+  {
+   "name": "LACTATO DE SODIO",
+   "inci": "SODIUM LACTATE",
+   "lang": "es",
+   "why": "LACTATO DE SODIO is Spanish for sodium lactate, INCI SODIUM LACTATE"
+  },
+  {
+   "name": "LACTATO SÓDICO",
+   "inci": "SODIUM LACTATE",
+   "lang": "es",
+   "why": "LACTATO SÓDICO is Spanish for sodium lactate, INCI SODIUM LACTATE"
+  },
+  {
+   "name": "LATTATO DI SODIO",
+   "inci": "SODIUM LACTATE",
+   "lang": "it",
+   "why": "LATTATO DI SODIO is Italian for sodium lactate, INCI SODIUM LACTATE"
+  },
+  {
+   "name": "NATRIUMLACTAT",
+   "inci": "SODIUM LACTATE",
+   "lang": "de",
+   "why": "NATRIUMLACTAT is German for sodium lactate, INCI SODIUM LACTATE"
+  },
+  {
+   "name": "GLUCONATE DE SODIUM",
+   "inci": "SODIUM GLUCONATE",
+   "lang": "fr",
+   "why": "GLUCONATE DE SODIUM is French for sodium gluconate, INCI SODIUM GLUCONATE"
+  },
+  {
+   "name": "GLUCONATO DE SODIO",
+   "inci": "SODIUM GLUCONATE",
+   "lang": "es",
+   "why": "GLUCONATO DE SODIO is Spanish for sodium gluconate, INCI SODIUM GLUCONATE"
+  },
+  {
+   "name": "GLUCONATO SÓDICO",
+   "inci": "SODIUM GLUCONATE",
+   "lang": "es",
+   "why": "GLUCONATO SÓDICO is Spanish for sodium gluconate, INCI SODIUM GLUCONATE"
+  },
+  {
+   "name": "GLUCONATO DI SODIO",
+   "inci": "SODIUM GLUCONATE",
+   "lang": "it",
+   "why": "GLUCONATO DI SODIO is Italian for sodium gluconate, INCI SODIUM GLUCONATE"
+  },
+  {
+   "name": "NATRIUMGLUCONAT",
+   "inci": "SODIUM GLUCONATE",
+   "lang": "de",
+   "why": "NATRIUMGLUCONAT is German for sodium gluconate, INCI SODIUM GLUCONATE"
+  },
+  {
+   "name": "SULFATE DE SODIUM",
+   "inci": "SODIUM SULFATE",
+   "lang": "fr",
+   "why": "SULFATE DE SODIUM is French for sodium sulfate, INCI SODIUM SULFATE"
+  },
+  {
+   "name": "SULFATO DE SODIO",
+   "inci": "SODIUM SULFATE",
+   "lang": "es",
+   "why": "SULFATO DE SODIO is Spanish for sodium sulfate, INCI SODIUM SULFATE"
+  },
+  {
+   "name": "SOLFATO DI SODIO",
+   "inci": "SODIUM SULFATE",
+   "lang": "it",
+   "why": "SOLFATO DI SODIO is Italian for sodium sulfate, INCI SODIUM SULFATE"
+  },
+  {
+   "name": "NATRIUMSULFAT",
+   "inci": "SODIUM SULFATE",
+   "lang": "de",
+   "why": "NATRIUMSULFAT is German for sodium sulfate, INCI SODIUM SULFATE"
+  },
+  {
+   "name": "GLUCONATE DE ZINC",
+   "inci": "ZINC GLUCONATE",
+   "lang": "fr",
+   "why": "GLUCONATE DE ZINC is French for zinc gluconate, INCI ZINC GLUCONATE"
+  },
+  {
+   "name": "GLUCONATO DE ZINC",
+   "inci": "ZINC GLUCONATE",
+   "lang": "es",
+   "why": "GLUCONATO DE ZINC is Spanish for zinc gluconate, INCI ZINC GLUCONATE"
+  },
+  {
+   "name": "NITRATE DE MAGNÉSIUM",
+   "inci": "MAGNESIUM NITRATE",
+   "lang": "fr",
+   "why": "NITRATE DE MAGNÉSIUM is French for magnesium nitrate, INCI MAGNESIUM NITRATE"
+  },
+  {
+   "name": "NITRATO DE MAGNESIO",
+   "inci": "MAGNESIUM NITRATE",
+   "lang": "es",
+   "why": "NITRATO DE MAGNESIO is Spanish for magnesium nitrate, INCI MAGNESIUM NITRATE"
+  },
+  {
+   "name": "NITRATO DI MAGNESIO",
+   "inci": "MAGNESIUM NITRATE",
+   "lang": "it",
+   "why": "NITRATO DI MAGNESIO is Italian for magnesium nitrate, INCI MAGNESIUM NITRATE"
+  },
+  {
+   "name": "MAGNESIUMNITRAT",
+   "inci": "MAGNESIUM NITRATE",
+   "lang": "de",
+   "why": "MAGNESIUMNITRAT is German for magnesium nitrate, INCI MAGNESIUM NITRATE"
+  },
+  {
+   "name": "FLUORURE DE SODIUM",
+   "inci": "SODIUM FLUORIDE",
+   "lang": "fr",
+   "why": "FLUORURE DE SODIUM is French for sodium fluoride, INCI SODIUM FLUORIDE"
+  },
+  {
+   "name": "FLUORURO DE SODIO",
+   "inci": "SODIUM FLUORIDE",
+   "lang": "es",
+   "why": "FLUORURO DE SODIO is Spanish for sodium fluoride, INCI SODIUM FLUORIDE"
+  },
+  {
+   "name": "FLUORURO SÓDICO",
+   "inci": "SODIUM FLUORIDE",
+   "lang": "es",
+   "why": "FLUORURO SÓDICO is Spanish for sodium fluoride, INCI SODIUM FLUORIDE"
+  },
+  {
+   "name": "FLUORETO DE SÓDIO",
+   "inci": "SODIUM FLUORIDE",
+   "lang": "pt",
+   "why": "FLUORETO DE SÓDIO is Portuguese for sodium fluoride, INCI SODIUM FLUORIDE"
+  },
+  {
+   "name": "FLUORURO DI SODIO",
+   "inci": "SODIUM FLUORIDE",
+   "lang": "it",
+   "why": "FLUORURO DI SODIO is Italian for sodium fluoride, INCI SODIUM FLUORIDE"
+  },
+  {
+   "name": "NATRIUMFLUORID",
+   "inci": "SODIUM FLUORIDE",
+   "lang": "de",
+   "why": "NATRIUMFLUORID is German for sodium fluoride, INCI SODIUM FLUORIDE"
+  },
+  {
+   "name": "SACCHARIN SODIUM",
+   "inci": "SODIUM SACCHARIN",
+   "lang": "en",
+   "why": "SACCHARIN SODIUM is an English label name of sodium saccharin, INCI SODIUM SACCHARIN"
+  },
+  {
+   "name": "SACCHARINE SODIQUE",
+   "inci": "SODIUM SACCHARIN",
+   "lang": "fr",
+   "why": "SACCHARINE SODIQUE is French for sodium saccharin, INCI SODIUM SACCHARIN"
+  },
+  {
+   "name": "SACARINA SÓDICA",
+   "inci": "SODIUM SACCHARIN",
+   "lang": "es",
+   "why": "SACARINA SÓDICA is Spanish for sodium saccharin, INCI SODIUM SACCHARIN"
+  },
+  {
+   "name": "SACCARINA SODICA",
+   "inci": "SODIUM SACCHARIN",
+   "lang": "it",
+   "why": "SACCARINA SODICA is Italian for sodium saccharin, INCI SODIUM SACCHARIN"
+  },
+  {
+   "name": "PEROXYDE D'HYDROGÈNE",
+   "inci": "HYDROGEN PEROXIDE",
+   "lang": "fr",
+   "why": "PEROXYDE D'HYDROGÈNE is French for hydrogen peroxide, INCI HYDROGEN PEROXIDE"
+  },
+  {
+   "name": "EAU OXYGÉNÉE",
+   "inci": "HYDROGEN PEROXIDE",
+   "lang": "fr",
+   "why": "EAU OXYGÉNÉE is French for hydrogen peroxide, INCI HYDROGEN PEROXIDE"
+  },
+  {
+   "name": "PERÓXIDO DE HIDRÓGENO",
+   "inci": "HYDROGEN PEROXIDE",
+   "lang": "es",
+   "why": "PERÓXIDO DE HIDRÓGENO is Spanish for hydrogen peroxide, INCI HYDROGEN PEROXIDE"
+  },
+  {
+   "name": "AGUA OXIGENADA",
+   "inci": "HYDROGEN PEROXIDE",
+   "lang": "es",
+   "why": "AGUA OXIGENADA is Spanish for hydrogen peroxide, INCI HYDROGEN PEROXIDE"
+  },
+  {
+   "name": "PERÓXIDO DE HIDROGÊNIO",
+   "inci": "HYDROGEN PEROXIDE",
+   "lang": "pt",
+   "why": "PERÓXIDO DE HIDROGÊNIO is Portuguese for hydrogen peroxide, INCI HYDROGEN PEROXIDE"
+  },
+  {
+   "name": "PEROSSIDO DI IDROGENO",
+   "inci": "HYDROGEN PEROXIDE",
+   "lang": "it",
+   "why": "PEROSSIDO DI IDROGENO is Italian for hydrogen peroxide, INCI HYDROGEN PEROXIDE"
+  },
+  {
+   "name": "ACQUA OSSIGENATA",
+   "inci": "HYDROGEN PEROXIDE",
+   "lang": "it",
+   "why": "ACQUA OSSIGENATA is Italian for hydrogen peroxide, INCI HYDROGEN PEROXIDE"
+  },
+  {
+   "name": "WASSERSTOFFPEROXID",
+   "inci": "HYDROGEN PEROXIDE",
+   "lang": "de",
+   "why": "WASSERSTOFFPEROXID is German for hydrogen peroxide, INCI HYDROGEN PEROXIDE"
+  },
+  {
+   "name": "HIDROQUINONA",
+   "inci": "HYDROQUINONE",
+   "lang": "es",
+   "why": "HIDROQUINONA is Spanish for hydroquinone, INCI HYDROQUINONE"
+  },
+  {
+   "name": "IDROCHINONE",
+   "inci": "HYDROQUINONE",
+   "lang": "it",
+   "why": "IDROCHINONE is Italian for hydroquinone, INCI HYDROQUINONE"
+  },
+  {
+   "name": "HYDROCHINON",
+   "inci": "HYDROQUINONE",
+   "lang": "de",
+   "why": "HYDROCHINON is German for hydroquinone, INCI HYDROQUINONE"
+  },
+  {
+   "name": "FORMALDEHÍDO",
+   "inci": "FORMALDEHYDE",
+   "lang": "es",
+   "why": "FORMALDEHÍDO is Spanish for formaldehyde, INCI FORMALDEHYDE"
+  },
+  {
+   "name": "FORMALDEIDE",
+   "inci": "FORMALDEHYDE",
+   "lang": "it",
+   "why": "FORMALDEIDE is Italian for formaldehyde, INCI FORMALDEHYDE"
+  },
+  {
+   "name": "FORMALDEHYD",
+   "inci": "FORMALDEHYDE",
+   "lang": "de",
+   "why": "FORMALDEHYD is German for formaldehyde, INCI FORMALDEHYDE"
+  },
+  {
+   "name": "RÉSORCINE",
+   "inci": "RESORCINOL",
+   "lang": "fr",
+   "why": "RÉSORCINE is French for resorcinol, INCI RESORCINOL"
+  },
+  {
+   "name": "RESORCINOLO",
+   "inci": "RESORCINOL",
+   "lang": "it",
+   "why": "RESORCINOLO is Italian for resorcinol, INCI RESORCINOL"
+  },
+  {
+   "name": "RESORCIN",
+   "inci": "RESORCINOL",
+   "lang": "de",
+   "why": "RESORCIN is German for resorcinol, INCI RESORCINOL"
+  },
+  {
+   "name": "TRICLOSANE",
+   "inci": "TRICLOSAN",
+   "lang": "fr",
+   "why": "TRICLOSANE is French for triclosan, INCI TRICLOSAN"
+  },
+  {
+   "name": "TALCO",
+   "inci": "TALC",
+   "lang": "es",
+   "why": "TALCO is Spanish for talc, INCI TALC"
+  },
+  {
+   "name": "TALKUM",
+   "inci": "TALC",
+   "lang": "de",
+   "why": "TALKUM is German for talc, INCI TALC"
+  },
+  {
+   "name": "URÉE",
+   "inci": "UREA",
+   "lang": "fr",
+   "why": "URÉE is French for urea, INCI UREA"
+  },
+  {
+   "name": "UREIA",
+   "inci": "UREA",
+   "lang": "pt",
+   "why": "UREIA is Portuguese for urea, INCI UREA"
+  },
+  {
+   "name": "HARNSTOFF",
+   "inci": "UREA",
+   "lang": "de",
+   "why": "HARNSTOFF is German for urea, INCI UREA"
+  },
+  {
+   "name": "DIMÉTHICONE",
+   "inci": "DIMETHICONE",
+   "lang": "fr",
+   "why": "DIMÉTHICONE is French for dimethicone, INCI DIMETHICONE"
+  },
+  {
+   "name": "DIMÉTICONE",
+   "inci": "DIMETHICONE",
+   "lang": "fr",
+   "why": "DIMÉTICONE is French for dimethicone, INCI DIMETHICONE"
+  },
+  {
+   "name": "DIMETICONA",
+   "inci": "DIMETHICONE",
+   "lang": "es",
+   "why": "DIMETICONA is Spanish for dimethicone, INCI DIMETHICONE"
+  },
+  {
+   "name": "DIMETICON",
+   "inci": "DIMETHICONE",
+   "lang": "de",
+   "why": "DIMETICON is German for dimethicone, INCI DIMETHICONE"
+  },
+  {
+   "name": "CICLOPENTASILOXANO",
+   "inci": "CYCLOPENTASILOXANE",
+   "lang": "es",
+   "why": "CICLOPENTASILOXANO is Spanish for cyclopentasiloxane, INCI CYCLOPENTASILOXANE"
+  },
+  {
+   "name": "CICLOPENTASILOSSANO",
+   "inci": "CYCLOPENTASILOXANE",
+   "lang": "it",
+   "why": "CICLOPENTASILOSSANO is Italian for cyclopentasiloxane, INCI CYCLOPENTASILOXANE"
+  },
+  {
+   "name": "CARBOMÈRE",
+   "inci": "CARBOMER",
+   "lang": "fr",
+   "why": "CARBOMÈRE is French for carbomer, INCI CARBOMER"
+  },
+  {
+   "name": "CARBÓMERO",
+   "inci": "CARBOMER",
+   "lang": "es",
+   "why": "CARBÓMERO is Spanish for carbomer, INCI CARBOMER"
+  },
+  {
+   "name": "SODIUM LAURYL ETHER SULFATE",
+   "inci": "SODIUM LAURETH SULFATE",
+   "lang": "en",
+   "why": "SODIUM LAURYL ETHER SULFATE is an English label name of sodium laureth sulfate, INCI SODIUM LAURETH SULFATE"
+  },
+  {
+   "name": "SODIUM LAURYL ETHER SULPHATE",
+   "inci": "SODIUM LAURETH SULFATE",
+   "lang": "en",
+   "why": "SODIUM LAURYL ETHER SULPHATE is an English label name of sodium laureth sulfate, INCI SODIUM LAURETH SULFATE"
+  },
+  {
+   "name": "SODIUM LAURETH SULPHATE",
+   "inci": "SODIUM LAURETH SULFATE",
+   "lang": "spelling",
+   "why": "SODIUM LAURETH SULPHATE is a spelling variant of SODIUM LAURETH SULFATE"
+  },
+  {
+   "name": "LAURETH SULFATE DE SODIUM",
+   "inci": "SODIUM LAURETH SULFATE",
+   "lang": "fr",
+   "why": "LAURETH SULFATE DE SODIUM is French for sodium laureth sulfate, INCI SODIUM LAURETH SULFATE"
+  },
+  {
+   "name": "LAURETH SULFATO DE SODIO",
+   "inci": "SODIUM LAURETH SULFATE",
+   "lang": "es",
+   "why": "LAURETH SULFATO DE SODIO is Spanish for sodium laureth sulfate, INCI SODIUM LAURETH SULFATE"
+  },
+  {
+   "name": "LAURIL ÉTER SULFATO DE SODIO",
+   "inci": "SODIUM LAURETH SULFATE",
+   "lang": "es",
+   "why": "LAURIL ÉTER SULFATO DE SODIO is Spanish for sodium laureth sulfate, INCI SODIUM LAURETH SULFATE"
+  },
+  {
+   "name": "LAURILETERSULFATO DE SÓDIO",
+   "inci": "SODIUM LAURETH SULFATE",
+   "lang": "pt",
+   "why": "LAURILETERSULFATO DE SÓDIO is Portuguese for sodium laureth sulfate, INCI SODIUM LAURETH SULFATE"
+  },
+  {
+   "name": "SODIO LAURETH SOLFATO",
+   "inci": "SODIUM LAURETH SULFATE",
+   "lang": "it",
+   "why": "SODIO LAURETH SOLFATO is Italian for sodium laureth sulfate, INCI SODIUM LAURETH SULFATE"
+  },
+  {
+   "name": "LAURETH SOLFATO DI SODIO",
+   "inci": "SODIUM LAURETH SULFATE",
+   "lang": "it",
+   "why": "LAURETH SOLFATO DI SODIO is Italian for sodium laureth sulfate, INCI SODIUM LAURETH SULFATE"
+  },
+  {
+   "name": "NATRIUMLAURETHSULFAT",
+   "inci": "SODIUM LAURETH SULFATE",
+   "lang": "de",
+   "why": "NATRIUMLAURETHSULFAT is German for sodium laureth sulfate, INCI SODIUM LAURETH SULFATE"
+  },
+  {
+   "name": "SODIUM LAURYL SULPHATE",
+   "inci": "SODIUM LAURYL SULFATE",
+   "lang": "spelling",
+   "why": "SODIUM LAURYL SULPHATE is a spelling variant of SODIUM LAURYL SULFATE"
+  },
+  {
+   "name": "LAURYL SULFATE DE SODIUM",
+   "inci": "SODIUM LAURYL SULFATE",
+   "lang": "fr",
+   "why": "LAURYL SULFATE DE SODIUM is French for sodium lauryl sulfate, INCI SODIUM LAURYL SULFATE"
+  },
+  {
+   "name": "LAURIL SULFATO DE SODIO",
+   "inci": "SODIUM LAURYL SULFATE",
+   "lang": "es",
+   "why": "LAURIL SULFATO DE SODIO is Spanish for sodium lauryl sulfate, INCI SODIUM LAURYL SULFATE"
+  },
+  {
+   "name": "LAURILSULFATO DE SODIO",
+   "inci": "SODIUM LAURYL SULFATE",
+   "lang": "es",
+   "why": "LAURILSULFATO DE SODIO is Spanish for sodium lauryl sulfate, INCI SODIUM LAURYL SULFATE"
+  },
+  {
+   "name": "SODIO LAURIL SOLFATO",
+   "inci": "SODIUM LAURYL SULFATE",
+   "lang": "it",
+   "why": "SODIO LAURIL SOLFATO is Italian for sodium lauryl sulfate, INCI SODIUM LAURYL SULFATE"
+  },
+  {
+   "name": "NATRIUMLAURYLSULFAT",
+   "inci": "SODIUM LAURYL SULFATE",
+   "lang": "de",
+   "why": "NATRIUMLAURYLSULFAT is German for sodium lauryl sulfate, INCI SODIUM LAURYL SULFATE"
+  },
+  {
+   "name": "AMMONIUM LAURYL SULPHATE",
+   "inci": "AMMONIUM LAURYL SULFATE",
+   "lang": "spelling",
+   "why": "AMMONIUM LAURYL SULPHATE is a spelling variant of AMMONIUM LAURYL SULFATE"
+  },
+  {
+   "name": "LAURIL SULFATO DE AMONIO",
+   "inci": "AMMONIUM LAURYL SULFATE",
+   "lang": "es",
+   "why": "LAURIL SULFATO DE AMONIO is Spanish for ammonium lauryl sulfate, INCI AMMONIUM LAURYL SULFATE"
+  },
+  {
+   "name": "TROLAMINE",
+   "inci": "TRIETHANOLAMINE",
+   "lang": "en",
+   "why": "TROLAMINE is an English label name of triethanolamine, INCI TRIETHANOLAMINE"
+  },
+  {
+   "name": "TRIÉTHANOLAMINE",
+   "inci": "TRIETHANOLAMINE",
+   "lang": "fr",
+   "why": "TRIÉTHANOLAMINE is French for triethanolamine, INCI TRIETHANOLAMINE"
+  },
+  {
+   "name": "TRIETANOLAMINA",
+   "inci": "TRIETHANOLAMINE",
+   "lang": "es",
+   "why": "TRIETANOLAMINA is Spanish for triethanolamine, INCI TRIETHANOLAMINE"
+  },
+  {
+   "name": "TRIETHANOLAMIN",
+   "inci": "TRIETHANOLAMINE",
+   "lang": "de",
+   "why": "TRIETHANOLAMIN is German for triethanolamine, INCI TRIETHANOLAMINE"
+  },
+  {
+   "name": "COCAMIDOPROPYLBETAINE",
+   "inci": "COCAMIDOPROPYL BETAINE",
+   "lang": "spelling",
+   "why": "COCAMIDOPROPYLBETAINE is a spelling variant of COCAMIDOPROPYL BETAINE"
+  },
+  {
+   "name": "COCAMIDO PROPYL BETAINE",
+   "inci": "COCAMIDOPROPYL BETAINE",
+   "lang": "spelling",
+   "why": "COCAMIDO PROPYL BETAINE is a spelling variant of COCAMIDOPROPYL BETAINE"
+  },
+  {
+   "name": "COCAMIDOPROPYL BÉTAÏNE",
+   "inci": "COCAMIDOPROPYL BETAINE",
+   "lang": "fr",
+   "why": "COCAMIDOPROPYL BÉTAÏNE is French for cocamidopropyl betaine, INCI COCAMIDOPROPYL BETAINE"
+  },
+  {
+   "name": "COCAMIDOPROPIL BETAÍNA",
+   "inci": "COCAMIDOPROPYL BETAINE",
+   "lang": "es",
+   "why": "COCAMIDOPROPIL BETAÍNA is Spanish for cocamidopropyl betaine, INCI COCAMIDOPROPYL BETAINE"
+  },
+  {
+   "name": "COCAMIDOPROPYLBETAIN",
+   "inci": "COCAMIDOPROPYL BETAINE",
+   "lang": "de",
+   "why": "COCAMIDOPROPYLBETAIN is German for cocamidopropyl betaine, INCI COCAMIDOPROPYL BETAINE"
+  },
+  {
+   "name": "COCOANFODIACETATO DISÓDICO",
+   "inci": "DISODIUM COCOAMPHODIACETATE",
+   "lang": "es",
+   "why": "COCOANFODIACETATO DISÓDICO is Spanish for disodium cocoamphodiacetate, INCI DISODIUM COCOAMPHODIACETATE"
+  },
+  {
+   "name": "COCO GLUCOSIDE",
+   "inci": "COCO-GLUCOSIDE",
+   "lang": "spelling",
+   "why": "COCO GLUCOSIDE is a spelling variant of COCO-GLUCOSIDE"
+  },
+  {
+   "name": "COCAMIDA DEA",
+   "inci": "COCAMIDE DEA",
+   "lang": "es",
+   "why": "COCAMIDA DEA is Spanish for cocamide DEA, INCI COCAMIDE DEA"
+  },
+  {
+   "name": "COCAMIDEDEA",
+   "inci": "COCAMIDE DEA",
+   "lang": "spelling",
+   "why": "COCAMIDEDEA is a spelling variant of COCAMIDE DEA"
+  },
+  {
+   "name": "COCAMIDA MEA",
+   "inci": "COCAMIDE MEA",
+   "lang": "es",
+   "why": "COCAMIDA MEA is Spanish for cocamide MEA, INCI COCAMIDE MEA"
+  },
+  {
+   "name": "BÉTAÏNE",
+   "inci": "BETAINE",
+   "lang": "fr",
+   "why": "BÉTAÏNE is French for betaine, INCI BETAINE"
+  },
+  {
+   "name": "BETAÍNA",
+   "inci": "BETAINE",
+   "lang": "es",
+   "why": "BETAÍNA is Spanish for betaine, INCI BETAINE"
+  },
+  {
+   "name": "BETAIN",
+   "inci": "BETAINE",
+   "lang": "de",
+   "why": "BETAIN is German for betaine, INCI BETAINE"
+  },
+  {
+   "name": "CETOSTEARYL ALCOHOL",
+   "inci": "CETEARYL ALCOHOL",
+   "lang": "en",
+   "why": "CETOSTEARYL ALCOHOL is an English label name of cetearyl alcohol, also called cetostearyl alcohol, INCI CETEARYL ALCOHOL"
+  },
+  {
+   "name": "CETO STEARYL ALCOHOL",
+   "inci": "CETEARYL ALCOHOL",
+   "lang": "en",
+   "why": "CETO STEARYL ALCOHOL is an English label name of cetearyl alcohol, also called cetostearyl alcohol, INCI CETEARYL ALCOHOL"
+  },
+  {
+   "name": "ALCOOL CÉTÉARYLIQUE",
+   "inci": "CETEARYL ALCOHOL",
+   "lang": "fr",
+   "why": "ALCOOL CÉTÉARYLIQUE is French for cetearyl alcohol, also called cetostearyl alcohol, INCI CETEARYL ALCOHOL"
+  },
+  {
+   "name": "ALCOOL CÉTOSTÉARYLIQUE",
+   "inci": "CETEARYL ALCOHOL",
+   "lang": "fr",
+   "why": "ALCOOL CÉTOSTÉARYLIQUE is French for cetearyl alcohol, also called cetostearyl alcohol, INCI CETEARYL ALCOHOL"
+  },
+  {
+   "name": "ALCOHOL CETEARÍLICO",
+   "inci": "CETEARYL ALCOHOL",
+   "lang": "es",
+   "why": "ALCOHOL CETEARÍLICO is Spanish for cetearyl alcohol, also called cetostearyl alcohol, INCI CETEARYL ALCOHOL"
+  },
+  {
+   "name": "ALCOHOL CETOESTEARÍLICO",
+   "inci": "CETEARYL ALCOHOL",
+   "lang": "es",
+   "why": "ALCOHOL CETOESTEARÍLICO is Spanish for cetearyl alcohol, also called cetostearyl alcohol, INCI CETEARYL ALCOHOL"
+  },
+  {
+   "name": "ÁLCOOL CETOESTEARÍLICO",
+   "inci": "CETEARYL ALCOHOL",
+   "lang": "pt",
+   "why": "ÁLCOOL CETOESTEARÍLICO is Portuguese for cetearyl alcohol, also called cetostearyl alcohol, INCI CETEARYL ALCOHOL"
+  },
+  {
+   "name": "ÁLCOOL CETEARÍLICO",
+   "inci": "CETEARYL ALCOHOL",
+   "lang": "pt",
+   "why": "ÁLCOOL CETEARÍLICO is Portuguese for cetearyl alcohol, also called cetostearyl alcohol, INCI CETEARYL ALCOHOL"
+  },
+  {
+   "name": "ALCOL CETEARILICO",
+   "inci": "CETEARYL ALCOHOL",
+   "lang": "it",
+   "why": "ALCOL CETEARILICO is Italian for cetearyl alcohol, also called cetostearyl alcohol, INCI CETEARYL ALCOHOL"
+  },
+  {
+   "name": "CETYLSTEARYLALKOHOL",
+   "inci": "CETEARYL ALCOHOL",
+   "lang": "de",
+   "why": "CETYLSTEARYLALKOHOL is German for cetearyl alcohol, also called cetostearyl alcohol, INCI CETEARYL ALCOHOL"
+  },
+  {
+   "name": "ALCOOL CÉTYLIQUE",
+   "inci": "CETYL ALCOHOL",
+   "lang": "fr",
+   "why": "ALCOOL CÉTYLIQUE is French for cetyl alcohol, INCI CETYL ALCOHOL"
+  },
+  {
+   "name": "ALCOHOL CETÍLICO",
+   "inci": "CETYL ALCOHOL",
+   "lang": "es",
+   "why": "ALCOHOL CETÍLICO is Spanish for cetyl alcohol, INCI CETYL ALCOHOL"
+  },
+  {
+   "name": "ÁLCOOL CETÍLICO",
+   "inci": "CETYL ALCOHOL",
+   "lang": "pt",
+   "why": "ÁLCOOL CETÍLICO is Portuguese for cetyl alcohol, INCI CETYL ALCOHOL"
+  },
+  {
+   "name": "ALCOL CETILICO",
+   "inci": "CETYL ALCOHOL",
+   "lang": "it",
+   "why": "ALCOL CETILICO is Italian for cetyl alcohol, INCI CETYL ALCOHOL"
+  },
+  {
+   "name": "CETYLALKOHOL",
+   "inci": "CETYL ALCOHOL",
+   "lang": "de",
+   "why": "CETYLALKOHOL is German for cetyl alcohol, INCI CETYL ALCOHOL"
+  },
+  {
+   "name": "ALCOOL STÉARYLIQUE",
+   "inci": "STEARYL ALCOHOL",
+   "lang": "fr",
+   "why": "ALCOOL STÉARYLIQUE is French for stearyl alcohol, INCI STEARYL ALCOHOL"
+  },
+  {
+   "name": "ALCOHOL ESTEARÍLICO",
+   "inci": "STEARYL ALCOHOL",
+   "lang": "es",
+   "why": "ALCOHOL ESTEARÍLICO is Spanish for stearyl alcohol, INCI STEARYL ALCOHOL"
+  },
+  {
+   "name": "ÁLCOOL ESTEARÍLICO",
+   "inci": "STEARYL ALCOHOL",
+   "lang": "pt",
+   "why": "ÁLCOOL ESTEARÍLICO is Portuguese for stearyl alcohol, INCI STEARYL ALCOHOL"
+  },
+  {
+   "name": "ALCOL STEARILICO",
+   "inci": "STEARYL ALCOHOL",
+   "lang": "it",
+   "why": "ALCOL STEARILICO is Italian for stearyl alcohol, INCI STEARYL ALCOHOL"
+  },
+  {
+   "name": "STEARYLALKOHOL",
+   "inci": "STEARYL ALCOHOL",
+   "lang": "de",
+   "why": "STEARYLALKOHOL is German for stearyl alcohol, INCI STEARYL ALCOHOL"
+  },
+  {
+   "name": "BENZYLALCOHOL",
+   "inci": "BENZYL ALCOHOL",
+   "lang": "spelling",
+   "why": "BENZYLALCOHOL is a spelling variant of BENZYL ALCOHOL"
+  },
+  {
+   "name": "BENZYL ALKOHOL",
+   "inci": "BENZYL ALCOHOL",
+   "lang": "spelling",
+   "why": "BENZYL ALKOHOL is a spelling variant of BENZYL ALCOHOL"
+  },
+  {
+   "name": "ALCOOL BENZYLIQUE",
+   "inci": "BENZYL ALCOHOL",
+   "lang": "fr",
+   "why": "ALCOOL BENZYLIQUE is French for benzyl alcohol, INCI BENZYL ALCOHOL"
+  },
+  {
+   "name": "ALCOHOL BENCÍLICO",
+   "inci": "BENZYL ALCOHOL",
+   "lang": "es",
+   "why": "ALCOHOL BENCÍLICO is Spanish for benzyl alcohol, INCI BENZYL ALCOHOL"
+  },
+  {
+   "name": "ÁLCOOL BENZÍLICO",
+   "inci": "BENZYL ALCOHOL",
+   "lang": "pt",
+   "why": "ÁLCOOL BENZÍLICO is Portuguese for benzyl alcohol, INCI BENZYL ALCOHOL"
+  },
+  {
+   "name": "ALCOL BENZILICO",
+   "inci": "BENZYL ALCOHOL",
+   "lang": "it",
+   "why": "ALCOL BENZILICO is Italian for benzyl alcohol, INCI BENZYL ALCOHOL"
+  },
+  {
+   "name": "BENZYLALKOHOL",
+   "inci": "BENZYL ALCOHOL",
+   "lang": "de",
+   "why": "BENZYLALKOHOL is German for benzyl alcohol, INCI BENZYL ALCOHOL"
+  },
+  {
+   "name": "ISOPROPANOL",
+   "inci": "ISOPROPYL ALCOHOL",
+   "lang": "en",
+   "why": "ISOPROPANOL is an English label name of isopropyl alcohol, INCI ISOPROPYL ALCOHOL"
+  },
+  {
+   "name": "ALCOOL ISOPROPYLIQUE",
+   "inci": "ISOPROPYL ALCOHOL",
+   "lang": "fr",
+   "why": "ALCOOL ISOPROPYLIQUE is French for isopropyl alcohol, INCI ISOPROPYL ALCOHOL"
+  },
+  {
+   "name": "ALCOHOL ISOPROPÍLICO",
+   "inci": "ISOPROPYL ALCOHOL",
+   "lang": "es",
+   "why": "ALCOHOL ISOPROPÍLICO is Spanish for isopropyl alcohol, INCI ISOPROPYL ALCOHOL"
+  },
+  {
+   "name": "ÁLCOOL ISOPROPÍLICO",
+   "inci": "ISOPROPYL ALCOHOL",
+   "lang": "pt",
+   "why": "ÁLCOOL ISOPROPÍLICO is Portuguese for isopropyl alcohol, INCI ISOPROPYL ALCOHOL"
+  },
+  {
+   "name": "ALCOL ISOPROPILICO",
+   "inci": "ISOPROPYL ALCOHOL",
+   "lang": "it",
+   "why": "ALCOL ISOPROPILICO is Italian for isopropyl alcohol, INCI ISOPROPYL ALCOHOL"
+  },
+  {
+   "name": "ISOPROPYLALKOHOL",
+   "inci": "ISOPROPYL ALCOHOL",
+   "lang": "de",
+   "why": "ISOPROPYLALKOHOL is German for isopropyl alcohol, INCI ISOPROPYL ALCOHOL"
+  },
+  {
+   "name": "DISODIUM EDETATE",
+   "inci": "DISODIUM EDTA",
+   "lang": "en",
+   "why": "DISODIUM EDETATE is an English label name of disodium EDTA, INCI DISODIUM EDTA"
+  },
+  {
+   "name": "EDETATE DISODIUM",
+   "inci": "DISODIUM EDTA",
+   "lang": "en",
+   "why": "EDETATE DISODIUM is an English label name of disodium EDTA, INCI DISODIUM EDTA"
+  },
+  {
+   "name": "EDTA DISODIUM",
+   "inci": "DISODIUM EDTA",
+   "lang": "en",
+   "why": "EDTA DISODIUM is an English label name of disodium EDTA, INCI DISODIUM EDTA"
+  },
+  {
+   "name": "EDTA DISODIQUE",
+   "inci": "DISODIUM EDTA",
+   "lang": "fr",
+   "why": "EDTA DISODIQUE is French for disodium EDTA, INCI DISODIUM EDTA"
+  },
+  {
+   "name": "EDTA DISÓDICO",
+   "inci": "DISODIUM EDTA",
+   "lang": "es",
+   "why": "EDTA DISÓDICO is Spanish for disodium EDTA, INCI DISODIUM EDTA"
+  },
+  {
+   "name": "EDTA DISSÓDICO",
+   "inci": "DISODIUM EDTA",
+   "lang": "pt",
+   "why": "EDTA DISSÓDICO is Portuguese for disodium EDTA, INCI DISODIUM EDTA"
+  },
+  {
+   "name": "TETRASODIUMEDTA",
+   "inci": "TETRASODIUM EDTA",
+   "lang": "spelling",
+   "why": "TETRASODIUMEDTA is a spelling variant of TETRASODIUM EDTA"
+  },
+  {
+   "name": "EDTA TETRASODIUM",
+   "inci": "TETRASODIUM EDTA",
+   "lang": "en",
+   "why": "EDTA TETRASODIUM is an English label name of tetrasodium EDTA, INCI TETRASODIUM EDTA"
+  },
+  {
+   "name": "EDTA TÉTRASODIQUE",
+   "inci": "TETRASODIUM EDTA",
+   "lang": "fr",
+   "why": "EDTA TÉTRASODIQUE is French for tetrasodium EDTA, INCI TETRASODIUM EDTA"
+  },
+  {
+   "name": "EDTA TETRASÓDICO",
+   "inci": "TETRASODIUM EDTA",
+   "lang": "es",
+   "why": "EDTA TETRASÓDICO is Spanish for tetrasodium EDTA, INCI TETRASODIUM EDTA"
+  },
+  {
+   "name": "ALLANTOÏNE",
+   "inci": "ALLANTOIN",
+   "lang": "fr",
+   "why": "ALLANTOÏNE is French for allantoin, INCI ALLANTOIN"
+  },
+  {
+   "name": "ALANTOÍNA",
+   "inci": "ALLANTOIN",
+   "lang": "es",
+   "why": "ALANTOÍNA is Spanish for allantoin, INCI ALLANTOIN"
+  },
+  {
+   "name": "ALLANTOINA",
+   "inci": "ALLANTOIN",
+   "lang": "it",
+   "why": "ALLANTOINA is Italian for allantoin, INCI ALLANTOIN"
+  },
+  {
+   "name": "DMDM HIDANTOÍNA",
+   "inci": "DMDM HYDANTOIN",
+   "lang": "es",
+   "why": "DMDM HIDANTOÍNA is Spanish for DMDM hydantoin, INCI DMDM HYDANTOIN"
+  },
+  {
+   "name": "DMDM HYDANTOÏNE",
+   "inci": "DMDM HYDANTOIN",
+   "lang": "fr",
+   "why": "DMDM HYDANTOÏNE is French for DMDM hydantoin, INCI DMDM HYDANTOIN"
+  },
+  {
+   "name": "DMDM IDANTOINA",
+   "inci": "DMDM HYDANTOIN",
+   "lang": "it",
+   "why": "DMDM IDANTOINA is Italian for DMDM hydantoin, INCI DMDM HYDANTOIN"
+  },
+  {
+   "name": "ETILHEXILGLICERINA",
+   "inci": "ETHYLHEXYLGLYCERIN",
+   "lang": "es",
+   "why": "ETILHEXILGLICERINA is Spanish for ethylhexylglycerin, INCI ETHYLHEXYLGLYCERIN"
+  },
+  {
+   "name": "ETILESILGLICERINA",
+   "inci": "ETHYLHEXYLGLYCERIN",
+   "lang": "it",
+   "why": "ETILESILGLICERINA is Italian for ethylhexylglycerin, INCI ETHYLHEXYLGLYCERIN"
+  },
+  {
+   "name": "ETHYLHEXYLGLYCERINE",
+   "inci": "ETHYLHEXYLGLYCERIN",
+   "lang": "spelling",
+   "why": "ETHYLHEXYLGLYCERINE is a spelling variant of ETHYLHEXYLGLYCERIN"
+  },
+  {
+   "name": "GLYCERYL MONOSTEARATE",
+   "inci": "GLYCERYL STEARATE",
+   "lang": "en",
+   "why": "GLYCERYL MONOSTEARATE is an English label name of glyceryl stearate, also called glyceryl monostearate, INCI GLYCERYL STEARATE"
+  },
+  {
+   "name": "GLYCEROL MONOSTEARATE",
+   "inci": "GLYCERYL STEARATE",
+   "lang": "en",
+   "why": "GLYCEROL MONOSTEARATE is an English label name of glyceryl stearate, also called glyceryl monostearate, INCI GLYCERYL STEARATE"
+  },
+  {
+   "name": "MONOSTÉARATE DE GLYCÉROL",
+   "inci": "GLYCERYL STEARATE",
+   "lang": "fr",
+   "why": "MONOSTÉARATE DE GLYCÉROL is French for glyceryl stearate, also called glyceryl monostearate, INCI GLYCERYL STEARATE"
+  },
+  {
+   "name": "STÉARATE DE GLYCÉRYLE",
+   "inci": "GLYCERYL STEARATE",
+   "lang": "fr",
+   "why": "STÉARATE DE GLYCÉRYLE is French for glyceryl stearate, also called glyceryl monostearate, INCI GLYCERYL STEARATE"
+  },
+  {
+   "name": "MONOESTEARATO DE GLICERILO",
+   "inci": "GLYCERYL STEARATE",
+   "lang": "es",
+   "why": "MONOESTEARATO DE GLICERILO is Spanish for glyceryl stearate, also called glyceryl monostearate, INCI GLYCERYL STEARATE"
+  },
+  {
+   "name": "ESTEARATO DE GLICERILO",
+   "inci": "GLYCERYL STEARATE",
+   "lang": "es",
+   "why": "ESTEARATO DE GLICERILO is Spanish for glyceryl stearate, also called glyceryl monostearate, INCI GLYCERYL STEARATE"
+  },
+  {
+   "name": "GLICERIL STEARATO",
+   "inci": "GLYCERYL STEARATE",
+   "lang": "it",
+   "why": "GLICERIL STEARATO is Italian for glyceryl stearate, also called glyceryl monostearate, INCI GLYCERYL STEARATE"
+  },
+  {
+   "name": "GOMME XANTHANE",
+   "inci": "XANTHAN GUM",
+   "lang": "fr",
+   "why": "GOMME XANTHANE is French for xanthan gum, INCI XANTHAN GUM"
+  },
+  {
+   "name": "GOMME DE XANTHANE",
+   "inci": "XANTHAN GUM",
+   "lang": "fr",
+   "why": "GOMME DE XANTHANE is French for xanthan gum, INCI XANTHAN GUM"
+  },
+  {
+   "name": "GOMA XANTANA",
+   "inci": "XANTHAN GUM",
+   "lang": "es",
+   "why": "GOMA XANTANA is Spanish for xanthan gum, INCI XANTHAN GUM"
+  },
+  {
+   "name": "GOMA XANTHAN",
+   "inci": "XANTHAN GUM",
+   "lang": "es",
+   "why": "GOMA XANTHAN is Spanish for xanthan gum, INCI XANTHAN GUM"
+  },
+  {
+   "name": "GOMMA XANTANA",
+   "inci": "XANTHAN GUM",
+   "lang": "it",
+   "why": "GOMMA XANTANA is Italian for xanthan gum, INCI XANTHAN GUM"
+  },
+  {
+   "name": "GOMMA XANTHAN",
+   "inci": "XANTHAN GUM",
+   "lang": "it",
+   "why": "GOMMA XANTHAN is Italian for xanthan gum, INCI XANTHAN GUM"
+  },
+  {
+   "name": "XANTHAN",
+   "inci": "XANTHAN GUM",
+   "lang": "de",
+   "why": "XANTHAN is German for xanthan gum, INCI XANTHAN GUM"
+  },
+  {
+   "name": "HYDROXYETHYL CELLULOSE",
+   "inci": "HYDROXYETHYLCELLULOSE",
+   "lang": "spelling",
+   "why": "HYDROXYETHYL CELLULOSE is a spelling variant of HYDROXYETHYLCELLULOSE"
+  },
+  {
+   "name": "HIDROXIETILCELULOSA",
+   "inci": "HYDROXYETHYLCELLULOSE",
+   "lang": "es",
+   "why": "HIDROXIETILCELULOSA is Spanish for hydroxyethylcellulose, INCI HYDROXYETHYLCELLULOSE"
+  },
+  {
+   "name": "HIDROXIETILCELULOSE",
+   "inci": "HYDROXYETHYLCELLULOSE",
+   "lang": "pt",
+   "why": "HIDROXIETILCELULOSE is Portuguese for hydroxyethylcellulose, INCI HYDROXYETHYLCELLULOSE"
+  },
+  {
+   "name": "IDROSSIETILCELLULOSA",
+   "inci": "HYDROXYETHYLCELLULOSE",
+   "lang": "it",
+   "why": "IDROSSIETILCELLULOSA is Italian for hydroxyethylcellulose, INCI HYDROXYETHYLCELLULOSE"
+  },
+  {
+   "name": "CAPRYLIC/ CAPRIC TRIGLYCERIDE",
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "lang": "spelling",
+   "why": "CAPRYLIC/ CAPRIC TRIGLYCERIDE is a spelling variant of CAPRYLIC/CAPRIC TRIGLYCERIDE"
+  },
+  {
+   "name": "CAPRYLIC / CAPRIC TRIGLYCERIDE",
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "lang": "spelling",
+   "why": "CAPRYLIC / CAPRIC TRIGLYCERIDE is a spelling variant of CAPRYLIC/CAPRIC TRIGLYCERIDE"
+  },
+  {
+   "name": "CAPRYLIC CAPRIC TRIGLYCERIDE",
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "lang": "spelling",
+   "why": "CAPRYLIC CAPRIC TRIGLYCERIDE is a spelling variant of CAPRYLIC/CAPRIC TRIGLYCERIDE"
+  },
+  {
+   "name": "CAPRYLIC/CAPRIC TRIGLYCERIDES",
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "lang": "spelling",
+   "why": "CAPRYLIC/CAPRIC TRIGLYCERIDES is a spelling variant of CAPRYLIC/CAPRIC TRIGLYCERIDE"
+  },
+  {
+   "name": "POLYSORBATE-20",
+   "inci": "POLYSORBATE 20",
+   "lang": "spelling",
+   "why": "POLYSORBATE-20 is a spelling variant of POLYSORBATE 20"
+  },
+  {
+   "name": "POLISORBATO 20",
+   "inci": "POLYSORBATE 20",
+   "lang": "es",
+   "why": "POLISORBATO 20 is Spanish for polysorbate 20, INCI POLYSORBATE 20"
+  },
+  {
+   "name": "POLISSORBATO 20",
+   "inci": "POLYSORBATE 20",
+   "lang": "pt",
+   "why": "POLISSORBATO 20 is Portuguese for polysorbate 20, INCI POLYSORBATE 20"
+  },
+  {
+   "name": "POLYSORBATE-60",
+   "inci": "POLYSORBATE 60",
+   "lang": "spelling",
+   "why": "POLYSORBATE-60 is a spelling variant of POLYSORBATE 60"
+  },
+  {
+   "name": "POLISORBATO 60",
+   "inci": "POLYSORBATE 60",
+   "lang": "es",
+   "why": "POLISORBATO 60 is Spanish for polysorbate 60, INCI POLYSORBATE 60"
+  },
+  {
+   "name": "POLISSORBATO 60",
+   "inci": "POLYSORBATE 60",
+   "lang": "pt",
+   "why": "POLISSORBATO 60 is Portuguese for polysorbate 60, INCI POLYSORBATE 60"
+  },
+  {
+   "name": "POLYSORBATE-80",
+   "inci": "POLYSORBATE 80",
+   "lang": "spelling",
+   "why": "POLYSORBATE-80 is a spelling variant of POLYSORBATE 80"
+  },
+  {
+   "name": "POLISORBATO 80",
+   "inci": "POLYSORBATE 80",
+   "lang": "es",
+   "why": "POLISORBATO 80 is Spanish for polysorbate 80, INCI POLYSORBATE 80"
+  },
+  {
+   "name": "POLISSORBATO 80",
+   "inci": "POLYSORBATE 80",
+   "lang": "pt",
+   "why": "POLISSORBATO 80 is Portuguese for polysorbate 80, INCI POLYSORBATE 80"
+  },
+  {
+   "name": "POLICUATERNIO-7",
+   "inci": "POLYQUATERNIUM-7",
+   "lang": "es",
+   "why": "POLICUATERNIO-7 is Spanish for polyquaternium-7, INCI POLYQUATERNIUM-7"
+  },
+  {
+   "name": "POLIQUATERNIUM-7",
+   "inci": "POLYQUATERNIUM-7",
+   "lang": "pt",
+   "why": "POLIQUATERNIUM-7 is Portuguese for polyquaternium-7, INCI POLYQUATERNIUM-7"
+  },
+  {
+   "name": "POVIDONE",
+   "inci": "PVP",
+   "lang": "en",
+   "why": "POVIDONE is an English label name of polyvinylpyrrolidone, also called povidone, INCI PVP"
+  },
+  {
+   "name": "POLYVINYLPYRROLIDONE",
+   "inci": "PVP",
+   "lang": "en",
+   "why": "POLYVINYLPYRROLIDONE is an English label name of polyvinylpyrrolidone, also called povidone, INCI PVP"
+  },
+  {
+   "name": "BUTYLATED HYDROXY TOLUENE",
+   "inci": "BHT",
+   "lang": "spelling",
+   "why": "BUTYLATED HYDROXY TOLUENE is a spelling variant of BHT"
+  },
+  {
+   "name": "B.H.T",
+   "inci": "BHT",
+   "lang": "spelling",
+   "why": "B.H.T is a spelling variant of BHT"
+  },
+  {
+   "name": "BUTYLATED HYDROXYANISOLE",
+   "inci": "BHA",
+   "lang": "en",
+   "why": "BUTYLATED HYDROXYANISOLE is an English label name of butylated hydroxyanisole, INCI BHA"
+  },
+  {
+   "name": "ALUMINIUM CHLOROHYDRATE",
+   "inci": "ALUMINUM CHLOROHYDRATE",
+   "lang": "spelling",
+   "why": "ALUMINIUM CHLOROHYDRATE is a spelling variant of ALUMINUM CHLOROHYDRATE"
+  },
+  {
+   "name": "ALUMINIUMCHLOROHYDRAT",
+   "inci": "ALUMINUM CHLOROHYDRATE",
+   "lang": "de",
+   "why": "ALUMINIUMCHLOROHYDRAT is German for aluminum chlorohydrate, INCI ALUMINUM CHLOROHYDRATE"
+  },
+  {
+   "name": "SILICE HYDRATÉE",
+   "inci": "HYDRATED SILICA",
+   "lang": "fr",
+   "why": "SILICE HYDRATÉE is French for hydrated silica, INCI HYDRATED SILICA"
+  },
+  {
+   "name": "SÍLICE HIDRATADA",
+   "inci": "HYDRATED SILICA",
+   "lang": "es",
+   "why": "SÍLICE HIDRATADA is Spanish for hydrated silica, INCI HYDRATED SILICA"
+  },
+  {
+   "name": "SILICE IDRATA",
+   "inci": "HYDRATED SILICA",
+   "lang": "it",
+   "why": "SILICE IDRATA is Italian for hydrated silica, INCI HYDRATED SILICA"
+  },
+  {
+   "name": "CAFÉINE",
+   "inci": "CAFFEINE",
+   "lang": "fr",
+   "why": "CAFÉINE is French for caffeine, INCI CAFFEINE"
+  },
+  {
+   "name": "CAFEÍNA",
+   "inci": "CAFFEINE",
+   "lang": "es",
+   "why": "CAFEÍNA is Spanish for caffeine, INCI CAFFEINE"
+  },
+  {
+   "name": "CAFFEINA",
+   "inci": "CAFFEINE",
+   "lang": "it",
+   "why": "CAFFEINA is Italian for caffeine, INCI CAFFEINE"
+  },
+  {
+   "name": "KOFFEIN",
+   "inci": "CAFFEINE",
+   "lang": "de",
+   "why": "KOFFEIN is German for caffeine, INCI CAFFEINE"
+  },
+  {
+   "name": "COFFEIN",
+   "inci": "CAFFEINE",
+   "lang": "de",
+   "why": "COFFEIN is German for caffeine, INCI CAFFEINE"
+  },
+  {
+   "name": "MENTOL",
+   "inci": "MENTHOL",
+   "lang": "es",
+   "why": "MENTOL is Spanish for menthol, INCI MENTHOL"
+  },
+  {
+   "name": "MENTOLO",
+   "inci": "MENTHOL",
+   "lang": "it",
+   "why": "MENTOLO is Italian for menthol, INCI MENTHOL"
+  },
+  {
+   "name": "CAMPHRE",
+   "inci": "CAMPHOR",
+   "lang": "fr",
+   "why": "CAMPHRE is French for camphor, INCI CAMPHOR"
+  },
+  {
+   "name": "ALCANFOR",
+   "inci": "CAMPHOR",
+   "lang": "es",
+   "why": "ALCANFOR is Spanish for camphor, INCI CAMPHOR"
+  },
+  {
+   "name": "CÂNFORA",
+   "inci": "CAMPHOR",
+   "lang": "pt",
+   "why": "CÂNFORA is Portuguese for camphor, INCI CAMPHOR"
+  },
+  {
+   "name": "KAMPFER",
+   "inci": "CAMPHOR",
+   "lang": "de",
+   "why": "KAMPFER is German for camphor, INCI CAMPHOR"
+  },
+  {
+   "name": "CAMPHER",
+   "inci": "CAMPHOR",
+   "lang": "de",
+   "why": "CAMPHER is German for camphor, INCI CAMPHOR"
+  },
+  {
+   "name": "EUCALIPTOL",
+   "inci": "EUCALYPTOL",
+   "lang": "es",
+   "why": "EUCALIPTOL is Spanish for eucalyptol, INCI EUCALYPTOL"
+  },
+  {
+   "name": "EUCALIPTOLO",
+   "inci": "EUCALYPTOL",
+   "lang": "it",
+   "why": "EUCALIPTOLO is Italian for eucalyptol, INCI EUCALYPTOL"
+  },
+  {
+   "name": "LIMONÈNE",
+   "inci": "LIMONENE",
+   "lang": "fr",
+   "why": "LIMONÈNE is French for limonene, INCI LIMONENE"
+  },
+  {
+   "name": "LIMONENO",
+   "inci": "LIMONENE",
+   "lang": "es",
+   "why": "LIMONENO is Spanish for limonene, INCI LIMONENE"
+  },
+  {
+   "name": "LIMONEN",
+   "inci": "LIMONENE",
+   "lang": "de",
+   "why": "LIMONEN is German for limonene, INCI LIMONENE"
+  },
+  {
+   "name": "LINALOL",
+   "inci": "LINALOOL",
+   "lang": "fr",
+   "why": "LINALOL is French for linalool, INCI LINALOOL"
+  },
+  {
+   "name": "LINALOLO",
+   "inci": "LINALOOL",
+   "lang": "it",
+   "why": "LINALOLO is Italian for linalool, INCI LINALOOL"
+  },
+  {
+   "name": "EUGÉNOL",
+   "inci": "EUGENOL",
+   "lang": "fr",
+   "why": "EUGÉNOL is French for eugenol, INCI EUGENOL"
+  },
+  {
+   "name": "EUGENOLO",
+   "inci": "EUGENOL",
+   "lang": "it",
+   "why": "EUGENOLO is Italian for eugenol, INCI EUGENOL"
+  },
+  {
+   "name": "ISOEUGÉNOL",
+   "inci": "ISOEUGENOL",
+   "lang": "fr",
+   "why": "ISOEUGÉNOL is French for isoeugenol, INCI ISOEUGENOL"
+  },
+  {
+   "name": "ISOEUGENOLO",
+   "inci": "ISOEUGENOL",
+   "lang": "it",
+   "why": "ISOEUGENOLO is Italian for isoeugenol, INCI ISOEUGENOL"
+  },
+  {
+   "name": "CITRONELOL",
+   "inci": "CITRONELLOL",
+   "lang": "es",
+   "why": "CITRONELOL is Spanish for citronellol, INCI CITRONELLOL"
+  },
+  {
+   "name": "CITRONELLOLO",
+   "inci": "CITRONELLOL",
+   "lang": "it",
+   "why": "CITRONELLOLO is Italian for citronellol, INCI CITRONELLOL"
+  },
+  {
+   "name": "GÉRANIOL",
+   "inci": "GERANIOL",
+   "lang": "fr",
+   "why": "GÉRANIOL is French for geraniol, INCI GERANIOL"
+  },
+  {
+   "name": "GERANIOLO",
+   "inci": "GERANIOL",
+   "lang": "it",
+   "why": "GERANIOLO is Italian for geraniol, INCI GERANIOL"
+  },
+  {
+   "name": "COUMARINE",
+   "inci": "COUMARIN",
+   "lang": "fr",
+   "why": "COUMARINE is French for coumarin, INCI COUMARIN"
+  },
+  {
+   "name": "CUMARINA",
+   "inci": "COUMARIN",
+   "lang": "es",
+   "why": "CUMARINA is Spanish for coumarin, INCI COUMARIN"
+  },
+  {
+   "name": "CUMARIN",
+   "inci": "COUMARIN",
+   "lang": "de",
+   "why": "CUMARIN is German for coumarin, INCI COUMARIN"
+  },
+  {
+   "name": "FARNESOLO",
+   "inci": "FARNESOL",
+   "lang": "it",
+   "why": "FARNESOLO is Italian for farnesol, INCI FARNESOL"
+  },
+  {
+   "name": "CITRALE",
+   "inci": "CITRAL",
+   "lang": "it",
+   "why": "CITRALE is Italian for citral, INCI CITRAL"
+  },
+  {
+   "name": "ALPHA ISOMETHYL IONONE",
+   "inci": "ALPHA-ISOMETHYL IONONE",
+   "lang": "spelling",
+   "why": "ALPHA ISOMETHYL IONONE is a spelling variant of ALPHA-ISOMETHYL IONONE"
+  },
+  {
+   "name": "SALICYLATE DE BENZYLE",
+   "inci": "BENZYL SALICYLATE",
+   "lang": "fr",
+   "why": "SALICYLATE DE BENZYLE is French for benzyl salicylate, INCI BENZYL SALICYLATE"
+  },
+  {
+   "name": "SALICILATO DE BENCILO",
+   "inci": "BENZYL SALICYLATE",
+   "lang": "es",
+   "why": "SALICILATO DE BENCILO is Spanish for benzyl salicylate, INCI BENZYL SALICYLATE"
+  },
+  {
+   "name": "SALICILATO DE BENZILA",
+   "inci": "BENZYL SALICYLATE",
+   "lang": "pt",
+   "why": "SALICILATO DE BENZILA is Portuguese for benzyl salicylate, INCI BENZYL SALICYLATE"
+  },
+  {
+   "name": "SALICILATO DI BENZILE",
+   "inci": "BENZYL SALICYLATE",
+   "lang": "it",
+   "why": "SALICILATO DI BENZILE is Italian for benzyl salicylate, INCI BENZYL SALICYLATE"
+  },
+  {
+   "name": "BENZYLSALICYLAT",
+   "inci": "BENZYL SALICYLATE",
+   "lang": "de",
+   "why": "BENZYLSALICYLAT is German for benzyl salicylate, INCI BENZYL SALICYLATE"
+  },
+  {
+   "name": "BENZOATE DE BENZYLE",
+   "inci": "BENZYL BENZOATE",
+   "lang": "fr",
+   "why": "BENZOATE DE BENZYLE is French for benzyl benzoate, INCI BENZYL BENZOATE"
+  },
+  {
+   "name": "BENZOATO DE BENCILO",
+   "inci": "BENZYL BENZOATE",
+   "lang": "es",
+   "why": "BENZOATO DE BENCILO is Spanish for benzyl benzoate, INCI BENZYL BENZOATE"
+  },
+  {
+   "name": "BENZOATO DE BENZILA",
+   "inci": "BENZYL BENZOATE",
+   "lang": "pt",
+   "why": "BENZOATO DE BENZILA is Portuguese for benzyl benzoate, INCI BENZYL BENZOATE"
+  },
+  {
+   "name": "BENZOATO DI BENZILE",
+   "inci": "BENZYL BENZOATE",
+   "lang": "it",
+   "why": "BENZOATO DI BENZILE is Italian for benzyl benzoate, INCI BENZYL BENZOATE"
+  },
+  {
+   "name": "BENZYLBENZOAT",
+   "inci": "BENZYL BENZOATE",
+   "lang": "de",
+   "why": "BENZYLBENZOAT is German for benzyl benzoate, INCI BENZYL BENZOATE"
+  },
+  {
+   "name": "SALICYLATE DE MÉTHYLE",
+   "inci": "METHYL SALICYLATE",
+   "lang": "fr",
+   "why": "SALICYLATE DE MÉTHYLE is French for methyl salicylate, INCI METHYL SALICYLATE"
+  },
+  {
+   "name": "SALICILATO DE METILO",
+   "inci": "METHYL SALICYLATE",
+   "lang": "es",
+   "why": "SALICILATO DE METILO is Spanish for methyl salicylate, INCI METHYL SALICYLATE"
+  },
+  {
+   "name": "SALICILATO DI METILE",
+   "inci": "METHYL SALICYLATE",
+   "lang": "it",
+   "why": "SALICILATO DI METILE is Italian for methyl salicylate, INCI METHYL SALICYLATE"
+  },
+  {
+   "name": "METHYLSALICYLAT",
+   "inci": "METHYL SALICYLATE",
+   "lang": "de",
+   "why": "METHYLSALICYLAT is German for methyl salicylate, INCI METHYL SALICYLATE"
+  },
+  {
+   "name": "METHYL ISOTHIAZOLINONE",
+   "inci": "METHYLISOTHIAZOLINONE",
+   "lang": "spelling",
+   "why": "METHYL ISOTHIAZOLINONE is a spelling variant of METHYLISOTHIAZOLINONE"
+  },
+  {
+   "name": "METILISOTIAZOLINONA",
+   "inci": "METHYLISOTHIAZOLINONE",
+   "lang": "es",
+   "why": "METILISOTIAZOLINONA is Spanish for methylisothiazolinone, INCI METHYLISOTHIAZOLINONE"
+  },
+  {
+   "name": "METILISOTIAZOLINONE",
+   "inci": "METHYLISOTHIAZOLINONE",
+   "lang": "it",
+   "why": "METILISOTIAZOLINONE is Italian for methylisothiazolinone, INCI METHYLISOTHIAZOLINONE"
+  },
+  {
+   "name": "METHYLCHLORO ISOTHIAZOLINONE",
+   "inci": "METHYLCHLOROISOTHIAZOLINONE",
+   "lang": "spelling",
+   "why": "METHYLCHLORO ISOTHIAZOLINONE is a spelling variant of METHYLCHLOROISOTHIAZOLINONE"
+  },
+  {
+   "name": "METILCLOROISOTIAZOLINONA",
+   "inci": "METHYLCHLOROISOTHIAZOLINONE",
+   "lang": "es",
+   "why": "METILCLOROISOTIAZOLINONA is Spanish for methylchloroisothiazolinone, INCI METHYLCHLOROISOTHIAZOLINONE"
+  },
+  {
+   "name": "METILCLOROISOTIAZOLINONE",
+   "inci": "METHYLCHLOROISOTHIAZOLINONE",
+   "lang": "it",
+   "why": "METILCLOROISOTIAZOLINONE is Italian for methylchloroisothiazolinone, INCI METHYLCHLOROISOTHIAZOLINONE"
+  },
+  {
+   "name": "OXYBENZONE",
+   "inci": "BENZOPHENONE-3",
+   "lang": "en-US",
+   "why": "OXYBENZONE is the United States label name of benzophenone-3, INCI BENZOPHENONE-3"
+  },
+  {
+   "name": "BENZOPHENONE - 3",
+   "inci": "BENZOPHENONE-3",
+   "lang": "spelling",
+   "why": "BENZOPHENONE - 3 is a spelling variant of BENZOPHENONE-3"
+  },
+  {
+   "name": "AVOBENZONE",
+   "inci": "BUTYL METHOXYDIBENZOYLMETHANE",
+   "lang": "en-US",
+   "why": "AVOBENZONE is the United States label name of butyl methoxydibenzoylmethane, INCI BUTYL METHOXYDIBENZOYLMETHANE"
+  },
+  {
+   "name": "OCTINOXATE",
+   "inci": "ETHYLHEXYL METHOXYCINNAMATE",
+   "lang": "en-US",
+   "why": "OCTINOXATE is the United States label name of ethylhexyl methoxycinnamate, INCI ETHYLHEXYL METHOXYCINNAMATE"
+  },
+  {
+   "name": "OCTISALATE",
+   "inci": "ETHYLHEXYL SALICYLATE",
+   "lang": "en-US",
+   "why": "OCTISALATE is the United States label name of ethylhexyl salicylate, INCI ETHYLHEXYL SALICYLATE"
+  },
+  {
+   "name": "ENSULIZOLE",
+   "inci": "PHENYLBENZIMIDAZOLE SULFONIC ACID",
+   "lang": "en-US",
+   "why": "ENSULIZOLE is the United States label name of phenylbenzimidazole sulfonic acid, INCI PHENYLBENZIMIDAZOLE SULFONIC ACID"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "VITAMIN E",
+   "reason": "can be TOCOPHEROL or TOCOPHERYL ACETATE"
+  },
+  {
+   "name": "VITAMINA E",
+   "reason": "can be TOCOPHEROL or TOCOPHERYL ACETATE"
+  },
+  {
+   "name": "VITAMINE E",
+   "reason": "can be TOCOPHEROL or TOCOPHERYL ACETATE"
+  },
+  {
+   "name": "VITAMIN C",
+   "reason": "labels use it for ASCORBIC ACID and for several of its salts and esters"
+  },
+  {
+   "name": "VITAMIN A",
+   "reason": "can be RETINOL or one of its esters, and the EU limit depends on which one"
+  },
+  {
+   "name": "VITAMIN B3",
+   "reason": "can be NIACIN or NIACINAMIDE"
+  },
+  {
+   "name": "VITAMIN B5",
+   "reason": "can be PANTHENOL, PANTOTHENIC ACID or CALCIUM PANTOTHENATE"
+  },
+  {
+   "name": "VITAMIN B6",
+   "reason": "can be PYRIDOXINE or PYRIDOXINE HCL"
+  },
+  {
+   "name": "VITAMIN B8",
+   "reason": "names different substances in different countries"
+  },
+  {
+   "name": "SODIUM",
+   "reason": "a cut-off name, the start of many INCI names"
+  },
+  {
+   "name": "POTASSIUM",
+   "reason": "a cut-off name, the start of many INCI names"
+  },
+  {
+   "name": "EXTRACT",
+   "reason": "a cut-off name"
+  },
+  {
+   "name": "BENZOATE",
+   "reason": "a cut-off name"
+  },
+  {
+   "name": "SORBATE",
+   "reason": "a cut-off name"
+  },
+  {
+   "name": "STEARATE",
+   "reason": "a cut-off name"
+  },
+  {
+   "name": "GLYCERYL",
+   "reason": "a cut-off name"
+  },
+  {
+   "name": "SORBITAN",
+   "reason": "a cut-off name"
+  },
+  {
+   "name": "TRIGLYCERIDE",
+   "reason": "a cut-off name"
+  },
+  {
+   "name": "SAVON",
+   "reason": "soap, a mixture of salts without a single INCI name"
+  },
+  {
+   "name": "ALMOND OIL",
+   "reason": "can be the oil of sweet or of bitter almond, and the two have different INCI names"
+  },
+  {
+   "name": "ALOE VERA",
+   "reason": "does not say which part, and the glossary has separate names for leaf, juice, extract and powder"
+  },
+  {
+   "name": "ALOE BARBADENSIS",
+   "reason": "does not say which part, and the glossary has separate names for leaf, juice, extract and powder"
+  },
+  {
+   "name": "ALOE VERA GEL",
+   "reason": "can be ALOE BARBADENSIS LEAF JUICE, its powder in water or an extract"
+  },
+  {
+   "name": "ALOE VERA EXTRACT",
+   "reason": "can be ALOE BARBADENSIS EXTRACT or ALOE BARBADENSIS LEAF EXTRACT"
+  },
+  {
+   "name": "TEA TREE OIL",
+   "reason": "the glossary has a leaf oil and a flower, leaf and stem oil of this plant"
+  },
+  {
+   "name": "THYME OIL",
+   "reason": "several Thymus oils, from different species and parts"
+  },
+  {
+   "name": "LAVENDER OIL",
+   "reason": "can come from several Lavandula species with their own INCI names"
+  },
+  {
+   "name": "ROSEMARY EXTRACT",
+   "reason": "does not say which part, and the glossary has several"
+  },
+  {
+   "name": "GREEN TEA EXTRACT",
+   "reason": "can be CAMELLIA SINENSIS EXTRACT or CAMELLIA SINENSIS LEAF EXTRACT"
+  },
+  {
+   "name": "ROSEHIP OIL",
+   "reason": "can be the fruit oil or the seed oil, of several Rosa species"
+  },
+  {
+   "name": "PALM OIL",
+   "reason": "the glossary has ELAEIS OIL, ELAEIS GUINEENSIS OIL and ELAEIS FRUIT OIL"
+  },
+  {
+   "name": "HUILE DE PALME",
+   "reason": "the glossary has ELAEIS OIL, ELAEIS GUINEENSIS OIL and ELAEIS FRUIT OIL"
+  },
+  {
+   "name": "RAPESEED OIL",
+   "reason": "can be CANOLA OIL, BRASSICA CAMPESTRIS SEED OIL or another Brassica oil"
+  },
+  {
+   "name": "MACADAMIA OIL",
+   "reason": "two species with separate INCI names"
+  },
+  {
+   "name": "WITCH HAZEL",
+   "reason": "does not say which part or preparation"
+  },
+  {
+   "name": "ROSE WATER",
+   "reason": "several Rosa species with separate INCI names"
+  },
+  {
+   "name": "HELIANTHUS ANNUUS",
+   "reason": "the plant only, without the part or the preparation"
+  },
+  {
+   "name": "OLEA EUROPEA",
+   "reason": "the plant only, without the part or the preparation"
+  },
+  {
+   "name": "CALENDULA",
+   "reason": "the plant only, without the part or the preparation"
+  },
+  {
+   "name": "BUTYROSPERMUM PARKII",
+   "reason": "the plant only, and the glossary has a butter, an oil and extracts"
+  },
+  {
+   "name": "CARBOPOL",
+   "reason": "a trade name that covers CARBOMER and acrylates copolymers"
+  },
+  {
+   "name": "POLOXAMER",
+   "reason": "a family name without its number"
+  },
+  {
+   "name": "EMULSIFYING WAX",
+   "reason": "a mixture without a single INCI name"
+  },
+  {
+   "name": "AZURANTS OPTIQUES",
+   "reason": "optical brighteners, a class of substances"
+  },
+  {
+   "name": "AGENTS DE SURFACE NON-IONIQUES",
+   "reason": "non-ionic surfactants, a class of substances"
+  },
+  {
+   "name": "POLYCARBOXYLATES",
+   "reason": "a class of substances"
+  },
+  {
+   "name": "PHOSPHONATES",
+   "reason": "a class of substances"
+  },
+  {
+   "name": "PRESERVATIVE",
+   "reason": "a function, not a name"
+  },
+  {
+   "name": "PROPELLANT",
+   "reason": "a function, not a name"
+  },
+  {
+   "name": "EDETATO DE SÓDIO",
+   "reason": "does not say how many sodium atoms, so it can be the disodium, trisodium or tetrasodium salt"
+  },
+  {
+   "name": "CITRONELLO",
+   "reason": "can be a misspelt CITRONELLOL or citronella"
+  },
+  {
+   "name": "STARCH",
+   "reason": "does not name the plant"
+  },
+  {
+   "name": "AMIDO",
+   "reason": "starch in Portuguese and Italian, without the plant"
+  },
+  {
+   "name": "PARAFFINE",
+   "reason": "can be solid PARAFFIN or PARAFFINUM LIQUIDUM"
+  },
+  {
+   "name": "GUM ARABIC",
+   "reason": "can be ACACIA SENEGAL GUM or ACACIA SEYAL GUM"
+  },
+  {
+   "name": "AMMONIAQUE",
+   "reason": "can be AMMONIA or AMMONIUM HYDROXIDE"
+  },
+  {
+   "name": "STEVIA",
+   "reason": "the plant only, without the part or the preparation"
+  },
+  {
+   "name": "E172",
+   "reason": "iron oxides, with several CI numbers"
+  },
+  {
+   "name": "PARTUM",
+   "reason": "a reading error, and this list does not repair reading errors"
+  },
+  {
+   "name": "ALCOHAL DENAT",
+   "reason": "a reading error, and this list does not repair reading errors"
+  },
+  {
+   "name": "ALPHA-ISOMETHYL LONONE",
+   "reason": "a reading error, and this list does not repair reading errors"
+  },
+  {
+   "name": "GLYCERIL STEARATE",
+   "reason": "a misspelling, and this list holds only regular spelling variants"
+  },
+  {
+   "name": "TITANIUM DIOXIDE (CI 77891)",
+   "reason": "two names written as one, which is a format and not a synonym"
+  },
+  {
+   "name": "ETHANOL",
+   "reason": "can be ALCOHOL or ALCOHOL DENAT."
+  },
+  {
+   "name": "ETHYL ALCOHOL",
+   "reason": "can be ALCOHOL or ALCOHOL DENAT."
+  },
+  {
+   "name": "ALCOOL",
+   "reason": "can be ALCOHOL or ALCOHOL DENAT."
+  },
+  {
+   "name": "ALCOOL ÉTHYLIQUE",
+   "reason": "can be ALCOHOL or ALCOHOL DENAT."
+  },
+  {
+   "name": "ALCOHOL ETÍLICO",
+   "reason": "can be ALCOHOL or ALCOHOL DENAT."
+  },
+  {
+   "name": "ETANOL",
+   "reason": "can be ALCOHOL or ALCOHOL DENAT."
+  },
+  {
+   "name": "ÁLCOOL ETÍLICO",
+   "reason": "can be ALCOHOL or ALCOHOL DENAT."
+  },
+  {
+   "name": "ALCOL",
+   "reason": "can be ALCOHOL or ALCOHOL DENAT."
+  },
+  {
+   "name": "ETANOLO",
+   "reason": "can be ALCOHOL or ALCOHOL DENAT."
+  },
+  {
+   "name": "ALKOHOL",
+   "reason": "can be ALCOHOL or ALCOHOL DENAT."
+  },
+  {
+   "name": "FRAGRANCES",
+   "reason": "can be PARFUM or, in a mouth product, AROMA, or a single fragrance substance"
+  },
+  {
+   "name": "PERFUMES",
+   "reason": "can be PARFUM or, in a mouth product, AROMA, or a single fragrance substance"
+  },
+  {
+   "name": "PARFUMS",
+   "reason": "can be PARFUM or, in a mouth product, AROMA, or a single fragrance substance"
+  },
+  {
+   "name": "FRAGANCIA",
+   "reason": "can be PARFUM or, in a mouth product, AROMA, or a single fragrance substance"
+  },
+  {
+   "name": "FRAGANCIAS",
+   "reason": "can be PARFUM or, in a mouth product, AROMA, or a single fragrance substance"
+  },
+  {
+   "name": "FRAGRÂNCIA",
+   "reason": "can be PARFUM or, in a mouth product, AROMA, or a single fragrance substance"
+  },
+  {
+   "name": "FRAGRÂNCIAS",
+   "reason": "can be PARFUM or, in a mouth product, AROMA, or a single fragrance substance"
+  },
+  {
+   "name": "PROFUMO",
+   "reason": "can be PARFUM or, in a mouth product, AROMA, or a single fragrance substance"
+  },
+  {
+   "name": "FRAGRANZA",
+   "reason": "can be PARFUM or, in a mouth product, AROMA, or a single fragrance substance"
+  },
+  {
+   "name": "DUFTSTOFF",
+   "reason": "can be PARFUM or, in a mouth product, AROMA, or a single fragrance substance"
+  },
+  {
+   "name": "DUFTSTOFFE",
+   "reason": "can be PARFUM or, in a mouth product, AROMA, or a single fragrance substance"
+  },
+  {
+   "name": "FLAVOR",
+   "reason": "can be AROMA or PARFUM, depending on the product"
+  },
+  {
+   "name": "FLAVORS",
+   "reason": "can be AROMA or PARFUM, depending on the product"
+  },
+  {
+   "name": "FLAVOUR",
+   "reason": "can be AROMA or PARFUM, depending on the product"
+  },
+  {
+   "name": "FLAVOURS",
+   "reason": "can be AROMA or PARFUM, depending on the product"
+  },
+  {
+   "name": "ARÔME",
+   "reason": "can be AROMA or PARFUM, depending on the product"
+  },
+  {
+   "name": "ARÔMES",
+   "reason": "can be AROMA or PARFUM, depending on the product"
+  },
+  {
+   "name": "VITAMIN B2",
+   "reason": "can be RIBOFLAVIN or, as a colour, LACTOFLAVIN"
+  },
+  {
+   "name": "RIBOFLAVINE",
+   "reason": "can be RIBOFLAVIN or, as a colour, LACTOFLAVIN"
+  },
+  {
+   "name": "RIBOFLAVINA",
+   "reason": "can be RIBOFLAVIN or, as a colour, LACTOFLAVIN"
+  },
+  {
+   "name": "SUNFLOWER OIL",
+   "reason": "can be HELIANTHUS ANNUUS SEED OIL or HELIANTHUS ANNUUS HYBRID OIL"
+  },
+  {
+   "name": "HUILE DE TOURNESOL",
+   "reason": "can be HELIANTHUS ANNUUS SEED OIL or HELIANTHUS ANNUUS HYBRID OIL"
+  },
+  {
+   "name": "ACEITE DE GIRASOL",
+   "reason": "can be HELIANTHUS ANNUUS SEED OIL or HELIANTHUS ANNUUS HYBRID OIL"
+  },
+  {
+   "name": "ÓLEO DE GIRASSOL",
+   "reason": "can be HELIANTHUS ANNUUS SEED OIL or HELIANTHUS ANNUUS HYBRID OIL"
+  },
+  {
+   "name": "OLIO DI GIRASOLE",
+   "reason": "can be HELIANTHUS ANNUUS SEED OIL or HELIANTHUS ANNUUS HYBRID OIL"
+  },
+  {
+   "name": "SONNENBLUMENÖL",
+   "reason": "can be HELIANTHUS ANNUUS SEED OIL or HELIANTHUS ANNUUS HYBRID OIL"
+  },
+  {
+   "name": "OLIVE OIL",
+   "reason": "can be OLEA EUROPAEA FRUIT OIL or OLEA EUROPAEA HUSK OIL"
+  },
+  {
+   "name": "HUILE D'OLIVE",
+   "reason": "can be OLEA EUROPAEA FRUIT OIL or OLEA EUROPAEA HUSK OIL"
+  },
+  {
+   "name": "ACEITE DE OLIVA",
+   "reason": "can be OLEA EUROPAEA FRUIT OIL or OLEA EUROPAEA HUSK OIL"
+  },
+  {
+   "name": "AZEITE DE OLIVA",
+   "reason": "can be OLEA EUROPAEA FRUIT OIL or OLEA EUROPAEA HUSK OIL"
+  },
+  {
+   "name": "OLIO DI OLIVA",
+   "reason": "can be OLEA EUROPAEA FRUIT OIL or OLEA EUROPAEA HUSK OIL"
+  },
+  {
+   "name": "OLIO D'OLIVA",
+   "reason": "can be OLEA EUROPAEA FRUIT OIL or OLEA EUROPAEA HUSK OIL"
+  },
+  {
+   "name": "OLIVENÖL",
+   "reason": "can be OLEA EUROPAEA FRUIT OIL or OLEA EUROPAEA HUSK OIL"
+  },
+  {
+   "name": "SOYBEAN OIL",
+   "reason": "the glossary has GLYCINE SOJA OIL and GLYCINE MAX OIL"
+  },
+  {
+   "name": "SOYA OIL",
+   "reason": "the glossary has GLYCINE SOJA OIL and GLYCINE MAX OIL"
+  },
+  {
+   "name": "HUILE DE SOJA",
+   "reason": "the glossary has GLYCINE SOJA OIL and GLYCINE MAX OIL"
+  },
+  {
+   "name": "ACEITE DE SOJA",
+   "reason": "the glossary has GLYCINE SOJA OIL and GLYCINE MAX OIL"
+  },
+  {
+   "name": "OLIO DI SOIA",
+   "reason": "the glossary has GLYCINE SOJA OIL and GLYCINE MAX OIL"
+  },
+  {
+   "name": "SOJAÖL",
+   "reason": "the glossary has GLYCINE SOJA OIL and GLYCINE MAX OIL"
+  },
+  {
+   "name": "PEPPERMINT OIL",
+   "reason": "the glossary has MENTHA PIPERITA OIL, MENTHA PIPERITA FLOWER/LEAF OIL and MENTHA PIPERITA FLOWER/LEAF/STEM OIL"
+  },
+  {
+   "name": "PFEFFERMINZÖL",
+   "reason": "the glossary has MENTHA PIPERITA OIL, MENTHA PIPERITA FLOWER/LEAF OIL and MENTHA PIPERITA FLOWER/LEAF/STEM OIL"
+  },
+  {
+   "name": "WOLLWACHS",
+   "reason": "can be LANOLIN or LANOLIN CERA"
+  },
+  {
+   "name": "ACIDE HYALURONIQUE",
+   "reason": "labels use it for HYALURONIC ACID and for SODIUM HYALURONATE"
+  },
+  {
+   "name": "ÁCIDO HIALURÓNICO",
+   "reason": "labels use it for HYALURONIC ACID and for SODIUM HYALURONATE"
+  },
+  {
+   "name": "ACIDO IALURONICO",
+   "reason": "labels use it for HYALURONIC ACID and for SODIUM HYALURONATE"
+  },
+  {
+   "name": "HYALURONSÄURE",
+   "reason": "labels use it for HYALURONIC ACID and for SODIUM HYALURONATE"
+  },
+  {
+   "name": "CARBONATE DE CALCIUM",
+   "reason": "can be CALCIUM CARBONATE or, as a colour, CI 77220"
+  },
+  {
+   "name": "CARBONATO DE CALCIO",
+   "reason": "can be CALCIUM CARBONATE or, as a colour, CI 77220"
+  },
+  {
+   "name": "CARBONATO DI CALCIO",
+   "reason": "can be CALCIUM CARBONATE or, as a colour, CI 77220"
+  },
+  {
+   "name": "CALCIUMCARBONAT",
+   "reason": "can be CALCIUM CARBONATE or, as a colour, CI 77220"
+  },
+  {
+   "name": "OXYDE DE ZINC",
+   "reason": "can be ZINC OXIDE or, as a colour, CI 77947"
+  },
+  {
+   "name": "ÓXIDO DE ZINC",
+   "reason": "can be ZINC OXIDE or, as a colour, CI 77947"
+  },
+  {
+   "name": "ÓXIDO DE CINC",
+   "reason": "can be ZINC OXIDE or, as a colour, CI 77947"
+  },
+  {
+   "name": "ÓXIDO DE ZINCO",
+   "reason": "can be ZINC OXIDE or, as a colour, CI 77947"
+  },
+  {
+   "name": "OSSIDO DI ZINCO",
+   "reason": "can be ZINC OXIDE or, as a colour, CI 77947"
+  },
+  {
+   "name": "ZINKOXID",
+   "reason": "can be ZINC OXIDE or, as a colour, CI 77947"
+  },
+  {
+   "name": "DIOXYDE DE TITANE",
+   "reason": "can be TITANIUM DIOXIDE or, as a colour, CI 77891, and the EU rules depend on the use"
+  },
+  {
+   "name": "DIÓXIDO DE TITANIO",
+   "reason": "can be TITANIUM DIOXIDE or, as a colour, CI 77891, and the EU rules depend on the use"
+  },
+  {
+   "name": "BIOSSIDO DI TITANIO",
+   "reason": "can be TITANIUM DIOXIDE or, as a colour, CI 77891, and the EU rules depend on the use"
+  },
+  {
+   "name": "DIOSSIDO DI TITANIO",
+   "reason": "can be TITANIUM DIOXIDE or, as a colour, CI 77891, and the EU rules depend on the use"
+  },
+  {
+   "name": "TITANDIOXID",
+   "reason": "can be TITANIUM DIOXIDE or, as a colour, CI 77891, and the EU rules depend on the use"
+  },
+  {
+   "name": "KAOLIN CLAY",
+   "reason": "can be KAOLIN or, as a colour, CI 77004"
+  },
+  {
+   "name": "CAOLÍN",
+   "reason": "can be KAOLIN or, as a colour, CI 77004"
+  },
+  {
+   "name": "CAOLINO",
+   "reason": "can be KAOLIN or, as a colour, CI 77004"
+  },
+  {
+   "name": "CHLORHYDRATE D'ALUMINIUM",
+   "reason": "can be ALUMINUM CHLOROHYDRATE or, read literally, ALUMINUM CHLORIDE"
+  },
+  {
+   "name": "CLORHIDRATO DE ALUMINIO",
+   "reason": "can be ALUMINUM CHLOROHYDRATE or, read literally, ALUMINUM CHLORIDE"
+  },
+  {
+   "name": "YELLOW 5",
+   "reason": "can be CI 19140 or, in a hair dye, ACID YELLOW 23"
+  },
+  {
+   "name": "FD&C YELLOW 5",
+   "reason": "can be CI 19140 or, in a hair dye, ACID YELLOW 23"
+  },
+  {
+   "name": "FD&C YELLOW NO. 5",
+   "reason": "can be CI 19140 or, in a hair dye, ACID YELLOW 23"
+  },
+  {
+   "name": "YELLOW 6",
+   "reason": "a colour name of United States labels, and this list leaves colour names out"
+  },
+  {
+   "name": "FD&C YELLOW 6",
+   "reason": "a colour name of United States labels, and this list leaves colour names out"
+  },
+  {
+   "name": "FD&C YELLOW NO. 6",
+   "reason": "a colour name of United States labels, and this list leaves colour names out"
+  },
+  {
+   "name": "RED 40",
+   "reason": "a colour name of United States labels, and this list leaves colour names out"
+  },
+  {
+   "name": "FD&C RED 40",
+   "reason": "a colour name of United States labels, and this list leaves colour names out"
+  },
+  {
+   "name": "FD&C RED NO. 40",
+   "reason": "a colour name of United States labels, and this list leaves colour names out"
+  },
+  {
+   "name": "BLUE 1",
+   "reason": "can be CI 42090 or, in a hair dye, ACID BLUE 9"
+  },
+  {
+   "name": "FD&C BLUE 1",
+   "reason": "can be CI 42090 or, in a hair dye, ACID BLUE 9"
+  },
+  {
+   "name": "FD&C BLUE NO. 1",
+   "reason": "can be CI 42090 or, in a hair dye, ACID BLUE 9"
+  },
+  {
+   "name": "BRILLIANT BLUE FCF",
+   "reason": "can be CI 42090 or, in a hair dye, ACID BLUE 9"
+  }
+ ]
+}

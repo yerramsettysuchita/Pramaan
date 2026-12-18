@@ -2,7 +2,7 @@
 
 Post-hoc check, added after the validation and test runs. CPU only. **No model was run with these rows**, so it says which rows would reach the prompt, not how accurate E5 would be with them.
 
-E1 and E5 get rule rows in the prompt. Rule rows come from our deterministic name resolver, the same one that computed the gold answers, so retrieval recall on this benchmark is perfect by construction. It runs on any ingredient list, but its recall on real-world labels is not yet measured. Simple name matching, without that resolver, recovers 97.2% (val) and 96.6% (test) of the rule rows the gold answers need. The benchmark kept only lists the resolver could read at 70% or more. On 300 products that this rule left out, the resolver recognised 42.6% [39.6, 45.5] of the ingredient names (post-hoc, coverage only), and correctness on such labels is still unmeasured.
+E1 and E5 get rule rows in the prompt. Rule rows come from our deterministic name resolver, the same one that computed the gold answers, so retrieval recall on this benchmark is perfect by construction. It runs on any ingredient list, but its recall on real-world labels is not yet measured. Simple name matching, without that resolver, recovers 97.2% (val) and 96.6% (test) of the rule rows the gold answers need. The benchmark kept only lists the resolver could read at 70% or more. On 300 products that this rule left out, the resolver recognised 42.6% [39.6, 45.5] of the ingredient names (post-hoc, coverage only). For v1.2 (18 Dec 2026, post-hoc) we added a curated list of everyday and other-language names to public retrieval only. On 300 other such products it raises this share from 41.8% [37.3, 45.9] to 45.3% [40.4, 49.6]. No evaluated arm used that list, and correctness on such labels is still unmeasured.
 
 Here the resolver is replaced by the simplest alternative (`src/pramaan/retrieve_public.py`): split the list at commas, upper-case, and match each name exactly against the names printed in the public rule table. No glossary, synonyms, bracket or slash variants, and no combination or nano filters.
 
@@ -39,6 +39,17 @@ Extra rows the simple match brings in that the gold resolver does not (for examp
 |---|---|---|
 | val_v1 | 979 | 104 |
 | test_v1 | 11,891 | 704 |
+
+## With the curated synonym list
+
+Post-hoc, added in v1.2 (18 Dec 2026). `data/curation/synonyms_public_v1.json` maps 595 everyday, French, Spanish, German, Portuguese and Italian label names and spelling variants to 147 INCI names. Each entry says why. 152 other names were considered and left out, because more than one INCI name fits them or because they are no names of one ingredient. 48 of the listed names are borderline and marked so in the file, for example because the same material has a second official name. Only `pramaan.retrieve_public` reads the list. The gold answers, the verifier and every evaluated arm are untouched. No chemist or translator has reviewed it.
+
+| Set | Rows of the gold answer found, before | After | Rows lost | Rows added | Gold answers that change |
+|---|---|---|---|---|---|
+| val_v1 | 97.2% (808/831) | 97.2% (808/831) | 0 | 0 | 0 of 200 |
+| test_v1 | 96.6% (9,982/10,333) | 96.6% (9,982/10,333) | 0 | 22 | 0 of 2,000 |
+
+The list helps little here, because the benchmark kept only lists that the resolver could already read. What it does on harder labels is in `results/posthoc/coverage_hard_labels_v12.md`.
 
 ## Limits
 

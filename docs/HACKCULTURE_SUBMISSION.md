@@ -103,3 +103,11 @@ Licences: code Apache 2.0; data ODbL-1.0, derived from Open Beauty Facts (© Ope
 Qwen3.5-4B (`NOTICE`).
 
 Scope: cosmetic regulatory information (EU Annexes II to VI) only. Not medical, legal or safety advice.
+
+## Post-hoc, added after submission (v1.2, 18 Dec 2026)
+
+The form was submitted on 17 Dec 2026. The text above is the version that this repository held on that day, and only this section was added later.
+
+We added a curated list of 595 everyday and other-language names to public retrieval. On 300 hard-label products that were drawn after the list was first written, it raises the share of recognised ingredient names from 41.8% [37.3, 45.9] to 45.3% [40.4, 49.6]. This is coverage only. No evaluated arm used the list, no result above changed, and no chemist or translator has reviewed it. Correctness on such labels is still unmeasured.
+
+We also ran an untrained Qwen3.5-9B, with the same rule rows and the same prompt as E1, on the 200 validation items only. Under the strict protocol it scored 7.5% [4.0, 11.5] exact answers. Across the three reading rules (strict, lenient and content), E5 gave 16.5 to 23.0 points more exact answers than this bigger model. Much of the gap between the bigger model and E1 is output format, as the parse audit in `results/baseline_large/analysis.md` shows. test_v1 was not used.

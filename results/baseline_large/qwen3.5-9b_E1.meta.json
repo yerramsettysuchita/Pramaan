@@ -1,0 +1,72 @@
+{
+  "base_model": "/root/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "base_model_repo": "Qwen/Qwen3.5-9B",
+  "base_model_commit": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "engine": "vllm",
+  "dtype": "float16",
+  "fake": false,
+  "batch_size": null,
+  "hf_oom_splits": null,
+  "hf_kernels": null,
+  "vllm_settings": {
+    "dtype": "float16",
+    "enforce_eager": true,
+    "gpu_memory_utilization": 0.85,
+    "max_model_len": 8192,
+    "max_num_seqs": 64,
+    "limit_mm_per_prompt": {
+      "image": 0,
+      "video": 0
+    },
+    "enable_lora": true,
+    "max_lora_rank": 16,
+    "max_loras": 1,
+    "seed": 0,
+    "tensor_parallel_size": 2
+  },
+  "cuda_visible_devices": "0,1",
+  "worker": "two-cards",
+  "adapter_dir": null,
+  "adapter_sha256": null,
+  "tokenizer": {
+    "policy": "per-arm-v1",
+    "kind": "base",
+    "source": "AutoTokenizer.from_pretrained(base_model)"
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "max_tokens": 2048,
+    "stop": [
+      "<|im_end|>"
+    ],
+    "seed": 0
+  },
+  "dataset": "val_v1.jsonl",
+  "dataset_sha256": "c73eb1fcc6fe96c3f8f15c4caeb55d6cd7c6e512a1d69d36e4b1a2d27f71e9d7",
+  "prompt_sha256": "b414492db8577aea591dc04847fc7b4592de5e6236a07a01d77048890dce12ff",
+  "gate": {
+    "passed": true,
+    "verdict": "passed",
+    "reasons": [],
+    "item_ids": [
+      "val-T1-0000",
+      "val-T2-0080",
+      "val-T3-0130",
+      "val-T5-0160",
+      "val-T3-0133"
+    ],
+    "model_behaviour": [],
+    "pending_fp32_check": []
+  },
+  "degenerate_repetition_items": 0,
+  "seconds": 412.6,
+  "output_tokens": 36099,
+  "repetition_check": "span20>5",
+  "arm": "E1",
+  "arm_note": "base model + oracle rule-row retrieval (our name index; same resolver as gold)",
+  "n_items": 200,
+  "prompt_builder": "pramaan-prompt-v2",
+  "predictions_file": "E1.jsonl",
+  "predictions_sha256": "7dafe9e38193dc58738de67f8024828f678b665d75f334d7b6996ab7c691d18c",
+  "written_utc": "2026-12-17T21:54:41+00:00"
+}

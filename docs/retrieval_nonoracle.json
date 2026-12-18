@@ -3,6 +3,7 @@
  "post_hoc": true,
  "model_run": false,
  "rules_csv_sha256": "4b7c7ea806a1564451ed49482320cc135fbe1e069232efda687ae1e839ce980a",
+ "synonyms_sha256": "64c9d4e6e1a8ea2cf572c02bfed13f4cb36c4085a606cd3c8a313f44f552882b",
  "sets": {
   "val_v1": {
    "items_sha256": "c73eb1fcc6fe96c3f8f15c4caeb55d6cd7c6e512a1d69d36e4b1a2d27f71e9d7",
@@ -143,6 +144,39 @@
       }
      }
     }
+   },
+   "with_synonyms": {
+    "n_items": 200,
+    "answer_rules": {
+     "gold_rows": 831,
+     "found": 808,
+     "recall": 0.9723225030084236,
+     "items_with_gold_rows": 183,
+     "items_all_found": 172,
+     "items_all_found_rate": 0.9398907103825137,
+     "retrieved_rows": 979,
+     "missed_why": {
+      "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 23
+     },
+     "retrieved_rows_not_in_context_rules": 104
+    },
+    "context_rules": {
+     "gold_rows": 916,
+     "found": 875,
+     "recall": 0.9552401746724891,
+     "items_with_gold_rows": 187,
+     "items_all_found": 176,
+     "items_all_found_rate": 0.9411764705882353,
+     "retrieved_rows": 979,
+     "missed_why": {
+      "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 41
+     }
+    },
+    "rows_lost": 0,
+    "rows_gained": 0,
+    "items_with_gained_rows": 0,
+    "gold_answers_changed": 0,
+    "gold_answers_recomputed": 200
    }
   },
   "test_v1": {
@@ -284,6 +318,39 @@
       }
      }
     }
+   },
+   "with_synonyms": {
+    "n_items": 2000,
+    "answer_rules": {
+     "gold_rows": 10333,
+     "found": 9982,
+     "recall": 0.966031162295558,
+     "items_with_gold_rows": 1954,
+     "items_all_found": 1757,
+     "items_all_found_rate": 0.8991811668372569,
+     "retrieved_rows": 11913,
+     "missed_why": {
+      "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 351
+     },
+     "retrieved_rows_not_in_context_rules": 726
+    },
+    "context_rules": {
+     "gold_rows": 11843,
+     "found": 11187,
+     "recall": 0.9446086295702103,
+     "items_with_gold_rows": 1973,
+     "items_all_found": 1754,
+     "items_all_found_rate": 0.8890015205271161,
+     "retrieved_rows": 11913,
+     "missed_why": {
+      "name is not in the rule table as written (bracket, slash, synonym or glossary name)": 656
+     }
+    },
+    "rows_lost": 0,
+    "rows_gained": 22,
+    "items_with_gained_rows": 16,
+    "gold_answers_changed": 0,
+    "gold_answers_recomputed": 2000
    },
    "unseen_rule_items": {
     "n_items": 714,

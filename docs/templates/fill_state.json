@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "placeholders": 208,
-    "rendered_sha256": "e5a4175ff35e52fa9d1e43ee0cfb6caa8561eb9458442aea9dddb51947ca36c9",
+    "placeholders": 223,
+    "rendered_sha256": "52aa1d5dd557b8df266836203d06515399ac45a889bdaf7e424320a0e692ea42",
     "sources": {
       "an_test": {
         "file": "analysis_test.json",
@@ -17,7 +17,7 @@
       },
       "facts": {
         "file": "readme_facts.py",
-        "sha256": "9cbfac88644f47a416e6fd794c1631452c271945043ac6431e1210ac28ccb521"
+        "sha256": "4c76010adbd93b29912dabb117d754bf085c7306f12e67056f0ef7728b49dd61"
       },
       "fig": {
         "file": "figure_data.json",
@@ -36,7 +36,7 @@
         "sha256": "692f34bd952a43d3e3a24a5c7b223a989eb7c0f37f303bbb91bad14911fb468a"
       }
     },
-    "template_sha256": "721d3e0712e9498fae7e0b6f41b18ebaf137350745c258490bbb59c96bdb97f0"
+    "template_sha256": "2d2d626a6d47235c22fe71a7ba573755825a2899d9e2658015ff7cf15ee71dfa"
   },
   "docs/ADAPTION_FINDINGS.md": {
     "placeholders": 44,
@@ -56,7 +56,7 @@
       },
       "facts": {
         "file": "readme_facts.py",
-        "sha256": "9cbfac88644f47a416e6fd794c1631452c271945043ac6431e1210ac28ccb521"
+        "sha256": "4c76010adbd93b29912dabb117d754bf085c7306f12e67056f0ef7728b49dd61"
       },
       "fig": {
         "file": "figure_data.json",
@@ -78,8 +78,8 @@
     "template_sha256": "e99e0b6e2c650709b28fdb5b3362fea243a3fc1faa645923bf6b15fdf549e08a"
   },
   "docs/DATASET_CARD.md": {
-    "placeholders": 45,
-    "rendered_sha256": "72ebdea4193ef6684e0f1221e70e65c54747281d480633a85e08966c9c4ed704",
+    "placeholders": 73,
+    "rendered_sha256": "d57a7d74757d2abee7444883d59352d8d13998bb604f3850a84df30ebb5b95d5",
     "sources": {
       "an_test": {
         "file": "analysis_test.json",
@@ -95,7 +95,7 @@
       },
       "facts": {
         "file": "readme_facts.py",
-        "sha256": "9cbfac88644f47a416e6fd794c1631452c271945043ac6431e1210ac28ccb521"
+        "sha256": "4c76010adbd93b29912dabb117d754bf085c7306f12e67056f0ef7728b49dd61"
       },
       "fig": {
         "file": "figure_data.json",
@@ -114,11 +114,11 @@
         "sha256": "692f34bd952a43d3e3a24a5c7b223a989eb7c0f37f303bbb91bad14911fb468a"
       }
     },
-    "template_sha256": "3fc4fdcb3d071d62d50f6059c4dc9ee1d1288d1da4defb82a6948bf00559c448"
+    "template_sha256": "8f775b92b005d92b03e89e15272359c2ad664227fce111af3825a48723821600"
   },
   "docs/HACKCULTURE_SUBMISSION.md": {
-    "placeholders": 68,
-    "rendered_sha256": "ec8e9887e6777cdbfe5793103d63222c68abb26b1f4d2b86d2d02c4f7d79fac3",
+    "placeholders": 76,
+    "rendered_sha256": "56d839688aaf56e341d6e1e786ebc531f0758e3d603f8b384febffa071712313",
     "sources": {
       "an_test": {
         "file": "analysis_test.json",
@@ -134,7 +134,7 @@
       },
       "facts": {
         "file": "readme_facts.py",
-        "sha256": "9cbfac88644f47a416e6fd794c1631452c271945043ac6431e1210ac28ccb521"
+        "sha256": "4c76010adbd93b29912dabb117d754bf085c7306f12e67056f0ef7728b49dd61"
       },
       "fig": {
         "file": "figure_data.json",
@@ -153,11 +153,11 @@
         "sha256": "692f34bd952a43d3e3a24a5c7b223a989eb7c0f37f303bbb91bad14911fb468a"
       }
     },
-    "template_sha256": "da17bd99fcfcb53ba4c230f8a47e7819e547aaa0644d602ef8d1d6deefe73884"
+    "template_sha256": "dd7c0a31422425c5b59489af213f892cdf847e28145fc416bd0d84580b1b2d11"
   },
   "docs/MODEL_CARD.md": {
-    "placeholders": 358,
-    "rendered_sha256": "1a98be3f6288b069eea04276455dc069be8c8de3cb2e3c4035b3154749be80ea",
+    "placeholders": 373,
+    "rendered_sha256": "09dd360c2190850b5f7808d93de0f45a5618ae55cec042ead1983f8fe1c6c793",
     "sources": {
       "an_test": {
         "file": "analysis_test.json",
@@ -173,7 +173,7 @@
       },
       "facts": {
         "file": "readme_facts.py",
-        "sha256": "9cbfac88644f47a416e6fd794c1631452c271945043ac6431e1210ac28ccb521"
+        "sha256": "4c76010adbd93b29912dabb117d754bf085c7306f12e67056f0ef7728b49dd61"
       },
       "fig": {
         "file": "figure_data.json",
@@ -192,7 +192,7 @@
         "sha256": "692f34bd952a43d3e3a24a5c7b223a989eb7c0f37f303bbb91bad14911fb468a"
       }
     },
-    "template_sha256": "5e1c9e6b8fedcc64577288cf74398578e7adf8e6a52a026af660d593ff18b4ff"
+    "template_sha256": "340d4c5cc4888546814252438a587872a9e4e3e4131759448de77696d76cecec"
   },
   "docs/MODEL_INDEX.yaml": {
     "placeholders": 18,
@@ -212,7 +212,7 @@
       },
       "facts": {
         "file": "readme_facts.py",
-        "sha256": "9cbfac88644f47a416e6fd794c1631452c271945043ac6431e1210ac28ccb521"
+        "sha256": "4c76010adbd93b29912dabb117d754bf085c7306f12e67056f0ef7728b49dd61"
       },
       "fig": {
         "file": "figure_data.json",

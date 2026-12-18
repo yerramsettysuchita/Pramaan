@@ -1,0 +1,18 @@
+{
+ "fake": false,
+ "arm_prompt": "E1",
+ "model": "Qwen/Qwen3.5-9B",
+ "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+ "attempt": "two-cards",
+ "status": {
+  "status": "ok",
+  "engine": "vllm",
+  "dtype": "float16",
+  "predictions_sha256": "7dafe9e38193dc58738de67f8024828f678b665d75f334d7b6996ab7c691d18c",
+  "seconds": 412.6,
+  "gate_notes": []
+ },
+ "predictions_sha256": "7dafe9e38193dc58738de67f8024828f678b665d75f334d7b6996ab7c691d18c",
+ "exact": 15,
+ "items": 200
+}

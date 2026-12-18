@@ -50,6 +50,46 @@ over E0-3shot is not a clear gain: +2.8 pp [-0.4, +6.0] over all 753 items (post
 same verdict as its own English answer on 38.8% / 33.7% / 25.3% of the French / Hindi / Telugu items,
 **below E0-3shot** (42.9% / 42.0% / 37.9%) and above E3 (16.5% / 14.0% / 7.9%).
 
+### Bigger model, same rules
+
+Post-hoc, v1.2 (18 Dec 2026), validation only. Qwen3.5-9B is untrained and gets exactly the prompts of E1, with the same rule rows and the same decoding. By the size of its weights it is the largest Qwen3.5 model that fits on Kaggle's two T4 cards in float16. All 200 items are from val_v1.
+
+**Strict scoring, our protocol.** An answer that the official scorer cannot read counts as wrong.
+
+| Model | Exact answers | Flag F1 | Ingredients not in the list |
+|---|---|---|---|
+| E1, Qwen3.5-4B, untrained | 17.0% [12.0, 22.5] | 24.3% [20.6, 28.9] | 4.0% [2.2, 6.5] |
+| Qwen3.5-9B, untrained | 7.5% [4.0, 11.5] | 12.7% [9.1, 16.7] | 2.5% [0.4, 5.8] |
+| E5, Qwen3.5-4B with our adapter | 30.5% [24.5, 37.0] | 82.1% [78.5, 85.6] | 0.6% [0.2, 1.1] |
+| Qwen3.5-9B minus E1, in points | -9.5 [-14.5, -5.0] | -11.6 [-17.1, -6.4] | -1.4 [-4.6, +1.8] |
+| E5 minus Qwen3.5-9B, in points | +23.0 [+17.5, +29.0] | +69.3 [+64.2, +74.1] | -1.9 [-5.2, +0.2] |
+
+127 answers of Qwen3.5-9B cannot be read, against 2 of E1 and 1 of E5. 79 are a bare list of flags instead of the required object. 35 hold the complete object but misplace or omit the closing tag, 12 are a broken object and 1 was cut off.
+
+**Lenient parser, a sensitivity analysis.** It also reads a bare list as the flags and accepts nothing else. The same parser was applied to all three models.
+
+| Model | Exact answers | Flag F1 | Ingredients not in the list |
+|---|---|---|---|
+| E1, Qwen3.5-4B, untrained | 17.0% [12.0, 22.5] | 24.3% [20.6, 28.9] | 4.0% [2.2, 6.5] |
+| Qwen3.5-9B, untrained | 9.0% [5.5, 13.0] | 23.7% [19.2, 29.3] | 1.3% [0.4, 2.6] |
+| E5, Qwen3.5-4B with our adapter | 30.5% [24.5, 37.0] | 82.1% [78.5, 85.6] | 0.6% [0.2, 1.1] |
+| Qwen3.5-9B minus E1, in points | -8.0 [-13.0, -3.5] | -0.6 [-6.5, +5.7] | -2.6 [-5.2, -0.6] |
+| E5 minus Qwen3.5-9B, in points | +21.5 [+16.0, +27.5] | +58.3 [+52.3, +64.2] | -0.8 [-2.0, +0.3] |
+
+**Format set aside, a second sensitivity analysis.** Post-hoc, and added after we had seen the two tables above. This parser also reads the 35 complete objects whose closing tag is missing or misplaced. It was applied to all three models too.
+
+| Model | Exact answers | Flag F1 | Ingredients not in the list |
+|---|---|---|---|
+| E1, Qwen3.5-4B, untrained | 17.0% [12.0, 22.5] | 24.3% [20.6, 28.9] | 4.0% [2.2, 6.5] |
+| Qwen3.5-9B, untrained | 14.0% [9.5, 19.0] | 28.5% [23.3, 34.3] | 1.6% [0.6, 2.8] |
+| E5, Qwen3.5-4B with our adapter | 30.5% [24.5, 37.0] | 82.1% [78.5, 85.6] | 0.6% [0.2, 1.1] |
+| Qwen3.5-9B minus E1, in points | -3.0 [-7.0, +1.0] | +4.2 [-1.4, +10.2] | -2.4 [-5.0, -0.6] |
+| E5 minus Qwen3.5-9B, in points | +16.5 [+11.5, +22.0] | +53.5 [+47.7, +59.3] | -1.0 [-2.2, +0.0] |
+
+With the official scorer Qwen3.5-9B gives fewer exact answers than E1, and 127 of its 200 answers cannot be read because they do not keep the required format. When a bare list is accepted, its flag F1 rises from 12.7% to 23.7% and is no longer clearly different from that of E1, and when the complete objects are read too, the gap in exact answers is not clear either, at -3.0 [-7.0, +1.0] points. E5 leads clearly in exact answers and flag F1 in all three tables, so size without training did not replace its training on this prompt, but with the format set aside there is no evidence that the bigger model handles the rules less well than E1.
+
+The limits are one prompt, written for the 4B model and not tuned for the bigger one, float16 and a single run. Only the strict table follows our protocol, and the 12 broken objects and the cut-off answer count as wrong in all three. The full audit is in [results/baseline_large/analysis.md](../results/baseline_large/analysis.md).
+
 ### The verifier leaves open what it cannot confirm
 
 ![Worked example, a leave-on face cream with hydroquinone. E5 says hydroquinone is not allowed, phenoxyethanol needs a limit check and linalool must be declared. The verifier confirms phenoxyethanol and linalool, sends hydroquinone to a person because of an exception for nail systems, and rejects nothing.](assets/example.png)
@@ -224,7 +264,7 @@ attention part of the other 24 layers has none. Base model
 at most 2,048 new tokens) and stop strings are in each folder's `pramaan_config.json`.
 
 **E1 and E5 use oracle retrieval.** Their prompts contain the EU rule rows of every input name that our name
-resolver matches. Rule rows come from our deterministic name resolver, the same one that computed the gold answers, so retrieval recall on this benchmark is perfect by construction. It runs on any ingredient list, but its recall on real-world labels is not yet measured. Simple name matching, without that resolver, recovers 97.2% (val) and 96.6% (test) of the rule rows the gold answers need. The benchmark kept only lists the resolver could read at 70% or more. On 300 products that this rule left out, the resolver recognised 42.6% [39.6, 45.5] of the ingredient names (post-hoc, coverage only), and correctness on such labels is still unmeasured. E1 and E5 measure what a model does with the right rows in hand.
+resolver matches. Rule rows come from our deterministic name resolver, the same one that computed the gold answers, so retrieval recall on this benchmark is perfect by construction. It runs on any ingredient list, but its recall on real-world labels is not yet measured. Simple name matching, without that resolver, recovers 97.2% (val) and 96.6% (test) of the rule rows the gold answers need. The benchmark kept only lists the resolver could read at 70% or more. On 300 products that this rule left out, the resolver recognised 42.6% [39.6, 45.5] of the ingredient names (post-hoc, coverage only). For v1.2 (18 Dec 2026, post-hoc) we added a curated list of everyday and other-language names to public retrieval only. On 300 other such products it raises this share from 41.8% [37.3, 45.9] to 45.3% [40.4, 49.6]. No evaluated arm used that list, and correctness on such labels is still unmeasured. E1 and E5 measure what a model does with the right rows in hand.
 
 </details>
 
@@ -466,6 +506,12 @@ metrics, and it runs opposite to our accuracy: E5's 0.0284 is the lowest win rat
 - EU Annexes II to VI only (consolidated text of 18 May 2026, CosIng export of 13 Nov 2026). No other jurisdiction.
 - E1 and E5 use oracle retrieval (see above).
 - 4B parameters: answers can be wrong. Use the verifier, and the legal text, before relying on any answer.
+
+## Changelog
+
+- **v1.0 (17 Dec 2026).** First public release with the adapters E3, E4 and E5, the rule table, the frozen question sets and the results.
+- **v1.1 (17 Dec 2026).** The float32 repetition checks passed for S0 and E4, and `examples/infer.py` now stops if an adapter was not applied. No reported number changed.
+- **v1.2 (18 Dec 2026).** Post-hoc additions are a one-command check of the test numbers, 595 synonyms for public retrieval, a bigger untrained model on the validation items and a label sheet for an expert check. No adapter, frozen set or reported v1.1 number changed.
 
 ## License
 

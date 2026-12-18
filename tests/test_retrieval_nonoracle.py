@@ -16,14 +16,15 @@ def test_the_retriever_imports_nothing_from_pramaan():
     src = (ROOT / "src/pramaan/retrieve_public.py").read_text(encoding="utf-8")
     assert not re.search(r"^\s*(from|import)\s+(pramaan|\.)", src, re.M)
     code = src.split('"""', 2)[2]
-    assert "glossary_2025" not in code and "name_index" not in code and "synonyms" not in code
+    assert "glossary_2025" not in code and "name_index" not in code and "synonyms_v1.json" not in code        # the synonyms of the gold resolver
 
 
 def test_split_and_exact_match_only():
     assert P.split_list("Aqua,  1,2-Hexanediol , Linalool., aqua") == ["AQUA", "1,2-HEXANEDIOL", "LINALOOL"]
-    got = dict(P.retrieve("Titanium Dioxide, TITANIUM DIOXIDE (CI 77891), NOT A REAL NAME"))
-    assert "EU-VI-27" in got["TITANIUM DIOXIDE"]
-    assert got["TITANIUM DIOXIDE (CI 77891)"] == () and got["NOT A REAL NAME"] == ()     # no bracket variants
+    for synonyms in (False, True):                                                      # the v1.1 retriever and the one with the list of v1.2
+        got = dict(P.retrieve("Titanium Dioxide, TITANIUM DIOXIDE (CI 77891), NOT A REAL NAME", synonyms))
+        assert "EU-VI-27" in got["TITANIUM DIOXIDE"]
+        assert got["TITANIUM DIOXIDE (CI 77891)"] == () and got["NOT A REAL NAME"] == ()     # no bracket variants
 
 
 def test_report_matches_a_fresh_run_and_leaves_the_frozen_sets_alone():

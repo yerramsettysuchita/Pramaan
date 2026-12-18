@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_try_notebook as T  # noqa: E402
 import run_notebook_local as L  # noqa: E402
-from pramaan.release import RETRIEVAL_WORDING  # noqa: E402
+from build_try_notebook import RETRIEVAL_WORDING  # noqa: E402
 
 ONE = {"ingredients": "AQUA, GLYCERIN, HYDROQUINONE, LINALOOL, NOTAREALNAME EXTRACT", "product_type": "leave_on",
        "product": "face cream", "concentrations": {}}
@@ -88,8 +88,8 @@ def test_no_cell_mixes_an_html_block_with_markdown():
         assert mixed_cells(json.loads(p.read_text(encoding="utf-8"))) == [], p.name
     old = {"cells": [{"cell_type": "markdown", "source": ["<div>\n", "\n", "**Status.** Text.\n", "\n", "</div>"]}]}
     assert mixed_cells(old) == [0]
-    for hero in (T.HERO, B.HERO):
-        assert hero.count("<a ") == hero.count("border-radius:999px") == hero.count("text-decoration:none") == 7
+    for hero, n in ((T.HERO, 7), (B.HERO, 7 + B.WITH_PHOTO)):
+        assert hero.count("<a ") == hero.count("border-radius:999px") == hero.count("text-decoration:none") == n
         assert "underline" not in hero and "<style" not in hero
 
 

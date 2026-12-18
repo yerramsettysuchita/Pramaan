@@ -25,9 +25,16 @@ sys.path.insert(0, str(ROOT / "src"))
 from build_notebook import NOTEBOOK_DIR  # noqa: E402
 from build_results_notebook import (CARD_BG, CARD_BORDER, FONT, HEAD, MID, NAVY, RESULTS_NB, TEAL, code, hero, md,  # noqa: E402
                                     write_notebook)
-from pramaan.release import RETRIEVAL_WORDING  # noqa: E402
 
 OUT = NOTEBOOK_DIR / "pramaan_try.ipynb"
+# The text of v1.1. The published Try notebook stays as it is in v1.2, so this is fixed here (the cards use
+# pramaan.readme_facts.retrieval_wording, which also tells the v1.2 coverage).
+RETRIEVAL_WORDING = (
+    'Rule rows come from our deterministic name resolver, the same one that computed the gold answers, so retrieval recall on this benchmark is perfect by '
+    'construction. It runs on any ingredient list, but its recall on real-world labels is not yet measured. Simple name matching, without that resolver, '
+    'recovers 97.2% (val) and 96.6% (test) of the rule rows the gold answers need. The benchmark kept only lists the resolver could read at 70% or more. On'
+    ' 300 products that this rule left out, the resolver recognised 42.6% [39.6, 45.5] of the ingredient names (post-hoc, coverage only), and correctness '
+    'on such labels is still unmeasured.')
 # one Hindi and one Telugu question of val_multi_v1, chosen for their length and product, not by any model's answer
 EXAMPLES = ("val-T1-0059-hi", "val-T1-0034-te")
 

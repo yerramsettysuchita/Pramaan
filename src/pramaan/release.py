@@ -34,6 +34,9 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from pramaan import fill as F
+from pramaan.readme_facts import retrieval_wording
+
+ROOT = Path(__file__).resolve().parents[2]
 
 RELEASE_ADAPTERS = ("e3", "e4", "e5")
 ADAPTER_SKIP = {"README.md"}
@@ -67,7 +70,8 @@ DATA_LICENCE = "ODbL-1.0"                    # Kaggle's licence name
 DATA_LICENCE_HF = "odbl"                     # the Hugging Face identifier of the same licence
 LINKED_DOCS = ("docs/LIMITATIONS.md", "docs/ADAPTION_FINDINGS.md", "docs/ADAPTION_RUNS.md", "docs/RELEASE_LINKS.md")      # the cards refer to them
 ASSETS = "docs/assets"                       # figures of the cards, with figure_data.json and the Mermaid source
-POSTHOC_FILES = ("paired_extra", "scope_exceptions", "explanation_audit", "cannot_verify_test", "coverage_hard_labels")
+POSTHOC_FILES = ("paired_extra", "scope_exceptions", "explanation_audit", "cannot_verify_test", "coverage_hard_labels", "coverage_hard_labels_v12")
+OPTIONAL_RESULTS = tuple(f"results/{n}" for n in ("baseline_large/analysis.json", "baseline_large/analysis.md", "photo_demo/report.json", "photo_demo/report.md"))   # after their Kaggle runs
 PRIVATE_LINK = re.compile(r"claude\.ai|//localhost|//127\.0\.0\.1", re.I)   # a reader cannot open these
 PACKAGE_PREFIX = "pramaan_package/"
 
@@ -170,7 +174,7 @@ def pramaan_config(root: Path, key: str, files: list[Path]) -> dict:
         "arm": man["arm"],
         **base_identity(root),
         "adapter_config_base_model_name_or_path": acfg.get("base_model_name_or_path"),
-        "prompt": prompt_spec(man["arm"]),
+        "prompt": prompt_spec(man["arm"], root),
         "decoding": {"greedy": True, "max_new_tokens": ei.MAX_NEW_TOKENS, "stop": list(ei.STOP)},
         "training": {"autoscientist_experiment_id": man.get("experiment_id"),
                      "adaption_dataset_id": (man.get("payload") or {}).get("dataset_id"),
@@ -182,11 +186,7 @@ def pramaan_config(root: Path, key: str, files: list[Path]) -> dict:
     }
 
 
-RETRIEVAL_WORDING = ('Rule rows come from our deterministic name resolver, the same one that computed the gold answers, so retrieval recall on this benchmark is perfect by construction. It runs on any ingredient list, but its recall on real-world labels is not yet measured.'
-                     ' Simple name matching, without that resolver, recovers 97.2% (val) and 96.6% (test) of the rule rows the gold answers need. The benchmark kept only lists the resolver could read at 70% or more. On 300 products that this rule left out, the resolver recognised 42.6% [39.6, 45.5] of the ingredient names (post-hoc, coverage only), and correctness on such labels is still unmeasured.')   # docs/RETRIEVAL_NONORACLE.md, results/posthoc/coverage_hard_labels.md
-
-
-def prompt_spec(arm: str) -> dict:
+def prompt_spec(arm: str, root: Path = ROOT) -> dict:
     """How the arm's prompt is rendered (from pramaan.eval_infer; E5 adds the oracle rule rows before the question)."""
     from pramaan import eval_infer as ei
     if ei.ARMS[arm]["retrieval"]:
@@ -194,7 +194,7 @@ def prompt_spec(arm: str) -> dict:
                 "rendering": "<|im_start|>user\n{rule_rows}\n\nQuestion:\n{question}<|im_end|>\n" + ei.THINK_OFF_PREFIX,
                 "rule_rows": f"'{ei.RULE_CONTEXT_HEADER}' then one '- <row>' line per EU rule row of every input "
                              "ingredient name the Pramaan name index resolves (pramaan.eval_infer.rule_context). ORACLE "
-                             "retrieval: " + RETRIEVAL_WORDING}
+                             "retrieval: " + retrieval_wording(root)}
     return {"system_message": None, "rendering": "<|im_start|>user\n{question}<|im_end|>\n" + ei.THINK_OFF_PREFIX}
 
 
@@ -341,7 +341,9 @@ def evidence_entries(root: Path) -> list[Entry]:
         return [checked(v) for v in x] if isinstance(x, list) else x
     out = [Entry(f"results/posthoc/{n}.json", data=(json.dumps(checked(json.loads((root / f"results/posthoc/{n}.json").read_text(encoding="utf-8"))), indent=1,
                                                               ensure_ascii=False) + "\n").encode("utf-8")) for n in POSTHOC_FILES]
-    return out + [Entry("results/posthoc/coverage_hard_labels.md", src=root / "results/posthoc/coverage_hard_labels.md"),
+    return out + [Entry(f"results/posthoc/{n}.md", src=root / f"results/posthoc/{n}.md") for n in ("coverage_hard_labels", "coverage_hard_labels_v12")] \
+        + [Entry(rel, src=root / rel) for rel in OPTIONAL_RESULTS if (root / rel).exists()] \
+        + [Entry("data/curation/synonyms_public_v1.json", src=root / "data/curation/synonyms_public_v1.json"),
                   Entry("results/certification_funnel.json", src=root / "docs/certification_funnel.json"),
                   Entry("results/try_run/try_results.json", src=root / "results/try_run/try_results.json")]
 

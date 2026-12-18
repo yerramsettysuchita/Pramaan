@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_results_notebook as B  # noqa: E402
 import release_kaggle  # noqa: E402
-from pramaan.release import RETRIEVAL_WORDING  # noqa: E402
+from pramaan.readme_facts import retrieval_wording  # noqa: E402
 
 
 @pytest.fixture(scope="module")
@@ -63,9 +63,11 @@ def test_cells_are_hidden_and_standard_library_only(nb):
     cells = [c for c in json.loads(nb.read_text(encoding="utf-8"))["cells"] if c["cell_type"] == "code"]
     assert cells and all(c["metadata"]["jupyter"]["source_hidden"] and not c["outputs"] for c in cells)
     src = "\n".join("".join(c["source"]) for c in cells)
+    assert (verify := B.source(B.VERIFY)) in src
+    src = src.replace(verify, "")                                    # the script runs in its own process and needs pandas
     mods = set(re.findall(r"^\s*(?:from\s+([\w.]+)\s+import|import\s+([\w, ]+))", src, flags=re.M))
     names = {m.strip() for a, b in mods for m in (a or b).split(",")}
-    assert names <= {"base64", "csv", "hashlib", "html", "io", "json", "os", "platform", "re", "time", "pathlib", "IPython.display"}
+    assert names <= {"base64", "csv", "hashlib", "html", "io", "json", "os", "platform", "re", "time", "subprocess", "sys", "tempfile", "pathlib", "IPython.display"}
 
 
 def test_numbers_come_from_the_analysis(shown):
@@ -81,25 +83,73 @@ def test_numbers_come_from_the_analysis(shown):
 def test_no_typed_results_in_the_source(nb):
     """The measured percentages are never written in the notebook itself."""
     src = "\n".join("".join(c["source"]) for c in json.loads(nb.read_text(encoding="utf-8"))["cells"])
-    src = re.sub(r"<style>.*?</style>", "", src, flags=re.S)
+    src = re.sub(r"<style>.*?</style>", "", src.replace(B.source(B.VERIFY), ""), flags=re.S)
     assert not re.findall(r"\b\d+\.\d%|\b0\.\d{4}\b|[+-]\d+\.\d pp", src)
     assert not re.findall(r"\b(24\.8|76\.8|11\.3|2,000|2,385|4,804|753|383|2,804|6,505)\b", src)
 
 
+TABLES = [*[str(i) for i in range(1, 7)], *(["11", "12", "13"] if B.WITH_LARGE else []), *[str(i) for i in range(7, 11)], *(["14"] if B.WITH_PHOTO else [])]
+ANSWERS = [ROOT / f"results/kaggle_outputs/{p}/predictions/test" for p in ("test_A", "test_B")]
+
+
+@pytest.mark.skipif(not all(p.is_dir() for p in ANSWERS), reason="the model answers are not in this copy")
+def test_the_check_section_passes_on_the_public_code_and_says_when_it_cannot_run(nb, released, tmp_path, monkeypatch):
+    monkeypatch.setenv("PRAMAAN_CHECK", "on")
+    monkeypatch.setenv("PRAMAAN_WORK_DIR", str(tmp_path))
+    monkeypatch.setenv("PRAMAAN_CODE_DIR", str(tmp_path / "nothing"))
+    t = _text("".join(B.execute(nb, released)))
+    assert "The check did not run here" in t and "Add the public dataset pramaan-code" in t and "turn Internet on" in t
+    monkeypatch.setenv("PRAMAAN_CODE_DIR", str(ROOT / "release/v1.1/kaggle/pramaan-code"))
+    for p in ANSWERS:
+        shutil.copytree(p, tmp_path / "answers" / p.relative_to(ROOT))
+    t = _text("".join(B.execute(nb, released)))
+    assert "PASS. The published test numbers follow from the published answers" in t and "90 of 90 numbers are identical" in t
+    assert "turn Internet on" not in t
+
+
 def test_structure_figures_and_tables(shown):
-    for a, n, title, subs in B.CONTENTS:
+    for a, n, title, subs in B.sections():
         for x in ((a, n, title), *subs):
             assert f'<a id="{x[0]}"></a>' in shown and f'href="#{x[0]}"' in shown
-    assert re.findall(r"<b>Figure (\w+)\.</b>", shown) == ["M1", "M2", "1", "2", "3", "4", "5"]
-    assert re.findall(r"<b>Table (\w+)\.</b>", shown) == [*[f"M{i}" for i in range(1, 8)], *[str(i) for i in range(1, 11)], "A1", "A2", "A3", "A4"]
+    assert re.findall(r"<b>Figure (\w+)\.</b>", shown) == ["M1", "M2", "1", "2", "3", "4", "5", *(["6"] if B.WITH_PHOTO else [])]
+    assert re.findall(r"<b>Table (\w+)\.</b>", shown) == [*[f"M{i}" for i in range(1, 8)], *TABLES, "A1", "A2", "A3", "A4"]
     for cap in re.findall(r"<(?:figcaption|div) class='cap'>(.*?)</(?:figcaption|div)>", shown, flags=re.S):
         assert "Source" in cap or "Computed at run time" in cap, cap[:80]
-    assert shown.count("data:image/png;base64,") == 7
+    assert shown.count("data:image/png;base64,") == 7 + B.WITH_PHOTO
+
+
+def test_the_bigger_model_and_the_photo_section(released, tmp_path, monkeypatch):
+    """The real bigger-model result and a made-up photo result. Without its file a section does not exist."""
+    if not B.WITH_PHOTO:
+        assert "Photo demo" not in B.results_hero()
+    d = Path(shutil.copytree(released, tmp_path / "rules"))
+    large = json.loads((ROOT / B.LARGE_FILE).read_text(encoding="utf-8"))
+    (d / "docs/assets/photo_demo.png").write_bytes(b"picture")
+    row = {"photo": "photo_01.jpg", "true_names": 5, "read_names": 5, "matched": 4, "same_model_verdict": True, "same_verifier_verdict": False}
+    photo = {"totals": {"photos": 2, "true_names": 10, "read_names": 10, "matched": 8, "same_model_verdict": 2}, "photos": [row, {**row, "photo": "photo_02.jpg"}],
+             "figure_photos": ["photo_01.jpg", "photo_02.jpg"], "figure_rule": "the first two photos by number, whatever their result", "figure_sha256": B.hashlib.sha256(b"picture").hexdigest()}
+    for rel, x in ((B.LARGE_FILE, large), (B.PHOTO_FILE, photo)):
+        (d / rel).parent.mkdir(parents=True, exist_ok=True)
+        (d / rel).write_text(json.dumps(x), encoding="utf-8")
+    monkeypatch.setattr(B, "WITH_LARGE", True)
+    monkeypatch.setattr(B, "WITH_PHOTO", True)
+    B.write_notebook(tmp_path / "n.ipynb", B.build_cells())
+    h = "".join(B.execute(tmp_path / "n.ipynb", d))
+    t = _text(h)
+    assert "misses the answer format in 127 of 200 answers, and E5 stays ahead" in t and "Post-hoc, v1.2 (18 Dec 2026), validation only" in t
+    assert t.index("strict scoring. Validation set") < t.index("with the lenient parser. Post-hoc") < t.index("missing or misplaced closing tag. Post-hoc")
+    assert "no evidence that the bigger model handles the rules less well than E1" in t and "E5 leads clearly in both measures in all three tables" in t
+    assert "read 8 of 10 ingredient names correctly from 2 label photos" in t and "no benchmark" in t
+    assert B.PHOTO_LINK in h and 'href="#s47"' in h and 'href="#s57"' in h
+    large["items_sha256"] = "0"
+    (d / B.LARGE_FILE).write_text(json.dumps(large), encoding="utf-8")
+    with pytest.raises(SystemExit, match="does not belong"):
+        B.execute(tmp_path / "n.ipynb", d)
 
 
 def test_caveats_are_all_there(shown):
     t = _text(shown)
-    assert RETRIEVAL_WORDING in t
+    assert retrieval_wording(ROOT) in t
     for s in ("rule IDs are not compared", "It was not declared in advance", "it is not independent accuracy", "test_v1 was run once on Kaggle",
               "nothing was changed after we saw the numbers", "The judge is not documented", "so our numbers are not affected",
               "Agreement does not mean that the answer is right", "E4 repeats its English verdict on 25.3%", "Certified rows carry our template explanations",

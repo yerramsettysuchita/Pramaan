@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "verdict": "passed",
+  "reasons": [],
+  "model_behaviour": [],
+  "pending_fp32_check": [],
+  "findings": [],
+  "item_ids": [
+    "val-T1-0000",
+    "val-T2-0080",
+    "val-T3-0130",
+    "val-T5-0160",
+    "val-T3-0133"
+  ],
+  "outputs": [
+    {
+      "id": "val-T1-0000",
+      "text": "<verdict>\n{\"flags\":[{\"inci\":\"CARAMEL\",\"rule_id\":\"EU-IV-146\",\"verdict\":\"within_limit\"}],\"label_warnings\":[\"ALPHA-ISOMETHYL IONONE\",\"BENZYL ALCOHOL\"],\"cannot_verify\":[]}\n</verdict>\nThe ingredient CARAMEL is permitted as a colorant within purity limits defined in Directive 95/45/EC. Fragrance allergens ALPHA-ISOMETHYL IONONE and BENZYL ALCOHOL must be declared on the label if present above specific thresholds.",
+      "n_output_tokens": 122
+    },
+    {
+      "id": "val-T2-0080",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"HC YELLOW NO 7\",\"rule_id\":\"EU-III-260\",\"verdict\":\"over_limit\"}],\"label_warnings\":[],\"cannot_verify\":[]}</verdict>\nThe concentration of 0.325% exceeds the maximum allowed limit of 0.25% for HC YELLOW NO 7 in oxidative hair dye products under Annex III.",
+      "n_output_tokens": 83
+    },
+    {
+      "id": "val-T3-0130",
+      "text": "<verdict>{\"flags\":[{\"inci\":\"BUTYLPHENYL METHYLPROPIONAL\",\"rule_id\":\"EU-II-1666\",\"verdict\":\"not_allowed\"},{\"inci\":\"METHYLISOTHIAZOLINONE\",\"rule_id\":\"EU-V-57\",\"verdict\":\"over_limit\"},{\"inci\":\"BENZYL ALCOHOL\",\"rule_id\":\"EU-III-45\",\"verdict\":\"check_scope\"}],\"label_warnings\":[\"LIMONENE\",\"LINALOOL\",\"GERANIOL\",\"BENZYL ALCOHOL\",\"CITRONELLOL\",\"ALPHA-ISOMETHYL IONONE\",\"HEXYL CINNAMAL\",\"BENZYL BENZOATE\",\"BENZYL SALICYLATE\",\"CITRAL\"],\"cannot_verify\":[]}\nThe product contains Butylphenyl Methylpropional which is prohibited, and Methylisothiazolinone which exceeds the 0.0015% limit for leave-on products. Additionally, Benzyl Alcohol is present at 0.0012% as a preservative, which is not an allowed use under Annex III/45, though it is permitted as a preservative under Annex V/34 up to 1%.\n</verdict>",
+      "n_output_tokens": 262
+    },
+    {
+      "id": "val-T5-0160",
+      "text": "<verdict>[{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"within_limit\"}]</verdict>\nThe ingredient Phenoxyethanol is permitted in leave-on products up to 1% concentration, which is within the allowed limit for this sunscreen formulation. No other ingredients in the provided list are prohibited or restricted under the EU Cosmetics Regulation.",
+      "n_output_tokens": 84
+    },
+    {
+      "id": "val-T3-0133",
+      "text": "<verdict>[{\"inci\":\"SODIUM BENZOATE\",\"rule_id\":\"EU-V-1\",\"verdict\":\"within_limit\"},{\"inci\":\"MENTHOL\",\"rule_id\":\"EU-III-338\",\"verdict\":\"check_limit\"},{\"inci\":\"PIROCTONE OLAMINE\",\"rule_id\":\"EU-V-35\",\"verdict\":\"within_limit\"},{\"inci\":\"ACRYLAMIDOPROPYLTRIMONIUM CHLORIDE/ACRYLAMIDE COPOLYMER\",\"rule_id\":\"EU-III-66\",\"verdict\":\"check_limit\"},{\"inci\":\"TEA-DODECYLBENZENESULFONATE\",\"rule_id\":\"EU-III-62\",\"verdict\":\"within_limit\"},{\"inci\":\"TEA-SULFATE\",\"rule_id\":\"EU-III-62\",\"verdict\":\"within_limit\"},{\"inci\":\"SODIUM HYDROXIDE\",\"rule_id\":\"EU-III-15a\",\"verdict\":\"within_limit\"},{\"inci\":\"PHENOXYETHANOL\",\"rule_id\":\"EU-V-29\",\"verdict\":\"within_limit\"},{\"inci\":\"CITRUS LIMON JUICE\",\"rule_id\":\"EU-II-358\",\"verdict\":\"not_allowed\"},{\"inci\":\"BENZYL SALICYLATE\",\"rule_id\":\"EU-III-75\",\"verdict\":\"check_limit\"},{\"inci\":\"HEXYL CINNAMAL\",\"rule_id\":\"EU-III-87\",\"verdict\":\"check_limit\"},{\"inci\":\"LIMONENE\",\"rule_id\":\"EU-III-88\",\"verdict\":\"check_limit\"},{\"inci\":\"LINALOOL\",\"rule_id\":\"EU-III-84\",\"verdict\":\"check_limit\"},{\"inci\":\"LINALYL ACETATE\",\"rule_id\":\"EU-III-337\",\"verdict\":\"check_limit\"},{\"inci\":\"TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES\",\"rule_id\":\"EU-III-344\",\"verdict\":\"check_limit\"},{\"inci\":\"CI 42090\",\"rule_id\":\"EU-III-190\",\"verdict\":\"within_limit\"},{\"inci\":\"CI 47005\",\"rule_id\":\"EU-III-326\",\"verdict\":\"within_limit\"}]</verdict>\nThe ingredient CITRUS LIMON JUICE is prohibited in cosmetics under EU regulations. Additionally, while HEXYL CINNAMAL is present at 0.005%, it does not exceed the 0.01% threshold for rinse-off products, so no specific allergen declaration is triggered for this concentration in this product type.",
+      "n_output_tokens": 546
+    }
+  ]
+}

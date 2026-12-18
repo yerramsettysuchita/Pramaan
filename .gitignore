@@ -50,3 +50,7 @@ _archive/
 
 # Kaggle upload archives (rebuilt by scripts/build_kaggle_upload.py; weights are on Hugging Face)
 kaggle/datasets/*.zip
+
+# Label photos of scripts/photo_demo.py: they stay on this computer (raw photos can hold the place where they were taken)
+data/photos_demo/
+data/photos_demo_clean/

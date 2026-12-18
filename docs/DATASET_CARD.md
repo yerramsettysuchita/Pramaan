@@ -46,6 +46,63 @@ Adaption's questions survive in the kept and repaired rows, while most of its an
 
 **Table 2.** Real rows from the two validation sets. Sources `data/processed/val_v1.jsonl` and `data/processed/val_multi_v1.jsonl`.
 
+## How we used Adaption, in its own app
+
+These six screenshots show the work in the Adaption app. The run and dataset IDs are those of [ADAPTION_RUNS.md](ADAPTION_RUNS.md).
+
+![List of datasets and AutoScientist runs in the Adaption app, with the gain of each run](assets/adaption/autoscientist_runs.png)
+
+**Screenshot 1, the list of datasets and runs.** The Gain of each arm equals its best win rate in the API, with E2 at 67.1%, S0 at 53.8%, E4 at 28.3%, E3 at 25.5% and E5 at 2.8%. The Gemma row `eu_cosmetics_compliance_qa (augmented)` is run `cc976886-3da5-4eb4-a73d-351a1392cbd5`, an earlier exploration and not a Pramaan arm.
+
+**Screenshot 2, the run that trained E5** (run `b2307207-1754-49b5-97b9-05a810291497`, dataset `ccbf1725-a211-4117-b6d5-dc55221908f1`). Adaption's judge prefers E5 in 3% of comparisons and the base model in 97%, while our verifier-scored test gives E5 24.8% exact answers and the base model 3.2%. The two metrics measure different things, and the Adaption judge is undocumented.
+
+<details>
+<summary>Open the screenshot of the E5 run</summary>
+
+![AutoScientist page of the E5 run, win rate of the base model and of the adapted model](assets/adaption/run_e5.png)
+
+</details>
+
+**Screenshot 3, the run that trained E4** (run `be01dc35-9202-4b78-9257-72f4511359f4`, dataset `c240b3b9-97fe-47df-abf7-14507e6934b5`). It trained on 4,804 rows in four languages, and the judge prefers E4 in 28% of comparisons.
+
+<details>
+<summary>Open the screenshot of the E4 run</summary>
+
+![AutoScientist page of the E4 run, win rate of the base model and of the adapted model](assets/adaption/run_e4.png)
+
+</details>
+
+**Screenshot 4, the quality evaluation of the translated validation questions** (dataset `975481c7-29bb-4aca-8c73-cc9822ac4f73`, shown in the app as its adapted version `1a7fe9b9-e503-4ea3-81e4-4ee5d03e6257`). Adaption translated our 200 validation items into French, Hindi and Telugu, and its quality score went from 6 to 7.8. This is validation data, and no model was trained on it.
+
+<details>
+<summary>Open the screenshot of the quality evaluation</summary>
+
+![Adaption quality evaluation of the translated validation dataset, quality before and after](assets/adaption/quality_eval_valmulti.png)
+
+</details>
+
+**Screenshot 5, Visualize on the same validation dataset** (dataset `975481c7-29bb-4aca-8c73-cc9822ac4f73`). Its suggested charts count the ingredients and annexes that the questions and answers name.
+
+<details>
+<summary>Open the screenshot of the Visualize charts</summary>
+
+![Adaption Visualize, suggested charts for the validation dataset](assets/adaption/visualize_valmulti.png)
+
+</details>
+
+**Screenshot 6, the Visualize chat on the extra English training rows** (dataset `50e5b29c-0fb9-4e0e-af08-6679e89a0f77`). The chat covered the first 1,000 of the 2,000 uploaded rows, before our certification.
+
+<details>
+<summary>Open the screenshot of the Visualize chat</summary>
+
+![Adaption Visualize chat, completion lengths before and after, and the share of rows with a different or additional regulatory fact](assets/adaption/visualize_chat.png)
+
+</details>
+
+**What Visualize showed us.** We used it to see how Adaption's rewriting changed the answers, and it showed that they became 3.35 times as long and that 992 of 1,000 (99.2%) name a different or additional annex, entry number or percentage limit. Different or additional does not mean wrong, and Visualize does not check facts against the law. Our certification step does that.
+
+**Two questions are still open.** On 17 Dec 2026 we asked in the HackCulture #adaption-hackathon channel whether `togethercomputer/Qwen3.5-4B` has the same weights as `Qwen/Qwen3.5-4B`, and how AutoScientist computes win rate and Gain. Both were unanswered at release.
+
 ## Full detail
 
 <details>
@@ -122,7 +179,7 @@ gold answer uses one of them measure generalisation to unseen rules.
 Overlap checks (`pramaan.trainsets`) run when each set is built. For E5 every count against test_v1, val_v1 and
 val_multi_v1 is 0 (prompts, source seed prompts, products, T2 ingredient + concentration pairs, held-out rules, and
 evaluation questions inside the rule-row context), and no held-out rule row appears in any E5 prompt
-(`e5_train_checks.json`). For E5 (and the E1 prompting arm): Rule rows come from our deterministic name resolver, the same one that computed the gold answers, so retrieval recall on this benchmark is perfect by construction. It runs on any ingredient list, but its recall on real-world labels is not yet measured. Simple name matching, without that resolver, recovers 97.2% (val) and 96.6% (test) of the rule rows the gold answers need. The benchmark kept only lists the resolver could read at 70% or more. On 300 products that this rule left out, the resolver recognised 42.6% [39.6, 45.5] of the ingredient names (post-hoc, coverage only), and correctness on such labels is still unmeasured.
+(`e5_train_checks.json`). For E5 (and the E1 prompting arm): Rule rows come from our deterministic name resolver, the same one that computed the gold answers, so retrieval recall on this benchmark is perfect by construction. It runs on any ingredient list, but its recall on real-world labels is not yet measured. Simple name matching, without that resolver, recovers 97.2% (val) and 96.6% (test) of the rule rows the gold answers need. The benchmark kept only lists the resolver could read at 70% or more. On 300 products that this rule left out, the resolver recognised 42.6% [39.6, 45.5] of the ingredient names (post-hoc, coverage only). For v1.2 (18 Dec 2026, post-hoc) we added a curated list of everyday and other-language names to public retrieval only. On 300 other such products it raises this share from 41.8% [37.3, 45.9] to 45.3% [40.4, 49.6]. No evaluated arm used that list, and correctness on such labels is still unmeasured.
 
 </details>
 
@@ -149,6 +206,12 @@ python -m pramaan.certify_text --inci "AQUA, GLYCERIN, HYDROQUINONE" --product-t
 ```
 
 </details>
+
+## Changelog
+
+- **v1.0 (17 Dec 2026).** First public release with the adapters E3, E4 and E5, the rule table, the frozen question sets and the results.
+- **v1.1 (17 Dec 2026).** The float32 repetition checks passed for S0 and E4, and `examples/infer.py` now stops if an adapter was not applied. No reported number changed.
+- **v1.2 (18 Dec 2026).** Post-hoc additions are a one-command check of the test numbers, 595 synonyms for public retrieval, a bigger untrained model on the validation items and a label sheet for an expert check. No adapter, frozen set or reported v1.1 number changed.
 
 ## License and attribution
 

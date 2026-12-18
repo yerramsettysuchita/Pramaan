@@ -1,4 +1,5 @@
 """Release documents as fill templates, the fill grammar additions, and the release plan (no network, no upload)."""
+import hashlib
 import json
 import re
 import sys
@@ -63,7 +64,7 @@ def test_group_path_none_text_and_fake_only_for_checks(tmp_path):
 def test_release_plans_e3_e4_e5_and_e5_states_oracle_rendering():
     assert R.RELEASE_ADAPTERS == ("e3", "e4", "e5")
     assert "data/processed/e5_train.jsonl" in R.DATA_FILES
-    assert "{rule_rows}" in R.prompt_spec("E5")["rendering"] and "ORACLE" in R.prompt_spec("E5")["rule_rows"] and R.RETRIEVAL_WORDING in R.prompt_spec("E5")["rule_rows"]
+    assert "{rule_rows}" in R.prompt_spec("E5")["rendering"] and "ORACLE" in R.prompt_spec("E5")["rule_rows"] and R.retrieval_wording(ROOT) in R.prompt_spec("E5")["rule_rows"]
     assert R.prompt_spec("E3")["rendering"].startswith("<|im_start|>user\n{question}")
 
 
@@ -121,8 +122,8 @@ def test_no_released_text_links_to_a_private_page_and_linked_docs_are_released()
 
 def test_documents_agree_with_the_wording_and_the_post_hoc_files():
     text = {t: " ".join((ROOT / t).read_text(encoding="utf-8").split()) for t in F.TARGETS}
-    for t in ("README.md", "docs/MODEL_CARD.md", "docs/DATASET_CARD.md", "docs/HACKCULTURE_SUBMISSION.md"):
-        assert R.RETRIEVAL_WORDING in text[t], t
+    for t in ("README.md", "docs/MODEL_CARD.md", "docs/DATASET_CARD.md"):
+        assert R.retrieval_wording(ROOT) in text[t], t
         assert text[t].count("perfect by construction") == text[t].count("97.2% (val) and 96.6% (test)"), t
     r = json.loads((ROOT / "docs/retrieval_nonoracle.json").read_text(encoding="utf-8"))["sets"]
     assert [f"{100 * r[s]['all']['answer_rules']['recall']:.1f}" for s in ("val_v1", "test_v1")] == ["97.2", "96.6"]
@@ -142,6 +143,21 @@ def test_documents_agree_with_the_wording_and_the_post_hoc_files():
     for t in ("docs/MODEL_CARD.md", "docs/HACKCULTURE_SUBMISSION.md"):
         assert count in text[t] and "hydroquinone in a face cream" in text[t], t
         assert pp(shot["exact_accuracy"]) in text[t] and "below E0-3shot" in text[t].replace("*", ""), t
+
+
+def test_the_submitted_text_stays_as_it_was_and_later_numbers_are_labelled():
+    """The form was submitted on 17 Dec 2026. The hash is that of the file in the commit of that day (c7dc886a, LF line ends)."""
+    text = (ROOT / "docs/HACKCULTURE_SUBMISSION.md").read_text(encoding="utf-8")
+    submitted, later = text.split("\n## Post-hoc, added after submission (v1.2, 18 Dec 2026)\n")
+    assert hashlib.sha256(submitted.encode("utf-8")).hexdigest() == "ec8e9887e6777cdbfe5793103d63222c68abb26b1f4d2b86d2d02c4f7d79fac3"
+    from pramaan.readme_facts import facts
+    f = facts(ROOT)
+    for k in ("synonyms.n", "coverage12.fresh.before.resolved", "coverage12.fresh.after.resolved",
+              "large.model", "large.exact"):
+        assert f[k] in later and f[k] not in submitted, k
+    lead = f"{f['large.lead.min']} to {f['large.lead.max']} points more exact answers"
+    assert lead in later and lead not in submitted and "test_v1 was not used" in later
+    assert "v1.2" not in submitted
 
 
 def test_no_mark_is_left_after_the_float32_checks_and_no_number_changed():
@@ -209,7 +225,7 @@ def test_hard_label_coverage_and_the_adaption_screenshots():
     c = json.loads((ROOT / "results/posthoc/coverage_hard_labels.json").read_text(encoding="utf-8"))
     r = c["shares"]["resolved"]
     quoted = f"On {c['n_products']} products that this rule left out, the resolver recognised {100 * r['share']:.1f}% [{100 * r['ci95'][0]:.1f}, {100 * r['ci95'][1]:.1f}] of the ingredient names"
-    assert quoted in R.RETRIEVAL_WORDING and R.RETRIEVAL_WORDING.endswith("correctness on such labels is still unmeasured.")
+    assert quoted in R.retrieval_wording(ROOT) and R.retrieval_wording(ROOT).endswith("correctness on such labels is still unmeasured.")
     assert c["note"].startswith("POST-HOC, coverage only") and c["note"] in (ROOT / "results/posthoc/coverage_hard_labels.md").read_text(encoding="utf-8")
     assert abs(r["share"] + c["shares"]["cannot_verify"]["share"] - 1) < 1e-12 and len(set(c["sample_codes"])) == c["n_products"] == 300
     frozen = {json.loads(l)["source_product_code"] for s in ("val_v1", "test_v1") for l in (ROOT / f"data/processed/{s}.jsonl").read_text(encoding="utf-8").splitlines()}

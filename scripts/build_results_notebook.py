@@ -1,6 +1,8 @@
 """Write kaggle/notebooks/pramaan_results.ipynb: the project as a research paper, rebuilt from the released files.
 
-CPU only, no internet, no model, standard library only (in the builder and in the notebook). Every number is computed when
+CPU only, no model, standard library only (in the builder and in the notebook). The section "Check our numbers yourself" is the
+exception. It runs scripts/verify_release.py, which needs pandas and downloads the model answers. Without internet that section
+says so and the rest of the notebook runs as before. Every number is computed when
 the notebook runs, from the files of the public dataset pramaan-eu-cosmetic-rules; figures are its docs/assets PNG files.
 A sentence that states a finding is wrapped in claim(): if the data does not support it, the notebook stops.
 
@@ -46,6 +48,7 @@ CARD_BG, CARD_BORDER, HEAD = "#F6FAFC", "#CEDFE7", "#19485C"
 FONT = "-apple-system,BlinkMacSystemFont,'SF Pro Text',Inter,'Segoe UI',Helvetica,Arial,sans-serif"
 
 CONTENTS = [
+    ("check", "", "Check our numbers yourself", []),
     ("s1", "1", "Introduction", []),
     ("s2", "2", "Background", []),
     ("s3", "3", "Method", [("s31", "3.1", "Rule verifier"), ("s32", "3.2", "Certified data adaptation"), ("s33", "3.3", "Training"),
@@ -61,6 +64,16 @@ CONTENTS = [
     ("appa", "A", "Reproducibility", []),
     ("appb", "B", "Full result tables", []),
 ]
+# Two sections of v1.2 that need a Kaggle GPU run first. They, the "Photo demo" button and their release files appear when
+# the result file exists, so the notebook never announces something that was not measured.
+LARGE_FILE, PHOTO_FILE = "results/baseline_large/analysis.json", "results/photo_demo/report.json"
+WITH_LARGE, WITH_PHOTO = (ROOT / LARGE_FILE).exists(), (ROOT / PHOTO_FILE).exists()
+PHOTO_LINK = GITHUB + "#from-a-label-photo-to-a-verdict"
+
+
+def sections() -> list[tuple]:
+    extra = {"s4": [("s47", "4.7", "Bigger model, same rules")] if WITH_LARGE else [], "s5": [("s57", "5.7", "From a label photo to a verdict")] if WITH_PHOTO else []}
+    return [(a, n, t, [*subs, *extra.get(a, [])]) for a, n, t, subs in CONTENTS]
 
 
 def md(text: str) -> dict:
@@ -73,7 +86,7 @@ def code(text: str) -> dict:
 
 
 def title_of(anchor: str) -> tuple[str, str]:
-    for a, n, t, subs in CONTENTS:
+    for a, n, t, subs in sections():
         for x in ((a, n, t), *subs):
             if x[0] == anchor:
                 return (f"Appendix {n}" if a in ("appa", "appb") else x[1]), x[2]
@@ -95,11 +108,11 @@ PILL = ("display:inline-block;padding:6px 14px;margin:4px 6px 4px 0;border-radiu
 DISCLAIMER = "Regulatory information only, EU Annexes II to VI. Not medical, legal or safety advice."
 
 
-def hero(title: str, subtitle: str, other: tuple[str, str]) -> str:
-    """Title, subtitle, disclaimer and one row of link buttons. other is the (name, URL) of the sister notebook."""
+def hero(title: str, subtitle: str, *other: tuple[str, str]) -> str:
+    """Title, subtitle, disclaimer and one row of link buttons. other are the (name, URL) pairs after the shared ones."""
     pills = "\n    ".join(link(t, u, PILL) for t, u in (
         ("Model (HF)", HF_MODEL), ("Dataset (HF)", HF_DATA), ("GitHub", GITHUB), ("Adapters (Kaggle)", KAGGLE_ADAPTERS),
-        ("E5 adapter (Kaggle)", KAGGLE_E5), ("Rules and code (Kaggle)", KAGGLE_DATA), other))
+        ("E5 adapter (Kaggle)", KAGGLE_E5), ("Rules and code (Kaggle)", KAGGLE_DATA), *other))
     return f"""
 <div style="background:linear-gradient(135deg,{NAVY} 0%,{MID} 55%,{HERO_TEAL} 100%);border-radius:12px;padding:32px 24px;max-width:960px;box-sizing:border-box;color:#FFFFFF;font-family:{FONT};">
   <div style="font-size:32px;font-weight:700;line-height:1.25;letter-spacing:-0.02em;color:#FFFFFF;">{title}</div>
@@ -112,14 +125,19 @@ def hero(title: str, subtitle: str, other: tuple[str, str]) -> str:
 """
 
 
-HERO = hero(TITLE, f"{AUTHOR}, {DATE}", ("Try notebook", TRY_NB))
+VERIFY = ROOT / "scripts" / "verify_release.py"
+def results_hero() -> str:
+    return hero(TITLE, f"{AUTHOR}, {DATE}", ("Try notebook", TRY_NB), *([("Photo demo", PHOTO_LINK)] if WITH_PHOTO else []))
+
+
+HERO = results_hero()
 
 
 def contents() -> str:
     item = lambda a, n, t, pad: (f'<div style="padding-left:{pad}px;"><a href="#{a}" style="color:{HEAD};text-decoration:none;">'
                                  f'{n + " " if n else ""}{t}</a></div>')
     blocks = "".join(f'<div style="break-inside:avoid;margin-bottom:8px;font-weight:600;">{item(a, n, t, 0)}<div style="font-weight:400;">'
-                     f'{"".join(item(*s, 16) for s in subs)}</div></div>' for a, n, t, subs in CONTENTS)
+                     f'{"".join(item(*s, 16) for s in subs)}</div></div>' for a, n, t, subs in sections())
     return (f'<div style="background:{CARD_BG};border:1px solid {CARD_BORDER};border-radius:12px;padding:24px;max-width:960px;box-sizing:border-box;font-family:{FONT};color:{NAVY};">'
             f'<div style="font-size:17px;font-weight:600;line-height:24px;margin-bottom:16px;">Contents</div>'
             f'<div style="columns:2 240px;column-gap:32px;font-size:15px;line-height:24px;">{blocks}</div>'
@@ -132,7 +150,7 @@ def contents() -> str:
 # ---------------------------------------------------------------------------------------------------------------------
 
 SETUP = r'''
-import base64, csv, hashlib, html, io, json, os, platform, re, time
+import base64, csv, hashlib, html, io, json, os, platform, re, subprocess, sys, tempfile, time
 from pathlib import Path
 
 T0 = time.time()
@@ -362,6 +380,40 @@ page(
         f"Certification did not help everywhere. Without rule rows, the certified adapter E3 scores {abs(100 * D('E3-S0')[0]):.1f} points below an adapter trained on plain seed rows (S0). "
         f"Most E5 answers are still not exact, so each one should be checked claim by claim.")),
     P(f"<span class='sm'>The three numbers are for E5 on test_v1, n = {num(N)}. {src('results/analysis_test.json')}</span>"))
+'''
+
+CHECK = r'''
+VERIFY = __VERIFY__
+
+
+def check_numbers():
+    """(exit code, printed lines) of verify_release.py, or (None, reason)."""
+    if os.environ.get("PRAMAAN_CHECK") == "off":
+        return None, "The check was switched off in this run."
+    base = Path(os.environ.get("PRAMAAN_CODE_DIR") or "/kaggle/input")
+    code = sorted(p.parents[2] for p in base.rglob("score.py") if p.parent.name == "pramaan" and (p.parents[2] / "data/interim/rules_eu_v1.parquet").is_file())
+    if not code:
+        return None, "The scorer is not attached. Add the public dataset pramaan-code to this notebook and run it again."
+    work = Path(os.environ.get("PRAMAAN_WORK_DIR") or tempfile.mkdtemp())
+    script = work / "verify_release.py"
+    script.write_text(VERIFY, encoding="utf-8")
+    done = subprocess.run([sys.executable, str(script), "--root", str(code[0]), "--look-in", str(DATA), "--cache", str(work / "answers")],
+                          capture_output=True, text=True, encoding="utf-8", errors="replace")
+    return done.returncode, done.stdout + done.stderr
+
+
+CHECK_CODE, CHECK_TEXT = check_numbers()
+HEADLINE = {0: "PASS. The published test numbers follow from the published answers", 1: "FAIL. A recomputed number differs from the published one, see below",
+            None: "The check did not run here"}.get(CHECK_CODE, "The check could not run here")
+page(
+    H(HEADLINE),
+    P("Post-hoc, added in v1.2 (18 Dec 2026). This cell runs our script <code>scripts/verify_release.py</code>. It downloads the saved answers of all eight arms from Hugging Face, checks the SHA-256 of each file, "
+      "scores every answer again and repeats the bootstrap. Then it compares each value with the published one, and a difference in the last digit counts as a FAIL. No model runs.",
+      "PASS means that our numbers follow from our files. It does not show that the gold answers are right, because they come from our own verifier."),
+    "" if CHECK_CODE in (0, 1) else box(P("The check needs the internet, because the model answers are not in the attached datasets. Open Settings in the Kaggle editor, turn Internet on and run the notebook again. "
+      "You can also run <code>python scripts/verify_release.py</code> in a copy of our GitHub repository. The other sections do not need the internet.")),
+    f"<pre style='font-family:Consolas,Menlo,monospace;font-size:12px;line-height:20px;background:{CARD_BG};border:1px solid {LINE};border-radius:12px;padding:16px;overflow-x:auto;max-width:960px;box-sizing:border-box'>{esc(CHECK_TEXT.strip())}</pre>"
+    f"<div class='cap'>Computed at run time by <code>scripts/verify_release.py</code>, SHA-256 <code>{hashlib.sha256(VERIFY.encode()).hexdigest()}</code>.</div>")
 '''
 
 INTRO = r'''
@@ -689,6 +741,60 @@ page(
       + src("results/analysis_val_multi.json", "docs/ADAPTION_FINDINGS.md")))
 '''
 
+R_LARGE = r'''
+BIG = load("results/baseline_large/analysis.json")
+big, LOOSE, CONTENT = BIG["model"].split("/")[1], BIG["lenient"], BIG["content"]
+if BIG["items_sha256"] != FROZEN["val"] or any(BIG["arms"][a][k] != B(a, k, VAL) for a in ("E1", "E5") for k in BIG["arms"][a]):
+    raise SystemExit("results/baseline_large/analysis.json does not belong to this validation run")
+why = {a: BIG["parse_audit"][a]["unreadable"] for a in (big, "E1", "E5")}
+lost = {a: sum(k["answers"] for k in v.values()) for a, v in why.items()}
+part = lambda start, key="answers": sum(v[key] for k, v in why[big].items() if k.startswith(start))
+claim(part("bare list") + part("complete object") + part("starts as a bare list") + part("cut off") == lost[big] and LOOSE["rewritten"] == {big: part("bare list"), "E1": 0, "E5": 0}
+      and CONTENT["rewritten"] == {big: part("bare list") + part("complete object"), "E1": 0, "E5": 0}, "the parse audit names every answer")
+claim(all(t["pairs"][f"{big}-E1"]["exact_accuracy"][2] < 0 for t in (BIG, LOOSE)), "fewer exact answers than E1 in the first two tables")
+claim(all(t["pairs"][f"E5-{big}"][k][1] > 0 for t in (BIG, LOOSE, CONTENT) for k in ("exact_accuracy", "flag_f1")), "E5 leads in all three tables")
+claim(all(CONTENT["pairs"][f"{big}-E1"][k][1] < 0 < CONTENT["pairs"][f"{big}-E1"][k][2] for k in ("exact_accuracy", "flag_f1")), "no clear gap to E1 with the format set aside")
+claim(LOOSE["pairs"][f"{big}-E1"]["flag_f1"][1] < 0 < LOOSE["pairs"][f"{big}-E1"]["flag_f1"][2], "flag F1 near E1 with the lenient parser")
+names = {"E1": "E1, Qwen3.5-4B, untrained", "E5": "E5, Qwen3.5-4B with our adapter", big: f"{big}, untrained"}
+three = ("exact_accuracy", "flag_f1", "hallucinated_rate")
+large = lambda no, caption, t: table(no, caption, ["Model", "Exact answers", "Flag F1", "Ingredients not in the list"],
+    [[esc(names[a]), *[ci(t["arms"][a][k]) for k in three]] for a in ("E1", big, "E5")]
+    + [[f"{esc(x)} minus {esc(y)}", *[dci(t["pairs"][f"{x}-{y}"][k]) for k in three]] for x, y in ((big, "E1"), ("E5", big))], src("results/baseline_large/analysis.json"))
+page(
+    H(f"The untrained bigger model misses the answer format in {num(lost[big])} of {num(BIG['items'])} answers, and E5 stays ahead"),
+    P(f"Post-hoc, v1.2 (18 Dec 2026), validation only. {esc(big)} gets exactly the prompts of E1, with the same rule rows and the same decoding.",
+      "The official scorer counts an answer that it cannot read as wrong. Table 11 uses that scorer, and it is our protocol."),
+    large(11, f"Bigger model, same rules, strict scoring. Validation set, n = {num(BIG['items'])}, with 95% bootstrap intervals.", BIG),
+    P(f"{num(lost[big])} answers of {esc(big)} cannot be read, against {num(lost['E1'])} of E1 and {num(lost['E5'])} of E5. {num(part('bare list'))} are a bare list of flags instead of the required object. "
+      f"{num(part('complete object'))} hold the complete object but misplace or omit the closing tag, {num(part('starts as a bare list'))} are a broken object and {num(part('cut off'))} was cut off.",
+      "Table 12 is a sensitivity analysis. Its parser also reads a bare list as the flags and accepts nothing else. It was applied to all three models."),
+    large(12, f"The same answers with the lenient parser. Post-hoc, n = {num(BIG['items'])}.", LOOSE),
+    P(f"With the lenient parser the flag F1 of {esc(big)} is no longer clearly different from that of E1, and its exact answers stay fewer.",
+      f"Table 13 sets the format aside. Its parser also reads the {num(part('complete object'))} complete objects whose closing tag is missing or misplaced. It was applied to all three models too, and it was added after we had seen Tables 11 and 12."),
+    large(13, f"The same answers, also reading complete objects with a missing or misplaced closing tag. Post-hoc, n = {num(BIG['items'])}.", CONTENT),
+    P("With the format set aside, the gap to E1 is not clear in exact answers or flag F1, so there is no evidence that the bigger model handles the rules less well than E1.",
+      "E5 leads clearly in both measures in all three tables. On this prompt, size without training did not replace its training."),
+    box(P(f"The limits are validation only, one prompt that was written for the 4B model and not tuned for the bigger one, float16 and a single run. "
+          f"Only Table 11 follows our protocol. The {num(part('starts as a bare list'))} broken objects and the answer that was cut off count as wrong in all three tables.")))
+'''
+
+A_PHOTO = r'''
+PH = load("results/photo_demo/report.json")
+tot, pic = PH["totals"], path("docs/assets/photo_demo.png")
+if sha256_file(pic) != PH["figure_sha256"]:
+    raise SystemExit("photo_demo.png is not the file that results/photo_demo/report.json describes")
+few = " and ".join(str(int(p[6:8])) for p in PH["figure_photos"])
+page(
+    H(f"Qwen3.5-4B read {num(tot['matched'])} of {num(tot['true_names'])} ingredient names correctly from {tot['photos']} label photos"),
+    P("Post-hoc, added in v1.2 (18 Dec 2026). The base model reads the ingredient list from a photo. A public name match finds the rule rows, E5 answers, and the verifier sorts each claim.",
+      f"The sorted answer was the same for the photo and for the list typed by hand in {tot['same_model_verdict']} of {tot['photos']} photos. The model wrote {num(tot['read_names'] - tot['matched'])} names that are not on the labels in that form."),
+    f"<figure><img alt='Photos {few}, each beside the ingredient list that was read and the sorted verdict' src='data:image/png;base64,{base64.b64encode(pic.read_bytes()).decode()}'>"
+    f"<figcaption class='cap'><b>Figure 6.</b> Photos {few}, {esc(PH['figure_rule'])}. {src('results/photo_demo/report.json')}</figcaption></figure>",
+    table(14, "Every photo, in counts.", ["Photo", "Names on the label", "Names read", "Right", "Same E5 verdict", "Same verifier answer"],
+          [[str(int(p["photo"][6:8])), p["true_names"], p["read_names"], p["matched"], *["yes" if p[k] else "no" for k in ("same_model_verdict", "same_verifier_verdict")]] for p in PH["photos"]], src("results/photo_demo/report.json")),
+    box(P("These are a few photos of our own products. They are counts and no benchmark, and they say nothing about other labels, cameras or light.")))
+'''
+
 NOT_WORK = r'''
 claim(D("E3-S0")[2] < 0 and D("E3-E0-3shot")[1] < 0 < D("E3-E0-3shot")[2] and D("E4-S0")[1] < 0 < D("E4-S0")[2], "the three comparisons")
 page(UL([
@@ -761,7 +867,7 @@ page(
             src("results/analysis_test.json", "results/gpu_checks/quickstart_check.json", "results/results_test.json"), left=2)),
     *[table(f"A{i}", c, [esc(x) for x in h], [[clean(x) for x in r] for r in rs], src("docs/RELEASE_LINKS.md"), left=len(h))
       for i, (c, (h, rs)) in enumerate(zip(("The Hugging Face repositories and the commits of their tags.", "The Kaggle datasets and notebooks, with their versions."), links[:2]), 3)],
-    P("The evaluation and GPU check notebooks are not public on Kaggle, because they use private datasets.", f"This notebook ran in {time.time() - T0:.1f} seconds on a CPU."))
+    P("The evaluation and GPU check notebooks are not public on Kaggle. Their input datasets are.", f"This notebook ran in {time.time() - T0:.1f} seconds on a CPU."))
 '''
 
 FULL = r'''
@@ -793,19 +899,27 @@ page(P("The tables below hold every metric of every arm on the three item sets. 
 '''
 
 
+def source(path: Path) -> str:
+    """A Python file as a raw string literal, so the notebook shows and runs the same bytes."""
+    text = path.read_text(encoding="utf-8")
+    if "'''" in text or text.endswith("\\"):
+        raise SystemExit(f"{path.name} cannot be written as a raw string")
+    return "r'''" + text + "'''"
+
+
 def build_cells() -> list[dict]:
     subs = {"__FROZEN__": json.dumps(FROZEN), "__NAVY__": NAVY, "__TEAL__": TEAL, "__HEAD__": HEAD, "__CARD_BG__": CARD_BG,
-            "__CARD_BORDER__": CARD_BORDER, "__FONT__": FONT, "__HF_DATA__": HF_DATA}
+            "__CARD_BORDER__": CARD_BORDER, "__FONT__": FONT, "__HF_DATA__": HF_DATA, "__VERIFY__": source(VERIFY)}
 
     def cell(text: str) -> dict:
-        for k, v in subs.items():
+        for k, v in subs.items():                # __VERIFY__ is last, so nothing is replaced inside it
             text = text.replace(k, v)
         return code(text)
-    cells = [md(HERO), cell(SETUP), cell(HELPERS), cell(ABSTRACT), md(contents())]
+    cells = [md(results_hero()), cell(SETUP), cell(HELPERS), cell(ABSTRACT), md(contents()), heading("check"), cell(CHECK)]
     for anchor, body in (("s1", INTRO), ("s2", BACKGROUND), ("s3", None), ("s31", VERIFIER), ("s32", ADAPTATION), ("s33", TRAINING), ("s34", ARMS_CELL),
                          ("s35", PROTOCOL), ("s4", None), ("s41", R_TEST), ("s42", R_PAIRS), ("s43", R_SEEN), ("s44", R_LANG), ("s45", R_CERT),
-                         ("s46", R_WIN), ("s5", None), ("s51", A_CANNOT), ("s52", A_SCOPE), ("s53", A_EXPL), ("s54", A_CITED), ("s55", A_LOADER),
-                         ("s56", A_TOK), ("s6", NOT_WORK), ("s7", LIMITATIONS), ("s8", CONCLUSION)):
+                         ("s46", R_WIN), *([("s47", R_LARGE)] if WITH_LARGE else []), ("s5", None), ("s51", A_CANNOT), ("s52", A_SCOPE), ("s53", A_EXPL), ("s54", A_CITED), ("s55", A_LOADER),
+                         ("s56", A_TOK), *([("s57", A_PHOTO)] if WITH_PHOTO else []), ("s6", NOT_WORK), ("s7", LIMITATIONS), ("s8", CONCLUSION)):
         cells += [heading(anchor)] + ([cell(body)] if body else [])
     return cells + [heading("refs"), md(REFS), heading("appa"), cell(REPRO), heading("appb"), cell(FULL)]
 
@@ -819,10 +933,13 @@ def write_notebook(path: Path, cells: list[dict]) -> None:
 
 
 def execute(nb_path: Path, data_dir: Path) -> list[str]:
-    """Run the code cells in one namespace on data_dir; return the HTML shown, with each markdown cell in its place."""
+    """Run the code cells in one namespace on data_dir; return the HTML shown, with each markdown cell in its place.
+    The section that downloads the model answers is off here unless PRAMAAN_CHECK says otherwise."""
     nb, shown = json.loads(nb_path.read_text(encoding="utf-8")), []
     old = os.environ.get("PRAMAAN_DATA_DIR")
     os.environ["PRAMAAN_DATA_DIR"] = str(data_dir)
+    check = os.environ.get("PRAMAAN_CHECK")
+    os.environ.setdefault("PRAMAAN_CHECK", "off")
     try:
         ns: dict = {"__name__": "__pramaan_results__"}
         for c in nb["cells"]:
@@ -836,6 +953,8 @@ def execute(nb_path: Path, data_dir: Path) -> list[str]:
         os.environ.pop("PRAMAAN_DATA_DIR", None)
         if old is not None:
             os.environ["PRAMAAN_DATA_DIR"] = old
+        if check is None:
+            os.environ.pop("PRAMAAN_CHECK", None)
     return shown
 
 

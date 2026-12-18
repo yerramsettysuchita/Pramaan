@@ -50,6 +50,28 @@ over E0-3shot is not a clear gain: +2.8 pp [-0.4, +6.0] over all 753 items (post
 same verdict as its own English answer on {{val_multi.E4.xling.fr.agree_rate}} / {{val_multi.E4.xling.hi.agree_rate}} / {{val_multi.E4.xling.te.agree_rate}} of the French / Hindi / Telugu items,
 **below E0-3shot** ({{val_multi.E0-3shot.xling.fr.agree_rate}} / {{val_multi.E0-3shot.xling.hi.agree_rate}} / {{val_multi.E0-3shot.xling.te.agree_rate}}) and above E3 ({{val_multi.E3.xling.fr.agree_rate}} / {{val_multi.E3.xling.hi.agree_rate}} / {{val_multi.E3.xling.te.agree_rate}}).
 
+### Bigger model, same rules
+
+Post-hoc, v1.2 (18 Dec 2026), validation only. {{facts.large.model}} is untrained and gets exactly the prompts of E1, with the same rule rows and the same decoding. By the size of its weights it is the largest Qwen3.5 model that fits on Kaggle's two T4 cards in float16. All {{facts.large.n}} items are from val_v1.
+
+**Strict scoring, our protocol.** An answer that the official scorer cannot read counts as wrong.
+
+{{facts.large.strict}}
+
+{{facts.large.unreadable}} answers of {{facts.large.model}} cannot be read, against {{facts.large.unreadable.E1}} of E1 and {{facts.large.unreadable.E5}} of E5. {{facts.large.bare}} are a bare list of flags instead of the required object. {{facts.large.tag}} hold the complete object but misplace or omit the closing tag, {{facts.large.broken}} are a broken object and {{facts.large.cut}} was cut off.
+
+**Lenient parser, a sensitivity analysis.** It also reads a bare list as the flags and accepts nothing else. The same parser was applied to all three models.
+
+{{facts.large.lenient}}
+
+**Format set aside, a second sensitivity analysis.** Post-hoc, and added after we had seen the two tables above. This parser also reads the {{facts.large.tag}} complete objects whose closing tag is missing or misplaced. It was applied to all three models too.
+
+{{facts.large.content}}
+
+{{facts.large.meaning}}
+
+The limits are one prompt, written for the 4B model and not tuned for the bigger one, float16 and a single run. Only the strict table follows our protocol, and the {{facts.large.broken}} broken objects and the cut-off answer count as wrong in all three. The full audit is in [results/baseline_large/analysis.md](../results/baseline_large/analysis.md).
+
 ### The verifier leaves open what it cannot confirm
 
 ![{{fig.example.alt}}](assets/example.png)
@@ -224,7 +246,7 @@ attention part of the other 24 layers has none. Base model
 at most {{test.meta.max_new_tokens}} new tokens) and stop strings are in each folder's `pramaan_config.json`.
 
 **E1 and E5 use oracle retrieval.** Their prompts contain the EU rule rows of every input name that our name
-resolver matches. Rule rows come from our deterministic name resolver, the same one that computed the gold answers, so retrieval recall on this benchmark is perfect by construction. It runs on any ingredient list, but its recall on real-world labels is not yet measured. Simple name matching, without that resolver, recovers 97.2% (val) and 96.6% (test) of the rule rows the gold answers need. The benchmark kept only lists the resolver could read at 70% or more. On {{facts.coverage.products}} products that this rule left out, the resolver recognised {{facts.coverage.resolved}} {{facts.coverage.resolved.ci}} of the ingredient names (post-hoc, coverage only), and correctness on such labels is still unmeasured. E1 and E5 measure what a model does with the right rows in hand.
+resolver matches. {{facts.retrieval}} E1 and E5 measure what a model does with the right rows in hand.
 
 </details>
 
@@ -466,6 +488,12 @@ metrics, and it runs opposite to our accuracy: E5's 0.0284 is the lowest win rat
 - EU Annexes II to VI only (consolidated text of 18 May 2026, CosIng export of 13 Nov 2026). No other jurisdiction.
 - E1 and E5 use oracle retrieval (see above).
 - 4B parameters: answers can be wrong. Use the verifier, and the legal text, before relying on any answer.
+
+## Changelog
+
+- **v1.0 (17 Dec 2026).** First public release with the adapters E3, E4 and E5, the rule table, the frozen question sets and the results.
+- **v1.1 (17 Dec 2026).** The float32 repetition checks passed for S0 and E4, and `examples/infer.py` now stops if an adapter was not applied. No reported number changed.
+- **v1.2 (18 Dec 2026).** Post-hoc additions are a one-command check of the test numbers, {{facts.synonyms.n}} synonyms for public retrieval, a bigger untrained model on the validation items and a label sheet for an expert check. No adapter, frozen set or reported v1.1 number changed.
 
 ## License
 

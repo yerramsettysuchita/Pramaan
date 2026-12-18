@@ -102,6 +102,7 @@ def screenshots(out: Path, name: str) -> dict:
 
 
 def main(argv=None) -> int:
+    sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out", default="results/notebook_review")
     ap.add_argument("--data", default="release/v1.1-cards/kaggle/pramaan-eu-cosmetic-rules")
@@ -110,6 +111,7 @@ def main(argv=None) -> int:
     out = ROOT / a.out
     out.mkdir(parents=True, exist_ok=True)
     if not a.no_run:
+        os.environ.setdefault("PRAMAAN_CODE_DIR", str(ROOT / "release/v1.1/kaggle/pramaan-code"))      # for "Check our numbers yourself", needs internet
         B.to_html(B.OUT, (ROOT / a.data).resolve(), out / "pramaan_results.html")
         try_html(out / "pramaan_try.html")
     report, bad = {}, False
@@ -117,7 +119,7 @@ def main(argv=None) -> int:
         r = {"mixed_cells": mixed_cells(json.loads(nb.read_text(encoding="utf-8"))), **check_text(rendered((out / f"{name}.html").read_text(encoding="utf-8"))),
              "hero": screenshots(out, name)}
         bad |= bool(r["mixed_cells"] or r["asterisks"] or r["underscores"] or r["markdown_links"]
-                    or any(h["underlined"] or h["outside"] or h["broken"] or h["pills"] != 7 for h in r["hero"].values()))
+                    or any(h["underlined"] or h["outside"] or h["broken"] or h["pills"] != 7 + (name == "pramaan_results" and B.WITH_PHOTO) for h in r["hero"].values()))
         report[name] = r
     (out / "report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(report, indent=1, ensure_ascii=False))
